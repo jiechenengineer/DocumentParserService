@@ -1,0 +1,1693 @@
+{
+  "schema_version": "1.0",
+  "audit_timestamp_utc": "2026-12-25T23:08:14Z",
+  "methodology_file": "verification-methodology.md",
+  "documents": [
+    {
+      "document_id": "bank_01",
+      "document_type": "BANK_STATEMENT",
+      "source_pdfs": [
+        "starter-pack/pdf/bank_01_p1.pdf",
+        "starter-pack/pdf/bank_01_p2.pdf"
+      ],
+      "label_json": "starter-pack/labels/bank_01.json",
+      "classification": "UNVERIFIED",
+      "reviewer": "Codex visual source-to-label audit; no independent human reviewer recorded",
+      "verification_timestamp_utc": "2026-12-25T23:08:14Z",
+      "transaction_count_in_label": null,
+      "evidence_summary": "Label contains account holder, institution, account type, statement dates, and balances, but omits all transaction records visible across the two source pages. It is a partial label, not a full parsed-document reference.",
+      "label_sha256": "e7f878ac576e6d3b4dc78e4aa71c13af4deb233c3ab89769d9d50991f600d683",
+      "source_pdf_sha256": [
+        "066d09c36fa43df6d8be3e133c4751353afabc04ab0ca6bc7a6633ce51505b54",
+        "35f23279205cd047fc10f42ae8fc66a354b1c64c8f275b28abf9a355d12f5f1f"
+      ],
+      "field_checks": [
+        {
+          "field": "account.account_holder_name",
+          "label_value": "Tracy Transaction",
+          "source_page": 1,
+          "source_evidence": "Statement header/account section; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "account.institution_name",
+          "label_value": "TD Bank",
+          "source_page": 1,
+          "source_evidence": "Statement header/account section; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "account.account_type",
+          "label_value": "checking",
+          "source_page": 1,
+          "source_evidence": "Statement header/account section; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "statement_period.start_date",
+          "label_value": "2018-10-14",
+          "source_page": 1,
+          "source_evidence": "Statement period heading; printed boundary date visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "statement_period.end_date",
+          "label_value": "2018-11-15",
+          "source_page": 1,
+          "source_evidence": "Statement period heading; printed boundary date visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "beginning_balance",
+          "label_value": 300.0,
+          "source_page": 1,
+          "source_evidence": "Account summary/previous balance line; printed amount visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "ending_balance",
+          "label_value": 361.8,
+          "source_page": 2,
+          "source_evidence": "Account summary/ending balance line; printed amount visually matches label.",
+          "result": "MATCH"
+        }
+      ],
+      "transaction_rows_audited": [],
+      "omitted_visible_content": {
+        "transaction_rows": 10,
+        "detail": "Ten source activity/check rows are visible across bank_01_p1 and bank_01_p2; label has no transactions array."
+      }
+    },
+    {
+      "document_id": "bank_02",
+      "document_type": "BANK_STATEMENT",
+      "source_pdfs": [
+        "starter-pack/pdf/bank_02.pdf"
+      ],
+      "label_json": "starter-pack/labels/bank_02.json",
+      "classification": "UNVERIFIED",
+      "reviewer": "Codex visual source-to-label audit; no independent human reviewer recorded",
+      "verification_timestamp_utc": "2026-12-25T23:08:14Z",
+      "transaction_count_in_label": null,
+      "evidence_summary": "Label contains account and summary scalars but omits the eight dated activity rows visible in the statement. It is a partial label, not a full parsed-document reference.",
+      "label_sha256": "478aac8198ad6405c1487653ff0c692ff8ba711a3dad6d4bd44f54d8ceecb219",
+      "source_pdf_sha256": [
+        "2608c462830fe203e73831f6ee1fb02646878d8fbd157d0df1c7584979efc562"
+      ],
+      "field_checks": [
+        {
+          "field": "account.account_holder_name",
+          "label_value": "Joe and Jane Smith",
+          "source_page": 1,
+          "source_evidence": "Statement header/account section; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "account.institution_name",
+          "label_value": "Hometown Bank",
+          "source_page": 1,
+          "source_evidence": "Statement header/account section; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "account.account_type",
+          "label_value": "checking",
+          "source_page": 1,
+          "source_evidence": "Statement header/account section; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "statement_period.start_date",
+          "label_value": "2018-01-01",
+          "source_page": 1,
+          "source_evidence": "Statement period heading; printed boundary date visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "statement_period.end_date",
+          "label_value": "2018-01-31",
+          "source_page": 1,
+          "source_evidence": "Statement period heading; printed boundary date visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "beginning_balance",
+          "label_value": 1000.0,
+          "source_page": 1,
+          "source_evidence": "Account summary/previous balance line; printed amount visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "ending_balance",
+          "label_value": 848.99,
+          "source_page": 1,
+          "source_evidence": "Account summary/ending balance line; printed amount visually matches label.",
+          "result": "MATCH"
+        }
+      ],
+      "transaction_rows_audited": [],
+      "omitted_visible_content": {
+        "transaction_rows": 8,
+        "detail": "Eight dated activity rows are visible in the bank_02 statement; label has no transactions array."
+      }
+    },
+    {
+      "document_id": "bank_03",
+      "document_type": "BANK_STATEMENT",
+      "source_pdfs": [
+        "starter-pack/pdf/bank_03_p1.pdf",
+        "starter-pack/pdf/bank_03_p2.pdf"
+      ],
+      "label_json": "starter-pack/labels/bank_03.json",
+      "classification": "VERIFIED_GROUND_TRUTH",
+      "reviewer": "Codex visual source-to-label audit; no independent human reviewer recorded",
+      "verification_timestamp_utc": "2026-12-25T23:08:14Z",
+      "transaction_count_in_label": 18,
+      "evidence_summary": "All listed account/period/balance scalars and all 18 dated transaction rows, descriptions, signed amounts, and debit/credit types were visually compared with pages 1 and 2. Opening balance plus signed transactions reconciles exactly to closing balance.",
+      "label_sha256": "5f9d56663d43278228bdb5bb94e4f269449f38fecb44c47deb62a5b63492cf10",
+      "source_pdf_sha256": [
+        "1f8e5f2880144de5ec2feb38ecd6b28569703a63ffdc27b9aa7f52d7d948b79a",
+        "acfc333be4c73294d08ddc8feaff60761443c5a81513fb77f1d69ae451f38d68"
+      ],
+      "field_checks": [
+        {
+          "field": "account.account_holder_name",
+          "label_value": "Robert Garcia",
+          "source_page": 1,
+          "source_evidence": "Statement header/account section; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "account.institution_name",
+          "label_value": "Pine Tree Federal Credit Union",
+          "source_page": 1,
+          "source_evidence": "Statement header/account section; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "account.account_type",
+          "label_value": "checking",
+          "source_page": 1,
+          "source_evidence": "Statement header/account section; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "account.currency_code",
+          "label_value": "USD",
+          "source_page": 1,
+          "source_evidence": "Statement header/account section; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "statement_period.start_date",
+          "label_value": "2006-10-02",
+          "source_page": 1,
+          "source_evidence": "Statement period heading; printed boundary date visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "statement_period.end_date",
+          "label_value": "2006-11-02",
+          "source_page": 1,
+          "source_evidence": "Statement period heading; printed boundary date visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "beginning_balance",
+          "label_value": 1407.84,
+          "source_page": 1,
+          "source_evidence": "Account summary/previous balance line; printed amount visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "ending_balance",
+          "label_value": 3165.06,
+          "source_page": 2,
+          "source_evidence": "Account summary/ending balance line; printed amount visually matches label.",
+          "result": "MATCH"
+        }
+      ],
+      "transaction_rows_audited": [
+        {
+          "label_row": 1,
+          "source_pdf": "starter-pack/pdf/bank_03_p1.pdf",
+          "source_page": 1,
+          "transaction_date": "2006-10-03",
+          "description": "POS Purchase Grocery Outlet",
+          "signed_amount": -798.53,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 2,
+          "source_pdf": "starter-pack/pdf/bank_03_p1.pdf",
+          "source_page": 1,
+          "transaction_date": "2006-10-03",
+          "description": "Check #6768",
+          "signed_amount": -808.13,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 3,
+          "source_pdf": "starter-pack/pdf/bank_03_p1.pdf",
+          "source_page": 1,
+          "transaction_date": "2006-10-03",
+          "description": "Check #6769",
+          "signed_amount": -465.93,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 4,
+          "source_pdf": "starter-pack/pdf/bank_03_p1.pdf",
+          "source_page": 1,
+          "transaction_date": "2006-10-09",
+          "description": "Check #6767",
+          "signed_amount": -666.24,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 5,
+          "source_pdf": "starter-pack/pdf/bank_03_p1.pdf",
+          "source_page": 1,
+          "transaction_date": "2006-10-10",
+          "description": "Refund",
+          "signed_amount": 349.87,
+          "transaction_type": "credit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 6,
+          "source_pdf": "starter-pack/pdf/bank_03_p1.pdf",
+          "source_page": 1,
+          "transaction_date": "2006-10-10",
+          "description": "Mortgage Payment",
+          "signed_amount": -552.59,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 7,
+          "source_pdf": "starter-pack/pdf/bank_03_p1.pdf",
+          "source_page": 1,
+          "transaction_date": "2006-10-10",
+          "description": "Check #6766",
+          "signed_amount": -339.96,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 8,
+          "source_pdf": "starter-pack/pdf/bank_03_p1.pdf",
+          "source_page": 1,
+          "transaction_date": "2006-10-11",
+          "description": "Refund",
+          "signed_amount": 779.53,
+          "transaction_type": "credit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 9,
+          "source_pdf": "starter-pack/pdf/bank_03_p1.pdf",
+          "source_page": 1,
+          "transaction_date": "2006-10-11",
+          "description": "Check #6770",
+          "signed_amount": -506.44,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 10,
+          "source_pdf": "starter-pack/pdf/bank_03_p1.pdf",
+          "source_page": 1,
+          "transaction_date": "2006-10-13",
+          "description": "Mobile Check Deposit",
+          "signed_amount": 1102.82,
+          "transaction_type": "credit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 11,
+          "source_pdf": "starter-pack/pdf/bank_03_p2.pdf",
+          "source_page": 2,
+          "transaction_date": "2006-10-24",
+          "description": "SSA Treas 310 Xxsoc Sec",
+          "signed_amount": 366.45,
+          "transaction_type": "credit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 12,
+          "source_pdf": "starter-pack/pdf/bank_03_p2.pdf",
+          "source_page": 2,
+          "transaction_date": "2006-10-26",
+          "description": "ACH Credit US Treasury",
+          "signed_amount": 1734.66,
+          "transaction_type": "credit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 13,
+          "source_pdf": "starter-pack/pdf/bank_03_p2.pdf",
+          "source_page": 2,
+          "transaction_date": "2006-10-28",
+          "description": "Recurring Payment Insurance Co",
+          "signed_amount": -750.41,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 14,
+          "source_pdf": "starter-pack/pdf/bank_03_p2.pdf",
+          "source_page": 2,
+          "transaction_date": "2006-10-30",
+          "description": "Monthly Service Fee",
+          "signed_amount": -14.95,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 15,
+          "source_pdf": "starter-pack/pdf/bank_03_p2.pdf",
+          "source_page": 2,
+          "transaction_date": "2006-10-31",
+          "description": "ATM Withdrawal",
+          "signed_amount": -875.5,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 16,
+          "source_pdf": "starter-pack/pdf/bank_03_p2.pdf",
+          "source_page": 2,
+          "transaction_date": "2006-11-01",
+          "description": "Zelle Payment Received",
+          "signed_amount": 1558.69,
+          "transaction_type": "credit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 17,
+          "source_pdf": "starter-pack/pdf/bank_03_p2.pdf",
+          "source_page": 2,
+          "transaction_date": "2006-11-01",
+          "description": "DBT CRD 10/31/06 Target T-1123",
+          "signed_amount": -257.12,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 18,
+          "source_pdf": "starter-pack/pdf/bank_03_p2.pdf",
+          "source_page": 2,
+          "transaction_date": "2006-11-02",
+          "description": "Refund",
+          "signed_amount": 1901.0,
+          "transaction_type": "credit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        }
+      ],
+      "omitted_visible_content": {}
+    },
+    {
+      "document_id": "bank_04",
+      "document_type": "BANK_STATEMENT",
+      "source_pdfs": [
+        "starter-pack/pdf/bank_04.pdf"
+      ],
+      "label_json": "starter-pack/labels/bank_04.json",
+      "classification": "VERIFIED_GROUND_TRUTH",
+      "reviewer": "Codex visual source-to-label audit; no independent human reviewer recorded",
+      "verification_timestamp_utc": "2026-12-25T23:08:14Z",
+      "transaction_count_in_label": 10,
+      "evidence_summary": "All listed account/period/balance scalars and all 10 dated transaction rows, descriptions, signed amounts, and debit/credit types were visually compared with the page. Opening balance plus signed transactions reconciles exactly to closing balance.",
+      "label_sha256": "e35e62c7cb54850f7639c6ebf8ce8d127419505ebaa5020e164b96c48cb9a3ba",
+      "source_pdf_sha256": [
+        "c9c61405220cb46b2a358ec18e56728ef64d944e2d9419be12c9754a40585cb6"
+      ],
+      "field_checks": [
+        {
+          "field": "account.account_holder_name",
+          "label_value": "Patricia Brown",
+          "source_page": 1,
+          "source_evidence": "Statement header/account section; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "account.institution_name",
+          "label_value": "Atlantic Coast Savings",
+          "source_page": 1,
+          "source_evidence": "Statement header/account section; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "account.account_type",
+          "label_value": "checking",
+          "source_page": 1,
+          "source_evidence": "Statement header/account section; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "account.currency_code",
+          "label_value": "USD",
+          "source_page": 1,
+          "source_evidence": "Statement header/account section; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "statement_period.start_date",
+          "label_value": "2020-09-07",
+          "source_page": 1,
+          "source_evidence": "Statement period heading; printed boundary date visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "statement_period.end_date",
+          "label_value": "2020-10-07",
+          "source_page": 1,
+          "source_evidence": "Statement period heading; printed boundary date visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "beginning_balance",
+          "label_value": 4594.13,
+          "source_page": 1,
+          "source_evidence": "Account summary/previous balance line; printed amount visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "ending_balance",
+          "label_value": 1893.98,
+          "source_page": 1,
+          "source_evidence": "Account summary/ending balance line; printed amount visually matches label.",
+          "result": "MATCH"
+        }
+      ],
+      "transaction_rows_audited": [
+        {
+          "label_row": 1,
+          "source_pdf": "starter-pack/pdf/bank_04.pdf",
+          "source_page": 1,
+          "transaction_date": "2020-09-08",
+          "description": "POS Purchase Grocery Outlet",
+          "signed_amount": -444.15,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 2,
+          "source_pdf": "starter-pack/pdf/bank_04.pdf",
+          "source_page": 1,
+          "transaction_date": "2020-09-09",
+          "description": "Withdrawal",
+          "signed_amount": -287.55,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 3,
+          "source_pdf": "starter-pack/pdf/bank_04.pdf",
+          "source_page": 1,
+          "transaction_date": "2020-09-09",
+          "description": "Check #6092",
+          "signed_amount": -857.96,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 4,
+          "source_pdf": "starter-pack/pdf/bank_04.pdf",
+          "source_page": 1,
+          "transaction_date": "2020-09-14",
+          "description": "SSA Treas 310 Xxsoc Sec",
+          "signed_amount": 890.81,
+          "transaction_type": "credit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 5,
+          "source_pdf": "starter-pack/pdf/bank_04.pdf",
+          "source_page": 1,
+          "transaction_date": "2020-09-20",
+          "description": "Withdrawal",
+          "signed_amount": -523.5,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 6,
+          "source_pdf": "starter-pack/pdf/bank_04.pdf",
+          "source_page": 1,
+          "transaction_date": "2020-09-22",
+          "description": "Bill Pay Natural Gas Company",
+          "signed_amount": -1005.26,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 7,
+          "source_pdf": "starter-pack/pdf/bank_04.pdf",
+          "source_page": 1,
+          "transaction_date": "2020-09-24",
+          "description": "ACH Debit Verizon Wireless",
+          "signed_amount": -403.75,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 8,
+          "source_pdf": "starter-pack/pdf/bank_04.pdf",
+          "source_page": 1,
+          "transaction_date": "2020-09-26",
+          "description": "Transfer to Savings",
+          "signed_amount": -545.33,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 9,
+          "source_pdf": "starter-pack/pdf/bank_04.pdf",
+          "source_page": 1,
+          "transaction_date": "2020-09-29",
+          "description": "ACH Debit Verizon Wireless",
+          "signed_amount": -551.85,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 10,
+          "source_pdf": "starter-pack/pdf/bank_04.pdf",
+          "source_page": 1,
+          "transaction_date": "2020-10-03",
+          "description": "ACH Credit US Treasury",
+          "signed_amount": 1028.39,
+          "transaction_type": "credit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        }
+      ],
+      "omitted_visible_content": {}
+    },
+    {
+      "document_id": "bank_05",
+      "document_type": "BANK_STATEMENT",
+      "source_pdfs": [
+        "starter-pack/pdf/bank_05.pdf",
+        "starter-pack/pdf/bank_05.png.pdf"
+      ],
+      "label_json": "starter-pack/labels/bank_05.json",
+      "classification": "VERIFIED_GROUND_TRUTH",
+      "reviewer": "Codex visual source-to-label audit; no independent human reviewer recorded",
+      "verification_timestamp_utc": "2026-12-25T23:08:14Z",
+      "transaction_count_in_label": 12,
+      "evidence_summary": "All listed account/period/balance scalars and all 12 dated transaction rows, descriptions, signed amounts, and debit/credit types were visually compared with the page. Opening balance plus signed transactions reconciles exactly to closing balance. A second PDF filename is byte-identical.",
+      "label_sha256": "329c460f46118e392f0c93ba9c626104999f3454b6562fcdcfbdd27fe8c88771",
+      "source_pdf_sha256": [
+        "e4c0041df23ba1b7979b5acedd093614f776a7f29df04da2e4e304fa5d6ff722",
+        "e4c0041df23ba1b7979b5acedd093614f776a7f29df04da2e4e304fa5d6ff722"
+      ],
+      "duplicate_source_file_note": "bank_05.png.pdf is byte-identical to bank_05.pdf.",
+      "field_checks": [
+        {
+          "field": "account.account_holder_name",
+          "label_value": "Patricia Williams",
+          "source_page": 1,
+          "source_evidence": "Statement header/account section; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "account.institution_name",
+          "label_value": "Atlantic Coast Savings",
+          "source_page": 1,
+          "source_evidence": "Statement header/account section; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "account.account_type",
+          "label_value": "checking",
+          "source_page": 1,
+          "source_evidence": "Statement header/account section; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "account.currency_code",
+          "label_value": "USD",
+          "source_page": 1,
+          "source_evidence": "Statement header/account section; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "statement_period.start_date",
+          "label_value": "2004-03-17",
+          "source_page": 1,
+          "source_evidence": "Statement period heading; printed boundary date visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "statement_period.end_date",
+          "label_value": "2004-06-15",
+          "source_page": 1,
+          "source_evidence": "Statement period heading; printed boundary date visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "beginning_balance",
+          "label_value": 3570.73,
+          "source_page": 1,
+          "source_evidence": "Account summary/previous balance line; printed amount visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "ending_balance",
+          "label_value": 2090.63,
+          "source_page": 2,
+          "source_evidence": "Account summary/ending balance line; printed amount visually matches label.",
+          "result": "MATCH"
+        }
+      ],
+      "transaction_rows_audited": [
+        {
+          "label_row": 1,
+          "source_pdf": "starter-pack/pdf/bank_05.pdf",
+          "source_page": 1,
+          "transaction_date": "2004-03-17",
+          "description": "SSA Treas 310 Xxsoc Sec",
+          "signed_amount": 1696.67,
+          "transaction_type": "credit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 2,
+          "source_pdf": "starter-pack/pdf/bank_05.pdf",
+          "source_page": 1,
+          "transaction_date": "2004-03-19",
+          "description": "Debit Card Purchase Gas Station",
+          "signed_amount": -666.06,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 3,
+          "source_pdf": "starter-pack/pdf/bank_05.pdf",
+          "source_page": 1,
+          "transaction_date": "2004-04-03",
+          "description": "ATM Withdrawal",
+          "signed_amount": -275.42,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 4,
+          "source_pdf": "starter-pack/pdf/bank_05.pdf",
+          "source_page": 1,
+          "transaction_date": "2004-04-09",
+          "description": "Debit Card Purchase Gas Station",
+          "signed_amount": -1033.54,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 5,
+          "source_pdf": "starter-pack/pdf/bank_05.pdf",
+          "source_page": 1,
+          "transaction_date": "2004-04-15",
+          "description": "Check #7485",
+          "signed_amount": -405.1,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 6,
+          "source_pdf": "starter-pack/pdf/bank_05.pdf",
+          "source_page": 1,
+          "transaction_date": "2004-04-21",
+          "description": "Recurring Payment Insurance Co",
+          "signed_amount": -925.11,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 7,
+          "source_pdf": "starter-pack/pdf/bank_05.pdf",
+          "source_page": 1,
+          "transaction_date": "2004-04-29",
+          "description": "Check #7479",
+          "signed_amount": -592.83,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 8,
+          "source_pdf": "starter-pack/pdf/bank_05.pdf",
+          "source_page": 1,
+          "transaction_date": "2004-05-10",
+          "description": "Check #7480",
+          "signed_amount": -115.24,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 9,
+          "source_pdf": "starter-pack/pdf/bank_05.pdf",
+          "source_page": 1,
+          "transaction_date": "2004-05-29",
+          "description": "Check #7482",
+          "signed_amount": -68.51,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 10,
+          "source_pdf": "starter-pack/pdf/bank_05.pdf",
+          "source_page": 1,
+          "transaction_date": "2004-06-05",
+          "description": "Mobile Check Deposit",
+          "signed_amount": 1561.43,
+          "transaction_type": "credit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 11,
+          "source_pdf": "starter-pack/pdf/bank_05.pdf",
+          "source_page": 1,
+          "transaction_date": "2004-06-06",
+          "description": "Mobile Check Deposit",
+          "signed_amount": 282.74,
+          "transaction_type": "credit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 12,
+          "source_pdf": "starter-pack/pdf/bank_05.pdf",
+          "source_page": 1,
+          "transaction_date": "2004-06-11",
+          "description": "Transfer to Savings",
+          "signed_amount": -939.13,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        }
+      ],
+      "omitted_visible_content": {}
+    },
+    {
+      "document_id": "bank_06",
+      "document_type": "BANK_STATEMENT",
+      "source_pdfs": [
+        "starter-pack/pdf/bank_06.png.pdf"
+      ],
+      "label_json": "starter-pack/labels/bank_06.json",
+      "classification": "VERIFIED_GROUND_TRUTH",
+      "reviewer": "Codex visual source-to-label audit; no independent human reviewer recorded",
+      "verification_timestamp_utc": "2026-12-25T23:08:14Z",
+      "transaction_count_in_label": 9,
+      "evidence_summary": "All listed account/period/balance scalars and all 9 dated transaction rows, descriptions, signed amounts, and debit/credit types were visually compared with the page. Opening balance plus signed transactions reconciles exactly to closing balance.",
+      "label_sha256": "44a6028822bce84a9f2f893d23659e4435766b944d86fce5ae91120d27fc349d",
+      "source_pdf_sha256": [
+        "1dba618a33606d32153315ea7c58765904f88aa28a4e2587b4e3dff2e27f8831"
+      ],
+      "field_checks": [
+        {
+          "field": "account.account_holder_name",
+          "label_value": "Jane Johnson",
+          "source_page": 1,
+          "source_evidence": "Statement header/account section; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "account.institution_name",
+          "label_value": "Atlantic Coast Savings",
+          "source_page": 1,
+          "source_evidence": "Statement header/account section; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "account.account_type",
+          "label_value": "checking",
+          "source_page": 1,
+          "source_evidence": "Statement header/account section; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "account.currency_code",
+          "label_value": "USD",
+          "source_page": 1,
+          "source_evidence": "Statement header/account section; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "statement_period.start_date",
+          "label_value": "2024-02-09",
+          "source_page": 1,
+          "source_evidence": "Statement period heading; printed boundary date visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "statement_period.end_date",
+          "label_value": "2024-03-09",
+          "source_page": 1,
+          "source_evidence": "Statement period heading; printed boundary date visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "beginning_balance",
+          "label_value": 2322.71,
+          "source_page": 1,
+          "source_evidence": "Account summary/previous balance line; printed amount visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "ending_balance",
+          "label_value": 7633.19,
+          "source_page": 1,
+          "source_evidence": "Account summary/ending balance line; printed amount visually matches label.",
+          "result": "MATCH"
+        }
+      ],
+      "transaction_rows_audited": [
+        {
+          "label_row": 1,
+          "source_pdf": "starter-pack/pdf/bank_06.png.pdf",
+          "source_page": 1,
+          "transaction_date": "2024-02-09",
+          "description": "ACH Credit US Treasury",
+          "signed_amount": 2273.0,
+          "transaction_type": "credit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 2,
+          "source_pdf": "starter-pack/pdf/bank_06.png.pdf",
+          "source_page": 1,
+          "transaction_date": "2024-02-13",
+          "description": "Deposit",
+          "signed_amount": 1328.7,
+          "transaction_type": "credit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 3,
+          "source_pdf": "starter-pack/pdf/bank_06.png.pdf",
+          "source_page": 1,
+          "transaction_date": "2024-02-13",
+          "description": "ACH Debit Verizon Wireless",
+          "signed_amount": -628.69,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 4,
+          "source_pdf": "starter-pack/pdf/bank_06.png.pdf",
+          "source_page": 1,
+          "transaction_date": "2024-02-18",
+          "description": "SSA Treas 310 Xxsoc Sec",
+          "signed_amount": 63.55,
+          "transaction_type": "credit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 5,
+          "source_pdf": "starter-pack/pdf/bank_06.png.pdf",
+          "source_page": 1,
+          "transaction_date": "2024-02-19",
+          "description": "Bill Pay - State Farm Insurance On-Line 5161 on 02/18",
+          "signed_amount": -1164.15,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 6,
+          "source_pdf": "starter-pack/pdf/bank_06.png.pdf",
+          "source_page": 1,
+          "transaction_date": "2024-02-23",
+          "description": "Payroll Direct Deposit",
+          "signed_amount": 1963.48,
+          "transaction_type": "credit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 7,
+          "source_pdf": "starter-pack/pdf/bank_06.png.pdf",
+          "source_page": 1,
+          "transaction_date": "2024-02-27",
+          "description": "POS Purchase Grocery Outlet",
+          "signed_amount": -214.31,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 8,
+          "source_pdf": "starter-pack/pdf/bank_06.png.pdf",
+          "source_page": 1,
+          "transaction_date": "2024-03-01",
+          "description": "Deposit",
+          "signed_amount": 2171.78,
+          "transaction_type": "credit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 9,
+          "source_pdf": "starter-pack/pdf/bank_06.png.pdf",
+          "source_page": 1,
+          "transaction_date": "2024-03-01",
+          "description": "Online Bill Payment Electric Co",
+          "signed_amount": -482.88,
+          "transaction_type": "debit",
+          "source_evidence": "Corresponding dated activity-table row visually inspected; date, description, amount column/sign, and debit/credit direction match.",
+          "result": "MATCH"
+        }
+      ],
+      "omitted_visible_content": {}
+    },
+    {
+      "document_id": "paystub_01",
+      "document_type": "PAYSTUB",
+      "source_pdfs": [
+        "starter-pack/pdf/paystub_01.pdf"
+      ],
+      "label_json": "starter-pack/labels/paystub_01.json",
+      "classification": "UNVERIFIED",
+      "reviewer": "Codex visual source-to-label audit; no independent human reviewer recorded",
+      "verification_timestamp_utc": "2026-12-25T23:08:14Z",
+      "transaction_count_in_label": null,
+      "evidence_summary": "The listed employer, employee, pay dates, gross/YTD gross, and net pay match the visible pay statement. The source also contains itemized deductions omitted from the label; this is partial ground truth.",
+      "label_sha256": "15eed4326706f80a3dd8e3698e014d5a9954b851a8f0773b5ff61fa84e46059e",
+      "source_pdf_sha256": [
+        "5a9e9ddbea65efb538c8ee282c099fa27addef038aa48be3f100ea4fdb57919a"
+      ],
+      "field_checks": [
+        {
+          "field": "employer.name",
+          "label_value": "Now Corp Retail",
+          "source_page": 1,
+          "source_evidence": "Employer block printed near the top of the pay statement; value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "employer.address",
+          "label_value": "5800 Windward Pkwy, Alpharetta, GA 30005",
+          "source_page": 1,
+          "source_evidence": "Employer block printed near the top of the pay statement; value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "employee_name",
+          "label_value": "Amis Smith",
+          "source_page": 1,
+          "source_evidence": "Employee name printed in payee/employee block; value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.start_date",
+          "label_value": "2015-03-30",
+          "source_page": 1,
+          "source_evidence": "Pay period/date/frequency header; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.end_date",
+          "label_value": "2015-04-05",
+          "source_page": 1,
+          "source_evidence": "Pay period/date/frequency header; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.pay_date",
+          "label_value": "2015-04-10",
+          "source_page": 1,
+          "source_evidence": "Pay period/date/frequency header; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.pay_frequency",
+          "label_value": null,
+          "source_page": 1,
+          "source_evidence": "Pay period/date/frequency header; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.gross_earnings",
+          "label_value": 707.75,
+          "source_page": 1,
+          "source_evidence": "Pay summary/earnings and net pay rows; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.gross_earnings_ytd",
+          "label_value": 0.0,
+          "source_page": 1,
+          "source_evidence": "Pay summary/earnings and net pay rows; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.net_pay",
+          "label_value": 532.76,
+          "source_page": 1,
+          "source_evidence": "Pay summary/earnings and net pay rows; printed value visually matches label.",
+          "result": "MATCH"
+        }
+      ],
+      "deduction_rows_audited": [],
+      "omitted_visible_content": {
+        "deduction_rows": 4,
+        "detail": "Four itemized deduction rows appear on paystub_01 but the label has no deductions array."
+      }
+    },
+    {
+      "document_id": "paystub_02",
+      "document_type": "PAYSTUB",
+      "source_pdfs": [
+        "starter-pack/pdf/paystub_02.pdf"
+      ],
+      "label_json": "starter-pack/labels/paystub_02.json",
+      "classification": "UNVERIFIED",
+      "reviewer": "Codex visual source-to-label audit; no independent human reviewer recorded",
+      "verification_timestamp_utc": "2026-12-25T23:08:14Z",
+      "transaction_count_in_label": null,
+      "evidence_summary": "The listed employer, employee, pay dates, gross/YTD gross, and net pay match the visible pay statement. The source contains itemized tax, pre-tax, and after-tax deductions omitted from the label; this is partial ground truth.",
+      "label_sha256": "bc20aa53e9277b84bacc1ea2169661c0faece7c39ecf35b7c738e755d247f658",
+      "source_pdf_sha256": [
+        "a617fcbfebb44cfdd28dc6576ec84e94effe3e0e188ad91f94eba152a0ca4e88"
+      ],
+      "field_checks": [
+        {
+          "field": "employer.name",
+          "label_value": "University of Florida",
+          "source_page": 1,
+          "source_evidence": "Employer block printed near the top of the pay statement; value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "employer.address",
+          "label_value": "Gainesville, Florida 32611",
+          "source_page": 1,
+          "source_evidence": "Employer block printed near the top of the pay statement; value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "employee_name",
+          "label_value": "John Deer",
+          "source_page": 1,
+          "source_evidence": "Employee name printed in payee/employee block; value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.start_date",
+          "label_value": "2004-07-02",
+          "source_page": 1,
+          "source_evidence": "Pay period/date/frequency header; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.end_date",
+          "label_value": "2004-07-15",
+          "source_page": 1,
+          "source_evidence": "Pay period/date/frequency header; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.pay_date",
+          "label_value": "2004-07-23",
+          "source_page": 1,
+          "source_evidence": "Pay period/date/frequency header; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.pay_frequency",
+          "label_value": null,
+          "source_page": 1,
+          "source_evidence": "Pay period/date/frequency header; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.gross_earnings",
+          "label_value": 1245.6,
+          "source_page": 1,
+          "source_evidence": "Pay summary/earnings and net pay rows; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.gross_earnings_ytd",
+          "label_value": 2491.2,
+          "source_page": 1,
+          "source_evidence": "Pay summary/earnings and net pay rows; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.net_pay",
+          "label_value": 678.81,
+          "source_page": 1,
+          "source_evidence": "Pay summary/earnings and net pay rows; printed value visually matches label.",
+          "result": "MATCH"
+        }
+      ],
+      "deduction_rows_audited": [],
+      "omitted_visible_content": {
+        "deduction_rows": "multiple",
+        "detail": "Itemized taxes, pre-tax/after-tax deductions, and contribution details appear on paystub_02 but the label has no deductions array."
+      }
+    },
+    {
+      "document_id": "paystub_03",
+      "document_type": "PAYSTUB",
+      "source_pdfs": [
+        "starter-pack/pdf/paystub_03.pdf"
+      ],
+      "label_json": "starter-pack/labels/paystub_03.json",
+      "classification": "VERIFIED_GROUND_TRUTH",
+      "reviewer": "Codex visual source-to-label audit; no independent human reviewer recorded",
+      "verification_timestamp_utc": "2026-12-25T23:08:14Z",
+      "transaction_count_in_label": null,
+      "evidence_summary": "Employer, employee, pay period, pay date/frequency, gross and YTD gross, net pay, and four listed deduction rows with current/YTD amounts match the visible source page. Current deductions reconcile gross to net.",
+      "label_sha256": "2e7c076bdbf69726f82de5e231248d1402329a1dadb984a05611628a426a3d95",
+      "source_pdf_sha256": [
+        "92b0d7cb2f7e163e32bf6641e29b56751f7aaad509e3f79d86e6478a0fa179bd"
+      ],
+      "field_checks": [
+        {
+          "field": "employer.name",
+          "label_value": "Coastal Health Partners",
+          "source_page": 1,
+          "source_evidence": "Employer block printed near the top of the pay statement; value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "employer.address",
+          "label_value": "12 Ocean Ave, Portland, ME 04102",
+          "source_page": 1,
+          "source_evidence": "Employer block printed near the top of the pay statement; value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "employee_name",
+          "label_value": "Jane Jones",
+          "source_page": 1,
+          "source_evidence": "Employee name printed in payee/employee block; value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.start_date",
+          "label_value": "2026-07-30",
+          "source_page": 1,
+          "source_evidence": "Pay period/date/frequency header; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.end_date",
+          "label_value": "2026-08-28",
+          "source_page": 1,
+          "source_evidence": "Pay period/date/frequency header; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.pay_date",
+          "label_value": "2026-09-02",
+          "source_page": 1,
+          "source_evidence": "Pay period/date/frequency header; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.pay_frequency",
+          "label_value": "monthly",
+          "source_page": 1,
+          "source_evidence": "Pay period/date/frequency header; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.gross_earnings",
+          "label_value": 5168.78,
+          "source_page": 1,
+          "source_evidence": "Pay summary/earnings and net pay rows; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.gross_earnings_ytd",
+          "label_value": 41350.24,
+          "source_page": 1,
+          "source_evidence": "Pay summary/earnings and net pay rows; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.net_pay",
+          "label_value": 4289.55,
+          "source_page": 1,
+          "source_evidence": "Pay summary/earnings and net pay rows; printed value visually matches label.",
+          "result": "MATCH"
+        }
+      ],
+      "deduction_rows_audited": [
+        {
+          "label_row": 1,
+          "type": "pre_tax_health",
+          "current_amount": 115.16,
+          "ytd_amount": 921.28,
+          "source_page": 1,
+          "source_evidence": "Corresponding deduction/tax row and current/YTD columns visually inspected; amounts match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 2,
+          "type": "medicare",
+          "current_amount": 74.95,
+          "ytd_amount": 599.6,
+          "source_page": 1,
+          "source_evidence": "Corresponding deduction/tax row and current/YTD columns visually inspected; amounts match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 3,
+          "type": "state_tax",
+          "current_amount": 224.31,
+          "ytd_amount": 1794.48,
+          "source_page": 1,
+          "source_evidence": "Corresponding deduction/tax row and current/YTD columns visually inspected; amounts match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 4,
+          "type": "federal_tax",
+          "current_amount": 464.81,
+          "ytd_amount": 3718.48,
+          "source_page": 1,
+          "source_evidence": "Corresponding deduction/tax row and current/YTD columns visually inspected; amounts match.",
+          "result": "MATCH"
+        }
+      ],
+      "omitted_visible_content": {}
+    },
+    {
+      "document_id": "paystub_04",
+      "document_type": "PAYSTUB",
+      "source_pdfs": [
+        "starter-pack/pdf/paystub_04.pdf"
+      ],
+      "label_json": "starter-pack/labels/paystub_04.json",
+      "classification": "VERIFIED_GROUND_TRUTH",
+      "reviewer": "Codex visual source-to-label audit; no independent human reviewer recorded",
+      "verification_timestamp_utc": "2026-12-25T23:08:14Z",
+      "transaction_count_in_label": null,
+      "evidence_summary": "Employer, employee, pay period, pay date/frequency, gross and YTD gross, net pay, and four listed deduction rows with current/YTD amounts match the visible source page. Current deductions reconcile gross to net.",
+      "label_sha256": "eccd829e10c8adfb7ab498a52dcb1481ad01bd2fccd64e1511c03e2bbc1bd332",
+      "source_pdf_sha256": [
+        "b44d77270e880fc0ae6d0fd1068295648ee272b98a1edc1594ac6e06c785bce5"
+      ],
+      "field_checks": [
+        {
+          "field": "employer.name",
+          "label_value": "Acme Corp",
+          "source_page": 1,
+          "source_evidence": "Employer block printed near the top of the pay statement; value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "employer.address",
+          "label_value": "123 Main St, Portland, ME 04101",
+          "source_page": 1,
+          "source_evidence": "Employer block printed near the top of the pay statement; value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "employee_name",
+          "label_value": "Jane Smith",
+          "source_page": 1,
+          "source_evidence": "Employee name printed in payee/employee block; value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.start_date",
+          "label_value": "2026-03-26",
+          "source_page": 1,
+          "source_evidence": "Pay period/date/frequency header; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.end_date",
+          "label_value": "2026-04-01",
+          "source_page": 1,
+          "source_evidence": "Pay period/date/frequency header; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.pay_date",
+          "label_value": "2026-04-06",
+          "source_page": 1,
+          "source_evidence": "Pay period/date/frequency header; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.pay_frequency",
+          "label_value": "weekly",
+          "source_page": 1,
+          "source_evidence": "Pay period/date/frequency header; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.gross_earnings",
+          "label_value": 1671.75,
+          "source_page": 1,
+          "source_evidence": "Pay summary/earnings and net pay rows; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.gross_earnings_ytd",
+          "label_value": 21732.75,
+          "source_page": 1,
+          "source_evidence": "Pay summary/earnings and net pay rows; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.net_pay",
+          "label_value": 1324.62,
+          "source_page": 1,
+          "source_evidence": "Pay summary/earnings and net pay rows; printed value visually matches label.",
+          "result": "MATCH"
+        }
+      ],
+      "deduction_rows_audited": [
+        {
+          "label_row": 1,
+          "type": "401k",
+          "current_amount": 99.55,
+          "ytd_amount": 1294.15,
+          "source_page": 1,
+          "source_evidence": "Corresponding deduction/tax row and current/YTD columns visually inspected; amounts match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 2,
+          "type": "state_tax",
+          "current_amount": 59.95,
+          "ytd_amount": 779.35,
+          "source_page": 1,
+          "source_evidence": "Corresponding deduction/tax row and current/YTD columns visually inspected; amounts match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 3,
+          "type": "federal_tax",
+          "current_amount": 161.08,
+          "ytd_amount": 2094.04,
+          "source_page": 1,
+          "source_evidence": "Corresponding deduction/tax row and current/YTD columns visually inspected; amounts match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 4,
+          "type": "pre_tax_health",
+          "current_amount": 26.55,
+          "ytd_amount": 345.15,
+          "source_page": 1,
+          "source_evidence": "Corresponding deduction/tax row and current/YTD columns visually inspected; amounts match.",
+          "result": "MATCH"
+        }
+      ],
+      "omitted_visible_content": {}
+    },
+    {
+      "document_id": "paystub_05",
+      "document_type": "PAYSTUB",
+      "source_pdfs": [
+        "starter-pack/pdf/paystub_05.pdf"
+      ],
+      "label_json": "starter-pack/labels/paystub_05.json",
+      "classification": "VERIFIED_GROUND_TRUTH",
+      "reviewer": "Codex visual source-to-label audit; no independent human reviewer recorded",
+      "verification_timestamp_utc": "2026-12-25T23:08:14Z",
+      "transaction_count_in_label": null,
+      "evidence_summary": "Employer, employee, pay period, pay date/frequency, gross and YTD gross, net pay, and four listed deduction rows with current/YTD amounts match the visible source page. Current deductions reconcile gross to net.",
+      "label_sha256": "d9e4b7dc8d608fe299e59ebd51b3f6c9c316b6e04f53e06b3f637b03bc4da707",
+      "source_pdf_sha256": [
+        "35d96da69e3ac06a107d3572e2e0a101be4f052441451762da81894b00029a76"
+      ],
+      "field_checks": [
+        {
+          "field": "employer.name",
+          "label_value": "Acme Corp",
+          "source_page": 1,
+          "source_evidence": "Employer block printed near the top of the pay statement; value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "employer.address",
+          "label_value": "123 Main St, Portland, ME 04101",
+          "source_page": 1,
+          "source_evidence": "Employer block printed near the top of the pay statement; value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "employee_name",
+          "label_value": "Jane Doe",
+          "source_page": 1,
+          "source_evidence": "Employee name printed in payee/employee block; value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.start_date",
+          "label_value": "2026-05-31",
+          "source_page": 1,
+          "source_evidence": "Pay period/date/frequency header; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.end_date",
+          "label_value": "2026-06-14",
+          "source_page": 1,
+          "source_evidence": "Pay period/date/frequency header; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.pay_date",
+          "label_value": "2026-06-19",
+          "source_page": 1,
+          "source_evidence": "Pay period/date/frequency header; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.pay_frequency",
+          "label_value": "semi-monthly",
+          "source_page": 1,
+          "source_evidence": "Pay period/date/frequency header; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.gross_earnings",
+          "label_value": 3282.72,
+          "source_page": 1,
+          "source_evidence": "Pay summary/earnings and net pay rows; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.gross_earnings_ytd",
+          "label_value": 36109.92,
+          "source_page": 1,
+          "source_evidence": "Pay summary/earnings and net pay rows; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.net_pay",
+          "label_value": 2428.69,
+          "source_page": 1,
+          "source_evidence": "Pay summary/earnings and net pay rows; printed value visually matches label.",
+          "result": "MATCH"
+        }
+      ],
+      "deduction_rows_audited": [
+        {
+          "label_row": 1,
+          "type": "federal_tax",
+          "current_amount": 438.7,
+          "ytd_amount": 4825.7,
+          "source_page": 1,
+          "source_evidence": "Corresponding deduction/tax row and current/YTD columns visually inspected; amounts match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 2,
+          "type": "401k",
+          "current_amount": 164.2,
+          "ytd_amount": 1806.2,
+          "source_page": 1,
+          "source_evidence": "Corresponding deduction/tax row and current/YTD columns visually inspected; amounts match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 3,
+          "type": "social_security",
+          "current_amount": 203.53,
+          "ytd_amount": 2238.83,
+          "source_page": 1,
+          "source_evidence": "Corresponding deduction/tax row and current/YTD columns visually inspected; amounts match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 4,
+          "type": "medicare",
+          "current_amount": 47.6,
+          "ytd_amount": 523.6,
+          "source_page": 1,
+          "source_evidence": "Corresponding deduction/tax row and current/YTD columns visually inspected; amounts match.",
+          "result": "MATCH"
+        }
+      ],
+      "omitted_visible_content": {}
+    },
+    {
+      "document_id": "paystub_06",
+      "document_type": "PAYSTUB",
+      "source_pdfs": [
+        "starter-pack/pdf/paystub_06.pdf"
+      ],
+      "label_json": "starter-pack/labels/paystub_06.json",
+      "classification": "VERIFIED_GROUND_TRUTH",
+      "reviewer": "Codex visual source-to-label audit; no independent human reviewer recorded",
+      "verification_timestamp_utc": "2026-12-25T23:08:14Z",
+      "transaction_count_in_label": null,
+      "evidence_summary": "Employer, employee, pay period, pay date/frequency, gross and YTD gross, net pay, and two listed deduction rows with current/YTD amounts match the visible source page. Current deductions reconcile gross to net.",
+      "label_sha256": "9250e8310bf8403948f32aac9a8a0aba7c5b51f9c87d1473f7a662bbaa4533db",
+      "source_pdf_sha256": [
+        "e66d656f0dc5af6de8249572bef7eab98bf6f49bb3d9943d470b575554b4076c"
+      ],
+      "field_checks": [
+        {
+          "field": "employer.name",
+          "label_value": "Northeast Grocers Inc",
+          "source_page": 1,
+          "source_evidence": "Employer block printed near the top of the pay statement; value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "employer.address",
+          "label_value": "48 Harbor Rd, Bangor, ME 04401",
+          "source_page": 1,
+          "source_evidence": "Employer block printed near the top of the pay statement; value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "employee_name",
+          "label_value": "Linda Doe",
+          "source_page": 1,
+          "source_evidence": "Employee name printed in payee/employee block; value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.start_date",
+          "label_value": "2026-07-02",
+          "source_page": 1,
+          "source_evidence": "Pay period/date/frequency header; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.end_date",
+          "label_value": "2026-07-15",
+          "source_page": 1,
+          "source_evidence": "Pay period/date/frequency header; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.pay_date",
+          "label_value": "2026-07-20",
+          "source_page": 1,
+          "source_evidence": "Pay period/date/frequency header; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.pay_frequency",
+          "label_value": "bi-weekly",
+          "source_page": 1,
+          "source_evidence": "Pay period/date/frequency header; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.gross_earnings",
+          "label_value": 2735.73,
+          "source_page": 1,
+          "source_evidence": "Pay summary/earnings and net pay rows; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.gross_earnings_ytd",
+          "label_value": 38300.22,
+          "source_page": 1,
+          "source_evidence": "Pay summary/earnings and net pay rows; printed value visually matches label.",
+          "result": "MATCH"
+        },
+        {
+          "field": "pay_period.net_pay",
+          "label_value": 2532.73,
+          "source_page": 1,
+          "source_evidence": "Pay summary/earnings and net pay rows; printed value visually matches label.",
+          "result": "MATCH"
+        }
+      ],
+      "deduction_rows_audited": [
+        {
+          "label_row": 1,
+          "type": "state_tax",
+          "current_amount": 163.33,
+          "ytd_amount": 2286.62,
+          "source_page": 1,
+          "source_evidence": "Corresponding deduction/tax row and current/YTD columns visually inspected; amounts match.",
+          "result": "MATCH"
+        },
+        {
+          "label_row": 2,
+          "type": "medicare",
+          "current_amount": 39.67,
+          "ytd_amount": 555.38,
+          "source_page": 1,
+          "source_evidence": "Corresponding deduction/tax row and current/YTD columns visually inspected; amounts match.",
+          "result": "MATCH"
+        }
+      ],
+      "omitted_visible_content": {}
+    }
+  ]
+}

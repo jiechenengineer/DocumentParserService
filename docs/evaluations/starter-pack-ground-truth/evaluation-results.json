@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "audit_timestamp_utc": "2026-12-25T23:08:14Z",
+  "evaluation_status": "BLOCKED",
+  "parser_evaluation": "NOT RUN",
+  "reason": "Although eight complete labels were independently checked against their source PDFs, the available verification environment is not the pinned Java 21/Docker environment: java -version reports OpenJDK 25.0.5 and Docker daemon access is denied at the OrbStack socket. The current checkout is not the frozen parser commit, so running it would not constitute evaluation of the requested frozen parser.",
+  "verified_reference_documents": 8,
+  "verified_bank_documents": 4,
+  "verified_paystub_documents": 4,
+  "unverified_partial_documents": 4,
+  "metrics": {
+    "document_exact_match_accuracy": null,
+    "field_level_accuracy": null,
+    "transaction_precision": null,
+    "transaction_recall": null,
+    "transaction_f1": null,
+    "missing_transaction_count": null,
+    "extra_transaction_count": null,
+    "duplicate_transaction_count": null,
+    "incorrect_scalar_count": null
+  },
+  "denominators": {
+    "parser_predictions": null,
+    "verified_scalar_labels": null,
+    "verified_transaction_rows": null
+  },
+  "methodology": "See verification-methodology.md. No parser output was used in label verification. Evaluation metrics remain null because the frozen parser could not be executed in its required environment.",
+  "environment_evidence": {
+    "java_version": "openjdk version \"25.0.5\" (2026-11-17)",
+    "docker": "permission denied connecting to unix:///Users/j/.orbstack/run/docker.sock",
+    "frozen_parser_commit": "0670b8cd5e17142f44ecd447e3674b831edf3dd9",
+    "checkout_head": "8b9830fcd723a3271dde1a5c45e5c43842059b9c",
+    "production_source_diff_from_frozen_commit": "No differences reported for src/main/java or src/test/java."
+  }
+}
