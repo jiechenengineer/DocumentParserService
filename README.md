@@ -752,3 +752,66 @@ The security review is not complete and has no named owner. A project sponsor
 must name an authorized reviewer; the review record must include scope, dates,
 findings and severity, remediation and retest evidence, and explicit sign-off.
 No security clearance is implied by this report.
+
+## Phase 1.11 reproducible verification
+
+The required Java major version is pinned as `21` in [`.java-version`](.java-version)
+and in the Maven compiler configuration. Install a Java 21 JDK (for example,
+Temurin 21), select it, and confirm both Java and Maven use it before testing:
+
+```sh
+# macOS with a Java 21 JDK installed
+export JAVA_HOME=$(/usr/libexec/java_home -v 21)
+export PATH="$JAVA_HOME/bin:$PATH"
+java -version
+mvn -version
+```
+
+The live profiles need Docker Desktop or OrbStack with a working Docker
+Engine socket, Docker Compose v2, and enough disk/RAM for Docling and the
+configured Ollama model. Verify access, start the local stack, and check
+service state:
+
+```sh
+docker info
+docker compose version
+docker compose up -d
+docker compose ps
+curl -fsS http://127.0.0.1:8080/actuator/health
+```
+
+Then run the complete reproducible check. The script writes a UTC timestamped
+Markdown report and individual command logs under ignored
+`target/phase-1.11/`:
+
+```sh
+scripts/verify-phase111.sh
+```
+
+The runner records Java and Maven versions, Docker access, dependency
+resolution and compilation, the offline Java suite, the three live API tests,
+the 12-document development evaluation and its three should-fail fixtures,
+and both Python evaluation checks. It reports Java/Docker dependent steps as
+blocked when prerequisites are unavailable. It does not start services or
+change extraction outcomes. For manual runs, the same Maven commands are:
+
+```sh
+mvn -B -DskipTests test-compile
+mvn -B -o test
+mvn -B -Pintegration verify
+mvn -B -Pevaluation verify
+python3 scripts/test_phase18_evaluation.py
+python3 scripts/test_phase17_metrics.py
+```
+
+Security ownership has separate governance states: `OWNER_NOT_ASSIGNED`,
+`OWNER_ASSIGNED_REVIEW_PENDING`, `REVIEW_COMPLETE_FINDINGS_OPEN`,
+`REMEDIATION_VERIFIED`, and `SECURITY_SIGNOFF_APPROVED`. The current state is
+`OWNER_NOT_ASSIGNED`. Only the project sponsor can name an authorized reviewer;
+the review and final sign-off belong to that reviewer.
+
+The [Phase 1.11 execution record](docs/evaluations/phase-1.11/execution.md)
+captures this machine's run at `2026-12-25T21:12:46Z`: Java 25 was installed,
+Docker socket access was denied, Java/live/evaluation checks were blocked, and
+the two Python checks passed. It preserves `bank_01` as `INCOMPLETE` and
+`bank_02` as `UNKNOWN`. Production remains **NO-GO**.

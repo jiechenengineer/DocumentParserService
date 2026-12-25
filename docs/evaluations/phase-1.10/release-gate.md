@@ -90,10 +90,14 @@ but are not a fresh Phase 1.10 run.
 
 | Check | Command | Result | Evidence |
 | --- | --- | --- | --- |
-| Offline Java suite | `mvn test` | **Not verified** — repository lock failure; offline retry under Java 25 aborted in Surefire; Java 21 unavailable | No fresh complete report |
-| Live API suite | `mvn -Pintegration verify` | **Not run** — Docker daemon access denied | N/A |
-| Development evaluation | `mvn -Pevaluation verify` | **Not run** — Docker daemon access denied | N/A |
-| Phase 1.8 evaluator checks | `python3 scripts/test_phase18_evaluation.py && python3 scripts/test_phase17_metrics.py` | **Passed**, 1 + 7 tests | Console output from this session |
+| Offline Java suite | `mvn -B -o test` | **Blocked/skipped** — Java 21 required; installed Java is 25.0.5.1 | [Phase 1.11 run record](../phase-1.11/execution.md) |
+| Live API suite | `mvn -B -Pintegration verify` | **Blocked/skipped** — Docker engine socket access denied | [Phase 1.11 run record](../phase-1.11/execution.md) |
+| Development evaluation | `mvn -B -Pevaluation verify` | **Blocked/skipped** — Docker engine socket access denied | [Phase 1.11 run record](../phase-1.11/execution.md) |
+| Phase 1.8 and Phase 1.7 evaluator checks | `python3 scripts/test_phase18_evaluation.py` and `python3 scripts/test_phase17_metrics.py` | **Passed**, 1 + 7 tests | [Phase 1.11 run record](../phase-1.11/execution.md) |
+
+The timestamped command output for this environment is generated at
+`target/phase-1.11/verification-20261225T211246Z.md` (ignored local evidence).
+It records the version and environment failures that blocked the full run.
 
 ## Release decision
 
