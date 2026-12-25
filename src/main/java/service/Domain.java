@@ -17,7 +17,9 @@ public final class Domain {
         }
         public Element(String id,int page,String text) { this(id,page,text,null,null,null,null); }
     }
-    public record Source(int pages, List<Element> elements) {}
+    public record Source(int pages, List<Element> elements, List<Element> collectionElements) {
+        public Source(int pages,List<Element> elements) { this(pages,elements,elements); }
+    }
     public record Proposal(String path, String value, String sourceId) {}
     public record Evidence(String sourceId, int page, String quote) {}
     public record OcrAssessment(String rawText, Object normalizedValue, String verification,

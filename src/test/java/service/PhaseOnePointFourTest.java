@@ -86,6 +86,46 @@ class PhaseOnePointFourTest {
         assertEquals("2018-11-07",result.transactions().get(0).transactionDate().value().toString());
     }
 
+    @Test void monthNameTransactionDatesUseExplicitStatementPeriod() {
+        var source=new Source(1,List.of(new Element("#/texts/period",1,
+                "Last statement: October 1, 2006 This statement: November 2, 2006"),
+            cell(0,0,"Date"),cell(0,1,"Description"),cell(0,2,"Withdrawals"),
+            cell(1,0,"Oct 03"),cell(1,1,"Check #6768"),cell(1,2,"808.13")));
+        var result=new CollectionExtractor().extract(Type.BANK_STATEMENT,source);
+        assertEquals("2006-10-03",result.transactions().get(0).transactionDate().value().toString());
+    }
+
+    @Test void paystubCombinedDescriptionAmountRowsKeepPayrollCategoriesAndYtd() {
+        var elements=List.of(
+            cell(0,0,"Employer Paid Benefits"),
+            cell(1,0,"Description Amount"),cell(1,1,"YTD Amount"),
+            cell(2,0,"FICA ETS 8.88"),cell(2,1,"17.76"),
+            cell(3,0,"BCBS BT 295.15"),cell(3,1,"590.30"));
+        var result=new CollectionExtractor().extract(Type.PAYSTUB,new Source(1,elements));
+        assertEquals(2,result.contributions().size());
+        assertEquals("FICA ETS",result.contributions().get(0).get("description").value());
+        assertEquals(new java.math.BigDecimal("8.88"),result.contributions().get(0).get("amount").value());
+        assertEquals(new java.math.BigDecimal("17.76"),result.contributions().get(0).get("yearToDateAmount").value());
+        assertTrue(result.earnings().isEmpty());
+        assertTrue(result.deductions().isEmpty());
+    }
+
+    @Test void sideBySideEarningsAndBenefitsDoNotBorrowSalaryLabelForContribution() {
+        var elements=List.of(cell(0,0,"Earnings"),cell(0,3,"This Period"),cell(0,4,"Year to Date"),
+            cell(0,5,"Employer Paid Benefits"),cell(0,6,"This Period"),cell(0,7,"Total to Date"),
+            cell(1,0,"Salary"),cell(1,3,"3282.72"),cell(1,5,"36109.92 Group Term Life"),
+            cell(1,6,"0.74"),cell(1,7,"8.14"));
+        var result=new CollectionExtractor().extract(Type.PAYSTUB,new Source(1,elements));
+        assertEquals(1,result.earnings().size());
+        assertEquals("Salary",result.earnings().get(0).get("description").value());
+        assertEquals(new java.math.BigDecimal("3282.72"),result.earnings().get(0).get("amount").value());
+        assertEquals(new java.math.BigDecimal("36109.92"),result.earnings().get(0).get("yearToDateAmount").value());
+        assertEquals(1,result.contributions().size());
+        assertEquals("Group Term Life",result.contributions().get(0).get("description").value());
+        assertEquals(new java.math.BigDecimal("0.74"),result.contributions().get(0).get("amount").value());
+        assertEquals(new java.math.BigDecimal("8.14"),result.contributions().get(0).get("yearToDateAmount").value());
+    }
+
     @Test void unstructuredOcrTransactionLinesPreserveRowsDirectionAndEvidence() {
         var source=new Source(1,List.of(
             new Element("#/local_ocr/1/1",1,"1/5/18 Check #123 ABC Insurance 112.89 887.11",null,null,new Box(10,10,500,20),94.0),

@@ -1,0 +1,753 @@
+{
+  "version": "phase-1.5-visual-reference-v2",
+  "method": "Phase 1.4 reference plus visual review of payroll fixtures. Empty categories mean no explicitly labeled rows observed. General benefits information is recorded separately when employer payment is not explicit.",
+  "documents": {
+    "bank_03": {
+      "source": "starter-pack/labels/bank_03.json",
+      "transactions": [
+        {
+          "transaction_date": "2006-10-03",
+          "description": "POS Purchase Grocery Outlet",
+          "amount": -798.53,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2006-10-03",
+          "description": "Check #6768",
+          "amount": -808.13,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2006-10-03",
+          "description": "Check #6769",
+          "amount": -465.93,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2006-10-09",
+          "description": "Check #6767",
+          "amount": -666.24,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2006-10-10",
+          "description": "Refund",
+          "amount": 349.87,
+          "transaction_type": "credit"
+        },
+        {
+          "transaction_date": "2006-10-10",
+          "description": "Mortgage Payment",
+          "amount": -552.59,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2006-10-10",
+          "description": "Check #6766",
+          "amount": -339.96,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2006-10-11",
+          "description": "Refund",
+          "amount": 779.53,
+          "transaction_type": "credit"
+        },
+        {
+          "transaction_date": "2006-10-11",
+          "description": "Check #6770",
+          "amount": -506.44,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2006-10-13",
+          "description": "Mobile Check Deposit",
+          "amount": 1102.82,
+          "transaction_type": "credit"
+        },
+        {
+          "transaction_date": "2006-10-24",
+          "description": "SSA Treas 310 Xxsoc Sec",
+          "amount": 366.45,
+          "transaction_type": "credit"
+        },
+        {
+          "transaction_date": "2006-10-26",
+          "description": "ACH Credit US Treasury",
+          "amount": 1734.66,
+          "transaction_type": "credit"
+        },
+        {
+          "transaction_date": "2006-10-28",
+          "description": "Recurring Payment Insurance Co",
+          "amount": -750.41,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2006-10-30",
+          "description": "Monthly Service Fee",
+          "amount": -14.95,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2006-10-31",
+          "description": "ATM Withdrawal",
+          "amount": -875.5,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2006-11-01",
+          "description": "Zelle Payment Received",
+          "amount": 1558.69,
+          "transaction_type": "credit"
+        },
+        {
+          "transaction_date": "2006-11-01",
+          "description": "DBT CRD 10/31/06 Target T-1123",
+          "amount": -257.12,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2006-11-02",
+          "description": "Refund",
+          "amount": 1901.0,
+          "transaction_type": "credit"
+        }
+      ],
+      "earnings": [],
+      "deductions": [],
+      "employerContributions": [],
+      "coverage": "transaction rows"
+    },
+    "bank_04": {
+      "source": "starter-pack/labels/bank_04.json",
+      "transactions": [
+        {
+          "transaction_date": "2020-09-08",
+          "description": "POS Purchase Grocery Outlet",
+          "amount": -444.15,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2020-09-09",
+          "description": "Withdrawal",
+          "amount": -287.55,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2020-09-09",
+          "description": "Check #6092",
+          "amount": -857.96,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2020-09-14",
+          "description": "SSA Treas 310 Xxsoc Sec",
+          "amount": 890.81,
+          "transaction_type": "credit"
+        },
+        {
+          "transaction_date": "2020-09-20",
+          "description": "Withdrawal",
+          "amount": -523.5,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2020-09-22",
+          "description": "Bill Pay Natural Gas Company",
+          "amount": -1005.26,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2020-09-24",
+          "description": "ACH Debit Verizon Wireless",
+          "amount": -403.75,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2020-09-26",
+          "description": "Transfer to Savings",
+          "amount": -545.33,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2020-09-29",
+          "description": "ACH Debit Verizon Wireless",
+          "amount": -551.85,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2020-10-03",
+          "description": "ACH Credit US Treasury",
+          "amount": 1028.39,
+          "transaction_type": "credit"
+        }
+      ],
+      "earnings": [],
+      "deductions": [],
+      "employerContributions": [],
+      "coverage": "transaction rows"
+    },
+    "bank_05": {
+      "source": "starter-pack/labels/bank_05.json",
+      "transactions": [
+        {
+          "transaction_date": "2004-03-17",
+          "description": "SSA Treas 310 Xxsoc Sec",
+          "amount": 1696.67,
+          "transaction_type": "credit"
+        },
+        {
+          "transaction_date": "2004-03-19",
+          "description": "Debit Card Purchase Gas Station",
+          "amount": -666.06,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2004-04-03",
+          "description": "ATM Withdrawal",
+          "amount": -275.42,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2004-04-09",
+          "description": "Debit Card Purchase Gas Station",
+          "amount": -1033.54,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2004-04-15",
+          "description": "Check #7485",
+          "amount": -405.1,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2004-04-21",
+          "description": "Recurring Payment Insurance Co",
+          "amount": -925.11,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2004-04-29",
+          "description": "Check #7479",
+          "amount": -592.83,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2004-05-10",
+          "description": "Check #7480",
+          "amount": -115.24,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2004-05-29",
+          "description": "Check #7482",
+          "amount": -68.51,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2004-06-05",
+          "description": "Mobile Check Deposit",
+          "amount": 1561.43,
+          "transaction_type": "credit"
+        },
+        {
+          "transaction_date": "2004-06-06",
+          "description": "Mobile Check Deposit",
+          "amount": 282.74,
+          "transaction_type": "credit"
+        },
+        {
+          "transaction_date": "2004-06-11",
+          "description": "Transfer to Savings",
+          "amount": -939.13,
+          "transaction_type": "debit"
+        }
+      ],
+      "earnings": [],
+      "deductions": [],
+      "employerContributions": [],
+      "coverage": "transaction rows"
+    },
+    "bank_06": {
+      "source": "starter-pack/labels/bank_06.json",
+      "transactions": [
+        {
+          "transaction_date": "2024-02-09",
+          "description": "ACH Credit US Treasury",
+          "amount": 2273.0,
+          "transaction_type": "credit"
+        },
+        {
+          "transaction_date": "2024-02-13",
+          "description": "Deposit",
+          "amount": 1328.7,
+          "transaction_type": "credit"
+        },
+        {
+          "transaction_date": "2024-02-13",
+          "description": "ACH Debit Verizon Wireless",
+          "amount": -628.69,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2024-02-18",
+          "description": "SSA Treas 310 Xxsoc Sec",
+          "amount": 63.55,
+          "transaction_type": "credit"
+        },
+        {
+          "transaction_date": "2024-02-19",
+          "description": "Bill Pay - State Farm Insurance On-Line 5161 on 02/18",
+          "amount": -1164.15,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2024-02-23",
+          "description": "Payroll Direct Deposit",
+          "amount": 1963.48,
+          "transaction_type": "credit"
+        },
+        {
+          "transaction_date": "2024-02-27",
+          "description": "POS Purchase Grocery Outlet",
+          "amount": -214.31,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2024-03-01",
+          "description": "Deposit",
+          "amount": 2171.78,
+          "transaction_type": "credit"
+        },
+        {
+          "transaction_date": "2024-03-01",
+          "description": "Online Bill Payment Electric Co",
+          "amount": -482.88,
+          "transaction_type": "debit"
+        }
+      ],
+      "earnings": [],
+      "deductions": [],
+      "employerContributions": [],
+      "coverage": "transaction rows"
+    },
+    "bank_01": {
+      "source": "manual visual transcription from starter-pack/pdf/bank_01.pdf",
+      "transactions": [
+        {
+          "transaction_date": "2018-10-17",
+          "description": "POS Debit 10/15 Sneaker World",
+          "amount": -63.0,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2018-10-21",
+          "description": "Deposit",
+          "amount": 43.25,
+          "transaction_type": "credit"
+        },
+        {
+          "transaction_date": "2018-10-25",
+          "description": "Withdrawal 10/25",
+          "amount": -20.0,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2018-10-25",
+          "description": "Check #101",
+          "amount": -17.75,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2018-10-25",
+          "description": "Check #102",
+          "amount": -9.45,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2018-11-05",
+          "description": "Deposit",
+          "amount": 43.25,
+          "transaction_type": "credit"
+        },
+        {
+          "transaction_date": "2018-11-06",
+          "description": "Check #103",
+          "amount": -18.0,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2018-11-07",
+          "description": "Withdrawal",
+          "amount": -20.0,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2018-11-07",
+          "description": "Fee Assessed By Non-TD Bank",
+          "amount": -1.5,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2018-11-12",
+          "description": "Deposit",
+          "amount": 125.0,
+          "transaction_type": "credit"
+        }
+      ],
+      "earnings": [],
+      "deductions": [],
+      "employerContributions": [],
+      "coverage": "transaction rows"
+    },
+    "bank_02": {
+      "source": "manual visual transcription from starter-pack/pdf/bank_02.pdf",
+      "transactions": [
+        {
+          "transaction_date": "2018-01-05",
+          "description": "Check #123 ABC Insurance",
+          "amount": -112.89,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2018-01-07",
+          "description": "ACH Withdrawal Verizon Wireless",
+          "amount": -85.0,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2018-01-08",
+          "description": "ATM Withdrawal 350 Main St Springfield GA",
+          "amount": -200.0,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2018-01-15",
+          "description": "ACH Deposit Acme Company Payroll",
+          "amount": 1475.13,
+          "transaction_type": "credit"
+        },
+        {
+          "transaction_date": "2018-01-16",
+          "description": "Mortgage Loan Payment",
+          "amount": -1024.75,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2018-01-17",
+          "description": "Fee Monthly Checking",
+          "amount": -5.0,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2018-01-20",
+          "description": "Check #124 Bob\u2019s Bakery",
+          "amount": -35.0,
+          "transaction_type": "debit"
+        },
+        {
+          "transaction_date": "2018-01-29",
+          "description": "ACH Withdrawal Student Loan Servicing Co.",
+          "amount": -163.5,
+          "transaction_type": "debit"
+        }
+      ],
+      "earnings": [],
+      "deductions": [],
+      "employerContributions": [],
+      "coverage": "transaction rows"
+    },
+    "paystub_01": {
+      "source": "manual visual transcription and existing scalar/deduction labels; see starter-pack/pdf/paystub_01.pdf",
+      "transactions": [],
+      "earnings": [
+        {
+          "description": "Regular",
+          "amount": 596.0
+        },
+        {
+          "description": "Overtime",
+          "amount": 111.75
+        }
+      ],
+      "deductions": [
+        {
+          "description": "Federal Withholding Tax",
+          "amount": 90.66,
+          "yearToDateAmount": null
+        },
+        {
+          "description": "Social Security Tax",
+          "amount": 43.88,
+          "yearToDateAmount": null
+        },
+        {
+          "description": "Medicare Tax",
+          "amount": 10.26,
+          "yearToDateAmount": null
+        },
+        {
+          "description": "IA Withholding Tax",
+          "amount": 30.19,
+          "yearToDateAmount": null
+        }
+      ],
+      "employerContributions": [],
+      "coverage": "partial payroll rows; gross/net/totals evaluated separately; no unsupported row inferred",
+      "paySummary": {
+        "grossPay": 707.75,
+        "netPay": 532.76,
+        "source": "visible paycheck summary or gross/net labels in fixture"
+      }
+    },
+    "paystub_02": {
+      "source": "manual visual transcription and existing scalar/deduction labels; see starter-pack/pdf/paystub_02.pdf",
+      "transactions": [],
+      "earnings": [
+        {
+          "description": "Reg. Earn.",
+          "amount": 1245.6,
+          "yearToDateAmount": 2491.2
+        }
+      ],
+      "deductions": [
+        {
+          "description": "Fed Withh",
+          "amount": 65.9,
+          "yearToDateAmount": 131.8
+        },
+        {
+          "description": "Fed MEDI",
+          "amount": 16.38,
+          "yearToDateAmount": 32.76
+        },
+        {
+          "description": "Fed OASDI",
+          "amount": 70.04,
+          "yearToDateAmount": 140.08
+        },
+        {
+          "description": "Park UF PT",
+          "amount": 27.65,
+          "yearToDateAmount": 55.3
+        },
+        {
+          "description": "BCBS BT",
+          "amount": 87.57,
+          "yearToDateAmount": 175.14
+        },
+        {
+          "description": "St Life BT",
+          "amount": 0.8,
+          "yearToDateAmount": 1.6
+        },
+        {
+          "description": "VALIC",
+          "amount": 80.0,
+          "yearToDateAmount": 160.0
+        },
+        {
+          "description": "CU Campus",
+          "amount": 125.16,
+          "yearToDateAmount": 250.32
+        },
+        {
+          "description": "Hanover12",
+          "amount": 88.29,
+          "yearToDateAmount": 176.58
+        },
+        {
+          "description": "UWAL12",
+          "amount": 5.0,
+          "yearToDateAmount": 10.0
+        }
+      ],
+      "employerContributions": [
+        {
+          "description": "FICA ETS",
+          "amount": 8.88,
+          "yearToDateAmount": 17.76
+        },
+        {
+          "description": "BCBS BT",
+          "amount": 295.15,
+          "yearToDateAmount": 590.3
+        },
+        {
+          "description": "St Life BT",
+          "amount": 2.79,
+          "yearToDateAmount": 5.58
+        },
+        {
+          "description": "FRS Retire",
+          "amount": 92.05,
+          "yearToDateAmount": 184.1
+        }
+      ],
+      "coverage": "paystub 02 earnings/deduction/benefit sections transcribed; totals retained as scalar ground truth",
+      "paySummary": {
+        "grossPay": 1245.6,
+        "netPay": 678.81,
+        "source": "visible paycheck summary or gross/net labels in fixture"
+      }
+    },
+    "paystub_03": {
+      "source": "manual visual transcription and existing scalar/deduction labels; see starter-pack/pdf/paystub_03.pdf",
+      "transactions": [],
+      "earnings": [
+        {
+          "description": "Regular Earnings",
+          "amount": 5168.78,
+          "yearToDateAmount": 41350.24
+        }
+      ],
+      "deductions": [
+        {
+          "description": "Pre-tax Health",
+          "amount": 115.16,
+          "yearToDateAmount": 921.28
+        },
+        {
+          "description": "Medicare",
+          "amount": 74.95,
+          "yearToDateAmount": 599.6
+        },
+        {
+          "description": "State Tax",
+          "amount": 224.31,
+          "yearToDateAmount": 1794.48
+        },
+        {
+          "description": "Federal Tax",
+          "amount": 464.81,
+          "yearToDateAmount": 3718.48
+        }
+      ],
+      "employerContributions": [],
+      "coverage": "earnings and labeled deduction rows; no complete employer contribution rows visually established",
+      "paySummary": {
+        "grossPay": 5168.78,
+        "netPay": 4289.55,
+        "source": "visible paycheck summary or gross/net labels in fixture"
+      }
+    },
+    "paystub_04": {
+      "source": "manual visual transcription and existing scalar/deduction labels; see starter-pack/pdf/paystub_04.pdf",
+      "transactions": [],
+      "earnings": [
+        {
+          "description": "Regular Earnings",
+          "amount": 1671.75,
+          "yearToDateAmount": 21732.75
+        }
+      ],
+      "deductions": [
+        {
+          "description": "401K",
+          "amount": 99.55,
+          "yearToDateAmount": 1294.15
+        },
+        {
+          "description": "Pre-tax Health",
+          "amount": 26.55,
+          "yearToDateAmount": 345.15
+        },
+        {
+          "description": "State Tax",
+          "amount": 59.95,
+          "yearToDateAmount": 779.35
+        },
+        {
+          "description": "Federal Tax",
+          "amount": 161.08,
+          "yearToDateAmount": 2094.04
+        }
+      ],
+      "employerContributions": [],
+      "coverage": "earnings and labeled deduction rows; no complete employer contribution rows visually established",
+      "paySummary": {
+        "grossPay": 1671.75,
+        "netPay": 1324.62,
+        "source": "visible paycheck summary or gross/net labels in fixture"
+      }
+    },
+    "paystub_05": {
+      "source": "manual visual transcription and existing scalar/deduction labels; see starter-pack/pdf/paystub_05.pdf",
+      "transactions": [],
+      "earnings": [
+        {
+          "description": "Salary",
+          "amount": 3282.72,
+          "yearToDateAmount": 36109.92
+        }
+      ],
+      "deductions": [
+        {
+          "description": "Federal Income Tax",
+          "amount": 438.7,
+          "yearToDateAmount": 4825.7
+        },
+        {
+          "description": "Social Security Tax",
+          "amount": 203.53,
+          "yearToDateAmount": 2238.83
+        },
+        {
+          "description": "Medicare Tax",
+          "amount": 47.6,
+          "yearToDateAmount": 523.6
+        },
+        {
+          "description": "401(k)",
+          "amount": 164.2,
+          "yearToDateAmount": 1806.2
+        }
+      ],
+      "employerContributions": [],
+      "coverage": "Visual page labels Group Term Life under Other Benefits and Information; payer is not explicitly identified. Recorded separately for review.",
+      "paySummary": {
+        "grossPay": 3282.72,
+        "netPay": 2428.69,
+        "source": "visible paycheck summary or gross/net labels in fixture"
+      },
+      "unclassifiedBenefits": [
+        {
+          "description": "Group Term Life",
+          "amount": 0.74,
+          "yearToDateAmount": 8.14
+        }
+      ]
+    },
+    "paystub_06": {
+      "source": "manual visual transcription and existing scalar/deduction labels; see starter-pack/pdf/paystub_06.pdf",
+      "transactions": [],
+      "earnings": [
+        {
+          "description": "Regular Earnings",
+          "amount": 2735.73,
+          "yearToDateAmount": 38300.22
+        }
+      ],
+      "deductions": [
+        {
+          "description": "State tax",
+          "amount": 163.33,
+          "yearToDateAmount": 2286.62
+        },
+        {
+          "description": "Medicare",
+          "amount": 39.67,
+          "yearToDateAmount": 555.38
+        }
+      ],
+      "employerContributions": [],
+      "coverage": "earnings and labeled deduction rows; no complete employer contribution rows visually established",
+      "paySummary": {
+        "grossPay": 2735.73,
+        "netPay": 2532.73,
+        "source": "visible paycheck summary or gross/net labels in fixture"
+      }
+    }
+  }
+}

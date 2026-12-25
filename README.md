@@ -434,7 +434,7 @@ mvn -Pevaluation verify
 
 # 5. Inspect the reports and per-document snapshots
 cat target/evaluation-report.json
-python3 scripts/evaluate_collections.py
+python3 scripts/evaluate_collections.py --ground-truth docs/evaluations/phase-1.4/collection-ground-truth.json --output target/phase-1.4-collection-accuracy.json
 ls -lh target/evaluation-diagnostics/
 docker compose logs --tail=100 api docling
 ```
@@ -448,3 +448,36 @@ Phase 1.4 adds word-level OCR confidence and page-space boxes. A numeric value c
 Collection completeness and transaction/payroll reconciliation remain HUMAN_REVIEW gates. Missing row coverage or unverified totals remain UNKNOWN or INCOMPLETE; successful parsing does not establish completeness. See the Phase 1.4 report for current measurements and remaining limits.
 
 The final Phase 1.4 run completed 12/12 development documents with 12/12 correct classifications and rejected all 3 should-fail fixtures. Exact scalar accuracy increased from 30/104 (28.85%) to 39/104 (37.50%) with 0 incorrect extracted scalar values. Field statuses are 39 EXTRACTED, 52 MISSING, 13 UNSUPPORTED, and 0 UNREADABLE. All nine prior UNREADABLE fields became EXTRACTED using independent OCR corroboration. All 30 previously exact fields remained exact. Collection accuracy remains limited: 19/67 transaction rows, 2/7 earnings rows, 11/24 deductions, and 0/5 employer contributions matched exactly. All 235 populated collection field values retained source evidence. No collection was verified COMPLETE; all transaction and payroll reconciliation checks remained UNKNOWN. The offline suite passed 108 tests with 2 existing skips; the live integration suite passed 3 tests. The detailed findings and remaining semantic failures are in [the Phase 1.4 report](docs/evaluations/phase-1.4/report.md).
+
+## Phase 1.5 collection evaluation
+
+Run these commands from the project directory after changing extraction code. The local Docling and Ollama services and the configured model must be available.
+
+```sh
+mvn test
+docker compose up -d docling ollama
+docker compose run --rm ollama-model
+export GIT_COMMIT="$(git rev-parse --short HEAD)-phase1.5"
+docker compose build api
+docker compose up -d --no-deps --force-recreate api
+docker compose ps
+curl -i http://127.0.0.1:8080/actuator/health
+mvn -Pintegration verify
+mvn -Pevaluation verify
+python3 scripts/evaluate_collections.py
+python3 scripts/report_phase15.py
+```
+
+The evaluator requires all 12 development snapshots. The collection report uses the [Phase 1.5 visual reference](docs/evaluations/phase-1.5/collection-ground-truth.json). To compare against the unchanged Phase 1.4 reference, run `python3 scripts/evaluate_collections.py --ground-truth docs/evaluations/phase-1.4/collection-ground-truth.json --output docs/evaluations/phase-1.5/collection-accuracy-phase14-reference.json`.
+
+Collection row completeness in the score report means the fraction of reference descriptions paired exactly after punctuation and case normalization. The API's `COMPLETE` status requires independent bank summary counts and amounts to agree. Payroll completeness remains unverified without independent coverage evidence. The value audit flags unpaired rows for review and records mismatches on paired rows. Source evidence alone does not prove correctness.
+
+The [Phase 1.5 report](docs/evaluations/phase-1.5/report.md) describes results and limitations. Stop the local stack with `docker compose stop`. Use `docker compose down` to remove containers while retaining the model volume.
+
+The final run retained 39/104 exact scalar fields with zero incorrect accepted values on the fixtures. The original reference scored 62/67 transactions, 6/7 earnings, 23/24 deductions and 4/5 employer contributions. The reviewed reference scored 26/28 deductions and 4/4 explicitly employer-paid rows. All 356 populated collection values retained evidence. Two bank collections were verified complete. The offline suite passed 119 tests with 2 skips, and the live suite passed 3 tests. All 12 development documents completed and all 3 should-fail fixtures were rejected.
+
+To reproduce the Phase 1.4 field audit when the original local diagnostic executions are retained, run the following command. The snapshot manifest identifies the executions used for the saved audit.
+
+```sh
+python3 scripts/audit_collections.py --diagnostics diagnostics --snapshot-manifest docs/evaluations/phase-1.5/phase-1.4-snapshot-ids.json --ground-truth docs/evaluations/phase-1.4/collection-ground-truth.json --output target/phase-1.4-field-audit.json
+```

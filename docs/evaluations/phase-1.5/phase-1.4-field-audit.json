@@ -1,0 +1,4297 @@
+{
+  "method": "OCR text matches are candidates for review, not proof of spatial association",
+  "documents": {
+    "bank_03": {
+      "transactions": [
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2006-10-03",
+            "description": "POS Purchase Grocery Outlet",
+            "amount": -798.53,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/1/data/table_cells/5",
+            "page": 1,
+            "quote": "Oct 03"
+          },
+          "sourceRow": 1,
+          "sourceColumn": 0,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/13",
+              "page": 1,
+              "text": "Oct 03 POS Purchase Grocery Outlet 798.53 609.31",
+              "confidence": 96.265541
+            }
+          ],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2006-10-03",
+            "description": "Check #6768",
+            "amount": -808.13,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/1/data/table_cells/9",
+            "page": 1,
+            "quote": "Oct 03"
+          },
+          "sourceRow": 2,
+          "sourceColumn": 0,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/14",
+              "page": 1,
+              "text": "Oct 03 Check #6768 808.13 -198.82",
+              "confidence": 92.330963
+            }
+          ],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2006-10-03",
+            "description": "Check #6769",
+            "amount": -465.93,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/1/data/table_cells/13",
+            "page": 1,
+            "quote": "Oct 03"
+          },
+          "sourceRow": 3,
+          "sourceColumn": 0,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/15",
+              "page": 1,
+              "text": "Oct 03 Check #6769 465.93 -664.75",
+              "confidence": 89.726669
+            }
+          ],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2006-10-09",
+            "description": "Check #6767",
+            "amount": -666.24,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/1/data/table_cells/17",
+            "page": 1,
+            "quote": "Oct 09"
+          },
+          "sourceRow": 4,
+          "sourceColumn": 0,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/16",
+              "page": 1,
+              "text": "Oct 09 Check #6767 666.24 -1,330.99",
+              "confidence": 90.515022
+            }
+          ],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2006-10-10",
+            "description": "Refund",
+            "amount": 349.87,
+            "transaction_type": "credit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/1/data/table_cells/21",
+            "page": 1,
+            "quote": "Oct 10"
+          },
+          "sourceRow": 5,
+          "sourceColumn": 0,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/17",
+              "page": 1,
+              "text": "Oct 10 Refund 349.87 -981.12",
+              "confidence": 92.65596
+            },
+            {
+              "id": "#/local_ocr/1/20",
+              "page": 1,
+              "text": "Oct 11 Refund 779.53 -1,094.14",
+              "confidence": 92.186722
+            }
+          ],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2006-10-10",
+            "description": "Mortgage Payment",
+            "amount": -552.59,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/1/data/table_cells/25",
+            "page": 1,
+            "quote": "Oct 10"
+          },
+          "sourceRow": 6,
+          "sourceColumn": 0,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/18",
+              "page": 1,
+              "text": "Oct 10 Mortgage Payment 552.59 -1,533.71",
+              "confidence": 90.192215
+            }
+          ],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2006-10-10",
+            "description": "Check #6766",
+            "amount": -339.96,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/1/data/table_cells/29",
+            "page": 1,
+            "quote": "Oct 10"
+          },
+          "sourceRow": 7,
+          "sourceColumn": 0,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/19",
+              "page": 1,
+              "text": "Oct 10 Check #6766 339.96 -1,873.67",
+              "confidence": 89.827957
+            }
+          ],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2006-10-11",
+            "description": "Refund",
+            "amount": 779.53,
+            "transaction_type": "credit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/1/data/table_cells/33",
+            "page": 1,
+            "quote": "Oct 11"
+          },
+          "sourceRow": 8,
+          "sourceColumn": 0,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/17",
+              "page": 1,
+              "text": "Oct 10 Refund 349.87 -981.12",
+              "confidence": 92.65596
+            },
+            {
+              "id": "#/local_ocr/1/20",
+              "page": 1,
+              "text": "Oct 11 Refund 779.53 -1,094.14",
+              "confidence": 92.186722
+            }
+          ],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2006-10-11",
+            "description": "Check #6770",
+            "amount": -506.44,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/1/data/table_cells/37",
+            "page": 1,
+            "quote": "Oct 11"
+          },
+          "sourceRow": 9,
+          "sourceColumn": 0,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/21",
+              "page": 1,
+              "text": "Oct 11 Check #6770 506.44 -1,600.58",
+              "confidence": 90.922211
+            }
+          ],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2006-10-13",
+            "description": "Mobile Check Deposit",
+            "amount": 1102.82,
+            "transaction_type": "credit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/1/data/table_cells/41",
+            "page": 1,
+            "quote": "Oct 13"
+          },
+          "sourceRow": 10,
+          "sourceColumn": 0,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/22",
+              "page": 1,
+              "text": "Oct 13 Mobile Check Deposit 1,102.82 -497.76",
+              "confidence": 92.346054
+            }
+          ],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2006-10-24",
+            "description": "SSA Treas 310 Xxsoc Sec",
+            "amount": 366.45,
+            "transaction_type": "credit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/2/data/table_cells/5",
+            "page": 2,
+            "quote": "Oct 24"
+          },
+          "sourceRow": 1,
+          "sourceColumn": 0,
+          "ocrTextMatches": [],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2006-10-26",
+            "description": "ACH Credit US Treasury",
+            "amount": 1734.66,
+            "transaction_type": "credit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/2/data/table_cells/9",
+            "page": 2,
+            "quote": "Oct 26"
+          },
+          "sourceRow": 2,
+          "sourceColumn": 0,
+          "ocrTextMatches": [],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2006-10-28",
+            "description": "Recurring Payment Insurance Co",
+            "amount": -750.41,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/2/data/table_cells/13",
+            "page": 2,
+            "quote": "Oct 28"
+          },
+          "sourceRow": 3,
+          "sourceColumn": 0,
+          "ocrTextMatches": [],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2006-10-30",
+            "description": "Monthly Service Fee",
+            "amount": -14.95,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/2/data/table_cells/17",
+            "page": 2,
+            "quote": "Oct 30"
+          },
+          "sourceRow": 4,
+          "sourceColumn": 0,
+          "ocrTextMatches": [],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2006-10-31",
+            "description": "ATM Withdrawal",
+            "amount": -875.5,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/2/data/table_cells/21",
+            "page": 2,
+            "quote": "Oct 31"
+          },
+          "sourceRow": 5,
+          "sourceColumn": 0,
+          "ocrTextMatches": [],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2006-11-01",
+            "description": "Zelle Payment Received",
+            "amount": 1558.69,
+            "transaction_type": "credit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/2/data/table_cells/25",
+            "page": 2,
+            "quote": "Nov 01"
+          },
+          "sourceRow": 6,
+          "sourceColumn": 0,
+          "ocrTextMatches": [],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2006-11-01",
+            "description": "DBT CRD 10/31/06 Target T-1123",
+            "amount": -257.12,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/2/data/table_cells/29",
+            "page": 2,
+            "quote": "Nov 01"
+          },
+          "sourceRow": 7,
+          "sourceColumn": 0,
+          "ocrTextMatches": [],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2006-11-02",
+            "description": "Refund",
+            "amount": 1901.0,
+            "transaction_type": "credit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/2/data/table_cells/33",
+            "page": 2,
+            "quote": "Nov 02"
+          },
+          "sourceRow": 8,
+          "sourceColumn": 0,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/17",
+              "page": 1,
+              "text": "Oct 10 Refund 349.87 -981.12",
+              "confidence": 92.65596
+            },
+            {
+              "id": "#/local_ocr/1/20",
+              "page": 1,
+              "text": "Oct 11 Refund 779.53 -1,094.14",
+              "confidence": 92.186722
+            }
+          ],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "REVIEW_SOURCE"
+        }
+      ],
+      "earnings": [],
+      "deductions": [],
+      "employerContributions": []
+    },
+    "bank_04": {
+      "transactions": [
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2020-09-08",
+            "description": "POS Purchase Grocery Outlet",
+            "amount": -444.15,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/1/data/table_cells/7",
+            "page": 1,
+            "quote": "Sep 08"
+          },
+          "sourceRow": 2,
+          "sourceColumn": 0,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/13",
+              "page": 1,
+              "text": "Sep 08 POS Purchase Grocery Outlet 444.15- 4,149.98",
+              "confidence": 72.544403
+            }
+          ],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2020-09-09",
+            "description": "Withdrawal",
+            "amount": -287.55,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/1/data/table_cells/11",
+            "page": 1,
+            "quote": "09 Sep"
+          },
+          "sourceRow": 3,
+          "sourceColumn": 0,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/8",
+              "page": 1,
+              "text": "8 Withdrawals and Other Debits -4,619.35",
+              "confidence": 88.966682
+            },
+            {
+              "id": "#/local_ocr/1/14",
+              "page": 1,
+              "text": "Sep 09 Withdrawal 287.55- 3,862.43",
+              "confidence": 92.69651
+            },
+            {
+              "id": "#/local_ocr/1/17",
+              "page": 1,
+              "text": "Sep 20 Withdrawal 523.50- 3,371.78",
+              "confidence": 92.792015
+            }
+          ],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2020-09-09",
+            "description": "Check #6092",
+            "amount": -857.96,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "transaction_date": "2020-09-09",
+            "description": "Check #6092",
+            "amount": -857.96,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "transaction_date": "2020-09-09",
+            "description": "Check #6092",
+            "amount": -857.96,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/15",
+              "page": 1,
+              "text": "Sep 09 6092 857.96- 3,004.47",
+              "confidence": 91.094742
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "direction",
+          "expectedRow": {
+            "transaction_date": "2020-09-09",
+            "description": "Check #6092",
+            "amount": -857.96,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/8",
+              "page": 1,
+              "text": "8 Withdrawals and Other Debits -4,619.35",
+              "confidence": 88.966682
+            },
+            {
+              "id": "#/local_ocr/1/19",
+              "page": 1,
+              "text": "Sep 24 ACH Debit Verizon Wireless 403.75- 1,962.77",
+              "confidence": 92.690224
+            },
+            {
+              "id": "#/local_ocr/1/21",
+              "page": 1,
+              "text": "Sep 29 ACH Debit Verizon Wireless 551.85- 865.59",
+              "confidence": 91.424698
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2020-09-14",
+            "description": "SSA Treas 310 Xxsoc Sec",
+            "amount": 890.81,
+            "transaction_type": "credit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/1/data/table_cells/18",
+            "page": 1,
+            "quote": "Sep 14"
+          },
+          "sourceRow": 5,
+          "sourceColumn": 0,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/16",
+              "page": 1,
+              "text": "Sep 14 SSA Treas 310 Xxsoc Sec 890.81 3,895.28",
+              "confidence": 95.816261
+            }
+          ],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "direction",
+          "expectedRow": {
+            "transaction_date": "2020-09-14",
+            "description": "SSA Treas 310 Xxsoc Sec",
+            "amount": 890.81,
+            "transaction_type": "credit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/1/data/table_cells/20",
+            "page": 1,
+            "quote": "890.81"
+          },
+          "sourceRow": 5,
+          "sourceColumn": 2,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/7",
+              "page": 1,
+              "text": "2 Deposits and Other Credits +1,919.20",
+              "confidence": 90.692451
+            },
+            {
+              "id": "#/local_ocr/1/16",
+              "page": 1,
+              "text": "Sep 14 SSA Treas 310 Xxsoc Sec 890.81 3,895.28",
+              "confidence": 95.816261
+            },
+            {
+              "id": "#/local_ocr/1/22",
+              "page": 1,
+              "text": "Oct 03 ACH Credit US Treasury 1,028.39 1,893.98",
+              "confidence": 96.720924
+            }
+          ],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2020-09-20",
+            "description": "Withdrawal",
+            "amount": -523.5,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/8",
+              "page": 1,
+              "text": "8 Withdrawals and Other Debits -4,619.35",
+              "confidence": 88.966682
+            },
+            {
+              "id": "#/local_ocr/1/14",
+              "page": 1,
+              "text": "Sep 09 Withdrawal 287.55- 3,862.43",
+              "confidence": 92.69651
+            },
+            {
+              "id": "#/local_ocr/1/17",
+              "page": 1,
+              "text": "Sep 20 Withdrawal 523.50- 3,371.78",
+              "confidence": 92.792015
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "transaction_date": "2020-09-20",
+            "description": "Withdrawal",
+            "amount": -523.5,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/8",
+              "page": 1,
+              "text": "8 Withdrawals and Other Debits -4,619.35",
+              "confidence": 88.966682
+            },
+            {
+              "id": "#/local_ocr/1/14",
+              "page": 1,
+              "text": "Sep 09 Withdrawal 287.55- 3,862.43",
+              "confidence": 92.69651
+            },
+            {
+              "id": "#/local_ocr/1/17",
+              "page": 1,
+              "text": "Sep 20 Withdrawal 523.50- 3,371.78",
+              "confidence": 92.792015
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "transaction_date": "2020-09-20",
+            "description": "Withdrawal",
+            "amount": -523.5,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/8",
+              "page": 1,
+              "text": "8 Withdrawals and Other Debits -4,619.35",
+              "confidence": 88.966682
+            },
+            {
+              "id": "#/local_ocr/1/14",
+              "page": 1,
+              "text": "Sep 09 Withdrawal 287.55- 3,862.43",
+              "confidence": 92.69651
+            },
+            {
+              "id": "#/local_ocr/1/17",
+              "page": 1,
+              "text": "Sep 20 Withdrawal 523.50- 3,371.78",
+              "confidence": 92.792015
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "direction",
+          "expectedRow": {
+            "transaction_date": "2020-09-20",
+            "description": "Withdrawal",
+            "amount": -523.5,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/8",
+              "page": 1,
+              "text": "8 Withdrawals and Other Debits -4,619.35",
+              "confidence": 88.966682
+            },
+            {
+              "id": "#/local_ocr/1/14",
+              "page": 1,
+              "text": "Sep 09 Withdrawal 287.55- 3,862.43",
+              "confidence": 92.69651
+            },
+            {
+              "id": "#/local_ocr/1/17",
+              "page": 1,
+              "text": "Sep 20 Withdrawal 523.50- 3,371.78",
+              "confidence": 92.792015
+            },
+            {
+              "id": "#/local_ocr/1/19",
+              "page": 1,
+              "text": "Sep 24 ACH Debit Verizon Wireless 403.75- 1,962.77",
+              "confidence": 92.690224
+            },
+            {
+              "id": "#/local_ocr/1/21",
+              "page": 1,
+              "text": "Sep 29 ACH Debit Verizon Wireless 551.85- 865.59",
+              "confidence": 91.424698
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2020-09-22",
+            "description": "Bill Pay Natural Gas Company",
+            "amount": -1005.26,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/18",
+              "page": 1,
+              "text": "Sep 22 Bill Pay Natural Gas Company 1,005.26- 2,366.52",
+              "confidence": 90.752998
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "transaction_date": "2020-09-22",
+            "description": "Bill Pay Natural Gas Company",
+            "amount": -1005.26,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/18",
+              "page": 1,
+              "text": "Sep 22 Bill Pay Natural Gas Company 1,005.26- 2,366.52",
+              "confidence": 90.752998
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "transaction_date": "2020-09-22",
+            "description": "Bill Pay Natural Gas Company",
+            "amount": -1005.26,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/18",
+              "page": 1,
+              "text": "Sep 22 Bill Pay Natural Gas Company 1,005.26- 2,366.52",
+              "confidence": 90.752998
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "direction",
+          "expectedRow": {
+            "transaction_date": "2020-09-22",
+            "description": "Bill Pay Natural Gas Company",
+            "amount": -1005.26,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/8",
+              "page": 1,
+              "text": "8 Withdrawals and Other Debits -4,619.35",
+              "confidence": 88.966682
+            },
+            {
+              "id": "#/local_ocr/1/18",
+              "page": 1,
+              "text": "Sep 22 Bill Pay Natural Gas Company 1,005.26- 2,366.52",
+              "confidence": 90.752998
+            },
+            {
+              "id": "#/local_ocr/1/19",
+              "page": 1,
+              "text": "Sep 24 ACH Debit Verizon Wireless 403.75- 1,962.77",
+              "confidence": 92.690224
+            },
+            {
+              "id": "#/local_ocr/1/21",
+              "page": 1,
+              "text": "Sep 29 ACH Debit Verizon Wireless 551.85- 865.59",
+              "confidence": 91.424698
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2020-09-24",
+            "description": "ACH Debit Verizon Wireless",
+            "amount": -403.75,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/1/data/table_cells/30",
+            "page": 1,
+            "quote": "24"
+          },
+          "sourceRow": 8,
+          "sourceColumn": 0,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/19",
+              "page": 1,
+              "text": "Sep 24 ACH Debit Verizon Wireless 403.75- 1,962.77",
+              "confidence": 92.690224
+            },
+            {
+              "id": "#/local_ocr/1/21",
+              "page": 1,
+              "text": "Sep 29 ACH Debit Verizon Wireless 551.85- 865.59",
+              "confidence": 91.424698
+            }
+          ],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2020-09-26",
+            "description": "Transfer to Savings",
+            "amount": -545.33,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/20",
+              "page": 1,
+              "text": "Sep 26 Transfer to Savings 545.33- 1,417.44",
+              "confidence": 92.671371
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "transaction_date": "2020-09-26",
+            "description": "Transfer to Savings",
+            "amount": -545.33,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/20",
+              "page": 1,
+              "text": "Sep 26 Transfer to Savings 545.33- 1,417.44",
+              "confidence": 92.671371
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "transaction_date": "2020-09-26",
+            "description": "Transfer to Savings",
+            "amount": -545.33,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/20",
+              "page": 1,
+              "text": "Sep 26 Transfer to Savings 545.33- 1,417.44",
+              "confidence": 92.671371
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "direction",
+          "expectedRow": {
+            "transaction_date": "2020-09-26",
+            "description": "Transfer to Savings",
+            "amount": -545.33,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/8",
+              "page": 1,
+              "text": "8 Withdrawals and Other Debits -4,619.35",
+              "confidence": 88.966682
+            },
+            {
+              "id": "#/local_ocr/1/19",
+              "page": 1,
+              "text": "Sep 24 ACH Debit Verizon Wireless 403.75- 1,962.77",
+              "confidence": 92.690224
+            },
+            {
+              "id": "#/local_ocr/1/20",
+              "page": 1,
+              "text": "Sep 26 Transfer to Savings 545.33- 1,417.44",
+              "confidence": 92.671371
+            },
+            {
+              "id": "#/local_ocr/1/21",
+              "page": 1,
+              "text": "Sep 29 ACH Debit Verizon Wireless 551.85- 865.59",
+              "confidence": 91.424698
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2020-09-29",
+            "description": "ACH Debit Verizon Wireless",
+            "amount": -551.85,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/1/data/table_cells/38",
+            "page": 1,
+            "quote": "Sep 29"
+          },
+          "sourceRow": 10,
+          "sourceColumn": 0,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/19",
+              "page": 1,
+              "text": "Sep 24 ACH Debit Verizon Wireless 403.75- 1,962.77",
+              "confidence": 92.690224
+            },
+            {
+              "id": "#/local_ocr/1/21",
+              "page": 1,
+              "text": "Sep 29 ACH Debit Verizon Wireless 551.85- 865.59",
+              "confidence": 91.424698
+            }
+          ],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2020-10-03",
+            "description": "ACH Credit US Treasury",
+            "amount": 1028.39,
+            "transaction_type": "credit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/1/data/table_cells/42",
+            "page": 1,
+            "quote": "Oct 03"
+          },
+          "sourceRow": 11,
+          "sourceColumn": 0,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/22",
+              "page": 1,
+              "text": "Oct 03 ACH Credit US Treasury 1,028.39 1,893.98",
+              "confidence": 96.720924
+            }
+          ],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "REVIEW_SOURCE"
+        }
+      ],
+      "earnings": [],
+      "deductions": [],
+      "employerContributions": []
+    },
+    "bank_05": {
+      "transactions": [
+        {
+          "field": "direction",
+          "expectedRow": {
+            "transaction_date": "2004-03-17",
+            "description": "SSA Treas 310 Xxsoc Sec",
+            "amount": 1696.67,
+            "transaction_type": "credit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/1/data/table_cells/5",
+            "page": 1,
+            "quote": "1,696.67"
+          },
+          "sourceRow": 1,
+          "sourceColumn": 2,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/8",
+              "page": 1,
+              "text": "3 Deposits and Other Credits +3,540.84",
+              "confidence": 91.690788
+            },
+            {
+              "id": "#/local_ocr/1/11",
+              "page": 1,
+              "text": "Deposits and Other Credits",
+              "confidence": 96.627327
+            },
+            {
+              "id": "#/local_ocr/1/13",
+              "page": 1,
+              "text": "2004-03-17 SSA Treas 310 Xxsoc Sec 1,696.67",
+              "confidence": 96.196075
+            },
+            {
+              "id": "#/local_ocr/1/16",
+              "page": 1,
+              "text": "Total deposits and other credits 3,540.84",
+              "confidence": 95.437859
+            }
+          ],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2004-04-15",
+            "description": "Check #7485",
+            "amount": -405.1,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/20",
+              "page": 1,
+              "text": "7480 2004-05-10 115.24 7485\" 2004-04-15 405.10",
+              "confidence": 66.213226
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "transaction_date": "2004-04-15",
+            "description": "Check #7485",
+            "amount": -405.1,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "transaction_date": "2004-04-15",
+            "description": "Check #7485",
+            "amount": -405.1,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/20",
+              "page": 1,
+              "text": "7480 2004-05-10 115.24 7485\" 2004-04-15 405.10",
+              "confidence": 66.213226
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "direction",
+          "expectedRow": {
+            "transaction_date": "2004-04-15",
+            "description": "Check #7485",
+            "amount": -405.1,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/9",
+              "page": 1,
+              "text": "9 Withdrawals and Other Debits -5,020.94",
+              "confidence": 92.312843
+            },
+            {
+              "id": "#/local_ocr/1/23",
+              "page": 1,
+              "text": "Other Debits",
+              "confidence": 96.071449
+            },
+            {
+              "id": "#/local_ocr/1/25",
+              "page": 1,
+              "text": "2004-03-19 Debit Card Purchase Gas Station 666.06",
+              "confidence": 96.905006
+            },
+            {
+              "id": "#/local_ocr/1/27",
+              "page": 1,
+              "text": "2004-04-09 Debit Card Purchase Gas Station 1,033.54",
+              "confidence": 96.321884
+            },
+            {
+              "id": "#/local_ocr/1/30",
+              "page": 1,
+              "text": "Total other debits 3,839.26",
+              "confidence": 95.833458
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2004-04-29",
+            "description": "Check #7479",
+            "amount": -592.83,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/19",
+              "page": 1,
+              "text": "7479 2004-04-29 592.83 7482* 2004-05-29 68.51",
+              "confidence": 62.167885
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "transaction_date": "2004-04-29",
+            "description": "Check #7479",
+            "amount": -592.83,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "transaction_date": "2004-04-29",
+            "description": "Check #7479",
+            "amount": -592.83,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/19",
+              "page": 1,
+              "text": "7479 2004-04-29 592.83 7482* 2004-05-29 68.51",
+              "confidence": 62.167885
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "direction",
+          "expectedRow": {
+            "transaction_date": "2004-04-29",
+            "description": "Check #7479",
+            "amount": -592.83,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/9",
+              "page": 1,
+              "text": "9 Withdrawals and Other Debits -5,020.94",
+              "confidence": 92.312843
+            },
+            {
+              "id": "#/local_ocr/1/23",
+              "page": 1,
+              "text": "Other Debits",
+              "confidence": 96.071449
+            },
+            {
+              "id": "#/local_ocr/1/25",
+              "page": 1,
+              "text": "2004-03-19 Debit Card Purchase Gas Station 666.06",
+              "confidence": 96.905006
+            },
+            {
+              "id": "#/local_ocr/1/27",
+              "page": 1,
+              "text": "2004-04-09 Debit Card Purchase Gas Station 1,033.54",
+              "confidence": 96.321884
+            },
+            {
+              "id": "#/local_ocr/1/30",
+              "page": 1,
+              "text": "Total other debits 3,839.26",
+              "confidence": 95.833458
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2004-05-10",
+            "description": "Check #7480",
+            "amount": -115.24,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/20",
+              "page": 1,
+              "text": "7480 2004-05-10 115.24 7485\" 2004-04-15 405.10",
+              "confidence": 66.213226
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "transaction_date": "2004-05-10",
+            "description": "Check #7480",
+            "amount": -115.24,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "transaction_date": "2004-05-10",
+            "description": "Check #7480",
+            "amount": -115.24,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/20",
+              "page": 1,
+              "text": "7480 2004-05-10 115.24 7485\" 2004-04-15 405.10",
+              "confidence": 66.213226
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "direction",
+          "expectedRow": {
+            "transaction_date": "2004-05-10",
+            "description": "Check #7480",
+            "amount": -115.24,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/9",
+              "page": 1,
+              "text": "9 Withdrawals and Other Debits -5,020.94",
+              "confidence": 92.312843
+            },
+            {
+              "id": "#/local_ocr/1/23",
+              "page": 1,
+              "text": "Other Debits",
+              "confidence": 96.071449
+            },
+            {
+              "id": "#/local_ocr/1/25",
+              "page": 1,
+              "text": "2004-03-19 Debit Card Purchase Gas Station 666.06",
+              "confidence": 96.905006
+            },
+            {
+              "id": "#/local_ocr/1/27",
+              "page": 1,
+              "text": "2004-04-09 Debit Card Purchase Gas Station 1,033.54",
+              "confidence": 96.321884
+            },
+            {
+              "id": "#/local_ocr/1/30",
+              "page": 1,
+              "text": "Total other debits 3,839.26",
+              "confidence": 95.833458
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2004-05-29",
+            "description": "Check #7482",
+            "amount": -68.51,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/19",
+              "page": 1,
+              "text": "7479 2004-04-29 592.83 7482* 2004-05-29 68.51",
+              "confidence": 62.167885
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "transaction_date": "2004-05-29",
+            "description": "Check #7482",
+            "amount": -68.51,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "transaction_date": "2004-05-29",
+            "description": "Check #7482",
+            "amount": -68.51,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/19",
+              "page": 1,
+              "text": "7479 2004-04-29 592.83 7482* 2004-05-29 68.51",
+              "confidence": 62.167885
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "direction",
+          "expectedRow": {
+            "transaction_date": "2004-05-29",
+            "description": "Check #7482",
+            "amount": -68.51,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/9",
+              "page": 1,
+              "text": "9 Withdrawals and Other Debits -5,020.94",
+              "confidence": 92.312843
+            },
+            {
+              "id": "#/local_ocr/1/23",
+              "page": 1,
+              "text": "Other Debits",
+              "confidence": 96.071449
+            },
+            {
+              "id": "#/local_ocr/1/25",
+              "page": 1,
+              "text": "2004-03-19 Debit Card Purchase Gas Station 666.06",
+              "confidence": 96.905006
+            },
+            {
+              "id": "#/local_ocr/1/27",
+              "page": 1,
+              "text": "2004-04-09 Debit Card Purchase Gas Station 1,033.54",
+              "confidence": 96.321884
+            },
+            {
+              "id": "#/local_ocr/1/30",
+              "page": 1,
+              "text": "Total other debits 3,839.26",
+              "confidence": 95.833458
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "direction",
+          "expectedRow": {
+            "transaction_date": "2004-06-11",
+            "description": "Transfer to Savings",
+            "amount": -939.13,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/3/data/table_cells/17",
+            "page": 1,
+            "quote": "939.13"
+          },
+          "sourceRow": 5,
+          "sourceColumn": 2,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/9",
+              "page": 1,
+              "text": "9 Withdrawals and Other Debits -5,020.94",
+              "confidence": 92.312843
+            },
+            {
+              "id": "#/local_ocr/1/23",
+              "page": 1,
+              "text": "Other Debits",
+              "confidence": 96.071449
+            },
+            {
+              "id": "#/local_ocr/1/25",
+              "page": 1,
+              "text": "2004-03-19 Debit Card Purchase Gas Station 666.06",
+              "confidence": 96.905006
+            },
+            {
+              "id": "#/local_ocr/1/27",
+              "page": 1,
+              "text": "2004-04-09 Debit Card Purchase Gas Station 1,033.54",
+              "confidence": 96.321884
+            },
+            {
+              "id": "#/local_ocr/1/29",
+              "page": 1,
+              "text": "2004-06-11 Transfer to Savings 939.13",
+              "confidence": 96.519775
+            },
+            {
+              "id": "#/local_ocr/1/30",
+              "page": 1,
+              "text": "Total other debits 3,839.26",
+              "confidence": 95.833458
+            }
+          ],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "REVIEW_SOURCE"
+        }
+      ],
+      "earnings": [],
+      "deductions": [],
+      "employerContributions": []
+    },
+    "bank_06": {
+      "transactions": [
+        {
+          "field": "direction",
+          "expectedRow": {
+            "transaction_date": "2024-02-18",
+            "description": "SSA Treas 310 Xxsoc Sec",
+            "amount": 63.55,
+            "transaction_type": "credit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/1/data/table_cells/11",
+            "page": 1,
+            "quote": "63.55"
+          },
+          "sourceRow": 3,
+          "sourceColumn": 2,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/9",
+              "page": 1,
+              "text": "5 Deposits and Other Credits +7,800.51",
+              "confidence": 92.198868
+            },
+            {
+              "id": "#/local_ocr/1/12",
+              "page": 1,
+              "text": "Deposits/Credits",
+              "confidence": 92.364799
+            },
+            {
+              "id": "#/local_ocr/1/14",
+              "page": 1,
+              "text": "2024-02-09 ACH Credit US Treasury 2,273.00",
+              "confidence": 96.056541
+            },
+            {
+              "id": "#/local_ocr/1/16",
+              "page": 1,
+              "text": "2024-02-18 SSA Treas 310 Xxsoc Sec 63.55",
+              "confidence": 89.587311
+            },
+            {
+              "id": "#/local_ocr/1/19",
+              "page": 1,
+              "text": "Total deposits/credits 7,800.51",
+              "confidence": 96.72448
+            }
+          ],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "transaction_date": "2024-02-19",
+            "description": "Bill Pay - State Farm Insurance On-Line 5161 on 02/18",
+            "amount": -1164.15,
+            "transaction_type": "debit"
+          },
+          "actualValue": "Bill State Farm Insurance On-Line 5161 on 02/18 Pay",
+          "pairing": "UNIQUE_AMOUNT_DIAGNOSTIC_ONLY",
+          "evidence": {
+            "sourceId": "#/tables/2/data/table_cells/7",
+            "page": 1,
+            "quote": "Bill State Farm Insurance On-Line 5161 on 02/18 Pay"
+          },
+          "sourceRow": 2,
+          "sourceColumn": 1,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/23",
+              "page": 1,
+              "text": "2024-02-19 Bill Pay - State Farm Insurance On-Line 5161 on 02/18 1,164.15",
+              "confidence": 96.602898
+            }
+          ],
+          "cause": "Description differs; inspect row association",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "direction",
+          "expectedRow": {
+            "transaction_date": "2024-02-19",
+            "description": "Bill Pay - State Farm Insurance On-Line 5161 on 02/18",
+            "amount": -1164.15,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNIQUE_AMOUNT_DIAGNOSTIC_ONLY",
+          "evidence": {
+            "sourceId": "#/tables/2/data/table_cells/8",
+            "page": 1,
+            "quote": "1,164.15"
+          },
+          "sourceRow": 2,
+          "sourceColumn": 2,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/10",
+              "page": 1,
+              "text": "4 Withdrawals and Other Debits -2,490.03",
+              "confidence": 91.734207
+            },
+            {
+              "id": "#/local_ocr/1/22",
+              "page": 1,
+              "text": "2024-02-13 ACH Debit Verizon Wireless 628.69",
+              "confidence": 96.642578
+            },
+            {
+              "id": "#/local_ocr/1/23",
+              "page": 1,
+              "text": "2024-02-19 Bill Pay - State Farm Insurance On-Line 5161 on 02/18 1,164.15",
+              "confidence": 96.602898
+            }
+          ],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "REVIEW_SOURCE"
+        }
+      ],
+      "earnings": [],
+      "deductions": [],
+      "employerContributions": []
+    },
+    "bank_01": {
+      "transactions": [
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2018-10-17",
+            "description": "POS Debit 10/15 Sneaker World",
+            "amount": -63.0,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/0/data/table_cells/4",
+            "page": 1,
+            "quote": "10/17"
+          },
+          "sourceRow": 1,
+          "sourceColumn": 0,
+          "ocrTextMatches": [],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2018-10-21",
+            "description": "Deposit",
+            "amount": 43.25,
+            "transaction_type": "credit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "transaction_date": "2018-10-21",
+            "description": "Deposit",
+            "amount": 43.25,
+            "transaction_type": "credit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "transaction_date": "2018-10-21",
+            "description": "Deposit",
+            "amount": 43.25,
+            "transaction_type": "credit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "direction",
+          "expectedRow": {
+            "transaction_date": "2018-10-21",
+            "description": "Deposit",
+            "amount": 43.25,
+            "transaction_type": "credit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2018-10-25",
+            "description": "Withdrawal 10/25",
+            "amount": -20.0,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/0/data/table_cells/10",
+            "page": 1,
+            "quote": "10/25"
+          },
+          "sourceRow": 3,
+          "sourceColumn": 0,
+          "ocrTextMatches": [],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2018-10-25",
+            "description": "Check #101",
+            "amount": -17.75,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "transaction_date": "2018-10-25",
+            "description": "Check #101",
+            "amount": -17.75,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "transaction_date": "2018-10-25",
+            "description": "Check #101",
+            "amount": -17.75,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "direction",
+          "expectedRow": {
+            "transaction_date": "2018-10-25",
+            "description": "Check #101",
+            "amount": -17.75,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2018-10-25",
+            "description": "Check #102",
+            "amount": -9.45,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "transaction_date": "2018-10-25",
+            "description": "Check #102",
+            "amount": -9.45,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "transaction_date": "2018-10-25",
+            "description": "Check #102",
+            "amount": -9.45,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "direction",
+          "expectedRow": {
+            "transaction_date": "2018-10-25",
+            "description": "Check #102",
+            "amount": -9.45,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2018-11-05",
+            "description": "Deposit",
+            "amount": 43.25,
+            "transaction_type": "credit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "transaction_date": "2018-11-05",
+            "description": "Deposit",
+            "amount": 43.25,
+            "transaction_type": "credit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "transaction_date": "2018-11-05",
+            "description": "Deposit",
+            "amount": 43.25,
+            "transaction_type": "credit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "direction",
+          "expectedRow": {
+            "transaction_date": "2018-11-05",
+            "description": "Deposit",
+            "amount": 43.25,
+            "transaction_type": "credit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2018-11-06",
+            "description": "Check #103",
+            "amount": -18.0,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "transaction_date": "2018-11-06",
+            "description": "Check #103",
+            "amount": -18.0,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "transaction_date": "2018-11-06",
+            "description": "Check #103",
+            "amount": -18.0,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "direction",
+          "expectedRow": {
+            "transaction_date": "2018-11-06",
+            "description": "Check #103",
+            "amount": -18.0,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2018-11-07",
+            "description": "Withdrawal",
+            "amount": -20.0,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/1/data/table_cells/15",
+            "page": 2,
+            "quote": "11/7"
+          },
+          "sourceRow": 7,
+          "sourceColumn": 0,
+          "ocrTextMatches": [],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2018-11-07",
+            "description": "Fee Assessed By Non-TD Bank",
+            "amount": -1.5,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "transaction_date": "2018-11-07",
+            "description": "Fee Assessed By Non-TD Bank",
+            "amount": -1.5,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "transaction_date": "2018-11-07",
+            "description": "Fee Assessed By Non-TD Bank",
+            "amount": -1.5,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "direction",
+          "expectedRow": {
+            "transaction_date": "2018-11-07",
+            "description": "Fee Assessed By Non-TD Bank",
+            "amount": -1.5,
+            "transaction_type": "debit"
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "date",
+          "expectedRow": {
+            "transaction_date": "2018-11-12",
+            "description": "Deposit",
+            "amount": 125.0,
+            "transaction_type": "credit"
+          },
+          "actualValue": null,
+          "pairing": "DESCRIPTION",
+          "evidence": {
+            "sourceId": "#/tables/1/data/table_cells/18",
+            "page": 2,
+            "quote": "11/12"
+          },
+          "sourceRow": 8,
+          "sourceColumn": 0,
+          "ocrTextMatches": [],
+          "cause": "Value absent or differs; inspect cited cell and OCR",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "cause": "Unpaired output row",
+          "actualRow": {
+            "transactionDate": {
+              "value": null,
+              "status": "UNSUPPORTED",
+              "origin": null,
+              "evidence": {
+                "sourceId": "#/tables/0/data/table_cells/7",
+                "page": 1,
+                "quote": "10/21"
+              },
+              "trustScore": null,
+              "grounding": 0.0,
+              "ocrAssessment": null
+            },
+            "description": {
+              "value": "Deposit",
+              "status": "EXTRACTED",
+              "origin": "EXPLICIT",
+              "evidence": {
+                "sourceId": "#/tables/0/data/table_cells/8",
+                "page": 1,
+                "quote": "Deposit"
+              },
+              "trustScore": null,
+              "grounding": 100.0,
+              "ocrAssessment": null
+            },
+            "amount": {
+              "value": 43.25,
+              "status": "EXTRACTED",
+              "origin": "EXPLICIT",
+              "evidence": {
+                "sourceId": "#/tables/0/data/table_cells/9",
+                "page": 1,
+                "quote": "43.25"
+              },
+              "trustScore": null,
+              "grounding": 100.0,
+              "ocrAssessment": null
+            },
+            "direction": {
+              "value": "CREDIT",
+              "status": "EXTRACTED",
+              "origin": "EXPLICIT",
+              "evidence": {
+                "sourceId": "#/tables/0/data/table_cells/9",
+                "page": 1,
+                "quote": "43.25"
+              },
+              "trustScore": null,
+              "grounding": 100.0,
+              "ocrAssessment": null
+            }
+          },
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "cause": "Unpaired output row",
+          "actualRow": {
+            "transactionDate": {
+              "value": null,
+              "status": "UNSUPPORTED",
+              "origin": null,
+              "evidence": {
+                "sourceId": "#/tables/1/data/table_cells/12",
+                "page": 2,
+                "quote": "11/5"
+              },
+              "trustScore": null,
+              "grounding": 0.0,
+              "ocrAssessment": null
+            },
+            "description": {
+              "value": "Deposit",
+              "status": "EXTRACTED",
+              "origin": "EXPLICIT",
+              "evidence": {
+                "sourceId": "#/tables/1/data/table_cells/13",
+                "page": 2,
+                "quote": "Deposit"
+              },
+              "trustScore": null,
+              "grounding": 100.0,
+              "ocrAssessment": null
+            },
+            "amount": {
+              "value": 43.25,
+              "status": "EXTRACTED",
+              "origin": "EXPLICIT",
+              "evidence": {
+                "sourceId": "#/tables/1/data/table_cells/14",
+                "page": 2,
+                "quote": "43.25"
+              },
+              "trustScore": null,
+              "grounding": 100.0,
+              "ocrAssessment": null
+            },
+            "direction": {
+              "value": "CREDIT",
+              "status": "EXTRACTED",
+              "origin": "EXPLICIT",
+              "evidence": {
+                "sourceId": "#/tables/1/data/table_cells/14",
+                "page": 2,
+                "quote": "43.25"
+              },
+              "trustScore": null,
+              "grounding": 100.0,
+              "ocrAssessment": null
+            }
+          },
+          "recoverability": "REVIEW_SOURCE"
+        }
+      ],
+      "earnings": [],
+      "deductions": [],
+      "employerContributions": []
+    },
+    "bank_02": {
+      "transactions": [
+        {
+          "field": "description",
+          "expectedRow": {
+            "transaction_date": "2018-01-08",
+            "description": "ATM Withdrawal 350 Main St Springfield GA",
+            "amount": -200.0,
+            "transaction_type": "debit"
+          },
+          "actualValue": "ATM Withdrawal \u2014 350 Main St.",
+          "pairing": "UNIQUE_AMOUNT_DIAGNOSTIC_ONLY",
+          "evidence": {
+            "sourceId": "#/local_ocr/1/16",
+            "page": 1,
+            "quote": "1/8/18 ATM Withdrawal \u2014 350 Main St. 200.00 602.11"
+          },
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/16",
+              "page": 1,
+              "text": "1/8/18 ATM Withdrawal \u2014 350 Main St. 200.00 602.11",
+              "confidence": 96.590172
+            }
+          ],
+          "cause": "Description differs; inspect row association",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "transaction_date": "2018-01-29",
+            "description": "ACH Withdrawal Student Loan Servicing Co.",
+            "amount": -163.5,
+            "transaction_type": "debit"
+          },
+          "actualValue": "ACH Withdrawal \u2014 Student Loan Servicing",
+          "pairing": "UNIQUE_AMOUNT_DIAGNOSTIC_ONLY",
+          "evidence": {
+            "sourceId": "#/local_ocr/1/22",
+            "page": 1,
+            "quote": "1/29/18 | ACH Withdrawal \u2014 Student Loan Servicing 163.50 848.99"
+          },
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/22",
+              "page": 1,
+              "text": "1/29/18 | ACH Withdrawal \u2014 Student Loan Servicing 163.50 848.99",
+              "confidence": 96.371071
+            }
+          ],
+          "cause": "Description differs; inspect row association",
+          "recoverability": "REVIEW_SOURCE"
+        }
+      ],
+      "earnings": [],
+      "deductions": [],
+      "employerContributions": []
+    },
+    "paystub_01": {
+      "transactions": [],
+      "earnings": [
+        {
+          "field": "description",
+          "expectedRow": {
+            "description": "Regular",
+            "amount": 596.0
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/11",
+              "page": 1,
+              "text": "Regular 14.9000 40.00 596.00 Sample Check",
+              "confidence": 96.374313
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "description": "Regular",
+            "amount": 596.0
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/11",
+              "page": 1,
+              "text": "Regular 14.9000 40.00 596.00 Sample Check",
+              "confidence": 96.374313
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "description": "Overtime",
+            "amount": 111.75
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/12",
+              "page": 1,
+              "text": "Overtime 22.3500 5.00 111.75",
+              "confidence": 95.484863
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "description": "Overtime",
+            "amount": 111.75
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/12",
+              "page": 1,
+              "text": "Overtime 22.3500 5.00 111.75",
+              "confidence": 95.484863
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        }
+      ],
+      "deductions": [],
+      "employerContributions": []
+    },
+    "paystub_02": {
+      "transactions": [],
+      "earnings": [
+        {
+          "field": "description",
+          "expectedRow": {
+            "description": "Regular Earnings",
+            "amount": 1245.6,
+            "yearToDateAmount": 2491.2
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "description": "Regular Earnings",
+            "amount": 1245.6,
+            "yearToDateAmount": 2491.2
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "UNESTABLISHED"
+        },
+        {
+          "field": "yearToDateAmount",
+          "expectedRow": {
+            "description": "Regular Earnings",
+            "amount": 1245.6,
+            "yearToDateAmount": 2491.2
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/26",
+              "page": 1,
+              "text": "Reg. Earn. 80.00 15.57000 1,245.60 2491.20 Fed With 65.90 131.80",
+              "confidence": 92.735176
+            },
+            {
+              "id": "#/local_ocr/1/29",
+              "page": 1,
+              "text": "Total 80.00 1,245.60 2491.20 Total: 152.32 304.64",
+              "confidence": 93.948891
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "cause": "Unpaired output row",
+          "actualRow": {
+            "description": {
+              "value": "CU Campus",
+              "status": "EXTRACTED",
+              "origin": "EXPLICIT",
+              "evidence": {
+                "sourceId": "#/tables/6/data/table_cells/4",
+                "page": 1,
+                "quote": "CU Campus"
+              },
+              "trustScore": null,
+              "grounding": 100.0,
+              "ocrAssessment": null
+            },
+            "amount": {
+              "value": 125.16,
+              "status": "EXTRACTED",
+              "origin": "EXPLICIT",
+              "evidence": {
+                "sourceId": "#/tables/6/data/table_cells/5",
+                "page": 1,
+                "quote": "125.16"
+              },
+              "trustScore": null,
+              "grounding": 100.0,
+              "ocrAssessment": null
+            },
+            "yearToDateAmount": {
+              "value": 250.32,
+              "status": "EXTRACTED",
+              "origin": "EXPLICIT",
+              "evidence": {
+                "sourceId": "#/tables/6/data/table_cells/6",
+                "page": 1,
+                "quote": "250.32"
+              },
+              "trustScore": null,
+              "grounding": 100.0,
+              "ocrAssessment": null
+            }
+          },
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "cause": "Unpaired output row",
+          "actualRow": {
+            "description": {
+              "value": "Hanover12",
+              "status": "EXTRACTED",
+              "origin": "EXPLICIT",
+              "evidence": {
+                "sourceId": "#/tables/6/data/table_cells/7",
+                "page": 1,
+                "quote": "Hanover12"
+              },
+              "trustScore": null,
+              "grounding": 100.0,
+              "ocrAssessment": null
+            },
+            "amount": {
+              "value": 88.29,
+              "status": "EXTRACTED",
+              "origin": "EXPLICIT",
+              "evidence": {
+                "sourceId": "#/tables/6/data/table_cells/8",
+                "page": 1,
+                "quote": "88.29"
+              },
+              "trustScore": null,
+              "grounding": 100.0,
+              "ocrAssessment": null
+            },
+            "yearToDateAmount": {
+              "value": 176.58,
+              "status": "EXTRACTED",
+              "origin": "EXPLICIT",
+              "evidence": {
+                "sourceId": "#/tables/6/data/table_cells/9",
+                "page": 1,
+                "quote": "176.58"
+              },
+              "trustScore": null,
+              "grounding": 100.0,
+              "ocrAssessment": null
+            }
+          },
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "cause": "Unpaired output row",
+          "actualRow": {
+            "description": {
+              "value": "UWALI2",
+              "status": "EXTRACTED",
+              "origin": "EXPLICIT",
+              "evidence": {
+                "sourceId": "#/tables/6/data/table_cells/10",
+                "page": 1,
+                "quote": "UWALI2"
+              },
+              "trustScore": null,
+              "grounding": 100.0,
+              "ocrAssessment": null
+            },
+            "amount": {
+              "value": 5.0,
+              "status": "EXTRACTED",
+              "origin": "EXPLICIT",
+              "evidence": {
+                "sourceId": "#/tables/6/data/table_cells/11",
+                "page": 1,
+                "quote": "5.00"
+              },
+              "trustScore": null,
+              "grounding": 100.0,
+              "ocrAssessment": null
+            },
+            "yearToDateAmount": {
+              "value": 10.0,
+              "status": "EXTRACTED",
+              "origin": "EXPLICIT",
+              "evidence": {
+                "sourceId": "#/tables/6/data/table_cells/12",
+                "page": 1,
+                "quote": "10.00"
+              },
+              "trustScore": null,
+              "grounding": 100.0,
+              "ocrAssessment": null
+            }
+          },
+          "recoverability": "REVIEW_SOURCE"
+        }
+      ],
+      "deductions": [
+        {
+          "field": "description",
+          "expectedRow": {
+            "description": "Park UF PT",
+            "amount": 27.65,
+            "yearToDateAmount": 55.3
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/33",
+              "page": 1,
+              "text": "Park UF PT 27.65 55.30 CU Campus 125.16 250.32 FICA ETS 8.88 17.76",
+              "confidence": 95.60704
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "description": "Park UF PT",
+            "amount": 27.65,
+            "yearToDateAmount": 55.3
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/33",
+              "page": 1,
+              "text": "Park UF PT 27.65 55.30 CU Campus 125.16 250.32 FICA ETS 8.88 17.76",
+              "confidence": 95.60704
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "yearToDateAmount",
+          "expectedRow": {
+            "description": "Park UF PT",
+            "amount": 27.65,
+            "yearToDateAmount": 55.3
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/33",
+              "page": 1,
+              "text": "Park UF PT 27.65 55.30 CU Campus 125.16 250.32 FICA ETS 8.88 17.76",
+              "confidence": 95.60704
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "description": "BCBS BT",
+            "amount": 87.57,
+            "yearToDateAmount": 175.14
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/34",
+              "page": 1,
+              "text": "BCBS BT 87.57 175.14 Hanover12 88.29 176.58 BCBS BT 295.15 590.30",
+              "confidence": 96.105339
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "description": "BCBS BT",
+            "amount": 87.57,
+            "yearToDateAmount": 175.14
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/34",
+              "page": 1,
+              "text": "BCBS BT 87.57 175.14 Hanover12 88.29 176.58 BCBS BT 295.15 590.30",
+              "confidence": 96.105339
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "yearToDateAmount",
+          "expectedRow": {
+            "description": "BCBS BT",
+            "amount": 87.57,
+            "yearToDateAmount": 175.14
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/34",
+              "page": 1,
+              "text": "BCBS BT 87.57 175.14 Hanover12 88.29 176.58 BCBS BT 295.15 590.30",
+              "confidence": 96.105339
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "description": "St Life BT",
+            "amount": 0.8,
+            "yearToDateAmount": 1.6
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/35",
+              "page": 1,
+              "text": "St Life BT, 0.80 1.60 UWAL12 5.00 10.00 St Life BT 2.79 5.58",
+              "confidence": 95.391586
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "description": "St Life BT",
+            "amount": 0.8,
+            "yearToDateAmount": 1.6
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/35",
+              "page": 1,
+              "text": "St Life BT, 0.80 1.60 UWAL12 5.00 10.00 St Life BT 2.79 5.58",
+              "confidence": 95.391586
+            },
+            {
+              "id": "#/local_ocr/1/43",
+              "page": 1,
+              "text": "Sick 1,141.55 +4.00 -8.00 1,137.55",
+              "confidence": 89.788872
+            },
+            {
+              "id": "#/local_ocr/1/45",
+              "page": 1,
+              "text": "USPS Hol 8.00 8.00",
+              "confidence": 95.440323
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "yearToDateAmount",
+          "expectedRow": {
+            "description": "St Life BT",
+            "amount": 0.8,
+            "yearToDateAmount": 1.6
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/35",
+              "page": 1,
+              "text": "St Life BT, 0.80 1.60 UWAL12 5.00 10.00 St Life BT 2.79 5.58",
+              "confidence": 95.391586
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "description": "VALIC",
+            "amount": 80.0,
+            "yearToDateAmount": 160.0
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/36",
+              "page": 1,
+              "text": "VALIC 80.00 160.00 FRS Retire 92.05 184.10",
+              "confidence": 96.073418
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "description": "VALIC",
+            "amount": 80.0,
+            "yearToDateAmount": 160.0
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/26",
+              "page": 1,
+              "text": "Reg. Earn. 80.00 15.57000 1,245.60 2491.20 Fed With 65.90 131.80",
+              "confidence": 92.735176
+            },
+            {
+              "id": "#/local_ocr/1/29",
+              "page": 1,
+              "text": "Total 80.00 1,245.60 2491.20 Total: 152.32 304.64",
+              "confidence": 93.948891
+            },
+            {
+              "id": "#/local_ocr/1/36",
+              "page": 1,
+              "text": "VALIC 80.00 160.00 FRS Retire 92.05 184.10",
+              "confidence": 96.073418
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "yearToDateAmount",
+          "expectedRow": {
+            "description": "VALIC",
+            "amount": 80.0,
+            "yearToDateAmount": 160.0
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/36",
+              "page": 1,
+              "text": "VALIC 80.00 160.00 FRS Retire 92.05 184.10",
+              "confidence": 96.073418
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "description": "CU Campus",
+            "amount": 125.16,
+            "yearToDateAmount": 250.32
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/33",
+              "page": 1,
+              "text": "Park UF PT 27.65 55.30 CU Campus 125.16 250.32 FICA ETS 8.88 17.76",
+              "confidence": 95.60704
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "description": "CU Campus",
+            "amount": 125.16,
+            "yearToDateAmount": 250.32
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/33",
+              "page": 1,
+              "text": "Park UF PT 27.65 55.30 CU Campus 125.16 250.32 FICA ETS 8.88 17.76",
+              "confidence": 95.60704
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "yearToDateAmount",
+          "expectedRow": {
+            "description": "CU Campus",
+            "amount": 125.16,
+            "yearToDateAmount": 250.32
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/33",
+              "page": 1,
+              "text": "Park UF PT 27.65 55.30 CU Campus 125.16 250.32 FICA ETS 8.88 17.76",
+              "confidence": 95.60704
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "description": "Hanover12",
+            "amount": 88.29,
+            "yearToDateAmount": 176.58
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/34",
+              "page": 1,
+              "text": "BCBS BT 87.57 175.14 Hanover12 88.29 176.58 BCBS BT 295.15 590.30",
+              "confidence": 96.105339
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "description": "Hanover12",
+            "amount": 88.29,
+            "yearToDateAmount": 176.58
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/34",
+              "page": 1,
+              "text": "BCBS BT 87.57 175.14 Hanover12 88.29 176.58 BCBS BT 295.15 590.30",
+              "confidence": 96.105339
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "yearToDateAmount",
+          "expectedRow": {
+            "description": "Hanover12",
+            "amount": 88.29,
+            "yearToDateAmount": 176.58
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/34",
+              "page": 1,
+              "text": "BCBS BT 87.57 175.14 Hanover12 88.29 176.58 BCBS BT 295.15 590.30",
+              "confidence": 96.105339
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "description": "UWAL12",
+            "amount": 5.0,
+            "yearToDateAmount": 10.0
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/35",
+              "page": 1,
+              "text": "St Life BT, 0.80 1.60 UWAL12 5.00 10.00 St Life BT 2.79 5.58",
+              "confidence": 95.391586
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "description": "UWAL12",
+            "amount": 5.0,
+            "yearToDateAmount": 10.0
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/35",
+              "page": 1,
+              "text": "St Life BT, 0.80 1.60 UWAL12 5.00 10.00 St Life BT 2.79 5.58",
+              "confidence": 95.391586
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "yearToDateAmount",
+          "expectedRow": {
+            "description": "UWAL12",
+            "amount": 5.0,
+            "yearToDateAmount": 10.0
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/35",
+              "page": 1,
+              "text": "St Life BT, 0.80 1.60 UWAL12 5.00 10.00 St Life BT 2.79 5.58",
+              "confidence": 95.391586
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        }
+      ],
+      "employerContributions": [
+        {
+          "field": "description",
+          "expectedRow": {
+            "description": "FICA ETS",
+            "amount": 8.88,
+            "yearToDateAmount": 17.76
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/33",
+              "page": 1,
+              "text": "Park UF PT 27.65 55.30 CU Campus 125.16 250.32 FICA ETS 8.88 17.76",
+              "confidence": 95.60704
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "description": "FICA ETS",
+            "amount": 8.88,
+            "yearToDateAmount": 17.76
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/33",
+              "page": 1,
+              "text": "Park UF PT 27.65 55.30 CU Campus 125.16 250.32 FICA ETS 8.88 17.76",
+              "confidence": 95.60704
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "yearToDateAmount",
+          "expectedRow": {
+            "description": "FICA ETS",
+            "amount": 8.88,
+            "yearToDateAmount": 17.76
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/33",
+              "page": 1,
+              "text": "Park UF PT 27.65 55.30 CU Campus 125.16 250.32 FICA ETS 8.88 17.76",
+              "confidence": 95.60704
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "description": "BCBS BT",
+            "amount": 295.15,
+            "yearToDateAmount": 590.3
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/34",
+              "page": 1,
+              "text": "BCBS BT 87.57 175.14 Hanover12 88.29 176.58 BCBS BT 295.15 590.30",
+              "confidence": 96.105339
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "description": "BCBS BT",
+            "amount": 295.15,
+            "yearToDateAmount": 590.3
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/34",
+              "page": 1,
+              "text": "BCBS BT 87.57 175.14 Hanover12 88.29 176.58 BCBS BT 295.15 590.30",
+              "confidence": 96.105339
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "yearToDateAmount",
+          "expectedRow": {
+            "description": "BCBS BT",
+            "amount": 295.15,
+            "yearToDateAmount": 590.3
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/34",
+              "page": 1,
+              "text": "BCBS BT 87.57 175.14 Hanover12 88.29 176.58 BCBS BT 295.15 590.30",
+              "confidence": 96.105339
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "description": "St Life BT",
+            "amount": 2.79,
+            "yearToDateAmount": 5.58
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/35",
+              "page": 1,
+              "text": "St Life BT, 0.80 1.60 UWAL12 5.00 10.00 St Life BT 2.79 5.58",
+              "confidence": 95.391586
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "description": "St Life BT",
+            "amount": 2.79,
+            "yearToDateAmount": 5.58
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/35",
+              "page": 1,
+              "text": "St Life BT, 0.80 1.60 UWAL12 5.00 10.00 St Life BT 2.79 5.58",
+              "confidence": 95.391586
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "yearToDateAmount",
+          "expectedRow": {
+            "description": "St Life BT",
+            "amount": 2.79,
+            "yearToDateAmount": 5.58
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/35",
+              "page": 1,
+              "text": "St Life BT, 0.80 1.60 UWAL12 5.00 10.00 St Life BT 2.79 5.58",
+              "confidence": 95.391586
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "description": "FRS Retire",
+            "amount": 92.05,
+            "yearToDateAmount": 184.1
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/36",
+              "page": 1,
+              "text": "VALIC 80.00 160.00 FRS Retire 92.05 184.10",
+              "confidence": 96.073418
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "description": "FRS Retire",
+            "amount": 92.05,
+            "yearToDateAmount": 184.1
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/36",
+              "page": 1,
+              "text": "VALIC 80.00 160.00 FRS Retire 92.05 184.10",
+              "confidence": 96.073418
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "yearToDateAmount",
+          "expectedRow": {
+            "description": "FRS Retire",
+            "amount": 92.05,
+            "yearToDateAmount": 184.1
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/36",
+              "page": 1,
+              "text": "VALIC 80.00 160.00 FRS Retire 92.05 184.10",
+              "confidence": 96.073418
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        }
+      ]
+    },
+    "paystub_03": {
+      "transactions": [],
+      "earnings": [],
+      "deductions": [],
+      "employerContributions": []
+    },
+    "paystub_04": {
+      "transactions": [],
+      "earnings": [],
+      "deductions": [],
+      "employerContributions": []
+    },
+    "paystub_05": {
+      "transactions": [],
+      "earnings": [
+        {
+          "field": "description",
+          "expectedRow": {
+            "description": "Salary",
+            "amount": 3282.72,
+            "yearToDateAmount": 36109.92
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/11",
+              "page": 1,
+              "text": "Salary 3282.72 36109.92 Group Term Life 0.74 8.14",
+              "confidence": 92.506332
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "description": "Salary",
+            "amount": 3282.72,
+            "yearToDateAmount": 36109.92
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/11",
+              "page": 1,
+              "text": "Salary 3282.72 36109.92 Group Term Life 0.74 8.14",
+              "confidence": 92.506332
+            },
+            {
+              "id": "#/local_ocr/1/12",
+              "page": 1,
+              "text": "Gross Pay $ 3282.72 36109.92 Loan Amt Paid 17.43",
+              "confidence": 92.383392
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "yearToDateAmount",
+          "expectedRow": {
+            "description": "Salary",
+            "amount": 3282.72,
+            "yearToDateAmount": 36109.92
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/11",
+              "page": 1,
+              "text": "Salary 3282.72 36109.92 Group Term Life 0.74 8.14",
+              "confidence": 92.506332
+            },
+            {
+              "id": "#/local_ocr/1/12",
+              "page": 1,
+              "text": "Gross Pay $ 3282.72 36109.92 Loan Amt Paid 17.43",
+              "confidence": 92.383392
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        }
+      ],
+      "deductions": [
+        {
+          "field": "description",
+          "expectedRow": {
+            "description": "Federal Income Tax",
+            "amount": 438.7,
+            "yearToDateAmount": 4825.7
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/18",
+              "page": 1,
+              "text": "Federal Income Tax - 438.70 4825.70",
+              "confidence": 96.449295
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "description": "Federal Income Tax",
+            "amount": 438.7,
+            "yearToDateAmount": 4825.7
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/18",
+              "page": 1,
+              "text": "Federal Income Tax - 438.70 4825.70",
+              "confidence": 96.449295
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "yearToDateAmount",
+          "expectedRow": {
+            "description": "Federal Income Tax",
+            "amount": 438.7,
+            "yearToDateAmount": 4825.7
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/18",
+              "page": 1,
+              "text": "Federal Income Tax - 438.70 4825.70",
+              "confidence": 96.449295
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "description": "Social Security Tax",
+            "amount": 203.53,
+            "yearToDateAmount": 2238.83
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/19",
+              "page": 1,
+              "text": "Social Security Tax - 203.53 2238.83",
+              "confidence": 94.133087
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "description": "Social Security Tax",
+            "amount": 203.53,
+            "yearToDateAmount": 2238.83
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/19",
+              "page": 1,
+              "text": "Social Security Tax - 203.53 2238.83",
+              "confidence": 94.133087
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "yearToDateAmount",
+          "expectedRow": {
+            "description": "Social Security Tax",
+            "amount": 203.53,
+            "yearToDateAmount": 2238.83
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/19",
+              "page": 1,
+              "text": "Social Security Tax - 203.53 2238.83",
+              "confidence": 94.133087
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "description": "Medicare",
+            "amount": 47.6,
+            "yearToDateAmount": 523.6
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/21",
+              "page": 1,
+              "text": "Medicare Tax - 47.60 523.60 We will be starting our annual benefits enrollment soon and look forward to",
+              "confidence": 91.09375
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "description": "Medicare",
+            "amount": 47.6,
+            "yearToDateAmount": 523.6
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/21",
+              "page": 1,
+              "text": "Medicare Tax - 47.60 523.60 We will be starting our annual benefits enrollment soon and look forward to",
+              "confidence": 91.09375
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "yearToDateAmount",
+          "expectedRow": {
+            "description": "Medicare",
+            "amount": 47.6,
+            "yearToDateAmount": 523.6
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/21",
+              "page": 1,
+              "text": "Medicare Tax - 47.60 523.60 We will be starting our annual benefits enrollment soon and look forward to",
+              "confidence": 91.09375
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "description": "401(k)",
+            "amount": 164.2,
+            "yearToDateAmount": 1806.2
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/23",
+              "page": 1,
+              "text": "401(k)* - 164.20 1806.20",
+              "confidence": 96.844597
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "description": "401(k)",
+            "amount": 164.2,
+            "yearToDateAmount": 1806.2
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/23",
+              "page": 1,
+              "text": "401(k)* - 164.20 1806.20",
+              "confidence": 96.844597
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "yearToDateAmount",
+          "expectedRow": {
+            "description": "401(k)",
+            "amount": 164.2,
+            "yearToDateAmount": 1806.2
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/23",
+              "page": 1,
+              "text": "401(k)* - 164.20 1806.20",
+              "confidence": 96.844597
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        }
+      ],
+      "employerContributions": [
+        {
+          "field": "description",
+          "expectedRow": {
+            "description": "Group Term Life",
+            "amount": 0.74,
+            "yearToDateAmount": 8.14
+          },
+          "actualValue": "Salary",
+          "pairing": "UNIQUE_AMOUNT_DIAGNOSTIC_ONLY",
+          "evidence": {
+            "sourceId": "#/tables/1/data/table_cells/8",
+            "page": 1,
+            "quote": "Salary"
+          },
+          "sourceRow": 1,
+          "sourceColumn": 0,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/11",
+              "page": 1,
+              "text": "Salary 3282.72 36109.92 Group Term Life 0.74 8.14",
+              "confidence": 92.506332
+            }
+          ],
+          "cause": "Description differs; inspect row association",
+          "recoverability": "REVIEW_SOURCE"
+        }
+      ]
+    },
+    "paystub_06": {
+      "transactions": [],
+      "earnings": [
+        {
+          "field": "description",
+          "expectedRow": {
+            "description": "Regular Earnings",
+            "amount": 2735.73,
+            "yearToDateAmount": 38300.22
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/9",
+              "page": 1,
+              "text": "Regular Earnings 2735.73 38300.22",
+              "confidence": 89.835625
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "description": "Regular Earnings",
+            "amount": 2735.73,
+            "yearToDateAmount": 38300.22
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/9",
+              "page": 1,
+              "text": "Regular Earnings 2735.73 38300.22",
+              "confidence": 89.835625
+            },
+            {
+              "id": "#/local_ocr/1/10",
+              "page": 1,
+              "text": "Gross Pay 2735.73 38300.22",
+              "confidence": 91.523087
+            },
+            {
+              "id": "#/local_ocr/1/15",
+              "page": 1,
+              "text": "Gross Pay 2735.73 38300.22",
+              "confidence": 89.835625
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "yearToDateAmount",
+          "expectedRow": {
+            "description": "Regular Earnings",
+            "amount": 2735.73,
+            "yearToDateAmount": 38300.22
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/9",
+              "page": 1,
+              "text": "Regular Earnings 2735.73 38300.22",
+              "confidence": 89.835625
+            },
+            {
+              "id": "#/local_ocr/1/10",
+              "page": 1,
+              "text": "Gross Pay 2735.73 38300.22",
+              "confidence": 91.523087
+            },
+            {
+              "id": "#/local_ocr/1/15",
+              "page": 1,
+              "text": "Gross Pay 2735.73 38300.22",
+              "confidence": 89.835625
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        }
+      ],
+      "deductions": [
+        {
+          "field": "description",
+          "expectedRow": {
+            "description": "State tax",
+            "amount": 163.33,
+            "yearToDateAmount": 2286.62
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/12",
+              "page": 1,
+              "text": "State Tax 163.33 2286.62",
+              "confidence": 94.150642
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "description": "State tax",
+            "amount": 163.33,
+            "yearToDateAmount": 2286.62
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/12",
+              "page": 1,
+              "text": "State Tax 163.33 2286.62",
+              "confidence": 94.150642
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "yearToDateAmount",
+          "expectedRow": {
+            "description": "State tax",
+            "amount": 163.33,
+            "yearToDateAmount": 2286.62
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/12",
+              "page": 1,
+              "text": "State Tax 163.33 2286.62",
+              "confidence": 94.150642
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "description",
+          "expectedRow": {
+            "description": "Medicare",
+            "amount": 39.67,
+            "yearToDateAmount": 555.38
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/13",
+              "page": 1,
+              "text": "Medicare 39.67 555.38",
+              "confidence": 96.3797
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "amount",
+          "expectedRow": {
+            "description": "Medicare",
+            "amount": 39.67,
+            "yearToDateAmount": 555.38
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/13",
+              "page": 1,
+              "text": "Medicare 39.67 555.38",
+              "confidence": 96.3797
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        },
+        {
+          "field": "yearToDateAmount",
+          "expectedRow": {
+            "description": "Medicare",
+            "amount": 39.67,
+            "yearToDateAmount": 555.38
+          },
+          "actualValue": null,
+          "pairing": "UNPAIRED",
+          "evidence": {},
+          "sourceRow": null,
+          "sourceColumn": null,
+          "ocrTextMatches": [
+            {
+              "id": "#/local_ocr/1/13",
+              "page": 1,
+              "text": "Medicare 39.67 555.38",
+              "confidence": 96.3797
+            }
+          ],
+          "cause": "Row absent or description unpaired",
+          "recoverability": "REVIEW_SOURCE"
+        }
+      ],
+      "employerContributions": []
+    }
+  }
+}

@@ -118,6 +118,14 @@ class DocumentController {
             if(!classifier.compatible(detected,reply))
                 return error(422,"DOCUMENT_SCHEMA_MISMATCH");
             stage="ASSESSMENT";
+            if(detected==Type.PAYSTUB || detected==Type.BANK_STATEMENT) {
+                var collectionElements=new ArrayList<Element>(source.elements());
+                var ids=new HashSet<String>(); collectionElements.forEach(e->ids.add(e.id()));
+                for(int page=1;page<=pageCount;page++) for(Element e:ocr.page(page).elements())
+                    if(ids.add(e.id())) collectionElements.add(e);
+                source=new Source(pageCount,source.elements(),List.copyOf(collectionElements));
+                audit.put("collectionSourceElements",source.collectionElements());
+            }
             Grounding session=new Grounding(NumericVerifier.forPdf(bytes,ocr));
             var result=assessment.assess(detected,reply,source,session);
             audit.put("fields",session.diagnostics());

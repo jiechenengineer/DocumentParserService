@@ -89,7 +89,15 @@ class Assessment {
             "details",collectionResult.assessment()));
         validations.add(type==Type.BANK_STATEMENT
             ? bankTransactionReconciliation((Bank)document,collectionResult,collectionStatus)
-            : payrollReconciliation((Paystub)document,collectionResult,collectionStatus));
+            : payrollReconciliation((Paystub)document,collectionResult,collectionStatus,s));
+        if(type==Type.PAYSTUB) {
+            Paystub pay=(Paystub)document;
+            validations.add(lineItemReconciliation("earningsToGross",collectionResult.earnings(),pay.grossEarnings().value(),collectionStatus));
+            validations.add(lineItemReconciliation("deductionsToReportedTotal",collectionResult.deductions(),
+                payrollSummaryAmount(s,"total deductions"),collectionStatus));
+            validations.add(lineItemReconciliation("employerContributionsToReportedTotal",collectionResult.contributions(),
+                null,collectionStatus));
+        }
         trust.put("validations",validations);
         var decision=Map.<String,Object>of("action","HUMAN_REVIEW",
             "reasonCodes",List.of("ASSESSMENT_INCOMPLETE"),"affectedFields",List.of(),
@@ -121,22 +129,60 @@ class Assessment {
     }
 
     private Map<String,Object> payrollReconciliation(Paystub paystub,
-            CollectionExtractor.Result collections,String completeness) {
+            CollectionExtractor.Result collections,String completeness,Source source) {
         BigDecimal deductionTotal=BigDecimal.ZERO; int rowsWithAmount=0;
         for(Map<String,Field<?>> item:collections.deductions()) {
             Object value=item.get("amount")==null?null:item.get("amount").value();
             if(value instanceof BigDecimal amount) { deductionTotal=deductionTotal.add(amount); rowsWithAmount++; }
         }
-        boolean sufficient="COMPLETE".equals(completeness) && rowsWithAmount==collections.deductions().size()
-            && paystub.grossEarnings().value()!=null && paystub.netPay().value()!=null;
-        BigDecimal delta=sufficient?paystub.grossEarnings().value().subtract(deductionTotal).subtract(paystub.netPay().value()):null;
+        BigDecimal reportedDeductions=payrollSummaryAmount(source,"total deductions");
+        boolean sufficient=reportedDeductions!=null && paystub.grossEarnings().value()!=null && paystub.netPay().value()!=null;
+        BigDecimal delta=sufficient?paystub.grossEarnings().value().subtract(reportedDeductions).subtract(paystub.netPay().value()):null;
         boolean matches=sufficient && delta.abs().compareTo(settings.tolerance())<=0;
         return Map.of("rule","payrollGrossLessDeductionsEqualsNet","status",!sufficient?"UNKNOWN":matches?"PASS":"FAIL",
             "details",Map.of("grossPay",Objects.toString(paystub.grossEarnings().value(),"UNKNOWN"),
                 "netPay",Objects.toString(paystub.netPay().value(),"UNKNOWN"),
+                "reportedDeductions",Objects.toString(reportedDeductions,"UNKNOWN"),
                 "knownDeductionSum",deductionTotal,"deductionRowsWithAmounts",rowsWithAmount,
                 "deductionRows",collections.deductions().size(),"collectionCompleteness",completeness,
                 "delta",Objects.toString(delta,"UNKNOWN"),
-                "reason","Payroll line-item coverage is not verified complete; known-row arithmetic is diagnostic only"));
+                "reason",sufficient?"Compared independently labeled payroll summary amounts":"Required summary amounts are unavailable"));
+    }
+    private static BigDecimal payrollSummaryAmount(Source source,String label) {
+        var rows=new HashMap<String,List<Element>>();
+        for(Element e:source.elements()) if(e!=null && e.id()!=null && e.row()!=null && e.column()!=null
+            && e.id().contains("/data/table_cells/")) {
+            String table=e.id().substring(0,e.id().indexOf("/data/table_cells/"));
+            rows.computeIfAbsent(table+":"+e.row(),k->new ArrayList<>()).add(e);
+        }
+        var values=new HashSet<BigDecimal>();
+        for(var row:rows.values()) {
+            Element name=row.stream().filter(e->e.text().trim().equalsIgnoreCase(label)).findFirst().orElse(null);
+            if(name==null) continue;
+            var amounts=row.stream().filter(e->e.column()>name.column() && e.text().trim().matches("\\$?\\s*[\\d,]+\\.\\d{2}"))
+                .sorted(Comparator.comparing(Element::column)).toList();
+            if(amounts.isEmpty()) continue;
+            String prefix=name.id().substring(0,name.id().indexOf("/data/table_cells/"));
+            int rowNumber=name.row();
+            boolean currentHeader=source.elements().stream().anyMatch(e->e!=null && e.id()!=null && e.id().startsWith(prefix+"/data/table_cells/")
+                && e.row()!=null && e.row()<rowNumber && Objects.equals(e.column(),amounts.get(0).column())
+                && e.text().trim().matches("(?i)current|this period|current amount"));
+            if(currentHeader) try { values.add(new BigDecimal(amounts.get(0).text().replace("$","").replace(",","").trim()).stripTrailingZeros()); }
+                catch(NumberFormatException ignored) { }
+        }
+        return values.size()==1?values.iterator().next():null;
+    }
+    private Map<String,Object> lineItemReconciliation(String rule,List<Map<String,Field<?>>> rows,
+            BigDecimal reported,String completeness) {
+        BigDecimal sum=BigDecimal.ZERO; int count=0;
+        for(var row:rows) if(row.get("amount")!=null && row.get("amount").value() instanceof BigDecimal amount) {
+            sum=sum.add(amount); count++;
+        }
+        boolean sufficient=reported!=null && count>0 && count==rows.size();
+        boolean matches=sufficient && sum.subtract(reported).abs().compareTo(settings.tolerance())<=0;
+        String status=!sufficient?"UNKNOWN":matches?"PASS":"COMPLETE".equals(completeness)?"FAIL":"UNKNOWN";
+        return Map.of("rule",rule,"status",status,"details",Map.of("knownRowSum",sum,
+            "reportedTotal",Objects.toString(reported,"UNKNOWN"),"rowsWithAmount",count,
+            "rowCount",rows.size(),"collectionCompleteness",completeness));
     }
 }

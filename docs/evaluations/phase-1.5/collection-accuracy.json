@@ -1,0 +1,1288 @@
+{
+  "method": "one-to-one exact description association after lowercase alphanumeric punctuation normalization; transaction amount compared by magnitude and separate direction; no fuzzy matching",
+  "categories": {
+    "transaction": {
+      "expectedRows": 67,
+      "exactRows": 62,
+      "rowAccuracy": 0.9253731343283582,
+      "fieldComparisons": {
+        "date": 67,
+        "description": 67,
+        "amount": 67,
+        "direction": 67
+      },
+      "exactFieldMatches": {
+        "date": 62,
+        "description": 63,
+        "amount": 63,
+        "direction": 63
+      },
+      "fieldAccuracy": 0.9365671641791045,
+      "extraRows": 0,
+      "duplicateRows": 0,
+      "populatedFieldValues": 251,
+      "valuesWithEvidence": 251,
+      "valuesMissingEvidence": 0,
+      "predictedRows": 63,
+      "exactRowRecall": 0.9253731343283582,
+      "rowCompleteness": 0.9402985074626866,
+      "duplicateRate": 0.0,
+      "directionAccuracy": 0.9402985074626866
+    },
+    "earnings": {
+      "expectedRows": 7,
+      "exactRows": 6,
+      "rowAccuracy": 0.8571428571428571,
+      "fieldComparisons": {
+        "description": 7,
+        "amount": 7,
+        "yearToDateAmount": 7
+      },
+      "exactFieldMatches": {
+        "description": 6,
+        "amount": 6,
+        "yearToDateAmount": 6
+      },
+      "fieldAccuracy": 0.8571428571428571,
+      "extraRows": 0,
+      "duplicateRows": 0,
+      "populatedFieldValues": 16,
+      "valuesWithEvidence": 16,
+      "valuesMissingEvidence": 0,
+      "predictedRows": 6,
+      "exactRowRecall": 0.8571428571428571,
+      "rowCompleteness": 0.8571428571428571,
+      "duplicateRate": 0.0
+    },
+    "deductions": {
+      "expectedRows": 28,
+      "exactRows": 26,
+      "rowAccuracy": 0.9285714285714286,
+      "fieldComparisons": {
+        "description": 28,
+        "amount": 28,
+        "yearToDateAmount": 28
+      },
+      "exactFieldMatches": {
+        "description": 27,
+        "amount": 27,
+        "yearToDateAmount": 26
+      },
+      "fieldAccuracy": 0.9523809523809523,
+      "extraRows": 0,
+      "duplicateRows": 0,
+      "populatedFieldValues": 77,
+      "valuesWithEvidence": 77,
+      "valuesMissingEvidence": 0,
+      "predictedRows": 27,
+      "exactRowRecall": 0.9285714285714286,
+      "rowCompleteness": 0.9642857142857143,
+      "duplicateRate": 0.0
+    },
+    "employerContributions": {
+      "expectedRows": 4,
+      "exactRows": 4,
+      "rowAccuracy": 1.0,
+      "fieldComparisons": {
+        "description": 4,
+        "amount": 4,
+        "yearToDateAmount": 4
+      },
+      "exactFieldMatches": {
+        "description": 4,
+        "amount": 4,
+        "yearToDateAmount": 4
+      },
+      "fieldAccuracy": 1.0,
+      "extraRows": 0,
+      "duplicateRows": 0,
+      "populatedFieldValues": 12,
+      "valuesWithEvidence": 12,
+      "valuesMissingEvidence": 0,
+      "predictedRows": 4,
+      "exactRowRecall": 1.0,
+      "rowCompleteness": 1.0,
+      "duplicateRate": 0.0
+    }
+  },
+  "documents": {
+    "bank_03": {
+      "transactions": {
+        "expectedRows": 18,
+        "predictedRows": 18,
+        "exactRows": 18,
+        "rowAccuracy": 1.0,
+        "rowCompleteness": 1.0,
+        "fieldComparisons": {
+          "date": 18,
+          "description": 18,
+          "amount": 18,
+          "direction": 18
+        },
+        "exactFieldMatches": {
+          "date": 18,
+          "description": 18,
+          "amount": 18,
+          "direction": 18
+        },
+        "fieldAccuracy": 1.0,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 72,
+        "valuesWithEvidence": 72,
+        "valuesMissingEvidence": 0
+      },
+      "earnings": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "description": 0,
+          "amount": 0,
+          "yearToDateAmount": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      },
+      "deductions": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "description": 0,
+          "amount": 0,
+          "yearToDateAmount": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      },
+      "employerContributions": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "description": 0,
+          "amount": 0,
+          "yearToDateAmount": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      }
+    },
+    "bank_04": {
+      "transactions": {
+        "expectedRows": 10,
+        "predictedRows": 10,
+        "exactRows": 9,
+        "rowAccuracy": 0.9,
+        "rowCompleteness": 1.0,
+        "fieldComparisons": {
+          "date": 10,
+          "description": 10,
+          "amount": 10,
+          "direction": 10
+        },
+        "exactFieldMatches": {
+          "date": 9,
+          "description": 10,
+          "amount": 10,
+          "direction": 10
+        },
+        "fieldAccuracy": 0.975,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 39,
+        "valuesWithEvidence": 39,
+        "valuesMissingEvidence": 0
+      },
+      "earnings": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "description": 0,
+          "amount": 0,
+          "yearToDateAmount": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      },
+      "deductions": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "description": 0,
+          "amount": 0,
+          "yearToDateAmount": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      },
+      "employerContributions": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "description": 0,
+          "amount": 0,
+          "yearToDateAmount": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      }
+    },
+    "bank_05": {
+      "transactions": {
+        "expectedRows": 12,
+        "predictedRows": 12,
+        "exactRows": 12,
+        "rowAccuracy": 1.0,
+        "rowCompleteness": 1.0,
+        "fieldComparisons": {
+          "date": 12,
+          "description": 12,
+          "amount": 12,
+          "direction": 12
+        },
+        "exactFieldMatches": {
+          "date": 12,
+          "description": 12,
+          "amount": 12,
+          "direction": 12
+        },
+        "fieldAccuracy": 1.0,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 48,
+        "valuesWithEvidence": 48,
+        "valuesMissingEvidence": 0
+      },
+      "earnings": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "description": 0,
+          "amount": 0,
+          "yearToDateAmount": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      },
+      "deductions": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "description": 0,
+          "amount": 0,
+          "yearToDateAmount": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      },
+      "employerContributions": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "description": 0,
+          "amount": 0,
+          "yearToDateAmount": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      }
+    },
+    "bank_06": {
+      "transactions": {
+        "expectedRows": 9,
+        "predictedRows": 9,
+        "exactRows": 9,
+        "rowAccuracy": 1.0,
+        "rowCompleteness": 1.0,
+        "fieldComparisons": {
+          "date": 9,
+          "description": 9,
+          "amount": 9,
+          "direction": 9
+        },
+        "exactFieldMatches": {
+          "date": 9,
+          "description": 9,
+          "amount": 9,
+          "direction": 9
+        },
+        "fieldAccuracy": 1.0,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 36,
+        "valuesWithEvidence": 36,
+        "valuesMissingEvidence": 0
+      },
+      "earnings": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "description": 0,
+          "amount": 0,
+          "yearToDateAmount": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      },
+      "deductions": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "description": 0,
+          "amount": 0,
+          "yearToDateAmount": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      },
+      "employerContributions": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "description": 0,
+          "amount": 0,
+          "yearToDateAmount": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      }
+    },
+    "bank_01": {
+      "transactions": {
+        "expectedRows": 10,
+        "predictedRows": 6,
+        "exactRows": 6,
+        "rowAccuracy": 0.6,
+        "rowCompleteness": 0.6,
+        "fieldComparisons": {
+          "date": 10,
+          "description": 10,
+          "amount": 10,
+          "direction": 10
+        },
+        "exactFieldMatches": {
+          "date": 6,
+          "description": 6,
+          "amount": 6,
+          "direction": 6
+        },
+        "fieldAccuracy": 0.6,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 24,
+        "valuesWithEvidence": 24,
+        "valuesMissingEvidence": 0
+      },
+      "earnings": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "description": 0,
+          "amount": 0,
+          "yearToDateAmount": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      },
+      "deductions": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "description": 0,
+          "amount": 0,
+          "yearToDateAmount": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      },
+      "employerContributions": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "description": 0,
+          "amount": 0,
+          "yearToDateAmount": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      }
+    },
+    "bank_02": {
+      "transactions": {
+        "expectedRows": 8,
+        "predictedRows": 8,
+        "exactRows": 8,
+        "rowAccuracy": 1.0,
+        "rowCompleteness": 1.0,
+        "fieldComparisons": {
+          "date": 8,
+          "description": 8,
+          "amount": 8,
+          "direction": 8
+        },
+        "exactFieldMatches": {
+          "date": 8,
+          "description": 8,
+          "amount": 8,
+          "direction": 8
+        },
+        "fieldAccuracy": 1.0,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 32,
+        "valuesWithEvidence": 32,
+        "valuesMissingEvidence": 0
+      },
+      "earnings": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "description": 0,
+          "amount": 0,
+          "yearToDateAmount": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      },
+      "deductions": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "description": 0,
+          "amount": 0,
+          "yearToDateAmount": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      },
+      "employerContributions": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "description": 0,
+          "amount": 0,
+          "yearToDateAmount": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      }
+    },
+    "paystub_01": {
+      "transactions": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "date": 0,
+          "description": 0,
+          "amount": 0,
+          "direction": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      },
+      "earnings": {
+        "expectedRows": 2,
+        "predictedRows": 2,
+        "exactRows": 2,
+        "rowAccuracy": 1.0,
+        "rowCompleteness": 1.0,
+        "fieldComparisons": {
+          "description": 2,
+          "amount": 2,
+          "yearToDateAmount": 2
+        },
+        "exactFieldMatches": {
+          "description": 2,
+          "amount": 2,
+          "yearToDateAmount": 2
+        },
+        "fieldAccuracy": 1.0,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 4,
+        "valuesWithEvidence": 4,
+        "valuesMissingEvidence": 0
+      },
+      "deductions": {
+        "expectedRows": 4,
+        "predictedRows": 3,
+        "exactRows": 3,
+        "rowAccuracy": 0.75,
+        "rowCompleteness": 0.75,
+        "fieldComparisons": {
+          "description": 4,
+          "amount": 4,
+          "yearToDateAmount": 4
+        },
+        "exactFieldMatches": {
+          "description": 3,
+          "amount": 3,
+          "yearToDateAmount": 3
+        },
+        "fieldAccuracy": 0.75,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 6,
+        "valuesWithEvidence": 6,
+        "valuesMissingEvidence": 0
+      },
+      "employerContributions": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "description": 0,
+          "amount": 0,
+          "yearToDateAmount": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      }
+    },
+    "paystub_02": {
+      "transactions": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "date": 0,
+          "description": 0,
+          "amount": 0,
+          "direction": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      },
+      "earnings": {
+        "expectedRows": 1,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": 0.0,
+        "rowCompleteness": 0.0,
+        "fieldComparisons": {
+          "description": 1,
+          "amount": 1,
+          "yearToDateAmount": 1
+        },
+        "exactFieldMatches": {
+          "description": 0,
+          "amount": 0,
+          "yearToDateAmount": 0
+        },
+        "fieldAccuracy": 0.0,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      },
+      "deductions": {
+        "expectedRows": 10,
+        "predictedRows": 10,
+        "exactRows": 10,
+        "rowAccuracy": 1.0,
+        "rowCompleteness": 1.0,
+        "fieldComparisons": {
+          "description": 10,
+          "amount": 10,
+          "yearToDateAmount": 10
+        },
+        "exactFieldMatches": {
+          "description": 10,
+          "amount": 10,
+          "yearToDateAmount": 10
+        },
+        "fieldAccuracy": 1.0,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 30,
+        "valuesWithEvidence": 30,
+        "valuesMissingEvidence": 0
+      },
+      "employerContributions": {
+        "expectedRows": 4,
+        "predictedRows": 4,
+        "exactRows": 4,
+        "rowAccuracy": 1.0,
+        "rowCompleteness": 1.0,
+        "fieldComparisons": {
+          "description": 4,
+          "amount": 4,
+          "yearToDateAmount": 4
+        },
+        "exactFieldMatches": {
+          "description": 4,
+          "amount": 4,
+          "yearToDateAmount": 4
+        },
+        "fieldAccuracy": 1.0,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 12,
+        "valuesWithEvidence": 12,
+        "valuesMissingEvidence": 0
+      }
+    },
+    "paystub_03": {
+      "transactions": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "date": 0,
+          "description": 0,
+          "amount": 0,
+          "direction": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      },
+      "earnings": {
+        "expectedRows": 1,
+        "predictedRows": 1,
+        "exactRows": 1,
+        "rowAccuracy": 1.0,
+        "rowCompleteness": 1.0,
+        "fieldComparisons": {
+          "description": 1,
+          "amount": 1,
+          "yearToDateAmount": 1
+        },
+        "exactFieldMatches": {
+          "description": 1,
+          "amount": 1,
+          "yearToDateAmount": 1
+        },
+        "fieldAccuracy": 1.0,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 3,
+        "valuesWithEvidence": 3,
+        "valuesMissingEvidence": 0
+      },
+      "deductions": {
+        "expectedRows": 4,
+        "predictedRows": 4,
+        "exactRows": 4,
+        "rowAccuracy": 1.0,
+        "rowCompleteness": 1.0,
+        "fieldComparisons": {
+          "description": 4,
+          "amount": 4,
+          "yearToDateAmount": 4
+        },
+        "exactFieldMatches": {
+          "description": 4,
+          "amount": 4,
+          "yearToDateAmount": 4
+        },
+        "fieldAccuracy": 1.0,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 12,
+        "valuesWithEvidence": 12,
+        "valuesMissingEvidence": 0
+      },
+      "employerContributions": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "description": 0,
+          "amount": 0,
+          "yearToDateAmount": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      }
+    },
+    "paystub_04": {
+      "transactions": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "date": 0,
+          "description": 0,
+          "amount": 0,
+          "direction": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      },
+      "earnings": {
+        "expectedRows": 1,
+        "predictedRows": 1,
+        "exactRows": 1,
+        "rowAccuracy": 1.0,
+        "rowCompleteness": 1.0,
+        "fieldComparisons": {
+          "description": 1,
+          "amount": 1,
+          "yearToDateAmount": 1
+        },
+        "exactFieldMatches": {
+          "description": 1,
+          "amount": 1,
+          "yearToDateAmount": 1
+        },
+        "fieldAccuracy": 1.0,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 3,
+        "valuesWithEvidence": 3,
+        "valuesMissingEvidence": 0
+      },
+      "deductions": {
+        "expectedRows": 4,
+        "predictedRows": 4,
+        "exactRows": 3,
+        "rowAccuracy": 0.75,
+        "rowCompleteness": 1.0,
+        "fieldComparisons": {
+          "description": 4,
+          "amount": 4,
+          "yearToDateAmount": 4
+        },
+        "exactFieldMatches": {
+          "description": 4,
+          "amount": 4,
+          "yearToDateAmount": 3
+        },
+        "fieldAccuracy": 0.9166666666666666,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 11,
+        "valuesWithEvidence": 11,
+        "valuesMissingEvidence": 0
+      },
+      "employerContributions": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "description": 0,
+          "amount": 0,
+          "yearToDateAmount": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      }
+    },
+    "paystub_05": {
+      "transactions": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "date": 0,
+          "description": 0,
+          "amount": 0,
+          "direction": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      },
+      "earnings": {
+        "expectedRows": 1,
+        "predictedRows": 1,
+        "exactRows": 1,
+        "rowAccuracy": 1.0,
+        "rowCompleteness": 1.0,
+        "fieldComparisons": {
+          "description": 1,
+          "amount": 1,
+          "yearToDateAmount": 1
+        },
+        "exactFieldMatches": {
+          "description": 1,
+          "amount": 1,
+          "yearToDateAmount": 1
+        },
+        "fieldAccuracy": 1.0,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 3,
+        "valuesWithEvidence": 3,
+        "valuesMissingEvidence": 0
+      },
+      "deductions": {
+        "expectedRows": 4,
+        "predictedRows": 4,
+        "exactRows": 4,
+        "rowAccuracy": 1.0,
+        "rowCompleteness": 1.0,
+        "fieldComparisons": {
+          "description": 4,
+          "amount": 4,
+          "yearToDateAmount": 4
+        },
+        "exactFieldMatches": {
+          "description": 4,
+          "amount": 4,
+          "yearToDateAmount": 4
+        },
+        "fieldAccuracy": 1.0,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 12,
+        "valuesWithEvidence": 12,
+        "valuesMissingEvidence": 0
+      },
+      "employerContributions": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "description": 0,
+          "amount": 0,
+          "yearToDateAmount": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      }
+    },
+    "paystub_06": {
+      "transactions": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "date": 0,
+          "description": 0,
+          "amount": 0,
+          "direction": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      },
+      "earnings": {
+        "expectedRows": 1,
+        "predictedRows": 1,
+        "exactRows": 1,
+        "rowAccuracy": 1.0,
+        "rowCompleteness": 1.0,
+        "fieldComparisons": {
+          "description": 1,
+          "amount": 1,
+          "yearToDateAmount": 1
+        },
+        "exactFieldMatches": {
+          "description": 1,
+          "amount": 1,
+          "yearToDateAmount": 1
+        },
+        "fieldAccuracy": 1.0,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 3,
+        "valuesWithEvidence": 3,
+        "valuesMissingEvidence": 0
+      },
+      "deductions": {
+        "expectedRows": 2,
+        "predictedRows": 2,
+        "exactRows": 2,
+        "rowAccuracy": 1.0,
+        "rowCompleteness": 1.0,
+        "fieldComparisons": {
+          "description": 2,
+          "amount": 2,
+          "yearToDateAmount": 2
+        },
+        "exactFieldMatches": {
+          "description": 2,
+          "amount": 2,
+          "yearToDateAmount": 2
+        },
+        "fieldAccuracy": 1.0,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 6,
+        "valuesWithEvidence": 6,
+        "valuesMissingEvidence": 0
+      },
+      "employerContributions": {
+        "expectedRows": 0,
+        "predictedRows": 0,
+        "exactRows": 0,
+        "rowAccuracy": null,
+        "rowCompleteness": null,
+        "fieldComparisons": {
+          "description": 0,
+          "amount": 0,
+          "yearToDateAmount": 0
+        },
+        "exactFieldMatches": {},
+        "fieldAccuracy": null,
+        "extraRows": 0,
+        "duplicateRows": 0,
+        "populatedFieldValues": 0,
+        "valuesWithEvidence": 0,
+        "valuesMissingEvidence": 0
+      }
+    }
+  },
+  "acceptedValueAudit": {
+    "bank_03": {
+      "transactions": [],
+      "earnings": [],
+      "deductions": [],
+      "employerContributions": []
+    },
+    "bank_04": {
+      "transactions": [],
+      "earnings": [],
+      "deductions": [],
+      "employerContributions": []
+    },
+    "bank_05": {
+      "transactions": [],
+      "earnings": [],
+      "deductions": [],
+      "employerContributions": []
+    },
+    "bank_06": {
+      "transactions": [],
+      "earnings": [],
+      "deductions": [],
+      "employerContributions": []
+    },
+    "bank_01": {
+      "transactions": [],
+      "earnings": [],
+      "deductions": [],
+      "employerContributions": []
+    },
+    "bank_02": {
+      "transactions": [],
+      "earnings": [],
+      "deductions": [],
+      "employerContributions": []
+    },
+    "paystub_01": {
+      "transactions": [],
+      "earnings": [],
+      "deductions": [],
+      "employerContributions": []
+    },
+    "paystub_02": {
+      "transactions": [],
+      "earnings": [],
+      "deductions": [],
+      "employerContributions": []
+    },
+    "paystub_03": {
+      "transactions": [],
+      "earnings": [],
+      "deductions": [],
+      "employerContributions": []
+    },
+    "paystub_04": {
+      "transactions": [],
+      "earnings": [],
+      "deductions": [],
+      "employerContributions": []
+    },
+    "paystub_05": {
+      "transactions": [],
+      "earnings": [],
+      "deductions": [],
+      "employerContributions": []
+    },
+    "paystub_06": {
+      "transactions": [],
+      "earnings": [],
+      "deductions": [],
+      "employerContributions": []
+    }
+  },
+  "payrollCategoryAudit": {
+    "bank_03": {
+      "matchedRows": 0,
+      "correctCategories": 0,
+      "unpairedRows": 0,
+      "accuracyOnMatchedRows": null
+    },
+    "bank_04": {
+      "matchedRows": 0,
+      "correctCategories": 0,
+      "unpairedRows": 0,
+      "accuracyOnMatchedRows": null
+    },
+    "bank_05": {
+      "matchedRows": 0,
+      "correctCategories": 0,
+      "unpairedRows": 0,
+      "accuracyOnMatchedRows": null
+    },
+    "bank_06": {
+      "matchedRows": 0,
+      "correctCategories": 0,
+      "unpairedRows": 0,
+      "accuracyOnMatchedRows": null
+    },
+    "bank_01": {
+      "matchedRows": 0,
+      "correctCategories": 0,
+      "unpairedRows": 0,
+      "accuracyOnMatchedRows": null
+    },
+    "bank_02": {
+      "matchedRows": 0,
+      "correctCategories": 0,
+      "unpairedRows": 0,
+      "accuracyOnMatchedRows": null
+    },
+    "paystub_01": {
+      "matchedRows": 5,
+      "correctCategories": 5,
+      "unpairedRows": 0,
+      "accuracyOnMatchedRows": 1.0
+    },
+    "paystub_02": {
+      "matchedRows": 14,
+      "correctCategories": 14,
+      "unpairedRows": 0,
+      "accuracyOnMatchedRows": 1.0
+    },
+    "paystub_03": {
+      "matchedRows": 5,
+      "correctCategories": 5,
+      "unpairedRows": 0,
+      "accuracyOnMatchedRows": 1.0
+    },
+    "paystub_04": {
+      "matchedRows": 5,
+      "correctCategories": 5,
+      "unpairedRows": 0,
+      "accuracyOnMatchedRows": 1.0
+    },
+    "paystub_05": {
+      "matchedRows": 5,
+      "correctCategories": 5,
+      "unpairedRows": 0,
+      "accuracyOnMatchedRows": 1.0
+    },
+    "paystub_06": {
+      "matchedRows": 3,
+      "correctCategories": 3,
+      "unpairedRows": 0,
+      "accuracyOnMatchedRows": 1.0
+    }
+  }
+}

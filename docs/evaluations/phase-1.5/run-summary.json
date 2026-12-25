@@ -1,0 +1,2312 @@
+{
+  "scalar": {
+    "denominator": 104,
+    "exact": 39,
+    "precision": 1.0,
+    "recall": 0.375,
+    "incorrectAccepted": 0,
+    "previousExactRetained": 39,
+    "previousExactLost": 0
+  },
+  "statusTransitions": {
+    "MISSING->MISSING": 49,
+    "EXTRACTED->EXTRACTED": 39,
+    "UNSUPPORTED->UNSUPPORTED": 9,
+    "UNSUPPORTED->MISSING": 4,
+    "MISSING->UNSUPPORTED": 3
+  },
+  "collectionValueAudit": {},
+  "reconciliation": {
+    "balanceOrNetReconciliation": {
+      "UNKNOWN": 12
+    },
+    "collectionCompleteness": {
+      "UNKNOWN": 9,
+      "INCOMPLETE": 1,
+      "COMPLETE": 2
+    },
+    "transactionMovementReconciliation": {
+      "UNKNOWN": 4,
+      "PASS": 2
+    },
+    "payrollGrossLessDeductionsEqualsNet": {
+      "UNKNOWN": 5,
+      "PASS": 1
+    },
+    "earningsToGross": {
+      "UNKNOWN": 2,
+      "PASS": 4
+    },
+    "deductionsToReportedTotal": {
+      "UNKNOWN": 3,
+      "PASS": 3
+    },
+    "employerContributionsToReportedTotal": {
+      "UNKNOWN": 6
+    }
+  },
+  "documents": {
+    "bank_01": {
+      "scalarExact": 1,
+      "classification": "BANK_STATEMENT",
+      "collectionStatus": "UNKNOWN",
+      "collections": {
+        "transactions": {
+          "expectedRows": 10,
+          "predictedRows": 6,
+          "exactRows": 6,
+          "rowAccuracy": 0.6,
+          "rowCompleteness": 0.6,
+          "fieldComparisons": {
+            "date": 10,
+            "description": 10,
+            "amount": 10,
+            "direction": 10
+          },
+          "exactFieldMatches": {
+            "date": 6,
+            "description": 6,
+            "amount": 6,
+            "direction": 6
+          },
+          "fieldAccuracy": 0.6,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 24,
+          "valuesWithEvidence": 24,
+          "valuesMissingEvidence": 0
+        },
+        "earnings": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "description": 0,
+            "amount": 0,
+            "yearToDateAmount": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        },
+        "deductions": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "description": 0,
+            "amount": 0,
+            "yearToDateAmount": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        },
+        "employerContributions": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "description": 0,
+            "amount": 0,
+            "yearToDateAmount": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        }
+      },
+      "reconciliation": {
+        "balanceOrNetReconciliation": {
+          "rule": "balanceOrNetReconciliation",
+          "status": "UNKNOWN"
+        },
+        "collectionCompleteness": {
+          "rule": "collectionCompleteness",
+          "status": "UNKNOWN",
+          "details": {
+            "status": "UNKNOWN",
+            "recognizedTables": 2,
+            "extractionStatus": "ROWS_EXTRACTED",
+            "malformedAmounts": 0,
+            "unresolvedRows": 0,
+            "ocrUncertainRows": 0,
+            "transactionCount": 6,
+            "otherEarningsCount": 0,
+            "deductionCount": 0,
+            "employerContributionCount": 0,
+            "tables": [
+              {
+                "kind": "TRANSACTIONS",
+                "status": "ASSESSED",
+                "tableId": "#/tables/0",
+                "rowsExtracted": 3
+              },
+              {
+                "kind": "TRANSACTIONS",
+                "status": "ASSESSED",
+                "tableId": "#/tables/1",
+                "rowsExtracted": 3
+              }
+            ],
+            "completenessVerified": false,
+            "runningBalanceChecks": [],
+            "supplementalEvidence": [],
+            "runningBalanceConflicts": 0,
+            "coverage": {
+              "status": "UNKNOWN"
+            },
+            "completenessLimit": "Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts."
+          }
+        },
+        "transactionMovementReconciliation": {
+          "rule": "transactionMovementReconciliation",
+          "status": "UNKNOWN",
+          "details": {
+            "delta": "UNKNOWN",
+            "reason": "Transaction collection and required balances are not verified complete",
+            "usableTransactionRows": 6,
+            "endingBalance": "UNKNOWN",
+            "collectionCompleteness": "UNKNOWN",
+            "beginningBalance": "UNKNOWN",
+            "signedTransactionTotal": 108.5
+          }
+        }
+      },
+      "payrollCategoryAudit": {
+        "matchedRows": 0,
+        "correctCategories": 0,
+        "unpairedRows": 0,
+        "accuracyOnMatchedRows": null
+      }
+    },
+    "bank_02": {
+      "scalarExact": 0,
+      "classification": "BANK_STATEMENT",
+      "collectionStatus": "UNKNOWN",
+      "collections": {
+        "transactions": {
+          "expectedRows": 8,
+          "predictedRows": 8,
+          "exactRows": 8,
+          "rowAccuracy": 1.0,
+          "rowCompleteness": 1.0,
+          "fieldComparisons": {
+            "date": 8,
+            "description": 8,
+            "amount": 8,
+            "direction": 8
+          },
+          "exactFieldMatches": {
+            "date": 8,
+            "description": 8,
+            "amount": 8,
+            "direction": 8
+          },
+          "fieldAccuracy": 1.0,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 32,
+          "valuesWithEvidence": 32,
+          "valuesMissingEvidence": 0
+        },
+        "earnings": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "description": 0,
+            "amount": 0,
+            "yearToDateAmount": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        },
+        "deductions": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "description": 0,
+            "amount": 0,
+            "yearToDateAmount": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        },
+        "employerContributions": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "description": 0,
+            "amount": 0,
+            "yearToDateAmount": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        }
+      },
+      "reconciliation": {
+        "balanceOrNetReconciliation": {
+          "rule": "balanceOrNetReconciliation",
+          "status": "UNKNOWN"
+        },
+        "collectionCompleteness": {
+          "rule": "collectionCompleteness",
+          "status": "UNKNOWN",
+          "details": {
+            "status": "UNKNOWN",
+            "recognizedTables": 1,
+            "extractionStatus": "ROWS_EXTRACTED",
+            "malformedAmounts": 0,
+            "unresolvedRows": 0,
+            "ocrUncertainRows": 0,
+            "transactionCount": 8,
+            "otherEarningsCount": 0,
+            "deductionCount": 0,
+            "employerContributionCount": 0,
+            "tables": [
+              {
+                "kind": "OCR_TEXT_TRANSACTIONS",
+                "rowsExtracted": 8,
+                "status": "ASSESSED"
+              }
+            ],
+            "completenessVerified": false,
+            "runningBalanceChecks": [],
+            "supplementalEvidence": [
+              {
+                "continuationSourceId": "#/local_ocr/1/17",
+                "page": 1,
+                "kind": "WRAPPED_DESCRIPTION",
+                "sourceId": "#/local_ocr/1/16",
+                "continuationText": "Springfield, GA"
+              },
+              {
+                "continuationSourceId": "#/local_ocr/1/11",
+                "page": 1,
+                "kind": "WRAPPED_DESCRIPTION",
+                "sourceId": "#/local_ocr/1/22",
+                "continuationText": "Co."
+              }
+            ],
+            "runningBalanceConflicts": 0,
+            "coverage": {
+              "status": "UNKNOWN"
+            },
+            "completenessLimit": "Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts."
+          }
+        },
+        "transactionMovementReconciliation": {
+          "rule": "transactionMovementReconciliation",
+          "status": "UNKNOWN",
+          "details": {
+            "delta": "UNKNOWN",
+            "reason": "Transaction collection and required balances are not verified complete",
+            "usableTransactionRows": 8,
+            "endingBalance": "UNKNOWN",
+            "collectionCompleteness": "UNKNOWN",
+            "beginningBalance": "UNKNOWN",
+            "signedTransactionTotal": -151.01
+          }
+        }
+      },
+      "payrollCategoryAudit": {
+        "matchedRows": 0,
+        "correctCategories": 0,
+        "unpairedRows": 0,
+        "accuracyOnMatchedRows": null
+      }
+    },
+    "bank_03": {
+      "scalarExact": 3,
+      "classification": "BANK_STATEMENT",
+      "collectionStatus": "UNKNOWN",
+      "collections": {
+        "transactions": {
+          "expectedRows": 18,
+          "predictedRows": 18,
+          "exactRows": 18,
+          "rowAccuracy": 1.0,
+          "rowCompleteness": 1.0,
+          "fieldComparisons": {
+            "date": 18,
+            "description": 18,
+            "amount": 18,
+            "direction": 18
+          },
+          "exactFieldMatches": {
+            "date": 18,
+            "description": 18,
+            "amount": 18,
+            "direction": 18
+          },
+          "fieldAccuracy": 1.0,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 72,
+          "valuesWithEvidence": 72,
+          "valuesMissingEvidence": 0
+        },
+        "earnings": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "description": 0,
+            "amount": 0,
+            "yearToDateAmount": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        },
+        "deductions": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "description": 0,
+            "amount": 0,
+            "yearToDateAmount": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        },
+        "employerContributions": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "description": 0,
+            "amount": 0,
+            "yearToDateAmount": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        }
+      },
+      "reconciliation": {
+        "balanceOrNetReconciliation": {
+          "rule": "balanceOrNetReconciliation",
+          "status": "UNKNOWN"
+        },
+        "collectionCompleteness": {
+          "rule": "collectionCompleteness",
+          "status": "UNKNOWN",
+          "details": {
+            "status": "UNKNOWN",
+            "recognizedTables": 2,
+            "extractionStatus": "ROWS_EXTRACTED",
+            "malformedAmounts": 0,
+            "unresolvedRows": 0,
+            "ocrUncertainRows": 0,
+            "transactionCount": 18,
+            "otherEarningsCount": 0,
+            "deductionCount": 0,
+            "employerContributionCount": 0,
+            "tables": [
+              {
+                "kind": "TRANSACTIONS",
+                "status": "ASSESSED",
+                "tableId": "#/tables/1",
+                "rowsExtracted": 10
+              },
+              {
+                "kind": "TRANSACTIONS",
+                "status": "ASSESSED",
+                "tableId": "#/tables/2",
+                "rowsExtracted": 8
+              }
+            ],
+            "completenessVerified": false,
+            "runningBalanceChecks": [
+              {
+                "previousSourceId": "#/tables/1/data/table_cells/8",
+                "delta": -808.13,
+                "status": "PASS",
+                "currentSourceId": "#/tables/1/data/table_cells/12",
+                "amountSourceId": "#/tables/1/data/table_cells/11"
+              },
+              {
+                "previousSourceId": "#/tables/1/data/table_cells/20",
+                "delta": 349.87,
+                "status": "PASS",
+                "currentSourceId": "#/tables/1/data/table_cells/24",
+                "amountSourceId": "#/tables/1/data/table_cells/23"
+              },
+              {
+                "previousSourceId": "#/tables/1/data/table_cells/24",
+                "delta": -552.59,
+                "status": "PASS",
+                "currentSourceId": "#/tables/1/data/table_cells/28",
+                "amountSourceId": "#/tables/1/data/table_cells/27"
+              },
+              {
+                "previousSourceId": "#/tables/1/data/table_cells/28",
+                "delta": -339.96,
+                "status": "PASS",
+                "currentSourceId": "#/tables/1/data/table_cells/32",
+                "amountSourceId": "#/tables/1/data/table_cells/31"
+              },
+              {
+                "previousSourceId": "#/tables/1/data/table_cells/32",
+                "delta": 779.53,
+                "status": "PASS",
+                "currentSourceId": "#/tables/1/data/table_cells/36",
+                "amountSourceId": "#/tables/1/data/table_cells/35"
+              },
+              {
+                "previousSourceId": "#/tables/1/data/table_cells/36",
+                "delta": -506.44,
+                "status": "PASS",
+                "currentSourceId": "#/tables/1/data/table_cells/40",
+                "amountSourceId": "#/tables/1/data/table_cells/39"
+              },
+              {
+                "previousSourceId": "#/tables/1/data/table_cells/40",
+                "delta": 1102.82,
+                "status": "PASS",
+                "currentSourceId": "#/tables/1/data/table_cells/44",
+                "amountSourceId": "#/tables/1/data/table_cells/43"
+              },
+              {
+                "previousSourceId": "#/tables/2/data/table_cells/8",
+                "delta": 1734.66,
+                "status": "PASS",
+                "currentSourceId": "#/tables/2/data/table_cells/12",
+                "amountSourceId": "#/tables/2/data/table_cells/11"
+              },
+              {
+                "previousSourceId": "#/tables/2/data/table_cells/12",
+                "delta": -750.41,
+                "status": "PASS",
+                "currentSourceId": "#/tables/2/data/table_cells/16",
+                "amountSourceId": "#/tables/2/data/table_cells/15"
+              },
+              {
+                "previousSourceId": "#/tables/2/data/table_cells/16",
+                "delta": -14.95,
+                "status": "PASS",
+                "currentSourceId": "#/tables/2/data/table_cells/20",
+                "amountSourceId": "#/tables/2/data/table_cells/19"
+              },
+              {
+                "previousSourceId": "#/tables/2/data/table_cells/28",
+                "delta": -257.12,
+                "status": "PASS",
+                "currentSourceId": "#/tables/2/data/table_cells/32",
+                "amountSourceId": "#/tables/2/data/table_cells/31"
+              },
+              {
+                "previousSourceId": "#/tables/2/data/table_cells/32",
+                "delta": 1901.0,
+                "status": "PASS",
+                "currentSourceId": "#/tables/2/data/table_cells/36",
+                "amountSourceId": "#/tables/2/data/table_cells/35"
+              }
+            ],
+            "supplementalEvidence": [],
+            "runningBalanceConflicts": 4,
+            "coverage": {
+              "status": "COMPLETE",
+              "expectedCredits": 7,
+              "expectedDebits": 11,
+              "observedCredits": 7,
+              "observedDebits": 11,
+              "expectedCreditAmount": 7793.02,
+              "expectedDebitAmount": 6035.8,
+              "observedCreditAmount": 7793.02,
+              "observedDebitAmount": 6035.8
+            },
+            "completenessLimit": "Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts."
+          }
+        },
+        "transactionMovementReconciliation": {
+          "rule": "transactionMovementReconciliation",
+          "status": "UNKNOWN",
+          "details": {
+            "delta": "UNKNOWN",
+            "reason": "Transaction collection and required balances are not verified complete",
+            "usableTransactionRows": 18,
+            "endingBalance": "3165.06",
+            "collectionCompleteness": "UNKNOWN",
+            "beginningBalance": "1407.84",
+            "signedTransactionTotal": 1757.22
+          }
+        }
+      },
+      "payrollCategoryAudit": {
+        "matchedRows": 0,
+        "correctCategories": 0,
+        "unpairedRows": 0,
+        "accuracyOnMatchedRows": null
+      }
+    },
+    "bank_04": {
+      "scalarExact": 3,
+      "classification": "BANK_STATEMENT",
+      "collectionStatus": "INCOMPLETE",
+      "collections": {
+        "transactions": {
+          "expectedRows": 10,
+          "predictedRows": 10,
+          "exactRows": 9,
+          "rowAccuracy": 0.9,
+          "rowCompleteness": 1.0,
+          "fieldComparisons": {
+            "date": 10,
+            "description": 10,
+            "amount": 10,
+            "direction": 10
+          },
+          "exactFieldMatches": {
+            "date": 9,
+            "description": 10,
+            "amount": 10,
+            "direction": 10
+          },
+          "fieldAccuracy": 0.975,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 39,
+          "valuesWithEvidence": 39,
+          "valuesMissingEvidence": 0
+        },
+        "earnings": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "description": 0,
+            "amount": 0,
+            "yearToDateAmount": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        },
+        "deductions": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "description": 0,
+            "amount": 0,
+            "yearToDateAmount": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        },
+        "employerContributions": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "description": 0,
+            "amount": 0,
+            "yearToDateAmount": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        }
+      },
+      "reconciliation": {
+        "balanceOrNetReconciliation": {
+          "rule": "balanceOrNetReconciliation",
+          "status": "UNKNOWN"
+        },
+        "collectionCompleteness": {
+          "rule": "collectionCompleteness",
+          "status": "INCOMPLETE",
+          "details": {
+            "status": "INCOMPLETE",
+            "recognizedTables": 1,
+            "extractionStatus": "ROWS_EXTRACTED_WITH_UNRESOLVED_VALUES",
+            "malformedAmounts": 0,
+            "unresolvedRows": 1,
+            "ocrUncertainRows": 0,
+            "transactionCount": 10,
+            "otherEarningsCount": 0,
+            "deductionCount": 0,
+            "employerContributionCount": 0,
+            "tables": [
+              {
+                "kind": "TRANSACTIONS",
+                "status": "INCOMPLETE",
+                "tableId": "#/tables/1",
+                "rowsExtracted": 10
+              }
+            ],
+            "completenessVerified": false,
+            "runningBalanceChecks": [
+              {
+                "previousSourceId": "#/tables/1/data/table_cells/6",
+                "delta": -444.15,
+                "status": "PASS",
+                "currentSourceId": "#/tables/1/data/table_cells/10",
+                "amountSourceId": "#/tables/1/data/table_cells/9"
+              },
+              {
+                "previousSourceId": "#/tables/1/data/table_cells/10",
+                "delta": -287.55,
+                "status": "PASS",
+                "currentSourceId": "#/tables/1/data/table_cells/14",
+                "amountSourceId": "#/tables/1/data/table_cells/13"
+              },
+              {
+                "previousSourceId": "#/tables/1/data/table_cells/14",
+                "delta": -857.96,
+                "status": "PASS",
+                "currentSourceId": "#/tables/1/data/table_cells/17",
+                "amountSourceId": "#/tables/1/data/table_cells/16"
+              },
+              {
+                "previousSourceId": "#/tables/1/data/table_cells/17",
+                "delta": 890.81,
+                "status": "PASS",
+                "currentSourceId": "#/tables/1/data/table_cells/21",
+                "amountSourceId": "#/tables/1/data/table_cells/20"
+              },
+              {
+                "previousSourceId": "#/tables/1/data/table_cells/21",
+                "delta": -523.5,
+                "status": "PASS",
+                "currentSourceId": "#/tables/1/data/table_cells/25",
+                "amountSourceId": "#/tables/1/data/table_cells/24"
+              },
+              {
+                "previousSourceId": "#/tables/1/data/table_cells/25",
+                "delta": -1005.26,
+                "status": "PASS",
+                "currentSourceId": "#/tables/1/data/table_cells/29",
+                "amountSourceId": "#/tables/1/data/table_cells/28"
+              },
+              {
+                "previousSourceId": "#/tables/1/data/table_cells/29",
+                "delta": -403.75,
+                "status": "PASS",
+                "currentSourceId": "#/tables/1/data/table_cells/33",
+                "amountSourceId": "#/tables/1/data/table_cells/32"
+              },
+              {
+                "previousSourceId": "#/tables/1/data/table_cells/33",
+                "delta": -545.33,
+                "status": "PASS",
+                "currentSourceId": "#/tables/1/data/table_cells/37",
+                "amountSourceId": "#/tables/1/data/table_cells/36"
+              },
+              {
+                "previousSourceId": "#/tables/1/data/table_cells/37",
+                "delta": -551.85,
+                "status": "PASS",
+                "currentSourceId": "#/tables/1/data/table_cells/41",
+                "amountSourceId": "#/tables/1/data/table_cells/40"
+              },
+              {
+                "previousSourceId": "#/tables/1/data/table_cells/41",
+                "delta": 1028.39,
+                "status": "PASS",
+                "currentSourceId": "#/tables/1/data/table_cells/45",
+                "amountSourceId": "#/tables/1/data/table_cells/44"
+              }
+            ],
+            "supplementalEvidence": [],
+            "runningBalanceConflicts": 0,
+            "coverage": {
+              "status": "INCOMPLETE",
+              "expectedCredits": 2,
+              "expectedDebits": 8,
+              "observedCredits": 2,
+              "observedDebits": 7,
+              "expectedCreditAmount": 1919.2,
+              "expectedDebitAmount": 4619.35,
+              "observedCreditAmount": 1919.2,
+              "observedDebitAmount": 4215.6
+            },
+            "completenessLimit": "Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts."
+          }
+        },
+        "transactionMovementReconciliation": {
+          "rule": "transactionMovementReconciliation",
+          "status": "UNKNOWN",
+          "details": {
+            "delta": "UNKNOWN",
+            "reason": "Transaction collection and required balances are not verified complete",
+            "usableTransactionRows": 10,
+            "endingBalance": "1893.98",
+            "collectionCompleteness": "INCOMPLETE",
+            "beginningBalance": "4594.13",
+            "signedTransactionTotal": -2700.15
+          }
+        }
+      },
+      "payrollCategoryAudit": {
+        "matchedRows": 0,
+        "correctCategories": 0,
+        "unpairedRows": 0,
+        "accuracyOnMatchedRows": null
+      }
+    },
+    "bank_05": {
+      "scalarExact": 3,
+      "classification": "BANK_STATEMENT",
+      "collectionStatus": "COMPLETE",
+      "collections": {
+        "transactions": {
+          "expectedRows": 12,
+          "predictedRows": 12,
+          "exactRows": 12,
+          "rowAccuracy": 1.0,
+          "rowCompleteness": 1.0,
+          "fieldComparisons": {
+            "date": 12,
+            "description": 12,
+            "amount": 12,
+            "direction": 12
+          },
+          "exactFieldMatches": {
+            "date": 12,
+            "description": 12,
+            "amount": 12,
+            "direction": 12
+          },
+          "fieldAccuracy": 1.0,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 48,
+          "valuesWithEvidence": 48,
+          "valuesMissingEvidence": 0
+        },
+        "earnings": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "description": 0,
+            "amount": 0,
+            "yearToDateAmount": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        },
+        "deductions": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "description": 0,
+            "amount": 0,
+            "yearToDateAmount": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        },
+        "employerContributions": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "description": 0,
+            "amount": 0,
+            "yearToDateAmount": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        }
+      },
+      "reconciliation": {
+        "balanceOrNetReconciliation": {
+          "rule": "balanceOrNetReconciliation",
+          "status": "UNKNOWN"
+        },
+        "collectionCompleteness": {
+          "rule": "collectionCompleteness",
+          "status": "COMPLETE",
+          "details": {
+            "status": "COMPLETE",
+            "recognizedTables": 2,
+            "extractionStatus": "ROWS_EXTRACTED",
+            "malformedAmounts": 0,
+            "unresolvedRows": 0,
+            "ocrUncertainRows": 0,
+            "transactionCount": 12,
+            "otherEarningsCount": 0,
+            "deductionCount": 0,
+            "employerContributionCount": 0,
+            "tables": [
+              {
+                "kind": "TRANSACTIONS",
+                "status": "ASSESSED",
+                "tableId": "#/tables/1",
+                "rowsExtracted": 3
+              },
+              {
+                "kind": "TRANSACTIONS",
+                "status": "ASSESSED",
+                "tableId": "#/tables/3",
+                "rowsExtracted": 5
+              },
+              {
+                "kind": "CHECK_SUMMARY",
+                "rowsExtracted": 4,
+                "status": "ASSESSED"
+              }
+            ],
+            "completenessVerified": true,
+            "runningBalanceChecks": [],
+            "supplementalEvidence": [],
+            "runningBalanceConflicts": 0,
+            "coverage": {
+              "status": "COMPLETE",
+              "expectedCredits": 3,
+              "expectedDebits": 9,
+              "observedCredits": 3,
+              "observedDebits": 9,
+              "expectedCreditAmount": 3540.84,
+              "expectedDebitAmount": 5020.94,
+              "observedCreditAmount": 3540.84,
+              "observedDebitAmount": 5020.94
+            },
+            "completenessLimit": "Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts."
+          }
+        },
+        "transactionMovementReconciliation": {
+          "rule": "transactionMovementReconciliation",
+          "status": "PASS",
+          "details": {
+            "delta": "0.00",
+            "reason": "Computed from complete signed transaction rows",
+            "usableTransactionRows": 12,
+            "endingBalance": "2090.63",
+            "collectionCompleteness": "COMPLETE",
+            "beginningBalance": "3570.73",
+            "signedTransactionTotal": -1480.1
+          }
+        }
+      },
+      "payrollCategoryAudit": {
+        "matchedRows": 0,
+        "correctCategories": 0,
+        "unpairedRows": 0,
+        "accuracyOnMatchedRows": null
+      }
+    },
+    "bank_06": {
+      "scalarExact": 5,
+      "classification": "BANK_STATEMENT",
+      "collectionStatus": "COMPLETE",
+      "collections": {
+        "transactions": {
+          "expectedRows": 9,
+          "predictedRows": 9,
+          "exactRows": 9,
+          "rowAccuracy": 1.0,
+          "rowCompleteness": 1.0,
+          "fieldComparisons": {
+            "date": 9,
+            "description": 9,
+            "amount": 9,
+            "direction": 9
+          },
+          "exactFieldMatches": {
+            "date": 9,
+            "description": 9,
+            "amount": 9,
+            "direction": 9
+          },
+          "fieldAccuracy": 1.0,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 36,
+          "valuesWithEvidence": 36,
+          "valuesMissingEvidence": 0
+        },
+        "earnings": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "description": 0,
+            "amount": 0,
+            "yearToDateAmount": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        },
+        "deductions": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "description": 0,
+            "amount": 0,
+            "yearToDateAmount": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        },
+        "employerContributions": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "description": 0,
+            "amount": 0,
+            "yearToDateAmount": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        }
+      },
+      "reconciliation": {
+        "balanceOrNetReconciliation": {
+          "rule": "balanceOrNetReconciliation",
+          "status": "UNKNOWN"
+        },
+        "collectionCompleteness": {
+          "rule": "collectionCompleteness",
+          "status": "COMPLETE",
+          "details": {
+            "status": "COMPLETE",
+            "recognizedTables": 2,
+            "extractionStatus": "ROWS_EXTRACTED",
+            "malformedAmounts": 0,
+            "unresolvedRows": 0,
+            "ocrUncertainRows": 0,
+            "transactionCount": 9,
+            "otherEarningsCount": 0,
+            "deductionCount": 0,
+            "employerContributionCount": 0,
+            "tables": [
+              {
+                "kind": "TRANSACTIONS",
+                "status": "ASSESSED",
+                "tableId": "#/tables/1",
+                "rowsExtracted": 5
+              },
+              {
+                "kind": "TRANSACTIONS",
+                "status": "ASSESSED",
+                "tableId": "#/tables/2",
+                "rowsExtracted": 4
+              }
+            ],
+            "completenessVerified": true,
+            "runningBalanceChecks": [],
+            "supplementalEvidence": [],
+            "runningBalanceConflicts": 0,
+            "coverage": {
+              "status": "COMPLETE",
+              "expectedCredits": 5,
+              "expectedDebits": 4,
+              "observedCredits": 5,
+              "observedDebits": 4,
+              "expectedCreditAmount": 7800.51,
+              "expectedDebitAmount": 2490.03,
+              "observedCreditAmount": 7800.51,
+              "observedDebitAmount": 2490.03
+            },
+            "completenessLimit": "Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts."
+          }
+        },
+        "transactionMovementReconciliation": {
+          "rule": "transactionMovementReconciliation",
+          "status": "PASS",
+          "details": {
+            "delta": "0.00",
+            "reason": "Computed from complete signed transaction rows",
+            "usableTransactionRows": 9,
+            "endingBalance": "7633.19",
+            "collectionCompleteness": "COMPLETE",
+            "beginningBalance": "2322.71",
+            "signedTransactionTotal": 5310.48
+          }
+        }
+      },
+      "payrollCategoryAudit": {
+        "matchedRows": 0,
+        "correctCategories": 0,
+        "unpairedRows": 0,
+        "accuracyOnMatchedRows": null
+      }
+    },
+    "paystub_01": {
+      "scalarExact": 2,
+      "classification": "PAYSTUB",
+      "collectionStatus": "UNKNOWN",
+      "collections": {
+        "transactions": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "date": 0,
+            "description": 0,
+            "amount": 0,
+            "direction": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        },
+        "earnings": {
+          "expectedRows": 2,
+          "predictedRows": 2,
+          "exactRows": 2,
+          "rowAccuracy": 1.0,
+          "rowCompleteness": 1.0,
+          "fieldComparisons": {
+            "description": 2,
+            "amount": 2,
+            "yearToDateAmount": 2
+          },
+          "exactFieldMatches": {
+            "description": 2,
+            "amount": 2,
+            "yearToDateAmount": 2
+          },
+          "fieldAccuracy": 1.0,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 4,
+          "valuesWithEvidence": 4,
+          "valuesMissingEvidence": 0
+        },
+        "deductions": {
+          "expectedRows": 4,
+          "predictedRows": 3,
+          "exactRows": 3,
+          "rowAccuracy": 0.75,
+          "rowCompleteness": 0.75,
+          "fieldComparisons": {
+            "description": 4,
+            "amount": 4,
+            "yearToDateAmount": 4
+          },
+          "exactFieldMatches": {
+            "description": 3,
+            "amount": 3,
+            "yearToDateAmount": 3
+          },
+          "fieldAccuracy": 0.75,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 6,
+          "valuesWithEvidence": 6,
+          "valuesMissingEvidence": 0
+        },
+        "employerContributions": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "description": 0,
+            "amount": 0,
+            "yearToDateAmount": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        }
+      },
+      "reconciliation": {
+        "balanceOrNetReconciliation": {
+          "rule": "balanceOrNetReconciliation",
+          "status": "UNKNOWN"
+        },
+        "collectionCompleteness": {
+          "rule": "collectionCompleteness",
+          "status": "UNKNOWN",
+          "details": {
+            "status": "UNKNOWN",
+            "recognizedTables": 1,
+            "extractionStatus": "ROWS_EXTRACTED",
+            "malformedAmounts": 0,
+            "unresolvedRows": 0,
+            "ocrUncertainRows": 0,
+            "transactionCount": 0,
+            "otherEarningsCount": 2,
+            "deductionCount": 3,
+            "employerContributionCount": 0,
+            "tables": [
+              {
+                "kind": "OCR_TEXT_PAYROLL",
+                "rowsExtracted": 5,
+                "status": "ASSESSED"
+              }
+            ],
+            "completenessVerified": false,
+            "runningBalanceChecks": [],
+            "supplementalEvidence": [],
+            "runningBalanceConflicts": 0,
+            "coverage": {
+              "status": "UNKNOWN"
+            },
+            "completenessLimit": "Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts."
+          }
+        },
+        "payrollGrossLessDeductionsEqualsNet": {
+          "rule": "payrollGrossLessDeductionsEqualsNet",
+          "status": "UNKNOWN",
+          "details": {
+            "knownDeductionSum": 131.11,
+            "reason": "Required summary amounts are unavailable",
+            "deductionRows": 3,
+            "deductionRowsWithAmounts": 3,
+            "reportedDeductions": "UNKNOWN",
+            "collectionCompleteness": "UNKNOWN",
+            "grossPay": "UNKNOWN",
+            "delta": "UNKNOWN",
+            "netPay": "UNKNOWN"
+          }
+        },
+        "earningsToGross": {
+          "rule": "earningsToGross",
+          "status": "UNKNOWN",
+          "details": {
+            "rowCount": 2,
+            "rowsWithAmount": 2,
+            "knownRowSum": 707.75,
+            "reportedTotal": "UNKNOWN",
+            "collectionCompleteness": "UNKNOWN"
+          }
+        },
+        "deductionsToReportedTotal": {
+          "rule": "deductionsToReportedTotal",
+          "status": "UNKNOWN",
+          "details": {
+            "rowCount": 3,
+            "rowsWithAmount": 3,
+            "knownRowSum": 131.11,
+            "reportedTotal": "UNKNOWN",
+            "collectionCompleteness": "UNKNOWN"
+          }
+        },
+        "employerContributionsToReportedTotal": {
+          "rule": "employerContributionsToReportedTotal",
+          "status": "UNKNOWN",
+          "details": {
+            "rowCount": 0,
+            "rowsWithAmount": 0,
+            "knownRowSum": 0,
+            "reportedTotal": "UNKNOWN",
+            "collectionCompleteness": "UNKNOWN"
+          }
+        }
+      },
+      "payrollCategoryAudit": {
+        "matchedRows": 5,
+        "correctCategories": 5,
+        "unpairedRows": 0,
+        "accuracyOnMatchedRows": 1.0
+      }
+    },
+    "paystub_02": {
+      "scalarExact": 2,
+      "classification": "PAYSTUB",
+      "collectionStatus": "UNKNOWN",
+      "collections": {
+        "transactions": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "date": 0,
+            "description": 0,
+            "amount": 0,
+            "direction": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        },
+        "earnings": {
+          "expectedRows": 1,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": 0.0,
+          "rowCompleteness": 0.0,
+          "fieldComparisons": {
+            "description": 1,
+            "amount": 1,
+            "yearToDateAmount": 1
+          },
+          "exactFieldMatches": {
+            "description": 0,
+            "amount": 0,
+            "yearToDateAmount": 0
+          },
+          "fieldAccuracy": 0.0,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        },
+        "deductions": {
+          "expectedRows": 10,
+          "predictedRows": 10,
+          "exactRows": 10,
+          "rowAccuracy": 1.0,
+          "rowCompleteness": 1.0,
+          "fieldComparisons": {
+            "description": 10,
+            "amount": 10,
+            "yearToDateAmount": 10
+          },
+          "exactFieldMatches": {
+            "description": 10,
+            "amount": 10,
+            "yearToDateAmount": 10
+          },
+          "fieldAccuracy": 1.0,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 30,
+          "valuesWithEvidence": 30,
+          "valuesMissingEvidence": 0
+        },
+        "employerContributions": {
+          "expectedRows": 4,
+          "predictedRows": 4,
+          "exactRows": 4,
+          "rowAccuracy": 1.0,
+          "rowCompleteness": 1.0,
+          "fieldComparisons": {
+            "description": 4,
+            "amount": 4,
+            "yearToDateAmount": 4
+          },
+          "exactFieldMatches": {
+            "description": 4,
+            "amount": 4,
+            "yearToDateAmount": 4
+          },
+          "fieldAccuracy": 1.0,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 12,
+          "valuesWithEvidence": 12,
+          "valuesMissingEvidence": 0
+        }
+      },
+      "reconciliation": {
+        "balanceOrNetReconciliation": {
+          "rule": "balanceOrNetReconciliation",
+          "status": "UNKNOWN"
+        },
+        "collectionCompleteness": {
+          "rule": "collectionCompleteness",
+          "status": "UNKNOWN",
+          "details": {
+            "status": "UNKNOWN",
+            "recognizedTables": 5,
+            "extractionStatus": "ROWS_EXTRACTED",
+            "malformedAmounts": 0,
+            "unresolvedRows": 0,
+            "ocrUncertainRows": 0,
+            "transactionCount": 0,
+            "otherEarningsCount": 0,
+            "deductionCount": 10,
+            "employerContributionCount": 4,
+            "tables": [
+              {
+                "kind": "PAYSTUB_LINE_ITEMS",
+                "status": "ASSESSED",
+                "tableId": "#/tables/3",
+                "rowsExtracted": 0
+              },
+              {
+                "kind": "PAYSTUB_LINE_ITEMS",
+                "status": "ASSESSED",
+                "tableId": "#/tables/4",
+                "rowsExtracted": 3
+              },
+              {
+                "kind": "PAYSTUB_LINE_ITEMS",
+                "status": "ASSESSED",
+                "tableId": "#/tables/5",
+                "rowsExtracted": 4
+              },
+              {
+                "kind": "PAYSTUB_LINE_ITEMS",
+                "status": "ASSESSED",
+                "tableId": "#/tables/6",
+                "rowsExtracted": 3
+              },
+              {
+                "kind": "PAYSTUB_LINE_ITEMS",
+                "status": "ASSESSED",
+                "tableId": "#/tables/7",
+                "rowsExtracted": 4
+              }
+            ],
+            "completenessVerified": false,
+            "runningBalanceChecks": [],
+            "supplementalEvidence": [
+              {
+                "originalText": "UWALI2",
+                "kind": "PAYROLL_LABEL_OCR",
+                "ocrText": "St Life BT, 0.80 1.60 UWAL12 5.00 10.00 St Life BT 2.79 5.58",
+                "originalSourceId": "#/tables/6/data/table_cells/10",
+                "ocrSourceId": "#/local_ocr/1/35"
+              }
+            ],
+            "runningBalanceConflicts": 0,
+            "coverage": {
+              "status": "UNKNOWN"
+            },
+            "completenessLimit": "Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts."
+          }
+        },
+        "payrollGrossLessDeductionsEqualsNet": {
+          "rule": "payrollGrossLessDeductionsEqualsNet",
+          "status": "UNKNOWN",
+          "details": {
+            "knownDeductionSum": 566.79,
+            "reason": "Required summary amounts are unavailable",
+            "deductionRows": 10,
+            "deductionRowsWithAmounts": 10,
+            "reportedDeductions": "UNKNOWN",
+            "collectionCompleteness": "UNKNOWN",
+            "grossPay": "1245.60",
+            "delta": "UNKNOWN",
+            "netPay": "UNKNOWN"
+          }
+        },
+        "earningsToGross": {
+          "rule": "earningsToGross",
+          "status": "UNKNOWN",
+          "details": {
+            "rowCount": 0,
+            "rowsWithAmount": 0,
+            "knownRowSum": 0,
+            "reportedTotal": "1245.60",
+            "collectionCompleteness": "UNKNOWN"
+          }
+        },
+        "deductionsToReportedTotal": {
+          "rule": "deductionsToReportedTotal",
+          "status": "UNKNOWN",
+          "details": {
+            "rowCount": 10,
+            "rowsWithAmount": 10,
+            "knownRowSum": 566.79,
+            "reportedTotal": "UNKNOWN",
+            "collectionCompleteness": "UNKNOWN"
+          }
+        },
+        "employerContributionsToReportedTotal": {
+          "rule": "employerContributionsToReportedTotal",
+          "status": "UNKNOWN",
+          "details": {
+            "rowCount": 4,
+            "rowsWithAmount": 4,
+            "knownRowSum": 398.87,
+            "reportedTotal": "UNKNOWN",
+            "collectionCompleteness": "UNKNOWN"
+          }
+        }
+      },
+      "payrollCategoryAudit": {
+        "matchedRows": 14,
+        "correctCategories": 14,
+        "unpairedRows": 0,
+        "accuracyOnMatchedRows": 1.0
+      }
+    },
+    "paystub_03": {
+      "scalarExact": 5,
+      "classification": "PAYSTUB",
+      "collectionStatus": "UNKNOWN",
+      "collections": {
+        "transactions": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "date": 0,
+            "description": 0,
+            "amount": 0,
+            "direction": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        },
+        "earnings": {
+          "expectedRows": 1,
+          "predictedRows": 1,
+          "exactRows": 1,
+          "rowAccuracy": 1.0,
+          "rowCompleteness": 1.0,
+          "fieldComparisons": {
+            "description": 1,
+            "amount": 1,
+            "yearToDateAmount": 1
+          },
+          "exactFieldMatches": {
+            "description": 1,
+            "amount": 1,
+            "yearToDateAmount": 1
+          },
+          "fieldAccuracy": 1.0,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 3,
+          "valuesWithEvidence": 3,
+          "valuesMissingEvidence": 0
+        },
+        "deductions": {
+          "expectedRows": 4,
+          "predictedRows": 4,
+          "exactRows": 4,
+          "rowAccuracy": 1.0,
+          "rowCompleteness": 1.0,
+          "fieldComparisons": {
+            "description": 4,
+            "amount": 4,
+            "yearToDateAmount": 4
+          },
+          "exactFieldMatches": {
+            "description": 4,
+            "amount": 4,
+            "yearToDateAmount": 4
+          },
+          "fieldAccuracy": 1.0,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 12,
+          "valuesWithEvidence": 12,
+          "valuesMissingEvidence": 0
+        },
+        "employerContributions": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "description": 0,
+            "amount": 0,
+            "yearToDateAmount": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        }
+      },
+      "reconciliation": {
+        "balanceOrNetReconciliation": {
+          "rule": "balanceOrNetReconciliation",
+          "status": "UNKNOWN"
+        },
+        "collectionCompleteness": {
+          "rule": "collectionCompleteness",
+          "status": "UNKNOWN",
+          "details": {
+            "status": "UNKNOWN",
+            "recognizedTables": 1,
+            "extractionStatus": "ROWS_EXTRACTED",
+            "malformedAmounts": 0,
+            "unresolvedRows": 0,
+            "ocrUncertainRows": 0,
+            "transactionCount": 0,
+            "otherEarningsCount": 1,
+            "deductionCount": 4,
+            "employerContributionCount": 0,
+            "tables": [
+              {
+                "kind": "PAYSTUB_LINE_ITEMS",
+                "status": "ASSESSED",
+                "tableId": "#/tables/0",
+                "rowsExtracted": 5
+              }
+            ],
+            "completenessVerified": false,
+            "runningBalanceChecks": [],
+            "supplementalEvidence": [],
+            "runningBalanceConflicts": 0,
+            "coverage": {
+              "status": "UNKNOWN"
+            },
+            "completenessLimit": "Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts."
+          }
+        },
+        "payrollGrossLessDeductionsEqualsNet": {
+          "rule": "payrollGrossLessDeductionsEqualsNet",
+          "status": "UNKNOWN",
+          "details": {
+            "knownDeductionSum": 879.23,
+            "reason": "Required summary amounts are unavailable",
+            "deductionRows": 4,
+            "deductionRowsWithAmounts": 4,
+            "reportedDeductions": "879.23",
+            "collectionCompleteness": "UNKNOWN",
+            "grossPay": "5168.78",
+            "delta": "UNKNOWN",
+            "netPay": "UNKNOWN"
+          }
+        },
+        "earningsToGross": {
+          "rule": "earningsToGross",
+          "status": "PASS",
+          "details": {
+            "rowCount": 1,
+            "rowsWithAmount": 1,
+            "knownRowSum": 5168.78,
+            "reportedTotal": "5168.78",
+            "collectionCompleteness": "UNKNOWN"
+          }
+        },
+        "deductionsToReportedTotal": {
+          "rule": "deductionsToReportedTotal",
+          "status": "PASS",
+          "details": {
+            "rowCount": 4,
+            "rowsWithAmount": 4,
+            "knownRowSum": 879.23,
+            "reportedTotal": "879.23",
+            "collectionCompleteness": "UNKNOWN"
+          }
+        },
+        "employerContributionsToReportedTotal": {
+          "rule": "employerContributionsToReportedTotal",
+          "status": "UNKNOWN",
+          "details": {
+            "rowCount": 0,
+            "rowsWithAmount": 0,
+            "knownRowSum": 0,
+            "reportedTotal": "UNKNOWN",
+            "collectionCompleteness": "UNKNOWN"
+          }
+        }
+      },
+      "payrollCategoryAudit": {
+        "matchedRows": 5,
+        "correctCategories": 5,
+        "unpairedRows": 0,
+        "accuracyOnMatchedRows": 1.0
+      }
+    },
+    "paystub_04": {
+      "scalarExact": 3,
+      "classification": "PAYSTUB",
+      "collectionStatus": "UNKNOWN",
+      "collections": {
+        "transactions": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "date": 0,
+            "description": 0,
+            "amount": 0,
+            "direction": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        },
+        "earnings": {
+          "expectedRows": 1,
+          "predictedRows": 1,
+          "exactRows": 1,
+          "rowAccuracy": 1.0,
+          "rowCompleteness": 1.0,
+          "fieldComparisons": {
+            "description": 1,
+            "amount": 1,
+            "yearToDateAmount": 1
+          },
+          "exactFieldMatches": {
+            "description": 1,
+            "amount": 1,
+            "yearToDateAmount": 1
+          },
+          "fieldAccuracy": 1.0,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 3,
+          "valuesWithEvidence": 3,
+          "valuesMissingEvidence": 0
+        },
+        "deductions": {
+          "expectedRows": 4,
+          "predictedRows": 4,
+          "exactRows": 3,
+          "rowAccuracy": 0.75,
+          "rowCompleteness": 1.0,
+          "fieldComparisons": {
+            "description": 4,
+            "amount": 4,
+            "yearToDateAmount": 4
+          },
+          "exactFieldMatches": {
+            "description": 4,
+            "amount": 4,
+            "yearToDateAmount": 3
+          },
+          "fieldAccuracy": 0.9166666666666666,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 11,
+          "valuesWithEvidence": 11,
+          "valuesMissingEvidence": 0
+        },
+        "employerContributions": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "description": 0,
+            "amount": 0,
+            "yearToDateAmount": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        }
+      },
+      "reconciliation": {
+        "balanceOrNetReconciliation": {
+          "rule": "balanceOrNetReconciliation",
+          "status": "UNKNOWN"
+        },
+        "collectionCompleteness": {
+          "rule": "collectionCompleteness",
+          "status": "UNKNOWN",
+          "details": {
+            "status": "UNKNOWN",
+            "recognizedTables": 1,
+            "extractionStatus": "ROWS_EXTRACTED",
+            "malformedAmounts": 0,
+            "unresolvedRows": 0,
+            "ocrUncertainRows": 0,
+            "transactionCount": 0,
+            "otherEarningsCount": 1,
+            "deductionCount": 4,
+            "employerContributionCount": 0,
+            "tables": [
+              {
+                "kind": "PAYSTUB_LINE_ITEMS",
+                "status": "ASSESSED",
+                "tableId": "#/tables/0",
+                "rowsExtracted": 5
+              }
+            ],
+            "completenessVerified": false,
+            "runningBalanceChecks": [],
+            "supplementalEvidence": [],
+            "runningBalanceConflicts": 0,
+            "coverage": {
+              "status": "UNKNOWN"
+            },
+            "completenessLimit": "Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts."
+          }
+        },
+        "payrollGrossLessDeductionsEqualsNet": {
+          "rule": "payrollGrossLessDeductionsEqualsNet",
+          "status": "UNKNOWN",
+          "details": {
+            "knownDeductionSum": 347.13,
+            "reason": "Required summary amounts are unavailable",
+            "deductionRows": 4,
+            "deductionRowsWithAmounts": 4,
+            "reportedDeductions": "347.13",
+            "collectionCompleteness": "UNKNOWN",
+            "grossPay": "1671.75",
+            "delta": "UNKNOWN",
+            "netPay": "UNKNOWN"
+          }
+        },
+        "earningsToGross": {
+          "rule": "earningsToGross",
+          "status": "PASS",
+          "details": {
+            "rowCount": 1,
+            "rowsWithAmount": 1,
+            "knownRowSum": 1671.75,
+            "reportedTotal": "1671.75",
+            "collectionCompleteness": "UNKNOWN"
+          }
+        },
+        "deductionsToReportedTotal": {
+          "rule": "deductionsToReportedTotal",
+          "status": "PASS",
+          "details": {
+            "rowCount": 4,
+            "rowsWithAmount": 4,
+            "knownRowSum": 347.13,
+            "reportedTotal": "347.13",
+            "collectionCompleteness": "UNKNOWN"
+          }
+        },
+        "employerContributionsToReportedTotal": {
+          "rule": "employerContributionsToReportedTotal",
+          "status": "UNKNOWN",
+          "details": {
+            "rowCount": 0,
+            "rowsWithAmount": 0,
+            "knownRowSum": 0,
+            "reportedTotal": "UNKNOWN",
+            "collectionCompleteness": "UNKNOWN"
+          }
+        }
+      },
+      "payrollCategoryAudit": {
+        "matchedRows": 5,
+        "correctCategories": 5,
+        "unpairedRows": 0,
+        "accuracyOnMatchedRows": 1.0
+      }
+    },
+    "paystub_05": {
+      "scalarExact": 6,
+      "classification": "PAYSTUB",
+      "collectionStatus": "UNKNOWN",
+      "collections": {
+        "transactions": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "date": 0,
+            "description": 0,
+            "amount": 0,
+            "direction": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        },
+        "earnings": {
+          "expectedRows": 1,
+          "predictedRows": 1,
+          "exactRows": 1,
+          "rowAccuracy": 1.0,
+          "rowCompleteness": 1.0,
+          "fieldComparisons": {
+            "description": 1,
+            "amount": 1,
+            "yearToDateAmount": 1
+          },
+          "exactFieldMatches": {
+            "description": 1,
+            "amount": 1,
+            "yearToDateAmount": 1
+          },
+          "fieldAccuracy": 1.0,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 3,
+          "valuesWithEvidence": 3,
+          "valuesMissingEvidence": 0
+        },
+        "deductions": {
+          "expectedRows": 4,
+          "predictedRows": 4,
+          "exactRows": 4,
+          "rowAccuracy": 1.0,
+          "rowCompleteness": 1.0,
+          "fieldComparisons": {
+            "description": 4,
+            "amount": 4,
+            "yearToDateAmount": 4
+          },
+          "exactFieldMatches": {
+            "description": 4,
+            "amount": 4,
+            "yearToDateAmount": 4
+          },
+          "fieldAccuracy": 1.0,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 12,
+          "valuesWithEvidence": 12,
+          "valuesMissingEvidence": 0
+        },
+        "employerContributions": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "description": 0,
+            "amount": 0,
+            "yearToDateAmount": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        }
+      },
+      "reconciliation": {
+        "balanceOrNetReconciliation": {
+          "rule": "balanceOrNetReconciliation",
+          "status": "UNKNOWN"
+        },
+        "collectionCompleteness": {
+          "rule": "collectionCompleteness",
+          "status": "UNKNOWN",
+          "details": {
+            "status": "UNKNOWN",
+            "recognizedTables": 1,
+            "extractionStatus": "ROWS_EXTRACTED",
+            "malformedAmounts": 0,
+            "unresolvedRows": 0,
+            "ocrUncertainRows": 0,
+            "transactionCount": 0,
+            "otherEarningsCount": 1,
+            "deductionCount": 4,
+            "employerContributionCount": 0,
+            "tables": [
+              {
+                "kind": "PAYSTUB_LINE_ITEMS",
+                "status": "ASSESSED",
+                "tableId": "#/tables/1",
+                "rowsExtracted": 5
+              }
+            ],
+            "completenessVerified": false,
+            "runningBalanceChecks": [],
+            "supplementalEvidence": [],
+            "runningBalanceConflicts": 0,
+            "coverage": {
+              "status": "UNKNOWN"
+            },
+            "completenessLimit": "Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts."
+          }
+        },
+        "payrollGrossLessDeductionsEqualsNet": {
+          "rule": "payrollGrossLessDeductionsEqualsNet",
+          "status": "UNKNOWN",
+          "details": {
+            "knownDeductionSum": 854.03,
+            "reason": "Required summary amounts are unavailable",
+            "deductionRows": 4,
+            "deductionRowsWithAmounts": 4,
+            "reportedDeductions": "UNKNOWN",
+            "collectionCompleteness": "UNKNOWN",
+            "grossPay": "3282.72",
+            "delta": "UNKNOWN",
+            "netPay": "UNKNOWN"
+          }
+        },
+        "earningsToGross": {
+          "rule": "earningsToGross",
+          "status": "PASS",
+          "details": {
+            "rowCount": 1,
+            "rowsWithAmount": 1,
+            "knownRowSum": 3282.72,
+            "reportedTotal": "3282.72",
+            "collectionCompleteness": "UNKNOWN"
+          }
+        },
+        "deductionsToReportedTotal": {
+          "rule": "deductionsToReportedTotal",
+          "status": "UNKNOWN",
+          "details": {
+            "rowCount": 4,
+            "rowsWithAmount": 4,
+            "knownRowSum": 854.03,
+            "reportedTotal": "UNKNOWN",
+            "collectionCompleteness": "UNKNOWN"
+          }
+        },
+        "employerContributionsToReportedTotal": {
+          "rule": "employerContributionsToReportedTotal",
+          "status": "UNKNOWN",
+          "details": {
+            "rowCount": 0,
+            "rowsWithAmount": 0,
+            "knownRowSum": 0,
+            "reportedTotal": "UNKNOWN",
+            "collectionCompleteness": "UNKNOWN"
+          }
+        }
+      },
+      "payrollCategoryAudit": {
+        "matchedRows": 5,
+        "correctCategories": 5,
+        "unpairedRows": 0,
+        "accuracyOnMatchedRows": 1.0
+      }
+    },
+    "paystub_06": {
+      "scalarExact": 6,
+      "classification": "PAYSTUB",
+      "collectionStatus": "UNKNOWN",
+      "collections": {
+        "transactions": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "date": 0,
+            "description": 0,
+            "amount": 0,
+            "direction": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        },
+        "earnings": {
+          "expectedRows": 1,
+          "predictedRows": 1,
+          "exactRows": 1,
+          "rowAccuracy": 1.0,
+          "rowCompleteness": 1.0,
+          "fieldComparisons": {
+            "description": 1,
+            "amount": 1,
+            "yearToDateAmount": 1
+          },
+          "exactFieldMatches": {
+            "description": 1,
+            "amount": 1,
+            "yearToDateAmount": 1
+          },
+          "fieldAccuracy": 1.0,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 3,
+          "valuesWithEvidence": 3,
+          "valuesMissingEvidence": 0
+        },
+        "deductions": {
+          "expectedRows": 2,
+          "predictedRows": 2,
+          "exactRows": 2,
+          "rowAccuracy": 1.0,
+          "rowCompleteness": 1.0,
+          "fieldComparisons": {
+            "description": 2,
+            "amount": 2,
+            "yearToDateAmount": 2
+          },
+          "exactFieldMatches": {
+            "description": 2,
+            "amount": 2,
+            "yearToDateAmount": 2
+          },
+          "fieldAccuracy": 1.0,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 6,
+          "valuesWithEvidence": 6,
+          "valuesMissingEvidence": 0
+        },
+        "employerContributions": {
+          "expectedRows": 0,
+          "predictedRows": 0,
+          "exactRows": 0,
+          "rowAccuracy": null,
+          "rowCompleteness": null,
+          "fieldComparisons": {
+            "description": 0,
+            "amount": 0,
+            "yearToDateAmount": 0
+          },
+          "exactFieldMatches": {},
+          "fieldAccuracy": null,
+          "extraRows": 0,
+          "duplicateRows": 0,
+          "populatedFieldValues": 0,
+          "valuesWithEvidence": 0,
+          "valuesMissingEvidence": 0
+        }
+      },
+      "reconciliation": {
+        "balanceOrNetReconciliation": {
+          "rule": "balanceOrNetReconciliation",
+          "status": "UNKNOWN"
+        },
+        "collectionCompleteness": {
+          "rule": "collectionCompleteness",
+          "status": "UNKNOWN",
+          "details": {
+            "status": "UNKNOWN",
+            "recognizedTables": 1,
+            "extractionStatus": "ROWS_EXTRACTED",
+            "malformedAmounts": 0,
+            "unresolvedRows": 0,
+            "ocrUncertainRows": 0,
+            "transactionCount": 0,
+            "otherEarningsCount": 1,
+            "deductionCount": 2,
+            "employerContributionCount": 0,
+            "tables": [
+              {
+                "kind": "OCR_TEXT_PAYROLL",
+                "rowsExtracted": 3,
+                "status": "ASSESSED"
+              }
+            ],
+            "completenessVerified": false,
+            "runningBalanceChecks": [],
+            "supplementalEvidence": [],
+            "runningBalanceConflicts": 0,
+            "coverage": {
+              "status": "UNKNOWN"
+            },
+            "completenessLimit": "Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts."
+          }
+        },
+        "payrollGrossLessDeductionsEqualsNet": {
+          "rule": "payrollGrossLessDeductionsEqualsNet",
+          "status": "PASS",
+          "details": {
+            "knownDeductionSum": 203.0,
+            "reason": "Compared independently labeled payroll summary amounts",
+            "deductionRows": 2,
+            "deductionRowsWithAmounts": 2,
+            "reportedDeductions": "203",
+            "collectionCompleteness": "UNKNOWN",
+            "grossPay": "2735.73",
+            "delta": "0.00",
+            "netPay": "2532.73"
+          }
+        },
+        "earningsToGross": {
+          "rule": "earningsToGross",
+          "status": "PASS",
+          "details": {
+            "rowCount": 1,
+            "rowsWithAmount": 1,
+            "knownRowSum": 2735.73,
+            "reportedTotal": "2735.73",
+            "collectionCompleteness": "UNKNOWN"
+          }
+        },
+        "deductionsToReportedTotal": {
+          "rule": "deductionsToReportedTotal",
+          "status": "PASS",
+          "details": {
+            "rowCount": 2,
+            "rowsWithAmount": 2,
+            "knownRowSum": 203.0,
+            "reportedTotal": "203",
+            "collectionCompleteness": "UNKNOWN"
+          }
+        },
+        "employerContributionsToReportedTotal": {
+          "rule": "employerContributionsToReportedTotal",
+          "status": "UNKNOWN",
+          "details": {
+            "rowCount": 0,
+            "rowsWithAmount": 0,
+            "knownRowSum": 0,
+            "reportedTotal": "UNKNOWN",
+            "collectionCompleteness": "UNKNOWN"
+          }
+        }
+      },
+      "payrollCategoryAudit": {
+        "matchedRows": 3,
+        "correctCategories": 3,
+        "unpairedRows": 0,
+        "accuracyOnMatchedRows": 1.0
+      }
+    }
+  },
+  "shouldFailResults": [
+    {
+      "outcome": "NO_USABLE_SOURCE_ELEMENTS",
+      "httpStatus": 422,
+      "id": "blank_page.png"
+    },
+    {
+      "outcome": "DOCUMENT_TYPE_UNDETERMINED",
+      "httpStatus": 422,
+      "id": "not_financial_letter.png"
+    },
+    {
+      "outcome": "DOCUMENT_TYPE_UNDETERMINED",
+      "httpStatus": 422,
+      "id": "blurred_paystub.png"
+    }
+  ]
+}
