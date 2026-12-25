@@ -228,14 +228,22 @@ class CollectionExtractor {
                     "status",unresolvedRows==0?"ASSESSED":"INCOMPLETE"));
             }
         }
+        Map<String,Object> transactionDiscovery=Map.of();
+        if(type==Type.BANK_STATEMENT) {
+            var discovery=TransactionDiscovery.discover(source,transactions,periodStart,periodEnd);
+            transactions.addAll(discovery.rows());
+            transactionDiscovery=discovery.diagnostics();
+        }
         transactions.sort(Comparator.comparing(t->t.transactionDate().value(),Comparator.nullsLast(Comparator.naturalOrder())));
         boolean applicable=type==Type.BANK_STATEMENT || type==Type.PAYSTUB;
         boolean parsedWithoutKnownErrors=recognized>0 && malformed==0 && unresolvedRows==0;
         var coverage=bankCoverage(type,source,transactions);
         var boundaryGaps=type==Type.BANK_STATEMENT?CollectionContinuity.possibleGaps(source,transactions)
             :List.<Map<String,Object>>of();
-        String status=!applicable?"NOT_APPLICABLE":malformed>0 || unresolvedRows>0 || "INCOMPLETE".equals(coverage.get("status"))
-            ?"INCOMPLETE":balanceConflicts==0 && "COMPLETE".equals(coverage.get("status"))?"COMPLETE":"UNKNOWN";
+        String status=!applicable?"NOT_APPLICABLE":malformed>0 || unresolvedRows>0 ||
+            ((Number)transactionDiscovery.getOrDefault("rejectedCandidates",0)).intValue()>0 ||
+            "INCOMPLETE".equals(coverage.get("status"))
+            ?"INCOMPLETE":balanceConflicts==0 && boundaryGaps.isEmpty() && "COMPLETE".equals(coverage.get("status"))?"COMPLETE":"UNKNOWN";
         var assessment=new LinkedHashMap<String,Object>();
         assessment.put("status",status); assessment.put("recognizedTables",recognized);
         assessment.put("extractionStatus",recognized==0?"NO_RECOGNIZED_TABLE":parsedWithoutKnownErrors
@@ -250,6 +258,7 @@ class CollectionExtractor {
         assessment.put("runningBalanceConflicts",balanceConflicts);
         assessment.put("coverage",coverage);
         assessment.put("possibleUnrepresentedRows",boundaryGaps);
+        assessment.put("transactionDiscovery",transactionDiscovery);
         assessment.put("completenessLimit","Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts.");
         return new Result(List.copyOf(transactions),List.copyOf(earnings),List.copyOf(deductions),
             List.copyOf(contributions),assessment);

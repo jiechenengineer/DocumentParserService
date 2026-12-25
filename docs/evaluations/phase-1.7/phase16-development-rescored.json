@@ -1,0 +1,332 @@
+{
+  "datasetVersion": "development",
+  "documents": 12,
+  "counts": {
+    "classificationCorrect": 12,
+    "scalarExpected": 104,
+    "scalarCorrect": 39,
+    "scalarEmitted": 39,
+    "failed": 0,
+    "tx_expected": 67,
+    "tx_predicted": 63,
+    "tx_tp": 62,
+    "tx_fp": 1,
+    "tx_fn": 5,
+    "tx_duplicateCount": 0,
+    "collectionsExpected": 6,
+    "collectionsDiscovered": 6,
+    "completeCollections": 2,
+    "incorrectCompleteCollections": 0
+  },
+  "scalar": {
+    "precision": 1.0,
+    "recall": 0.375,
+    "f1": 0.5454545454545454,
+    "incorrect": 0,
+    "missing": 65
+  },
+  "transactions": {
+    "precision": 0.9841269841269841,
+    "recall": 0.9253731343283582,
+    "f1": 0.9538461538461539,
+    "precisionWilson95": [
+      0.9154,
+      0.9972
+    ],
+    "recallWilson95": [
+      0.8369,
+      0.9677
+    ],
+    "verifiedCompletenessRate": 0.3333333333333333,
+    "boundaryPageSpanAccuracy": null,
+    "collectionDiscoveryRecall": 1.0,
+    "meanDocumentRecall": 0.9166666666666666
+  },
+  "classification": {
+    "accuracy": 1.0,
+    "confusionMatrix": {
+      "BANK_STATEMENT": {
+        "BANK_STATEMENT": 6
+      },
+      "PAYSTUB": {
+        "PAYSTUB": 6
+      }
+    },
+    "perClass": {
+      "BANK_STATEMENT": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "PAYSTUB": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      }
+    }
+  },
+  "operations": {
+    "measuredDocuments": 0,
+    "retryRate": null,
+    "failureRate": null,
+    "medianLatencyMs": null,
+    "costPerDocument": null
+  },
+  "perDocument": [
+    {
+      "id": "bank_01",
+      "expectedType": "BANK_STATEMENT",
+      "actualType": "BANK_STATEMENT",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 7,
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 6
+      },
+      "transactions": {
+        "expected": 10,
+        "predicted": 6,
+        "tp": 6,
+        "fp": 0,
+        "fn": 4,
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1": 0.75,
+        "exactMatchRate": 0.6,
+        "fieldAccuracy": 0.6,
+        "duplicateCount": 0,
+        "duplicateRate": 0.0,
+        "falsePositiveRate": 0.0
+      },
+      "collectionDiscovered": true,
+      "verifiedComplete": false,
+      "collectionStatus": "UNKNOWN"
+    },
+    {
+      "id": "bank_02",
+      "expectedType": "BANK_STATEMENT",
+      "actualType": "BANK_STATEMENT",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 7,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 7
+      },
+      "transactions": {
+        "expected": 8,
+        "predicted": 8,
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exactMatchRate": 1.0,
+        "fieldAccuracy": 1.0,
+        "duplicateCount": 0,
+        "duplicateRate": 0.0,
+        "falsePositiveRate": 0.0
+      },
+      "collectionDiscovered": true,
+      "verifiedComplete": false,
+      "collectionStatus": "UNKNOWN"
+    },
+    {
+      "id": "bank_03",
+      "expectedType": "BANK_STATEMENT",
+      "actualType": "BANK_STATEMENT",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 8,
+        "correct": 3,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "transactions": {
+        "expected": 18,
+        "predicted": 18,
+        "tp": 18,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exactMatchRate": 1.0,
+        "fieldAccuracy": 1.0,
+        "duplicateCount": 0,
+        "duplicateRate": 0.0,
+        "falsePositiveRate": 0.0
+      },
+      "collectionDiscovered": true,
+      "verifiedComplete": false,
+      "collectionStatus": "UNKNOWN"
+    },
+    {
+      "id": "bank_04",
+      "expectedType": "BANK_STATEMENT",
+      "actualType": "BANK_STATEMENT",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 8,
+        "correct": 3,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "transactions": {
+        "expected": 10,
+        "predicted": 10,
+        "tp": 9,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1": 0.9,
+        "exactMatchRate": 0.9,
+        "fieldAccuracy": 0.9,
+        "duplicateCount": 0,
+        "duplicateRate": 0.0,
+        "falsePositiveRate": 0.1
+      },
+      "collectionDiscovered": true,
+      "verifiedComplete": false,
+      "collectionStatus": "INCOMPLETE"
+    },
+    {
+      "id": "bank_05",
+      "expectedType": "BANK_STATEMENT",
+      "actualType": "BANK_STATEMENT",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 8,
+        "correct": 3,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "transactions": {
+        "expected": 12,
+        "predicted": 12,
+        "tp": 12,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exactMatchRate": 1.0,
+        "fieldAccuracy": 1.0,
+        "duplicateCount": 0,
+        "duplicateRate": 0.0,
+        "falsePositiveRate": 0.0
+      },
+      "collectionDiscovered": true,
+      "verifiedComplete": true,
+      "collectionStatus": "COMPLETE"
+    },
+    {
+      "id": "bank_06",
+      "expectedType": "BANK_STATEMENT",
+      "actualType": "BANK_STATEMENT",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 8,
+        "correct": 5,
+        "incorrect": 0,
+        "missing": 3
+      },
+      "transactions": {
+        "expected": 9,
+        "predicted": 9,
+        "tp": 9,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exactMatchRate": 1.0,
+        "fieldAccuracy": 1.0,
+        "duplicateCount": 0,
+        "duplicateRate": 0.0,
+        "falsePositiveRate": 0.0
+      },
+      "collectionDiscovered": true,
+      "verifiedComplete": true,
+      "collectionStatus": "COMPLETE"
+    },
+    {
+      "id": "paystub_01",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 9,
+        "correct": 2,
+        "incorrect": 0,
+        "missing": 7
+      }
+    },
+    {
+      "id": "paystub_02",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 9,
+        "correct": 2,
+        "incorrect": 0,
+        "missing": 7
+      }
+    },
+    {
+      "id": "paystub_03",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 10,
+        "correct": 5,
+        "incorrect": 0,
+        "missing": 5
+      }
+    },
+    {
+      "id": "paystub_04",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 10,
+        "correct": 3,
+        "incorrect": 0,
+        "missing": 7
+      }
+    },
+    {
+      "id": "paystub_05",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 10,
+        "correct": 6,
+        "incorrect": 0,
+        "missing": 4
+      }
+    },
+    {
+      "id": "paystub_06",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 10,
+        "correct": 6,
+        "incorrect": 0,
+        "missing": 4
+      }
+    }
+  ],
+  "matching": "Exact date, normalized description, amount magnitude and direction, with multiset counts. Partial matches are diagnostic and require a unique date plus description or amount."
+}

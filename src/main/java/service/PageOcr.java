@@ -21,7 +21,13 @@ final class PageOcr {
     private final byte[] pdf;
     private final Map<Integer,Page> cache=new TreeMap<>();
     PageOcr(byte[] pdf) { this.pdf=pdf; }
+    boolean hasPage(int number) { return cache.containsKey(number); }
     Page page(int number) { return cache.computeIfAbsent(number,this::read); }
+    Page retryPage(int number) {
+        Page previous=cache.get(number);
+        if(previous!=null && previous.outcome().equals("UNAVAILABLE")) cache.remove(number);
+        return page(number);
+    }
     List<Page> snapshots() { return List.copyOf(cache.values()); }
     private Page read(int number) {
         Path dir=null;

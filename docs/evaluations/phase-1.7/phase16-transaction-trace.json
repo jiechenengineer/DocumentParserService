@@ -1,0 +1,473 @@
+{
+  "source": "Phase 1.6 frozen synthetic holdout",
+  "originalReportedExactRows": 0,
+  "exactMultisetMatches": 2,
+  "rows": [
+    {
+      "document": "hold_bank_a",
+      "expected": {
+        "direction": "DEBIT",
+        "amount": 10,
+        "transactionDate": "2025-04-03",
+        "description": "Transit Fare"
+      },
+      "actualExact": null,
+      "originalReportedExact": false,
+      "location": {
+        "page": 1,
+        "dateSourceId": "#/local_ocr/1/9",
+        "sourceElements": [
+          {
+            "id": "#/local_ocr/1/9",
+            "text": "04/03/2025 Transit Fare",
+            "box": {
+              "left": 45.38669805768099,
+              "top": 297.0,
+              "right": 213.96586227192466,
+              "bottom": 305.28
+            }
+          },
+          {
+            "id": "#/local_ocr/1/13",
+            "text": "10.00",
+            "box": {
+              "left": 431.1736315479694,
+              "top": 297.36,
+              "right": 457.46909947027666,
+              "bottom": 305.28
+            }
+          }
+        ],
+        "tableCellsOnPage": 0
+      },
+      "failureCategory": "PAGINATION_FAILURE",
+      "detail": "OCR contains the date and aligned amount; no Docling table cells on this page.",
+      "collectionDiscoveredOnPage": false,
+      "documentCollectionDiscovered": true,
+      "detectedTables": [
+        {
+          "tableId": "#/tables/0",
+          "rowsExtracted": 2,
+          "kind": "TRANSACTIONS",
+          "status": "ASSESSED"
+        }
+      ],
+      "validation": "NOT_REACHED"
+    },
+    {
+      "document": "hold_bank_a",
+      "expected": {
+        "direction": "DEBIT",
+        "amount": 20,
+        "transactionDate": "2025-04-04",
+        "description": "Transit Fare"
+      },
+      "actualExact": null,
+      "originalReportedExact": false,
+      "location": {
+        "page": 1,
+        "dateSourceId": "#/local_ocr/1/10",
+        "sourceElements": [
+          {
+            "id": "#/local_ocr/1/10",
+            "text": "04/04/2025 Transit Fare",
+            "box": {
+              "left": 45.38669805768099,
+              "top": 320.04,
+              "right": 213.96586227192466,
+              "bottom": 327.96
+            }
+          },
+          {
+            "id": "#/local_ocr/1/14",
+            "text": "20.00",
+            "box": {
+              "left": 430.8134196586227,
+              "top": 320.4,
+              "right": 457.46909947027666,
+              "bottom": 327.96
+            }
+          }
+        ],
+        "tableCellsOnPage": 0
+      },
+      "failureCategory": "PAGINATION_FAILURE",
+      "detail": "OCR contains the date and aligned amount; no Docling table cells on this page.",
+      "collectionDiscoveredOnPage": false,
+      "documentCollectionDiscovered": true,
+      "detectedTables": [
+        {
+          "tableId": "#/tables/0",
+          "rowsExtracted": 2,
+          "kind": "TRANSACTIONS",
+          "status": "ASSESSED"
+        }
+      ],
+      "validation": "NOT_REACHED"
+    },
+    {
+      "document": "hold_bank_a",
+      "expected": {
+        "direction": "DEBIT",
+        "amount": 10,
+        "transactionDate": "2025-04-12",
+        "description": "Transit Fare"
+      },
+      "actualExact": {
+        "transactionDate": {
+          "value": "2025-04-12",
+          "status": "EXTRACTED",
+          "origin": "EXPLICIT",
+          "evidence": {
+            "sourceId": "#/tables/0/data/table_cells/3",
+            "page": 2,
+            "quote": "04/12/2025"
+          },
+          "trustScore": null,
+          "grounding": 100.0,
+          "ocrAssessment": null
+        },
+        "description": {
+          "value": "Transit Fare",
+          "status": "EXTRACTED",
+          "origin": "EXPLICIT",
+          "evidence": {
+            "sourceId": "#/tables/0/data/table_cells/4",
+            "page": 2,
+            "quote": "Transit Fare"
+          },
+          "trustScore": null,
+          "grounding": 100.0,
+          "ocrAssessment": null
+        },
+        "amount": {
+          "value": 10.0,
+          "status": "EXTRACTED",
+          "origin": "EXPLICIT",
+          "evidence": {
+            "sourceId": "#/tables/0/data/table_cells/5",
+            "page": 2,
+            "quote": "10.00"
+          },
+          "trustScore": null,
+          "grounding": 100.0,
+          "ocrAssessment": null
+        },
+        "direction": {
+          "value": "DEBIT",
+          "status": "EXTRACTED",
+          "origin": "EXPLICIT",
+          "evidence": {
+            "sourceId": "#/tables/0/data/table_cells/5",
+            "page": 2,
+            "quote": "10.00"
+          },
+          "trustScore": null,
+          "grounding": 100.0,
+          "ocrAssessment": null
+        }
+      },
+      "originalReportedExact": false,
+      "location": {
+        "page": 2,
+        "dateSourceId": "#/local_ocr/2/1",
+        "sourceElements": [
+          {
+            "id": "#/local_ocr/2/1",
+            "text": "04/12/2025 Transit Fare 10.00",
+            "box": {
+              "left": 45.38669805768099,
+              "top": 66.96,
+              "right": 457.46909947027666,
+              "bottom": 75.24
+            }
+          }
+        ],
+        "tableCellsOnPage": 9
+      },
+      "failureCategory": "EVALUATOR_MATCHING_FAILURE",
+      "detail": "Exact output exists; the original greedy description matcher consumed it for an earlier missing row.",
+      "collectionDiscoveredOnPage": true,
+      "documentCollectionDiscovered": true,
+      "detectedTables": [
+        {
+          "tableId": "#/tables/0",
+          "rowsExtracted": 2,
+          "kind": "TRANSACTIONS",
+          "status": "ASSESSED"
+        }
+      ],
+      "validation": "ACCEPTED"
+    },
+    {
+      "document": "hold_bank_a",
+      "expected": {
+        "direction": "DEBIT",
+        "amount": 20,
+        "transactionDate": "2025-04-13",
+        "description": "Transit Fare"
+      },
+      "actualExact": {
+        "transactionDate": {
+          "value": "2025-04-13",
+          "status": "EXTRACTED",
+          "origin": "EXPLICIT",
+          "evidence": {
+            "sourceId": "#/tables/0/data/table_cells/6",
+            "page": 2,
+            "quote": "04/13/2025"
+          },
+          "trustScore": null,
+          "grounding": 100.0,
+          "ocrAssessment": null
+        },
+        "description": {
+          "value": "Transit Fare",
+          "status": "EXTRACTED",
+          "origin": "EXPLICIT",
+          "evidence": {
+            "sourceId": "#/tables/0/data/table_cells/7",
+            "page": 2,
+            "quote": "Transit Fare"
+          },
+          "trustScore": null,
+          "grounding": 100.0,
+          "ocrAssessment": null
+        },
+        "amount": {
+          "value": 20.0,
+          "status": "EXTRACTED",
+          "origin": "EXPLICIT",
+          "evidence": {
+            "sourceId": "#/tables/0/data/table_cells/8",
+            "page": 2,
+            "quote": "20.00"
+          },
+          "trustScore": null,
+          "grounding": 100.0,
+          "ocrAssessment": null
+        },
+        "direction": {
+          "value": "DEBIT",
+          "status": "EXTRACTED",
+          "origin": "EXPLICIT",
+          "evidence": {
+            "sourceId": "#/tables/0/data/table_cells/8",
+            "page": 2,
+            "quote": "20.00"
+          },
+          "trustScore": null,
+          "grounding": 100.0,
+          "ocrAssessment": null
+        }
+      },
+      "originalReportedExact": false,
+      "location": {
+        "page": 2,
+        "dateSourceId": "#/local_ocr/2/2",
+        "sourceElements": [
+          {
+            "id": "#/local_ocr/2/2",
+            "text": "04/13/2025 Transit Fare 20.00",
+            "box": {
+              "left": 45.38669805768099,
+              "top": 90.0,
+              "right": 457.46909947027666,
+              "bottom": 98.28
+            }
+          }
+        ],
+        "tableCellsOnPage": 9
+      },
+      "failureCategory": "EVALUATOR_MATCHING_FAILURE",
+      "detail": "Exact output exists; the original greedy description matcher consumed it for an earlier missing row.",
+      "collectionDiscoveredOnPage": true,
+      "documentCollectionDiscovered": true,
+      "detectedTables": [
+        {
+          "tableId": "#/tables/0",
+          "rowsExtracted": 2,
+          "kind": "TRANSACTIONS",
+          "status": "ASSESSED"
+        }
+      ],
+      "validation": "ACCEPTED"
+    },
+    {
+      "document": "hold_bank_b",
+      "expected": {
+        "direction": "DEBIT",
+        "amount": 10,
+        "transactionDate": "2025-04-03",
+        "description": "Transit Fare"
+      },
+      "actualExact": null,
+      "originalReportedExact": false,
+      "location": {
+        "page": 1,
+        "dateSourceId": "#/local_ocr/1/9",
+        "sourceElements": [
+          {
+            "id": "#/local_ocr/1/9",
+            "text": "Transit Fare 04/03/2025",
+            "box": {
+              "left": 45.026486168334316,
+              "top": 297.36,
+              "right": 354.80871100647437,
+              "bottom": 305.64
+            }
+          },
+          {
+            "id": "#/local_ocr/1/13",
+            "text": "10.00",
+            "box": {
+              "left": 411.0017657445556,
+              "top": 297.36,
+              "right": 437.65744555620955,
+              "bottom": 305.64
+            }
+          }
+        ],
+        "tableCellsOnPage": 0
+      },
+      "failureCategory": "COLLECTION_NOT_DISCOVERED",
+      "detail": "OCR contains the date and aligned amount; no Docling table cells on this page.",
+      "collectionDiscoveredOnPage": false,
+      "documentCollectionDiscovered": false,
+      "detectedTables": [],
+      "validation": "NOT_REACHED"
+    },
+    {
+      "document": "hold_bank_b",
+      "expected": {
+        "direction": "DEBIT",
+        "amount": 20,
+        "transactionDate": "2025-04-04",
+        "description": "Transit Fare"
+      },
+      "actualExact": null,
+      "originalReportedExact": false,
+      "location": {
+        "page": 1,
+        "dateSourceId": "#/local_ocr/1/10",
+        "sourceElements": [
+          {
+            "id": "#/local_ocr/1/10",
+            "text": "Transit Fare 04/04/2025",
+            "box": {
+              "left": 45.026486168334316,
+              "top": 320.4,
+              "right": 354.80871100647437,
+              "bottom": 328.68
+            }
+          },
+          {
+            "id": "#/local_ocr/1/14",
+            "text": "20.00",
+            "box": {
+              "left": 410.64155385520894,
+              "top": 320.4,
+              "right": 437.65744555620955,
+              "bottom": 328.68
+            }
+          }
+        ],
+        "tableCellsOnPage": 0
+      },
+      "failureCategory": "COLLECTION_NOT_DISCOVERED",
+      "detail": "OCR contains the date and aligned amount; no Docling table cells on this page.",
+      "collectionDiscoveredOnPage": false,
+      "documentCollectionDiscovered": false,
+      "detectedTables": [],
+      "validation": "NOT_REACHED"
+    },
+    {
+      "document": "hold_bank_c",
+      "expected": {
+        "direction": "DEBIT",
+        "amount": 10,
+        "transactionDate": "2025-04-03",
+        "description": "Transit Fare"
+      },
+      "actualExact": null,
+      "originalReportedExact": false,
+      "location": {
+        "page": 1,
+        "dateSourceId": "#/local_ocr/1/10",
+        "sourceElements": [
+          {
+            "id": "#/local_ocr/1/10",
+            "text": "Transit Fare 04/03/2025",
+            "box": {
+              "left": 45.38669805768099,
+              "top": 297.0,
+              "right": 354.80871100647437,
+              "bottom": 305.28
+            }
+          },
+          {
+            "id": "#/local_ocr/1/14",
+            "text": "10.00",
+            "box": {
+              "left": 411.0017657445556,
+              "top": 297.36,
+              "right": 437.29723366686284,
+              "bottom": 305.28
+            }
+          }
+        ],
+        "tableCellsOnPage": 0
+      },
+      "failureCategory": "COLLECTION_NOT_DISCOVERED",
+      "detail": "OCR contains the date and aligned amount; no Docling table cells on this page.",
+      "collectionDiscoveredOnPage": false,
+      "documentCollectionDiscovered": false,
+      "detectedTables": [],
+      "validation": "NOT_REACHED"
+    },
+    {
+      "document": "hold_bank_c",
+      "expected": {
+        "direction": "DEBIT",
+        "amount": 20,
+        "transactionDate": "2025-04-04",
+        "description": "Transit Fare"
+      },
+      "actualExact": null,
+      "originalReportedExact": false,
+      "location": {
+        "page": 1,
+        "dateSourceId": "#/local_ocr/1/11",
+        "sourceElements": [
+          {
+            "id": "#/local_ocr/1/11",
+            "text": "Transit Fare 04/04/2025",
+            "box": {
+              "left": 45.38669805768099,
+              "top": 320.04,
+              "right": 354.80871100647437,
+              "bottom": 327.96
+            }
+          },
+          {
+            "id": "#/local_ocr/1/15",
+            "text": "20.00",
+            "box": {
+              "left": 410.64155385520894,
+              "top": 320.4,
+              "right": 437.29723366686284,
+              "bottom": 327.96
+            }
+          }
+        ],
+        "tableCellsOnPage": 0
+      },
+      "failureCategory": "COLLECTION_NOT_DISCOVERED",
+      "detail": "OCR contains the date and aligned amount; no Docling table cells on this page.",
+      "collectionDiscoveredOnPage": false,
+      "documentCollectionDiscovered": false,
+      "detectedTables": [],
+      "validation": "NOT_REACHED"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "version": "payslips-layout-v1",
+  "source": "https://github.com/buthaya/payslips",
+  "revision": "ec64d17fa94d876b1834760594340a058dac5106",
+  "license": "MIT",
+  "modality": "anonymized text and layout; no original images",
+  "splitPolicy": "upstream test is final holdout; upstream train grouped by customer, hash bucket 0 for validation",
+  "limitations": [
+    "No transaction labels or bank statements",
+    "Template identity unavailable",
+    "PDFs are rendered derivatives, not original documents"
+  ],
+  "splits": {
+    "development": {
+      "pages": 455,
+      "customerGroups": 66,
+      "sha256": "87525df4f511dd66acfe74f97e9f08ef1518886ffb354735460c1ae83515c43b"
+    },
+    "validation": {
+      "pages": 30,
+      "customerGroups": 11,
+      "sha256": "61b4525ac83fe1ca55e1a3587bef79abb93ee79c604672e8d7b4b8c757e32a3f"
+    },
+    "holdout": {
+      "pages": 126,
+      "customerGroups": 22,
+      "sha256": "9046e191fb7ca92d1ac1f03a141898b16c96a5353c5108fbefa0770b84314514"
+    }
+  }
+}

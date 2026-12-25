@@ -1,0 +1,283 @@
+{
+  "datasetVersion": "phase16-regression",
+  "documents": 6,
+  "counts": {
+    "classificationCorrect": 6,
+    "scalarExpected": 37,
+    "scalarCorrect": 33,
+    "scalarEmitted": 33,
+    "failed": 0,
+    "tx_expected": 8,
+    "tx_predicted": 2,
+    "tx_tp": 2,
+    "tx_fp": 0,
+    "tx_fn": 6,
+    "tx_duplicateCount": 0,
+    "collectionsExpected": 3,
+    "collectionsDiscovered": 1,
+    "completeCollections": 0,
+    "incorrectCompleteCollections": 0,
+    "boundaryEvaluated": 3,
+    "boundaryCorrect": 0
+  },
+  "scalar": {
+    "precision": 1.0,
+    "recall": 0.8918918918918919,
+    "f1": 0.9428571428571428,
+    "incorrect": 0,
+    "missing": 4
+  },
+  "transactions": {
+    "precision": 1.0,
+    "recall": 0.25,
+    "f1": 0.4,
+    "precisionWilson95": [
+      0.3424,
+      1
+    ],
+    "recallWilson95": [
+      0.0715,
+      0.5907
+    ],
+    "verifiedCompletenessRate": 0.0,
+    "boundaryPageSpanAccuracy": 0.0,
+    "collectionDiscoveryRecall": 0.3333333333333333,
+    "meanDocumentRecall": 0.16666666666666666
+  },
+  "classification": {
+    "accuracy": 1.0,
+    "confusionMatrix": {
+      "BANK_STATEMENT": {
+        "BANK_STATEMENT": 3
+      },
+      "PAYSTUB": {
+        "PAYSTUB": 3
+      }
+    },
+    "perClass": {
+      "BANK_STATEMENT": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 3
+      },
+      "PAYSTUB": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 3
+      }
+    }
+  },
+  "operations": {
+    "measuredDocuments": 0,
+    "retryRate": null,
+    "failureRate": null,
+    "medianLatencyMs": null,
+    "costPerDocument": null
+  },
+  "perDocument": [
+    {
+      "id": "hold_bank_a",
+      "expectedType": "BANK_STATEMENT",
+      "actualType": "BANK_STATEMENT",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 6,
+        "correct": 5,
+        "incorrect": 0,
+        "missing": 1
+      },
+      "transactions": {
+        "expected": 4,
+        "predicted": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "exactMatchRate": 0.5,
+        "fieldAccuracy": 0.5,
+        "duplicateCount": 0,
+        "duplicateRate": 0.0,
+        "falsePositiveRate": 0.0
+      },
+      "collectionDiscovered": true,
+      "verifiedComplete": false,
+      "boundaryPageSpan": {
+        "expected": [
+          1,
+          2
+        ],
+        "detected": [
+          2,
+          2
+        ],
+        "correct": false
+      },
+      "collectionStatus": "UNKNOWN"
+    },
+    {
+      "id": "hold_bank_b",
+      "expectedType": "BANK_STATEMENT",
+      "actualType": "BANK_STATEMENT",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 6,
+        "correct": 5,
+        "incorrect": 0,
+        "missing": 1
+      },
+      "transactions": {
+        "expected": 2,
+        "predicted": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "exactMatchRate": 0.0,
+        "fieldAccuracy": 0.0,
+        "duplicateCount": 0,
+        "duplicateRate": null,
+        "falsePositiveRate": null
+      },
+      "collectionDiscovered": false,
+      "verifiedComplete": false,
+      "boundaryPageSpan": {
+        "expected": [
+          1,
+          1
+        ],
+        "detected": null,
+        "correct": false
+      },
+      "collectionStatus": "UNKNOWN"
+    },
+    {
+      "id": "hold_bank_c",
+      "expectedType": "BANK_STATEMENT",
+      "actualType": "BANK_STATEMENT",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 4,
+        "incorrect": 0,
+        "missing": 1
+      },
+      "transactions": {
+        "expected": 2,
+        "predicted": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "exactMatchRate": 0.0,
+        "fieldAccuracy": 0.0,
+        "duplicateCount": 0,
+        "duplicateRate": null,
+        "falsePositiveRate": null
+      },
+      "collectionDiscovered": false,
+      "verifiedComplete": false,
+      "boundaryPageSpan": {
+        "expected": [
+          1,
+          1
+        ],
+        "detected": null,
+        "correct": false
+      },
+      "collectionStatus": "UNKNOWN"
+    },
+    {
+      "id": "hold_pay_a",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 7,
+        "correct": 7,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "transactions": {
+        "expected": 0,
+        "predicted": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exactMatchRate": null,
+        "fieldAccuracy": null,
+        "duplicateCount": 0,
+        "duplicateRate": null,
+        "falsePositiveRate": null
+      },
+      "collectionStatus": "UNKNOWN"
+    },
+    {
+      "id": "hold_pay_b",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 7,
+        "correct": 6,
+        "incorrect": 0,
+        "missing": 1
+      },
+      "transactions": {
+        "expected": 0,
+        "predicted": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exactMatchRate": null,
+        "fieldAccuracy": null,
+        "duplicateCount": 0,
+        "duplicateRate": null,
+        "falsePositiveRate": null
+      },
+      "collectionStatus": "UNKNOWN"
+    },
+    {
+      "id": "hold_pay_c",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 6,
+        "correct": 6,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "transactions": {
+        "expected": 0,
+        "predicted": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "exactMatchRate": null,
+        "fieldAccuracy": null,
+        "duplicateCount": 0,
+        "duplicateRate": null,
+        "falsePositiveRate": null
+      },
+      "collectionStatus": "UNKNOWN"
+    }
+  ],
+  "matching": "Exact date, normalized description, amount magnitude and direction, with multiset counts. Partial matches are diagnostic and require a unique date plus description or amount."
+}

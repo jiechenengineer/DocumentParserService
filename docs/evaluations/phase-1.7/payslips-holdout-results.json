@@ -1,0 +1,2223 @@
+{
+  "datasetVersion": "payslips-holdout",
+  "documents": 126,
+  "counts": {
+    "classificationCorrect": 104,
+    "scalarExpected": 352,
+    "scalarCorrect": 13,
+    "scalarEmitted": 16,
+    "failed": 22,
+    "humanReview": 104
+  },
+  "scalar": {
+    "exactMatchAccuracy": 0.036931818181818184,
+    "precision": 0.8125,
+    "recall": 0.036931818181818184,
+    "f1": 0.07065217391304349,
+    "unsupportedValueRejectionRate": null,
+    "incorrect": 3,
+    "missing": 336
+  },
+  "transactions": {
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "precisionWilson95": null,
+    "recallWilson95": null,
+    "verifiedCompletenessRate": null,
+    "boundaryPageSpanAccuracy": null,
+    "collectionDiscoveryRecall": null,
+    "meanDocumentRecall": null
+  },
+  "classification": {
+    "accuracy": 0.8253968253968254,
+    "confusionMatrix": {
+      "PAYSTUB": {
+        "PAYSTUB": 104,
+        "UNDETERMINED": 22
+      },
+      "UNDETERMINED": {}
+    },
+    "perClass": {
+      "PAYSTUB": {
+        "precision": 1.0,
+        "recall": 0.8253968253968254,
+        "f1": 0.9043478260869565,
+        "support": 126
+      },
+      "UNDETERMINED": {
+        "precision": 0.0,
+        "recall": null,
+        "f1": null,
+        "support": 0
+      }
+    }
+  },
+  "byDocumentType": {
+    "PAYSTUB": {
+      "documents": 126,
+      "classificationAccuracy": 0.8253968253968254,
+      "transactionPrecision": null,
+      "transactionRecall": null,
+      "transactionF1": null
+    }
+  },
+  "byLayout": {},
+  "payrollCollections": {},
+  "operations": {
+    "measuredDocuments": 126,
+    "humanReviewRate": 0.8253968253968254,
+    "humanCorrectionRate": null,
+    "retryRate": 0.0,
+    "retrySuccessRate": null,
+    "failureRate": 0.1746031746031746,
+    "medianLatencyMs": 23561,
+    "p95LatencyMs": 46849,
+    "costPerDocument": null
+  },
+  "perDocument": [
+    {
+      "id": "holdout-0000",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 1,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 1
+      },
+      "processing": {
+        "elapsedMs": 31688,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0001",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 1,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 1
+      },
+      "processing": {
+        "elapsedMs": 20517,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0002",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 42226,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0003",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 41963,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0004",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 4,
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 3
+      },
+      "processing": {
+        "elapsedMs": 44205,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0005",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 42704,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0006",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 37254,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0007",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 34873,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0008",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 70653,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0009",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 36014,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0010",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 75075,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0011",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 24553,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0012",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 3,
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 27950,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0013",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 3,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 3
+      },
+      "processing": {
+        "elapsedMs": 29877,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0014",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 1,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 1
+      },
+      "processing": {
+        "elapsedMs": 32410,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0015",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 26272,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0016",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 1
+      },
+      "processing": {
+        "elapsedMs": 29287,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0017",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 28775,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0018",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 32982,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0019",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 29524,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0020",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 1,
+        "missing": 1
+      },
+      "processing": {
+        "elapsedMs": 34663,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0021",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 33892,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0022",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 27970,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0023",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 32864,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0024",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 31890,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0025",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 1
+      },
+      "processing": {
+        "elapsedMs": 33362,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0026",
+      "expectedType": "PAYSTUB",
+      "actualType": "UNDETERMINED",
+      "httpStatus": 422,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 11243,
+        "retried": false,
+        "terminalFailure": true
+      }
+    },
+    {
+      "id": "holdout-0027",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 21536,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0028",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 33920,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0029",
+      "expectedType": "PAYSTUB",
+      "actualType": "UNDETERMINED",
+      "httpStatus": 422,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 19669,
+        "retried": false,
+        "terminalFailure": true
+      }
+    },
+    {
+      "id": "holdout-0030",
+      "expectedType": "PAYSTUB",
+      "actualType": "UNDETERMINED",
+      "httpStatus": 422,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 12695,
+        "retried": false,
+        "terminalFailure": true
+      }
+    },
+    {
+      "id": "holdout-0031",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 4,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 35625,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0032",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 3,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 3
+      },
+      "processing": {
+        "elapsedMs": 35980,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0033",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 40700,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0034",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 4,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 43256,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0035",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 29183,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0036",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 3,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 3
+      },
+      "processing": {
+        "elapsedMs": 48156,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0037",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 4,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 42916,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0038",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 4,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 47833,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0039",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 29553,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0040",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 4,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 25732,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0041",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 4,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 26901,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0042",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 28842,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0043",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 28550,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0044",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 3,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 3
+      },
+      "processing": {
+        "elapsedMs": 22309,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0045",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 19924,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0046",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 33103,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0047",
+      "expectedType": "PAYSTUB",
+      "actualType": "UNDETERMINED",
+      "httpStatus": 422,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 8556,
+        "retried": false,
+        "terminalFailure": true
+      }
+    },
+    {
+      "id": "holdout-0048",
+      "expectedType": "PAYSTUB",
+      "actualType": "UNDETERMINED",
+      "httpStatus": 422,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 22832,
+        "retried": false,
+        "terminalFailure": true
+      }
+    },
+    {
+      "id": "holdout-0049",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 16798,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0050",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 28870,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0051",
+      "expectedType": "PAYSTUB",
+      "actualType": "UNDETERMINED",
+      "httpStatus": 422,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 10047,
+        "retried": false,
+        "terminalFailure": true
+      }
+    },
+    {
+      "id": "holdout-0052",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 4,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 22689,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0053",
+      "expectedType": "PAYSTUB",
+      "actualType": "UNDETERMINED",
+      "httpStatus": 422,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 10039,
+        "retried": false,
+        "terminalFailure": true
+      }
+    },
+    {
+      "id": "holdout-0054",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 16868,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0055",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 20248,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0056",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 19198,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0057",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 21721,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0058",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 21380,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0059",
+      "expectedType": "PAYSTUB",
+      "actualType": "UNDETERMINED",
+      "httpStatus": 422,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 5030,
+        "retried": false,
+        "terminalFailure": true
+      }
+    },
+    {
+      "id": "holdout-0060",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 15674,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0061",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 22040,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0062",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 21911,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0063",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 21795,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0064",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 4,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 21202,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0065",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 3,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 3
+      },
+      "processing": {
+        "elapsedMs": 22087,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0066",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 24316,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0067",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 4,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 24021,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0068",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 1,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 22309,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0069",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 21452,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0070",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 23570,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0071",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 23561,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0072",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 1,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 22080,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0073",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 22126,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0074",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 20240,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0075",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 22241,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0076",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 4,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 24651,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0077",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 3,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 3
+      },
+      "processing": {
+        "elapsedMs": 23983,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0078",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 24564,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0079",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 25178,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0080",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 25291,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0081",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 4,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 21702,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0082",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 4,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 22630,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0083",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 23278,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0084",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 19304,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0085",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 21419,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0086",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 19683,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0087",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 24922,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0088",
+      "expectedType": "PAYSTUB",
+      "actualType": "UNDETERMINED",
+      "httpStatus": 422,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 5016,
+        "retried": false,
+        "terminalFailure": true
+      }
+    },
+    {
+      "id": "holdout-0089",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 20540,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0090",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 17024,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0091",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 3,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 3
+      },
+      "processing": {
+        "elapsedMs": 25236,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0092",
+      "expectedType": "PAYSTUB",
+      "actualType": "UNDETERMINED",
+      "httpStatus": 422,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 5027,
+        "retried": false,
+        "terminalFailure": true
+      }
+    },
+    {
+      "id": "holdout-0093",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 19716,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0094",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 16511,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0095",
+      "expectedType": "PAYSTUB",
+      "actualType": "UNDETERMINED",
+      "httpStatus": 422,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 5026,
+        "retried": false,
+        "terminalFailure": true
+      }
+    },
+    {
+      "id": "holdout-0096",
+      "expectedType": "PAYSTUB",
+      "actualType": "UNDETERMINED",
+      "httpStatus": 422,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 5013,
+        "retried": false,
+        "terminalFailure": true
+      }
+    },
+    {
+      "id": "holdout-0097",
+      "expectedType": "PAYSTUB",
+      "actualType": "UNDETERMINED",
+      "httpStatus": 422,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 5031,
+        "retried": false,
+        "terminalFailure": true
+      }
+    },
+    {
+      "id": "holdout-0098",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 1
+      },
+      "processing": {
+        "elapsedMs": 11491,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0099",
+      "expectedType": "PAYSTUB",
+      "actualType": "UNDETERMINED",
+      "httpStatus": 422,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 5030,
+        "retried": false,
+        "terminalFailure": true
+      }
+    },
+    {
+      "id": "holdout-0100",
+      "expectedType": "PAYSTUB",
+      "actualType": "UNDETERMINED",
+      "httpStatus": 422,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 10019,
+        "retried": false,
+        "terminalFailure": true
+      }
+    },
+    {
+      "id": "holdout-0101",
+      "expectedType": "PAYSTUB",
+      "actualType": "UNDETERMINED",
+      "httpStatus": 422,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 5036,
+        "retried": false,
+        "terminalFailure": true
+      }
+    },
+    {
+      "id": "holdout-0102",
+      "expectedType": "PAYSTUB",
+      "actualType": "UNDETERMINED",
+      "httpStatus": 422,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 10038,
+        "retried": false,
+        "terminalFailure": true
+      }
+    },
+    {
+      "id": "holdout-0103",
+      "expectedType": "PAYSTUB",
+      "actualType": "UNDETERMINED",
+      "httpStatus": 422,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 10014,
+        "retried": false,
+        "terminalFailure": true
+      }
+    },
+    {
+      "id": "holdout-0104",
+      "expectedType": "PAYSTUB",
+      "actualType": "UNDETERMINED",
+      "httpStatus": 422,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 10017,
+        "retried": false,
+        "terminalFailure": true
+      }
+    },
+    {
+      "id": "holdout-0105",
+      "expectedType": "PAYSTUB",
+      "actualType": "UNDETERMINED",
+      "httpStatus": 422,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 10018,
+        "retried": false,
+        "terminalFailure": true
+      }
+    },
+    {
+      "id": "holdout-0106",
+      "expectedType": "PAYSTUB",
+      "actualType": "UNDETERMINED",
+      "httpStatus": 422,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 10039,
+        "retried": false,
+        "terminalFailure": true
+      }
+    },
+    {
+      "id": "holdout-0107",
+      "expectedType": "PAYSTUB",
+      "actualType": "UNDETERMINED",
+      "httpStatus": 422,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 5013,
+        "retried": false,
+        "terminalFailure": true
+      }
+    },
+    {
+      "id": "holdout-0108",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 3,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 3
+      },
+      "processing": {
+        "elapsedMs": 20367,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0109",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 25695,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0110",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 16962,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0111",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 17091,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0112",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 12899,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0113",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 43492,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0114",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 46849,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0115",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 43536,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0116",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 44034,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0117",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 47936,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0118",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 48031,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0119",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 43463,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0120",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 42516,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0121",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 43127,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0122",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 4,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 12378,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0123",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 4,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 13979,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0124",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 3,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 3
+      },
+      "processing": {
+        "elapsedMs": 14209,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "holdout-0125",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 36626,
+        "retried": false,
+        "terminalFailure": false
+      }
+    }
+  ],
+  "matching": "Exact date, normalized description, amount magnitude and direction, with multiset counts. Partial matches are diagnostic and require a unique date plus description or amount."
+}

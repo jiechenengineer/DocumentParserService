@@ -1,0 +1,591 @@
+{
+  "datasetVersion": "payslips-validation",
+  "documents": 30,
+  "counts": {
+    "classificationCorrect": 27,
+    "scalarExpected": 89,
+    "scalarCorrect": 6,
+    "scalarEmitted": 6,
+    "failed": 3,
+    "humanReview": 27
+  },
+  "scalar": {
+    "exactMatchAccuracy": 0.06741573033707865,
+    "precision": 1.0,
+    "recall": 0.06741573033707865,
+    "f1": 0.12631578947368421,
+    "unsupportedValueRejectionRate": null,
+    "incorrect": 0,
+    "missing": 83
+  },
+  "transactions": {
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "precisionWilson95": null,
+    "recallWilson95": null,
+    "verifiedCompletenessRate": null,
+    "boundaryPageSpanAccuracy": null,
+    "collectionDiscoveryRecall": null,
+    "meanDocumentRecall": null
+  },
+  "classification": {
+    "accuracy": 0.9,
+    "confusionMatrix": {
+      "PAYSTUB": {
+        "UNDETERMINED": 3,
+        "PAYSTUB": 27
+      },
+      "UNDETERMINED": {}
+    },
+    "perClass": {
+      "PAYSTUB": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1": 0.9473684210526316,
+        "support": 30
+      },
+      "UNDETERMINED": {
+        "precision": 0.0,
+        "recall": null,
+        "f1": null,
+        "support": 0
+      }
+    }
+  },
+  "byDocumentType": {
+    "PAYSTUB": {
+      "documents": 30,
+      "classificationAccuracy": 0.9,
+      "transactionPrecision": null,
+      "transactionRecall": null,
+      "transactionF1": null
+    }
+  },
+  "byLayout": {},
+  "payrollCollections": {},
+  "operations": {
+    "measuredDocuments": 30,
+    "humanReviewRate": 0.9,
+    "humanCorrectionRate": null,
+    "retryRate": 0.0,
+    "retrySuccessRate": null,
+    "failureRate": 0.1,
+    "medianLatencyMs": 30182,
+    "p95LatencyMs": 42211,
+    "costPerDocument": null
+  },
+  "perDocument": [
+    {
+      "id": "validation-0000",
+      "expectedType": "PAYSTUB",
+      "actualType": "UNDETERMINED",
+      "httpStatus": 422,
+      "scalar": {
+        "expected": 3,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 3
+      },
+      "processing": {
+        "elapsedMs": 30039,
+        "retried": false,
+        "terminalFailure": true
+      }
+    },
+    {
+      "id": "validation-0001",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 4,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 18566,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "validation-0002",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 3,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 3
+      },
+      "processing": {
+        "elapsedMs": 36855,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "validation-0003",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 4,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 39053,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "validation-0004",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 1,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 1
+      },
+      "processing": {
+        "elapsedMs": 39961,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "validation-0005",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 37320,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "validation-0006",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 41905,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "validation-0007",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 39492,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "validation-0008",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 5
+      },
+      "processing": {
+        "elapsedMs": 42211,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "validation-0009",
+      "expectedType": "PAYSTUB",
+      "actualType": "UNDETERMINED",
+      "httpStatus": 422,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 20663,
+        "retried": false,
+        "terminalFailure": true
+      }
+    },
+    {
+      "id": "validation-0010",
+      "expectedType": "PAYSTUB",
+      "actualType": "UNDETERMINED",
+      "httpStatus": 422,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 27530,
+        "retried": false,
+        "terminalFailure": true
+      }
+    },
+    {
+      "id": "validation-0011",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 2,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 26219,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "validation-0012",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 2,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 25954,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "validation-0013",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 4,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 32236,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "validation-0014",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 5,
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 30182,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "validation-0015",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 4,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 35181,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "validation-0016",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 3,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 3
+      },
+      "processing": {
+        "elapsedMs": 31923,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "validation-0017",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 3,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 3
+      },
+      "processing": {
+        "elapsedMs": 27555,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "validation-0018",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 3,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 3
+      },
+      "processing": {
+        "elapsedMs": 41209,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "validation-0019",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 4,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 17206,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "validation-0020",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 4,
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 3
+      },
+      "processing": {
+        "elapsedMs": 13975,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "validation-0021",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 0
+      },
+      "processing": {
+        "elapsedMs": 28222,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "validation-0022",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 43334,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "validation-0023",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 4,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 29697,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "validation-0024",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 2,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 2
+      },
+      "processing": {
+        "elapsedMs": 32044,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "validation-0025",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 3,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 3
+      },
+      "processing": {
+        "elapsedMs": 37842,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "validation-0026",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 4,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 23426,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "validation-0027",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 3,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 3
+      },
+      "processing": {
+        "elapsedMs": 28007,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "validation-0028",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 4,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 18111,
+        "retried": false,
+        "terminalFailure": false
+      }
+    },
+    {
+      "id": "validation-0029",
+      "expectedType": "PAYSTUB",
+      "actualType": "PAYSTUB",
+      "httpStatus": 200,
+      "scalar": {
+        "expected": 4,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 4
+      },
+      "processing": {
+        "elapsedMs": 25612,
+        "retried": false,
+        "terminalFailure": false
+      }
+    }
+  ],
+  "matching": "Exact date, normalized description, amount magnitude and direction, with multiset counts. Partial matches are diagnostic and require a unique date plus description or amount."
+}

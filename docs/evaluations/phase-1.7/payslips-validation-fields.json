@@ -1,0 +1,24 @@
+{
+  "endDate": {
+    "expected": 18,
+    "missing": 18
+  },
+  "grossEarnings": {
+    "expected": 19,
+    "missing": 17,
+    "correct": 2
+  },
+  "netPay": {
+    "expected": 25,
+    "missing": 21,
+    "correct": 4
+  },
+  "payDate": {
+    "expected": 19,
+    "missing": 19
+  },
+  "startDate": {
+    "expected": 8,
+    "missing": 8
+  }
+}

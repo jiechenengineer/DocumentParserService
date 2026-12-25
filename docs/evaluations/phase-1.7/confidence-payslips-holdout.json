@@ -1,0 +1,112 @@
+{
+  "dataset": "payslips-holdout",
+  "signals": {
+    "classification": {
+      "count": 104,
+      "reliability": [
+        {
+          "signal": 1.0,
+          "count": 104,
+          "correct": 104,
+          "observedAccuracy": 1.0
+        }
+      ],
+      "thresholds": [
+        {
+          "threshold": 0,
+          "precision": 1.0,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.0,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 0.25,
+          "precision": 1.0,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.0,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 0.5,
+          "precision": 1.0,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.0,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 0.75,
+          "precision": 1.0,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.0,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 1,
+          "precision": 1.0,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.0,
+          "falseRejectionRate": 0.0
+        }
+      ],
+      "leaveOneDocumentOut": {
+        "count": 104,
+        "brier": 0.0,
+        "ece": 0.0
+      }
+    },
+    "scalar": {
+      "count": 16,
+      "reliability": [
+        {
+          "signal": 1.0,
+          "count": 16,
+          "correct": 13,
+          "observedAccuracy": 0.8125
+        }
+      ],
+      "thresholds": [
+        {
+          "threshold": 0,
+          "precision": 0.8125,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.1875,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 0.25,
+          "precision": 0.8125,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.1875,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 0.5,
+          "precision": 0.8125,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.1875,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 0.75,
+          "precision": 0.8125,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.1875,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 1,
+          "precision": 0.8125,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.1875,
+          "falseRejectionRate": 0.0
+        }
+      ],
+      "leaveOneDocumentOut": {
+        "count": 16,
+        "brier": 0.17333333333333334,
+        "ece": 0.32499999999999996
+      }
+    }
+  },
+  "limits": "Signals are evidence heuristics, not probabilities. Thresholds describe observed candidates only. Brier and ECE use empirical leave-one-document-out bins; sparse bins abstain. No routing thresholds are changed."
+}

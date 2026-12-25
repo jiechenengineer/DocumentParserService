@@ -1,0 +1,277 @@
+{
+  "dataset": "development",
+  "signals": {
+    "classification": {
+      "count": 12,
+      "reliability": [
+        {
+          "signal": 1.0,
+          "count": 12,
+          "correct": 12,
+          "observedAccuracy": 1.0
+        }
+      ],
+      "thresholds": [
+        {
+          "threshold": 0,
+          "precision": 1.0,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.0,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 0.25,
+          "precision": 1.0,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.0,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 0.5,
+          "precision": 1.0,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.0,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 0.75,
+          "precision": 1.0,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.0,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 1,
+          "precision": 1.0,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.0,
+          "falseRejectionRate": 0.0
+        }
+      ],
+      "leaveOneDocumentOut": {
+        "count": 12,
+        "brier": 0.0,
+        "ece": 0.0
+      }
+    },
+    "collectionDiscovery": {
+      "count": 12,
+      "reliability": [
+        {
+          "signal": 0.0,
+          "count": 6,
+          "correct": 0,
+          "observedAccuracy": 0.0
+        },
+        {
+          "signal": 1.0,
+          "count": 6,
+          "correct": 6,
+          "observedAccuracy": 1.0
+        }
+      ],
+      "thresholds": [
+        {
+          "threshold": 0,
+          "precision": 0.5,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.5,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 0.25,
+          "precision": 1.0,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.0,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 0.5,
+          "precision": 1.0,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.0,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 0.75,
+          "precision": 1.0,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.0,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 1,
+          "precision": 1.0,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.0,
+          "falseRejectionRate": 0.0
+        }
+      ],
+      "leaveOneDocumentOut": {
+        "count": 12,
+        "brier": 0.0,
+        "ece": 0.0
+      }
+    },
+    "scalar": {
+      "count": 39,
+      "reliability": [
+        {
+          "signal": 1.0,
+          "count": 39,
+          "correct": 39,
+          "observedAccuracy": 1.0
+        }
+      ],
+      "thresholds": [
+        {
+          "threshold": 0,
+          "precision": 1.0,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.0,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 0.25,
+          "precision": 1.0,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.0,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 0.5,
+          "precision": 1.0,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.0,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 0.75,
+          "precision": 1.0,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.0,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 1,
+          "precision": 1.0,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.0,
+          "falseRejectionRate": 0.0
+        }
+      ],
+      "leaveOneDocumentOut": {
+        "count": 39,
+        "brier": 0.0,
+        "ece": 0.0
+      }
+    },
+    "transactionField": {
+      "count": 248,
+      "reliability": [
+        {
+          "signal": 1.0,
+          "count": 248,
+          "correct": 248,
+          "observedAccuracy": 1.0
+        }
+      ],
+      "thresholds": [
+        {
+          "threshold": 0,
+          "precision": 1.0,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.0,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 0.25,
+          "precision": 1.0,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.0,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 0.5,
+          "precision": 1.0,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.0,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 0.75,
+          "precision": 1.0,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.0,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 1,
+          "precision": 1.0,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.0,
+          "falseRejectionRate": 0.0
+        }
+      ],
+      "leaveOneDocumentOut": {
+        "count": 248,
+        "brier": 0.0,
+        "ece": 0.0
+      }
+    },
+    "transactionRecord": {
+      "count": 64,
+      "reliability": [
+        {
+          "signal": 1.0,
+          "count": 64,
+          "correct": 62,
+          "observedAccuracy": 0.96875
+        }
+      ],
+      "thresholds": [
+        {
+          "threshold": 0,
+          "precision": 0.96875,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.03125,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 0.25,
+          "precision": 0.96875,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.03125,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 0.5,
+          "precision": 0.96875,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.03125,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 0.75,
+          "precision": 0.96875,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.03125,
+          "falseRejectionRate": 0.0
+        },
+        {
+          "threshold": 1,
+          "precision": 0.96875,
+          "candidateRecall": 1.0,
+          "falseAcceptanceRate": 0.03125,
+          "falseRejectionRate": 0.0
+        }
+      ],
+      "leaveOneDocumentOut": {
+        "count": 64,
+        "brier": 0.03136471813160741,
+        "ece": 0.05545534324138442
+      }
+    }
+  },
+  "limits": "Signals are evidence heuristics, not probabilities. Thresholds describe observed candidates only. Brier and ECE use empirical leave-one-document-out bins; sparse bins abstain. No routing thresholds are changed."
+}

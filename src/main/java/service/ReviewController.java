@@ -20,6 +20,8 @@ import org.springframework.web.server.ResponseStatusException;
 class ReviewController {
     enum Decision { ACCEPT, CORRECT, MISSING, UNSUPPORTED, UNREADABLE, RESOLVE_CONFLICT, CONFIRM_COLLECTION_COMPLETE }
     record Request(Decision decision,String path,JsonNode value,Integer candidateIndex,String reason,String reviewer) {}
+    enum Lifecycle { START, APPROVE, CORRECT, REJECT, REOPEN }
+    record Transition(Lifecycle action,String reason,String reviewer) {}
     private final DiagnosticStore store;
     private final ObjectMapper json;
     ReviewController(DiagnosticStore store,ObjectMapper json) { this.store=store; this.json=json; }
@@ -46,11 +48,14 @@ class ReviewController {
         result.put("fieldDiagnostics",n.path("fields"));
         result.put("sourceElements",sources);
         result.put("collectionAssessment",n.path("collectionAssessment"));
-        result.put("reviewDecisions",readDecisions(id));
-        result.put("reviewState","SEPARATE_FROM_MACHINE_ASSESSMENT");
+        var history=readHistory(id);
+        result.put("reviewDecisions",history.stream().filter(e->!e.path("kind").asText().equals("LIFECYCLE")).toList());
+        result.put("reviewHistory",history);
+        result.put("reviewRevision",history.size());
+        result.put("reviewState",state(history));
         return result;
     }
-    private List<JsonNode> readDecisions(UUID id) {
+    private List<JsonNode> readHistory(UUID id) {
         Path dir=decisions(id);
         if(!Files.exists(dir)) return List.of();
         try(var files=Files.list(dir)) {
@@ -62,8 +67,40 @@ class ReviewController {
             return entries;
         } catch(IOException e) { throw new ResponseStatusException(HttpStatus.INTERNAL_SERVER_ERROR,"Review history unavailable",e); }
     }
+    private String state(List<JsonNode> history) {
+        return history.isEmpty()?"PENDING":history.get(history.size()-1).path("reviewState").asText("IN_PROGRESS");
+    }
+    private ResponseEntity<?> replay(List<JsonNode> history,UUID submission,String kind,Object request) {
+        for(JsonNode entry:history) if(submission.toString().equals(entry.path("submissionId").asText())) {
+            if(!kind.equals(entry.path("kind").asText()) || !json.valueToTree(request).equals(entry.path("request")))
+                throw new ResponseStatusException(HttpStatus.CONFLICT,"Submission ID already used");
+            return ResponseEntity.ok(entry);
+        }
+        return null;
+    }
+    private void checkRevision(List<JsonNode> history,int revision) {
+        if(history.size()!=revision) throw new ResponseStatusException(HttpStatus.CONFLICT,"Review revision changed");
+    }
+    private int revision(String value) {
+        try { return Integer.parseInt(value.replace(String.valueOf((char)34),"")); }
+        catch(RuntimeException e) { throw bad("If-Match must contain the review revision"); }
+    }
     @PostMapping
-    ResponseEntity<?> decide(@PathVariable UUID id,@RequestBody Request request) {
+    ResponseEntity<?> decideRequest(@PathVariable UUID id,@RequestBody Request request,
+            @RequestHeader("Idempotency-Key") UUID submission,@RequestHeader("If-Match") String revision) {
+        return submitDecision(id,request,submission,revision(revision));
+    }
+    // Convenience entry point for in-process callers and existing tests.
+    synchronized ResponseEntity<?> decide(UUID id,Request request) {
+        return submitDecision(id,request,UUID.randomUUID(),readHistory(id).size());
+    }
+    synchronized ResponseEntity<?> submitDecision(UUID id,Request request,UUID submission,int revision) {
+        var history=readHistory(id);
+        var replay=replay(history,submission,"DECISION",request);
+        if(replay!=null) return replay;
+        checkRevision(history,revision);
+        if(Set.of("APPROVED","CORRECTED","REJECTED").contains(state(history)))
+            throw new ResponseStatusException(HttpStatus.CONFLICT,"Reopen the review first");
         JsonNode snapshot=snapshot(id);
         if(request==null || request.decision()==null || request.path()==null ||
            !request.path().matches("[a-zA-Z][a-zA-Z0-9]*(/[a-zA-Z0-9]+)*"))
@@ -87,10 +124,45 @@ class ReviewController {
         if((request.decision()==Decision.CORRECT || request.decision()==Decision.RESOLVE_CONFLICT)
             && (request.reason()==null || request.reason().isBlank())) throw bad("A reason is required");
         var record=new LinkedHashMap<String,Object>();
+        record.put("machineTarget",field);
+        record.put("machineVerified",false);
+        return append(id,submission,revision,"DECISION","IN_PROGRESS",request,record);
+    }
+    @PostMapping("/lifecycle")
+    ResponseEntity<?> transitionRequest(@PathVariable UUID id,@RequestBody Transition request,
+            @RequestHeader("Idempotency-Key") UUID submission,@RequestHeader("If-Match") String revision) {
+        return transition(id,request,submission,revision(revision));
+    }
+    synchronized ResponseEntity<?> transition(UUID id,Transition request,UUID submission,int revision) {
+        snapshot(id);
+        if(request==null || request.action()==null) throw bad("A lifecycle action is required");
+        var history=readHistory(id);
+        var replay=replay(history,submission,"LIFECYCLE",request);
+        if(replay!=null) return replay;
+        checkRevision(history,revision);
+        String current=state(history);
+        String next=switch(request.action()) {
+            case START -> Set.of("PENDING","REOPENED").contains(current)?"IN_PROGRESS":null;
+            case APPROVE -> current.equals("IN_PROGRESS")?"APPROVED":null;
+            case CORRECT -> current.equals("IN_PROGRESS")?"CORRECTED":null;
+            case REJECT -> current.equals("IN_PROGRESS")?"REJECTED":null;
+            case REOPEN -> Set.of("APPROVED","CORRECTED","REJECTED").contains(current)?"REOPENED":null;
+        };
+        if(next==null) throw new ResponseStatusException(HttpStatus.CONFLICT,"Invalid review transition");
+        if(request.action()!=Lifecycle.START && (request.reason()==null || request.reason().isBlank()))
+            throw bad("A lifecycle reason is required");
+        if(request.action()==Lifecycle.CORRECT && history.stream().noneMatch(e->
+            Set.of("CORRECT","RESOLVE_CONFLICT").contains(e.path("request").path("decision").asText())))
+            throw bad("Record a correction before closing the review as corrected");
+        return append(id,submission,revision,"LIFECYCLE",next,request,new LinkedHashMap<>());
+    }
+    private ResponseEntity<?> append(UUID id,UUID submission,int revision,String kind,String state,
+                                      Object request,Map<String,Object> record) {
         UUID decisionId=UUID.randomUUID();
         record.put("decisionId",decisionId); record.put("documentId",id);
+        record.put("submissionId",submission); record.put("revision",revision+1);
+        record.put("kind",kind); record.put("reviewState",state);
         record.put("timestamp",Instant.now()); record.put("request",request);
-        record.put("machineTarget",field); record.put("machineVerified",false);
         Path dir=decisions(id),temp=null;
         try {
             Files.createDirectories(dir);

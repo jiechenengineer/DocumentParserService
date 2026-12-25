@@ -1,0 +1,28 @@
+{
+  "commit": "ced10fd422535be6db54c216b898e2f06d59d53e",
+  "dataset": {
+    "development": "starter-pack local files",
+    "syntheticRegression": "holdout/phase-1.6",
+    "fileCount": 38,
+    "sha256Manifest": "33539fd24ee2c18c9667fabb58bba19132a71ef9047c2a84733a1c7c7fdcf2b2"
+  },
+  "offline": {
+    "tests": 129,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 2
+  },
+  "development": {
+    "documents": 12,
+    "completed": 12,
+    "correctClassifications": 12,
+    "labeledMappedFields": 104,
+    "exactMatchFields": 39,
+    "incorrectExtractedValues": 0,
+    "shouldFailDocuments": 3,
+    "shouldFailAccepted": 0,
+    "shouldFailHttpErrors": 3
+  },
+  "integration": "mvn -Pintegration verify passed",
+  "evaluation": "mvn -Pevaluation verify passed"
+}

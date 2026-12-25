@@ -17,9 +17,16 @@ class DocumentController {
     private final Settings settings;
     private final DiagnosticStore diagnostics;
     private final JobStore jobs;
+    private final RetryExecutor retries;
     private final DocumentClassifier classifier=new DocumentClassifier();
     private final Semaphore slots, admission;
     DocumentController(DoclingClient docling,ModelClient model,Assessment assessment,Settings settings,DiagnosticStore diagnostics) {
+        this(docling,model,assessment,settings,diagnostics,new RetryExecutor(3,150,1500));
+    }
+    @org.springframework.beans.factory.annotation.Autowired
+    DocumentController(DoclingClient docling,ModelClient model,Assessment assessment,Settings settings,
+                       DiagnosticStore diagnostics,RetryExecutor retries) {
+        this.retries=retries;
         this.docling=docling; this.model=model; this.assessment=assessment; this.settings=settings;
         this.diagnostics=diagnostics; this.jobs=new JobStore(diagnostics);
         slots=new Semaphore(settings.concurrency(),true);
@@ -69,7 +76,10 @@ class DocumentController {
         else paths.addAll(DocumentClassifier.fields(requested));
         for(String path:paths) pending.put(path,Map.of("field",path,"status","NOT_EVALUATED","reason","PROCESSING_INCOMPLETE","candidates",List.of()));
         audit.put("fields",pending);
+        long started=System.nanoTime();
         ResponseEntity<?> response=process(file,requested,id,audit);
+        audit.put("processingMetrics",Map.of("elapsedMs",(System.nanoTime()-started)/1_000_000,
+            "httpStatus",response.getStatusCode().value()));
         audit.put("httpStatus",response.getStatusCode().value());
         audit.put("response",response.getBody());
         try {
@@ -90,6 +100,8 @@ class DocumentController {
     private ResponseEntity<?> process(MultipartFile file,Type requested,UUID id,Map<String,Object> audit) {
         if(!admission.tryAcquire()) { FailureLog.warn("CAPACITY_EXCEEDED"); return error(503,"CAPACITY_EXCEEDED"); }
         boolean acquired=false;
+        var attempts=new ArrayList<Map<String,Object>>();
+        audit.put("stageAttempts",attempts);
         String stage="ADMISSION";
         try {
             acquired=slots.tryAcquire(settings.deadline(),TimeUnit.SECONDS);
@@ -106,13 +118,13 @@ class DocumentController {
             } catch(java.io.IOException e) { FailureLog.error("INVALID_PDF",e); return error(422,"INVALID_PDF"); }
             if (!model.configured()) throw new ProcessingFailure("OLLAMA_NOT_CONFIGURED");
             stage="DOCLING";
-            Source original=docling.convert(file);
+            Source original=retries.run("DOCLING",()->docling.convert(file),attempts);
             PageOcr ocr=new PageOcr(bytes);
             List<Element> augmented=new ArrayList<>(original.elements());
             List<DocumentClassifier.Classification> imageClassifications=new ArrayList<>();
             for(int page=1;page<=pageCount;page++) {
                 if(!PageOcr.degraded(original.elements(),page)) continue;
-                var reading=ocr.page(page);
+                PageOcr.Page reading=readOcr(ocr,page,attempts);
                 var imageType=classifier.classifyImage(reading);
                 imageClassifications.add(imageType);
                 if(imageType.outcome()==DocumentClassifier.Outcome.SUPPORTED)
@@ -145,7 +157,8 @@ class DocumentController {
                     ? "DOCUMENT_TYPE_UNSUPPORTED" : "DOCUMENT_TYPE_UNDETERMINED");
             Type detected=classification.type();
             stage="MODEL";
-            var reply=model.extract(source,detected);
+            final Source modelSource=source;
+            var reply=retries.run("MODEL",()->model.extract(modelSource,detected),attempts);
             audit.put("modelReply",reply);
             if(!classifier.compatible(detected,reply))
                 return error(422,"DOCUMENT_SCHEMA_MISMATCH");
@@ -153,7 +166,7 @@ class DocumentController {
             if(detected==Type.PAYSTUB || detected==Type.BANK_STATEMENT) {
                 var collectionElements=new ArrayList<Element>(source.elements());
                 var ids=new HashSet<String>(); collectionElements.forEach(e->ids.add(e.id()));
-                for(int page=1;page<=pageCount;page++) for(Element e:ocr.page(page).elements())
+                for(int page=1;page<=pageCount;page++) for(Element e:readOcr(ocr,page,attempts).elements())
                     if(ids.add(e.id())) collectionElements.add(e);
                 source=new Source(pageCount,source.elements(),List.copyOf(collectionElements));
                 audit.put("collectionSourceElements",source.collectionElements());
@@ -187,6 +200,16 @@ class DocumentController {
             return error(503,code);
         }
         finally { if(acquired) slots.release(); admission.release(); }
+    }
+    private PageOcr.Page readOcr(PageOcr ocr,int page,List<Map<String,Object>> attempts) throws InterruptedException {
+        if(ocr.hasPage(page)) return ocr.page(page);
+        try {
+            return retries.run("OCR_PAGE_"+page,()->{
+                var reading=ocr.retryPage(page);
+                if(reading.outcome().equals("UNAVAILABLE")) throw new ProcessingFailure("OCR_UNAVAILABLE");
+                return reading;
+            },attempts);
+        } catch(ProcessingFailure e) { return ocr.page(page); }
     }
     private ResponseEntity<?> error(int status,String code) {
         if (status >= 400 && status < 500) FailureLog.warn(code);

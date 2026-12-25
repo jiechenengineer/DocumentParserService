@@ -526,7 +526,8 @@ ID="REPLACE_WITH_DOCUMENT_ID"
 curl -sS "http://127.0.0.1:8080/api/v1/documents/$ID/review"
 curl -o original.pdf "http://127.0.0.1:8080/api/v1/documents/$ID/review/original"
 curl -o page-1.png "http://127.0.0.1:8080/api/v1/documents/$ID/review/pages/1"
-curl -sS -H 'Content-Type: application/json' -d \
+curl -sS -H 'Content-Type: application/json' -H 'If-Match: 0' \
+  -H "Idempotency-Key: $(uuidgen)" -d \
   '{"decision":"CORRECT","path":"institutionName","value":"Example Bank","reason":"Read the institution label on page 1","reviewer":"reviewer-1"}' \
   "http://127.0.0.1:8080/api/v1/documents/$ID/review"
 ```
@@ -583,3 +584,76 @@ does not establish measured confidence. Provenance and grounding are not correct
 probabilities. No confidence threshold enables automatic acceptance.
 
 See [the Phase 1.6 report](docs/evaluations/phase-1.6/report.md) for results and limitations.
+
+## Phase 1.7 evaluation and review
+
+Build and recreate the API after changing source. The local Compose override uses
+the host Ollama instance.
+
+    APP_VERSION=phase-1.7 GIT_COMMIT=YOUR_COMMIT_OR_WORKTREE docker compose build api
+    docker compose up -d --no-deps --force-recreate api
+    curl -fsS http://127.0.0.1:8080/actuator/health
+
+Run the existing suites and development evaluation:
+
+    mvn test
+    mvn -Pintegration verify
+    mvn -Pevaluation verify
+    python3 scripts/test_phase17_metrics.py
+    python3 scripts/evaluate_phase17.py --set development --snapshots target/evaluation-diagnostics --output docs/evaluations/phase-1.7/development-results.json
+    python3 scripts/confidence_phase17.py --set development --snapshots target/evaluation-diagnostics --output docs/evaluations/phase-1.7/confidence-development.json
+    python3 scripts/diagnose_phase17.py
+
+Run the frozen synthetic regression set against the API:
+
+    python3 scripts/run_phase17.py --set synthetic-regression --output target/phase-1.7-synthetic-run
+
+The Payslips corpus contains anonymized text and word coordinates. The renderer
+creates approximate PDFs for supplementary evaluation. It does not provide bank
+transactions or original page images. See the dataset README for provenance and
+split limitations.
+
+    python3 scripts/render_payslips_phase17.py --split validation
+    python3 scripts/run_phase17.py --set payslips-validation --output target/phase-1.7-payslips-validation
+    python3 scripts/render_payslips_phase17.py --split holdout --allow-final
+    python3 scripts/run_phase17.py --set payslips-holdout --allow-final --output target/phase-1.7-payslips-holdout
+
+Run the final split after freezing the code and evaluation rules. The runner saves
+each response under its output directory. Use --resume with the same directory
+to finish missing documents with the same request identifiers. The runner includes
+all documents, including failed requests. Keep final results separate from development.
+For a field breakdown of a completed supplementary split:
+
+    python3 scripts/field_breakdown_phase17.py \
+      --labels target/phase-1.7-payslips/validation/labels.json \
+      --snapshots target/phase-1.7-payslips-validation/snapshots \
+      --output target/phase-1.7-payslips-validation/fields.json
+
+### Review lifecycle
+
+GET /api/v1/documents/{id}/review returns the current reviewState, reviewRevision,
+machine evidence and reviewHistory. Each POST to /review or /review/lifecycle
+requires an Idempotency-Key UUID and an If-Match header containing the revision.
+A repeated identical submission returns its original record. A stale revision
+returns 409. Refresh the review before submitting a new decision.
+
+For example, start a review with revision 0:
+
+    curl -X POST -H 'Content-Type: application/json' \
+      -H 'If-Match: 0' -H 'Idempotency-Key: REPLACE_WITH_UUID' \
+      -d '{"action":"START","reviewer":"reviewer-1"}' \
+      http://127.0.0.1:8080/api/v1/documents/REPLACE_WITH_DOCUMENT_ID/review/lifecycle
+
+Post field decisions to /review with the same headers and the current revision.
+Use APPROVE, CORRECT or REJECT on /review/lifecycle to close a review.
+Use REOPEN with a reason to reopen a closed review. Corrections and lifecycle
+events remain separate from the machine result. The local store coordinates
+review revisions within one API process.
+
+The retry settings are parser.retry-attempts, parser.retry-initial-ms and
+parser.retry-cap-ms. Attempt outcomes and elapsed times are stored with the
+document diagnostic snapshot. Interrupted jobs recover a persisted result or
+become INTERRUPTED when checked. Unfinished stages currently run again on retry.
+
+See [Phase 1.7 results](docs/evaluations/phase-1.7/report.md) for measured
+results and outstanding release gates.
