@@ -481,3 +481,105 @@ To reproduce the Phase 1.4 field audit when the original local diagnostic execut
 ```sh
 python3 scripts/audit_collections.py --diagnostics diagnostics --snapshot-manifest docs/evaluations/phase-1.5/phase-1.4-snapshot-ids.json --ground-truth docs/evaluations/phase-1.4/collection-ground-truth.json --output target/phase-1.4-field-audit.json
 ```
+
+## Phase 1.6 — Review and evaluation
+
+The machine extraction remains immutable. Review decisions are stored separately and never change
+the machine's trust assessment or turn a reviewed document into a machine-verified document.
+The API uses local persisted files for this development workflow. Existing results created before
+Phase 1.6 do not have retained originals.
+
+### Build and start
+
+From this directory, with Java 21, Maven, Docker and Docker Compose installed
+
+```sh
+mvn test
+# Start Ollama in a separate terminal if it is not already running.
+ollama serve
+# In this terminal, once Ollama is running
+ollama pull qwen2.5:1.5b
+docker compose up -d docling
+APP_VERSION=phase-1.6 GIT_COMMIT="$(git rev-parse --short HEAD)-worktree" docker compose build api
+docker compose up -d --no-deps --force-recreate api
+docker compose ps
+curl -fsS http://127.0.0.1:8080/actuator/health
+```
+
+The checked-in Compose override uses the host Ollama service. Run `ollama serve` only
+if it is not already running, and use another terminal for the remaining commands.
+For the container Ollama setup, bypass the host override with
+`docker compose -f compose.yml --profile container-ollama up -d --build`.
+After any source or dependency change, rebuild and recreate the API as above. Check
+`processingMetadata.buildVersion`, `gitCommit` and `executionId` in each parse response.
+To stop the local stack, run `docker compose down`. This leaves the named model volume intact.
+
+### Review a result
+
+```sh
+KEY="$(uuidgen | tr '[:upper:]' '[:lower:]')"
+curl -sS -H "Idempotency-Key: $KEY" -F "file=@starter-pack/pdf/bank_04.pdf" \
+  http://127.0.0.1:8080/api/v1/documents/parse
+curl -sS "http://127.0.0.1:8080/api/v1/jobs/$KEY"
+# Set ID to documentId from the parse response.
+ID="REPLACE_WITH_DOCUMENT_ID"
+curl -sS "http://127.0.0.1:8080/api/v1/documents/$ID/review"
+curl -o original.pdf "http://127.0.0.1:8080/api/v1/documents/$ID/review/original"
+curl -o page-1.png "http://127.0.0.1:8080/api/v1/documents/$ID/review/pages/1"
+curl -sS -H 'Content-Type: application/json' -d \
+  '{"decision":"CORRECT","path":"institutionName","value":"Example Bank","reason":"Read the institution label on page 1","reviewer":"reviewer-1"}' \
+  "http://127.0.0.1:8080/api/v1/documents/$ID/review"
+```
+
+The example correction is illustrative. Use the actual source value and document ID.
+The review response includes source elements with page and box coordinates, field candidates
+and rejection reasons, collection assessment, validations, machine decision and review history.
+The original PDF and page endpoints show the retained source. Field paths use slash-separated
+API names and row indexes, such as `transactions/0/amount`. Supported decisions are
+`ACCEPT`, `CORRECT`, `MISSING`, `UNSUPPORTED`, `UNREADABLE`, `RESOLVE_CONFLICT`
+(with a scalar `candidateIndex` and reason), and `CONFIRM_COLLECTION_COMPLETE`
+(with a collection path such as `transactions`). Corrections require a reason.
+Reviewer names are supplied by the caller. Decisions are append-only records in the local store.
+
+An optional UUID idempotency key replays a completed response for identical input and type.
+Concurrent submissions with the same key return 409 while processing. Reuse with different
+input returns 409. Failed attempts can be retried using the same key and receive a new execution
+ID. The job history retains each attempt. On restart, a persisted completed result can be recovered;
+an unfinished attempt is marked interrupted when the job is checked or retried. Requests without a key
+are independent executions. This coordination is intended for one API instance.
+
+### Test and evaluate
+
+```sh
+mvn test
+python3 scripts/test_phase16_calibration.py
+mvn -Pintegration verify
+mvn -Pevaluation verify
+python3 scripts/evaluate_phase16.py --saved target/evaluation-diagnostics \
+  --output docs/evaluations/phase-1.6/development-calibration.json
+python3 scripts/evaluate_phase16.py --saved target/evaluation-diagnostics --original-reference \
+  --output docs/evaluations/phase-1.6/development-original-reference.json
+# Explicitly run the frozen synthetic holdout after development calibration.
+python3 scripts/evaluate_phase16.py --holdout --execute-holdout --calibration-reference docs/evaluations/phase-1.6/development-calibration.json \
+  --output docs/evaluations/phase-1.6/holdout-results.json
+```
+
+The live profiles require the rebuilt API, Docling and Ollama. Set `PARSER_BASE_URL` for
+Maven live tests, or pass `--base` to the holdout script. The script expects the API diagnostic
+directory to be mounted locally at `diagnostics`; use `--diagnostics` for another path.
+Raw diagnostic snapshots stay local. To rescore a saved holdout without calling the model,
+use `--holdout --saved target/phase-1.6-holdout`. The six synthetic holdout PDFs and labels
+are frozen under `holdout/phase-1.6`. The generator refuses to overwrite existing labels.
+They provide layout and scan coverage, but do not establish performance on real unseen institutions.
+No holdout results are used to tune extraction or scoring.
+
+Scalar precision uses populated labeled fields and recall uses all labeled fields. Unlabeled
+outputs are reported separately. Collection row matching uses normalized descriptions and exact
+amount/date/direction checks as applicable. Row accuracy, row precision, field accuracy and
+completeness status are reported separately. Calibration bins describe observed correctness
+with Wilson intervals. Development estimates use leave-one-document-out observations;
+holdout estimates use the frozen development bins. UNKNOWN remains its own category and
+does not establish measured confidence. Provenance and grounding are not correctness
+probabilities. No confidence threshold enables automatic acceptance.
+
+See [the Phase 1.6 report](docs/evaluations/phase-1.6/report.md) for results and limitations.

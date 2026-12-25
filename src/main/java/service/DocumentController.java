@@ -16,18 +16,47 @@ class DocumentController {
     private final Assessment assessment;
     private final Settings settings;
     private final DiagnosticStore diagnostics;
+    private final JobStore jobs;
     private final DocumentClassifier classifier=new DocumentClassifier();
     private final Semaphore slots, admission;
     DocumentController(DoclingClient docling,ModelClient model,Assessment assessment,Settings settings,DiagnosticStore diagnostics) {
         this.docling=docling; this.model=model; this.assessment=assessment; this.settings=settings;
-        this.diagnostics=diagnostics;
+        this.diagnostics=diagnostics; this.jobs=new JobStore(diagnostics);
         slots=new Semaphore(settings.concurrency(),true);
         admission=new Semaphore(settings.concurrency()+settings.waiting(),true);
     }
     @PostMapping(value="/api/v1/documents/parse", consumes=MediaType.MULTIPART_FORM_DATA_VALUE)
-    ResponseEntity<?> parse(@RequestParam("file") MultipartFile file,
-                            @RequestParam(value="documentType",required=false) Type requested) {
-        UUID id=UUID.randomUUID();
+    ResponseEntity<?> parseRequest(@RequestParam("file") MultipartFile file,
+            @RequestParam(value="documentType",required=false) Type requested,
+            @RequestHeader(value="Idempotency-Key",required=false) UUID key) {
+        if(key==null) return parse(file,requested);
+        try {
+            var digest=java.security.MessageDigest.getInstance("SHA-256");
+            digest.update(file.getBytes());
+            digest.update(Objects.toString(requested,"AUTO").getBytes(java.nio.charset.StandardCharsets.UTF_8));
+            String fingerprint=java.util.HexFormat.of().formatHex(digest.digest());
+            var start=jobs.begin(key,fingerprint);
+            if(start.conflict()!=null) return error(409,start.conflict());
+            if(start.replay()!=null) return ResponseEntity.ok(start.replay());
+            ResponseEntity<?> response=execute(file,requested,start.attempt().executionId());
+            jobs.finish(start.attempt(),response.getStatusCode().value());
+            return response;
+        } catch(java.io.IOException | java.security.NoSuchAlgorithmException e) {
+            FailureLog.error("JOB_PERSISTENCE_FAILED",e);
+            return error(503,"JOB_PERSISTENCE_FAILED");
+        }
+    }
+    @GetMapping("/api/v1/jobs/{key}")
+    ResponseEntity<?> job(@PathVariable UUID key) {
+        try {
+            var history=jobs.status(key);
+            return history.isEmpty()?error(404,"JOB_NOT_FOUND"):ResponseEntity.ok(history);
+        } catch(java.io.IOException e) { return error(503,"JOB_READ_FAILED"); }
+    }
+    ResponseEntity<?> parse(MultipartFile file,Type requested) {
+        return execute(file,requested,UUID.randomUUID());
+    }
+    private ResponseEntity<?> execute(MultipartFile file,Type requested,UUID id) {
         var audit=new LinkedHashMap<String,Object>();
         audit.put("documentId",id.toString());
         audit.put("schemaVersion","phase-1.3");
@@ -43,7 +72,10 @@ class DocumentController {
         ResponseEntity<?> response=process(file,requested,id,audit);
         audit.put("httpStatus",response.getStatusCode().value());
         audit.put("response",response.getBody());
-        try { diagnostics.save(id,audit); }
+        try {
+            if(response.getStatusCode().is2xxSuccessful()) diagnostics.saveOriginal(id,file.getBytes());
+            diagnostics.save(id,audit);
+        }
         catch(java.io.IOException | RuntimeException e) {
             FailureLog.error("DIAGNOSTIC_PERSISTENCE_FAILED",e);
             return error(503,"DIAGNOSTIC_PERSISTENCE_FAILED");

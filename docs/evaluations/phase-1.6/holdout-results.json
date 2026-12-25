@@ -1,0 +1,206 @@
+{
+  "documents": [
+    {
+      "id": "hold_bank_a",
+      "httpStatus": 200,
+      "classificationCorrect": true,
+      "labeled": 6,
+      "correct": 5,
+      "emitted": 5,
+      "incorrect": 0,
+      "statuses": {
+        "MISSING": 1,
+        "EXTRACTED": 5
+      },
+      "collectionStatus": "UNKNOWN"
+    },
+    {
+      "id": "hold_bank_b",
+      "httpStatus": 200,
+      "classificationCorrect": true,
+      "labeled": 6,
+      "correct": 5,
+      "emitted": 5,
+      "incorrect": 0,
+      "statuses": {
+        "UNSUPPORTED": 1,
+        "EXTRACTED": 5
+      },
+      "collectionStatus": "UNKNOWN"
+    },
+    {
+      "id": "hold_bank_c",
+      "httpStatus": 200,
+      "classificationCorrect": true,
+      "labeled": 5,
+      "correct": 4,
+      "emitted": 4,
+      "incorrect": 0,
+      "statuses": {
+        "UNSUPPORTED": 1,
+        "EXTRACTED": 4
+      },
+      "collectionStatus": "UNKNOWN"
+    },
+    {
+      "id": "hold_pay_a",
+      "httpStatus": 200,
+      "classificationCorrect": true,
+      "labeled": 7,
+      "correct": 7,
+      "emitted": 7,
+      "incorrect": 0,
+      "statuses": {
+        "EXTRACTED": 7
+      },
+      "collectionStatus": "UNKNOWN"
+    },
+    {
+      "id": "hold_pay_b",
+      "httpStatus": 200,
+      "classificationCorrect": true,
+      "labeled": 7,
+      "correct": 6,
+      "emitted": 6,
+      "incorrect": 0,
+      "statuses": {
+        "EXTRACTED": 6,
+        "MISSING": 1
+      },
+      "collectionStatus": "UNKNOWN"
+    },
+    {
+      "id": "hold_pay_c",
+      "httpStatus": 200,
+      "classificationCorrect": true,
+      "labeled": 6,
+      "correct": 6,
+      "emitted": 6,
+      "incorrect": 0,
+      "statuses": {
+        "EXTRACTED": 6
+      },
+      "collectionStatus": "UNKNOWN"
+    }
+  ],
+  "scalar": {
+    "labeled": 37,
+    "correct": 33,
+    "emittedOnLabeled": 33,
+    "incorrect": 0,
+    "unlabeledEmitted": 6,
+    "ambiguousEmitted": 0,
+    "precision": 1.0,
+    "recall": 0.8918918918918919
+  },
+  "collections": {
+    "transaction": {
+      "expectedRows": 8,
+      "predictedRows": 2,
+      "exactRows": 0,
+      "rowAccuracy": 0.0,
+      "rowPrecision": 0.0,
+      "fieldAccuracy": 0.1875,
+      "duplicateRows": 0
+    },
+    "earning": {
+      "expectedRows": 3,
+      "predictedRows": 1,
+      "exactRows": 1,
+      "rowAccuracy": 0.3333333333333333,
+      "rowPrecision": 1.0,
+      "fieldAccuracy": 0.3333333333333333,
+      "duplicateRows": 0
+    },
+    "deduction": {
+      "expectedRows": 3,
+      "predictedRows": 3,
+      "exactRows": 1,
+      "rowAccuracy": 0.3333333333333333,
+      "rowPrecision": 0.3333333333333333,
+      "fieldAccuracy": 0.7777777777777778,
+      "duplicateRows": 0
+    }
+  },
+  "collectionCompleteness": {
+    "UNKNOWN": 6
+  },
+  "collectionAcceptedAudit": {},
+  "candidateAudit": {
+    "correctValueCandidateRejected": {
+      "count": 6,
+      "examples": [
+        {
+          "document": "hold_bank_a",
+          "field": "startDate",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "hold_bank_b",
+          "field": "institutionName",
+          "semantic": "REJECTED",
+          "rejectionReason": "NO_EXPLICIT_LABEL",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "hold_bank_c",
+          "field": "institutionName",
+          "semantic": "REJECTED",
+          "rejectionReason": "NO_EXPLICIT_LABEL",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "hold_pay_b",
+          "field": "grossEarnings",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "NOT_CHECKED",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "hold_pay_c",
+          "field": "payDate",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "hold_pay_c",
+          "field": "grossEarnings",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "NOT_CHECKED",
+          "finalStatus": "EXTRACTED"
+        }
+      ]
+    }
+  },
+  "calibration": {
+    "method": "Development-bin empirical accuracy applied unchanged to holdout",
+    "evaluated": {
+      "semantic": {
+        "count": 33,
+        "brier": 0.0
+      },
+      "provenance": {
+        "count": 33,
+        "brier": 0.0
+      },
+      "grounding": {
+        "count": 33,
+        "brier": 0.0
+      },
+      "ocr": {
+        "count": 12,
+        "brier": 0.0
+      }
+    },
+    "limitations": "Unseen signal categories abstain. No model or decision policy is updated."
+  }
+}

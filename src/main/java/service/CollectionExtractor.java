@@ -232,6 +232,8 @@ class CollectionExtractor {
         boolean applicable=type==Type.BANK_STATEMENT || type==Type.PAYSTUB;
         boolean parsedWithoutKnownErrors=recognized>0 && malformed==0 && unresolvedRows==0;
         var coverage=bankCoverage(type,source,transactions);
+        var boundaryGaps=type==Type.BANK_STATEMENT?CollectionContinuity.possibleGaps(source,transactions)
+            :List.<Map<String,Object>>of();
         String status=!applicable?"NOT_APPLICABLE":malformed>0 || unresolvedRows>0 || "INCOMPLETE".equals(coverage.get("status"))
             ?"INCOMPLETE":balanceConflicts==0 && "COMPLETE".equals(coverage.get("status"))?"COMPLETE":"UNKNOWN";
         var assessment=new LinkedHashMap<String,Object>();
@@ -247,6 +249,7 @@ class CollectionExtractor {
         assessment.put("supplementalEvidence",List.copyOf(supplementalEvidence));
         assessment.put("runningBalanceConflicts",balanceConflicts);
         assessment.put("coverage",coverage);
+        assessment.put("possibleUnrepresentedRows",boundaryGaps);
         assessment.put("completenessLimit","Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts.");
         return new Result(List.copyOf(transactions),List.copyOf(earnings),List.copyOf(deductions),
             List.copyOf(contributions),assessment);

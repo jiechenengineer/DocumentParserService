@@ -17,6 +17,20 @@ class DiagnosticStore {
         this(json,Path.of(directory));
     }
     DiagnosticStore(ObjectMapper json,Path directory) { this.json=json; this.directory=directory; }
+    Path directory() { return directory; }
+    ObjectMapper mapper() { return json; }
+    com.fasterxml.jackson.databind.JsonNode read(UUID id) throws IOException {
+        try(var in=Files.newInputStream(directory.resolve(id+".json"))) { return json.readTree(in); }
+    }
+    void saveOriginal(UUID id,byte[] bytes) throws IOException {
+        Files.createDirectories(directory);
+        Path temp=Files.createTempFile(directory,".original-",".tmp");
+        try {
+            Files.write(temp,bytes);
+            Files.move(temp,directory.resolve(id+".pdf"),StandardCopyOption.ATOMIC_MOVE);
+        } finally { Files.deleteIfExists(temp); }
+    }
+    byte[] original(UUID id) throws IOException { return Files.readAllBytes(directory.resolve(id+".pdf")); }
     void save(UUID id,Map<String,Object> data) throws IOException {
         Files.createDirectories(directory);
         Path temp=Files.createTempFile(directory,".pending-",".json");

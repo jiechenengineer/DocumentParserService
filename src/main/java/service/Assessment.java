@@ -70,8 +70,9 @@ class Assessment {
                 "mandatoryForAcceptance",true));
         }
         String collectionStatus=String.valueOf(collectionResult.assessment().get("status"));
-        boolean collectionAssessed=collectionStatus.equals("NOT_APPLICABLE");
-        signals.put("collectionCompleteness",Map.of("score",collectionAssessed?100:0,
+        boolean collectionAssessed=Set.of("COMPLETE","INCOMPLETE","NOT_APPLICABLE").contains(collectionStatus);
+        boolean collectionComplete=collectionStatus.equals("COMPLETE") || collectionStatus.equals("NOT_APPLICABLE");
+        signals.put("collectionCompleteness",Map.of("score",collectionAssessed && collectionComplete?100:0,
             "status",collectionAssessed?"ASSESSED":"UNKNOWN","configuredWeight",0,
             "effectiveWeight",0,"mandatoryForAcceptance",true));
         double score=grounding*settings.weights().get(1)/100 +

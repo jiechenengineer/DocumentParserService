@@ -1,0 +1,969 @@
+{
+  "documents": [
+    {
+      "id": "bank_01",
+      "httpStatus": 200,
+      "classificationCorrect": true,
+      "labeled": 7,
+      "correct": 1,
+      "emitted": 1,
+      "incorrect": 0,
+      "statuses": {
+        "MISSING": 5,
+        "EXTRACTED": 1,
+        "UNSUPPORTED": 1
+      },
+      "collectionStatus": "UNKNOWN"
+    },
+    {
+      "id": "bank_02",
+      "httpStatus": 200,
+      "classificationCorrect": true,
+      "labeled": 7,
+      "correct": 0,
+      "emitted": 0,
+      "incorrect": 0,
+      "statuses": {
+        "MISSING": 7
+      },
+      "collectionStatus": "UNKNOWN"
+    },
+    {
+      "id": "bank_03",
+      "httpStatus": 200,
+      "classificationCorrect": true,
+      "labeled": 8,
+      "correct": 3,
+      "emitted": 3,
+      "incorrect": 0,
+      "statuses": {
+        "MISSING": 5,
+        "EXTRACTED": 3
+      },
+      "collectionStatus": "UNKNOWN"
+    },
+    {
+      "id": "bank_04",
+      "httpStatus": 200,
+      "classificationCorrect": true,
+      "labeled": 8,
+      "correct": 3,
+      "emitted": 3,
+      "incorrect": 0,
+      "statuses": {
+        "MISSING": 5,
+        "EXTRACTED": 3
+      },
+      "collectionStatus": "INCOMPLETE"
+    },
+    {
+      "id": "bank_05",
+      "httpStatus": 200,
+      "classificationCorrect": true,
+      "labeled": 8,
+      "correct": 3,
+      "emitted": 3,
+      "incorrect": 0,
+      "statuses": {
+        "MISSING": 5,
+        "EXTRACTED": 3
+      },
+      "collectionStatus": "COMPLETE"
+    },
+    {
+      "id": "bank_06",
+      "httpStatus": 200,
+      "classificationCorrect": true,
+      "labeled": 8,
+      "correct": 5,
+      "emitted": 5,
+      "incorrect": 0,
+      "statuses": {
+        "UNSUPPORTED": 1,
+        "MISSING": 2,
+        "EXTRACTED": 5
+      },
+      "collectionStatus": "COMPLETE"
+    },
+    {
+      "id": "paystub_01",
+      "httpStatus": 200,
+      "classificationCorrect": true,
+      "labeled": 9,
+      "correct": 2,
+      "emitted": 2,
+      "incorrect": 0,
+      "statuses": {
+        "MISSING": 6,
+        "EXTRACTED": 2,
+        "UNSUPPORTED": 1
+      },
+      "collectionStatus": "UNKNOWN"
+    },
+    {
+      "id": "paystub_02",
+      "httpStatus": 200,
+      "classificationCorrect": true,
+      "labeled": 9,
+      "correct": 2,
+      "emitted": 2,
+      "incorrect": 0,
+      "statuses": {
+        "UNSUPPORTED": 2,
+        "MISSING": 5,
+        "EXTRACTED": 2
+      },
+      "collectionStatus": "UNKNOWN"
+    },
+    {
+      "id": "paystub_03",
+      "httpStatus": 200,
+      "classificationCorrect": true,
+      "labeled": 10,
+      "correct": 5,
+      "emitted": 5,
+      "incorrect": 0,
+      "statuses": {
+        "MISSING": 5,
+        "EXTRACTED": 5
+      },
+      "collectionStatus": "UNKNOWN"
+    },
+    {
+      "id": "paystub_04",
+      "httpStatus": 200,
+      "classificationCorrect": true,
+      "labeled": 10,
+      "correct": 3,
+      "emitted": 3,
+      "incorrect": 0,
+      "statuses": {
+        "UNSUPPORTED": 1,
+        "MISSING": 6,
+        "EXTRACTED": 3
+      },
+      "collectionStatus": "UNKNOWN"
+    },
+    {
+      "id": "paystub_05",
+      "httpStatus": 200,
+      "classificationCorrect": true,
+      "labeled": 10,
+      "correct": 6,
+      "emitted": 6,
+      "incorrect": 0,
+      "statuses": {
+        "UNSUPPORTED": 2,
+        "MISSING": 2,
+        "EXTRACTED": 6
+      },
+      "collectionStatus": "UNKNOWN"
+    },
+    {
+      "id": "paystub_06",
+      "httpStatus": 200,
+      "classificationCorrect": true,
+      "labeled": 10,
+      "correct": 6,
+      "emitted": 6,
+      "incorrect": 0,
+      "statuses": {
+        "UNSUPPORTED": 1,
+        "MISSING": 3,
+        "EXTRACTED": 6
+      },
+      "collectionStatus": "UNKNOWN"
+    }
+  ],
+  "scalar": {
+    "labeled": 104,
+    "correct": 39,
+    "emittedOnLabeled": 39,
+    "incorrect": 0,
+    "unlabeledEmitted": 1,
+    "ambiguousEmitted": 0,
+    "precision": 1.0,
+    "recall": 0.375
+  },
+  "collections": {
+    "transaction": {
+      "expectedRows": 67,
+      "predictedRows": 63,
+      "exactRows": 62,
+      "rowAccuracy": 0.9253731343283582,
+      "rowPrecision": 0.9841269841269841,
+      "fieldAccuracy": 0.9365671641791045,
+      "duplicateRows": 0
+    },
+    "earning": {
+      "expectedRows": 7,
+      "predictedRows": 6,
+      "exactRows": 6,
+      "rowAccuracy": 0.8571428571428571,
+      "rowPrecision": 1.0,
+      "fieldAccuracy": 0.8571428571428571,
+      "duplicateRows": 0
+    },
+    "deduction": {
+      "expectedRows": 28,
+      "predictedRows": 27,
+      "exactRows": 26,
+      "rowAccuracy": 0.9285714285714286,
+      "rowPrecision": 0.9629629629629629,
+      "fieldAccuracy": 0.9523809523809523,
+      "duplicateRows": 0
+    },
+    "contribution": {
+      "expectedRows": 4,
+      "predictedRows": 4,
+      "exactRows": 4,
+      "rowAccuracy": 1.0,
+      "rowPrecision": 1.0,
+      "fieldAccuracy": 1.0,
+      "duplicateRows": 0
+    }
+  },
+  "collectionCompleteness": {
+    "UNKNOWN": 9,
+    "INCOMPLETE": 1,
+    "COMPLETE": 2
+  },
+  "collectionAcceptedAudit": {},
+  "candidateAudit": {
+    "correctValueCandidateRejected": {
+      "count": 79,
+      "examples": [
+        {
+          "document": "bank_01",
+          "field": "beginningBalance",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "NOT_CHECKED",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "bank_04",
+          "field": "accountType",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "bank_04",
+          "field": "accountType",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "bank_04",
+          "field": "accountType",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "bank_04",
+          "field": "accountType",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "bank_04",
+          "field": "accountType",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "bank_04",
+          "field": "accountType",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "bank_04",
+          "field": "accountType",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "bank_04",
+          "field": "accountType",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "bank_04",
+          "field": "accountType",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "bank_06",
+          "field": "accountHolderName",
+          "semantic": "REJECTED",
+          "rejectionReason": "NO_LAYOUT_LABEL",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "bank_06",
+          "field": "accountHolderName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_01",
+          "field": "payDate",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_01",
+          "field": "payDate",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_01",
+          "field": "payDate",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_01",
+          "field": "payDate",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_01",
+          "field": "payDate",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_01",
+          "field": "payDate",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_01",
+          "field": "payDate",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_01",
+          "field": "payDate",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_01",
+          "field": "payDate",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_01",
+          "field": "payDate",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_01",
+          "field": "payDate",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_01",
+          "field": "payDate",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_02",
+          "field": "employerName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_02",
+          "field": "employerName",
+          "semantic": "REJECTED",
+          "rejectionReason": "NO_LAYOUT_LABEL",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_02",
+          "field": "employerName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_02",
+          "field": "employerName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_02",
+          "field": "employerName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_02",
+          "field": "employerName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_02",
+          "field": "employerName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_02",
+          "field": "employerName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_02",
+          "field": "employerName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_02",
+          "field": "employerName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_02",
+          "field": "employerName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_03",
+          "field": "employeeName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_03",
+          "field": "employeeName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_03",
+          "field": "employeeName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_03",
+          "field": "employeeName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_03",
+          "field": "employeeName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_03",
+          "field": "employeeName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_03",
+          "field": "employeeName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_03",
+          "field": "employeeName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_03",
+          "field": "employeeName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_03",
+          "field": "employeeName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_03",
+          "field": "employeeName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_03",
+          "field": "employeeName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_04",
+          "field": "employerName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_04",
+          "field": "employeeName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_04",
+          "field": "employeeName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_04",
+          "field": "employeeName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_04",
+          "field": "employeeName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_04",
+          "field": "employeeName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_04",
+          "field": "employeeName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_04",
+          "field": "employeeName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_04",
+          "field": "employeeName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_04",
+          "field": "employeeName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_04",
+          "field": "employeeName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_04",
+          "field": "employeeName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_05",
+          "field": "employerName",
+          "semantic": "REJECTED",
+          "rejectionReason": "NO_LAYOUT_LABEL",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_05",
+          "field": "employerName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_05",
+          "field": "employerName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_05",
+          "field": "employerName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_05",
+          "field": "employerName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_05",
+          "field": "employerName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_05",
+          "field": "employerName",
+          "semantic": "REJECTED",
+          "rejectionReason": "NO_LAYOUT_LABEL",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_05",
+          "field": "employerName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_06",
+          "field": "employerName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_06",
+          "field": "employeeName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_06",
+          "field": "employeeName",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_06",
+          "field": "payFrequency",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_06",
+          "field": "payFrequency",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_06",
+          "field": "payFrequency",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_06",
+          "field": "payFrequency",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_06",
+          "field": "payFrequency",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_06",
+          "field": "payFrequency",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_06",
+          "field": "payFrequency",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_06",
+          "field": "payFrequency",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "UNKNOWN",
+          "finalStatus": "EXTRACTED"
+        },
+        {
+          "document": "paystub_06",
+          "field": "grossEarnings",
+          "semantic": "REJECTED",
+          "rejectionReason": "VALUE_NOT_IN_SOURCE",
+          "ocr": "NOT_CHECKED",
+          "finalStatus": "EXTRACTED"
+        }
+      ]
+    },
+    "supportedButValueIncorrect": {
+      "count": 2,
+      "examples": [
+        {
+          "document": "paystub_02",
+          "field": "netPay",
+          "semantic": "SUPPORTED",
+          "rejectionReason": null,
+          "ocr": "UNCERTAIN",
+          "finalStatus": "UNSUPPORTED"
+        },
+        {
+          "document": "paystub_05",
+          "field": "grossEarningsYtd",
+          "semantic": "SUPPORTED",
+          "rejectionReason": null,
+          "ocr": "VERIFIED",
+          "finalStatus": "UNSUPPORTED"
+        }
+      ]
+    }
+  },
+  "calibration": {
+    "bins": {
+      "fieldTrust/UNKNOWN": {
+        "count": 39,
+        "correct": 39,
+        "observedAccuracy": 1.0,
+        "wilson95": [
+          0.9103,
+          1
+        ]
+      },
+      "grounding/100.0": {
+        "count": 39,
+        "correct": 39,
+        "observedAccuracy": 1.0,
+        "wilson95": [
+          0.9103,
+          1
+        ]
+      },
+      "ocr/UNKNOWN": {
+        "count": 22,
+        "correct": 22,
+        "observedAccuracy": 1.0,
+        "wilson95": [
+          0.8513,
+          1
+        ]
+      },
+      "ocr/VERIFIED": {
+        "count": 17,
+        "correct": 17,
+        "observedAccuracy": 1.0,
+        "wilson95": [
+          0.8157,
+          1
+        ]
+      },
+      "provenance/PRESENT": {
+        "count": 39,
+        "correct": 39,
+        "observedAccuracy": 1.0,
+        "wilson95": [
+          0.9103,
+          1
+        ]
+      },
+      "semantic/SUPPORTED": {
+        "count": 39,
+        "correct": 39,
+        "observedAccuracy": 1.0,
+        "wilson95": [
+          0.9103,
+          1
+        ]
+      }
+    },
+    "leaveOneDocumentOut": {
+      "grounding": {
+        "evaluated": 39,
+        "brier": 0.0
+      },
+      "ocr": {
+        "evaluated": 17,
+        "brier": 0.0
+      },
+      "provenance": {
+        "evaluated": 39,
+        "brier": 0.0
+      },
+      "semantic": {
+        "evaluated": 39,
+        "brier": 0.0
+      }
+    },
+    "limitations": "Descriptive labeled scalar outputs only. UNKNOWN is a separate category. Sparse bins and shared document sources limit generalization. No score changes or acceptance thresholds."
+  }
+}

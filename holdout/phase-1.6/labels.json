@@ -1,0 +1,162 @@
+[ {
+  "deductions" : [ ],
+  "scanned" : false,
+  "transactions" : [ {
+    "direction" : "DEBIT",
+    "amount" : 10,
+    "transactionDate" : "2025-04-03",
+    "description" : "Transit Fare"
+  }, {
+    "direction" : "DEBIT",
+    "amount" : 20,
+    "transactionDate" : "2025-04-04",
+    "description" : "Transit Fare"
+  }, {
+    "direction" : "DEBIT",
+    "amount" : 10,
+    "transactionDate" : "2025-04-12",
+    "description" : "Transit Fare"
+  }, {
+    "direction" : "DEBIT",
+    "amount" : 20,
+    "transactionDate" : "2025-04-13",
+    "description" : "Transit Fare"
+  } ],
+  "scalars" : {
+    "institutionName" : "Juniper Valley Bank",
+    "accountHolderName" : "Morgan Hale",
+    "startDate" : "2025-04-01",
+    "endDate" : "2025-04-30",
+    "beginningBalance" : 1000,
+    "endingBalance" : 940
+  },
+  "otherEarnings" : [ ],
+  "type" : "BANK_STATEMENT",
+  "id" : "hold_bank_a",
+  "ambiguous" : false
+}, {
+  "deductions" : [ ],
+  "scanned" : true,
+  "transactions" : [ {
+    "direction" : "DEBIT",
+    "amount" : 10,
+    "transactionDate" : "2025-04-03",
+    "description" : "Transit Fare"
+  }, {
+    "direction" : "DEBIT",
+    "amount" : 20,
+    "transactionDate" : "2025-04-04",
+    "description" : "Transit Fare"
+  } ],
+  "scalars" : {
+    "institutionName" : "Cedar Harbor Credit Union",
+    "accountHolderName" : "Ellis Rowan",
+    "startDate" : "2025-04-01",
+    "endDate" : "2025-04-30",
+    "beginningBalance" : 1000,
+    "endingBalance" : 940
+  },
+  "otherEarnings" : [ ],
+  "type" : "BANK_STATEMENT",
+  "id" : "hold_bank_b",
+  "ambiguous" : false
+}, {
+  "deductions" : [ ],
+  "scanned" : false,
+  "transactions" : [ {
+    "direction" : "DEBIT",
+    "amount" : 10,
+    "transactionDate" : "2025-04-03",
+    "description" : "Transit Fare"
+  }, {
+    "direction" : "DEBIT",
+    "amount" : 20,
+    "transactionDate" : "2025-04-04",
+    "description" : "Transit Fare"
+  } ],
+  "scalars" : {
+    "institutionName" : "Mesa Orchard Bank",
+    "startDate" : "2025-04-01",
+    "endDate" : "2025-04-30",
+    "beginningBalance" : 1000,
+    "endingBalance" : 940
+  },
+  "otherEarnings" : [ ],
+  "type" : "BANK_STATEMENT",
+  "id" : "hold_bank_c",
+  "ambiguous" : true
+}, {
+  "deductions" : [ {
+    "description" : "Tax",
+    "yearToDateAmount" : 400,
+    "amount" : 200
+  } ],
+  "scanned" : false,
+  "transactions" : [ ],
+  "scalars" : {
+    "employerName" : "Northwind Ceramics",
+    "employeeName" : "Jamie Bell",
+    "startDate" : "2025-04-01",
+    "endDate" : "2025-04-30",
+    "payDate" : "2025-05-02",
+    "grossEarnings" : 1200,
+    "netPay" : 1000
+  },
+  "otherEarnings" : [ {
+    "description" : "Regular",
+    "yearToDateAmount" : 2400,
+    "amount" : 1200
+  } ],
+  "type" : "PAYSTUB",
+  "id" : "hold_pay_a",
+  "ambiguous" : false
+}, {
+  "deductions" : [ {
+    "description" : "Tax",
+    "yearToDateAmount" : 400,
+    "amount" : 200
+  } ],
+  "scanned" : true,
+  "transactions" : [ ],
+  "scalars" : {
+    "employerName" : "Copperfield Transit",
+    "employeeName" : "Robin Lake",
+    "startDate" : "2025-04-01",
+    "endDate" : "2025-04-30",
+    "payDate" : "2025-05-02",
+    "grossEarnings" : 1200,
+    "netPay" : 1000
+  },
+  "otherEarnings" : [ {
+    "description" : "Regular",
+    "yearToDateAmount" : 2400,
+    "amount" : 1200
+  } ],
+  "type" : "PAYSTUB",
+  "id" : "hold_pay_b",
+  "ambiguous" : false
+}, {
+  "deductions" : [ {
+    "description" : "Tax",
+    "yearToDateAmount" : 400,
+    "amount" : 200
+  } ],
+  "scanned" : false,
+  "transactions" : [ ],
+  "scalars" : {
+    "employerName" : "Willow Instruments",
+    "startDate" : "2025-04-01",
+    "endDate" : "2025-04-30",
+    "payDate" : "2025-05-02",
+    "grossEarnings" : 1200,
+    "netPay" : 1000
+  },
+  "otherEarnings" : [ {
+    "description" : "Regular",
+    "yearToDateAmount" : 2400,
+    "amount" : 1200
+  } ],
+  "type" : "PAYSTUB",
+  "id" : "hold_pay_c",
+  "ambiguous" : true
+} ]
