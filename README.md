@@ -927,3 +927,16 @@ remains `UNKNOWN`. The [execution report](docs/evaluations/phase-1.15/execution.
 [bank_02 reconciliation](docs/evaluations/phase-1.15/bank-02-reconciliation.md),
 and [security record](docs/evaluations/phase-1.15/security-review.md) document
 the remaining external actions.
+
+## Phase 1.16 blocker-driven release status
+
+No new authorized corpus, bank source evidence, or independent security
+reviewer was available. The frozen Java source/test diff remains empty; only
+fresh environment and baseline checks were run. Full suite results from Phase
+1.14 remain historical and were not rerun. The Phase 1.16
+[execution report](docs/evaluations/phase-1.16/execution.md),
+[blocker register](docs/evaluations/phase-1.16/blocker-register.md), and
+[release gate](docs/evaluations/phase-1.16/release-gate.md) record the
+unchanged blockers. Independent metrics remain `UNMEASURED`, `bank_01` remains
+`INCOMPLETE`, `bank_02` remains `UNKNOWN`, security remains `UNASSIGNED`, and
+production remains **NO-GO**.

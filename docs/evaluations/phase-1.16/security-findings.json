@@ -1,0 +1,14 @@
+{
+  "status": "NOT STARTED",
+  "ownershipState": "UNASSIGNED",
+  "reviewer": null,
+  "qualifiedAndIndependent": null,
+  "assignmentAcceptance": null,
+  "reviewDate": null,
+  "findings": null,
+  "findingCount": null,
+  "remediationOwnersAndDeadlines": null,
+  "retestResults": null,
+  "writtenSignoff": null,
+  "note": "Null means no assessment has occurred; it does not mean zero findings."
+}
