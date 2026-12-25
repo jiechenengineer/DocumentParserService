@@ -8,6 +8,7 @@ import java.time.format.DateTimeParseException;
 import java.util.*;
 import java.util.regex.Pattern;
 import java.util.regex.MatchResult;
+import java.util.regex.Matcher;
 import org.springframework.stereotype.Component;
 import static service.Domain.*;
 
@@ -204,6 +205,10 @@ class CollectionExtractor {
         if(type==Type.BANK_STATEMENT) {
             int checks=extractCheckSummary(tables,source,transactions,seenTransactions,periodStart,periodEnd);
             if(checks>0) tableResults.add(Map.of("kind","CHECK_SUMMARY","rowsExtracted",checks,"status","ASSESSED"));
+            int ocrChecks=extractOcrCheckRows(source,transactions,seenTransactions,periodStart,periodEnd);
+            if(ocrChecks>0) tableResults.add(Map.of("kind","OCR_CHECK_SUMMARY","rowsExtracted",ocrChecks,"status","ASSESSED"));
+            int fees=extractOcrFeeContinuations(source,transactions,seenTransactions);
+            if(fees>0) tableResults.add(Map.of("kind","OCR_FEE_CONTINUATIONS","rowsExtracted",fees,"status","ASSESSED"));
         }
         if(type==Type.PAYSTUB) {
             int added=extractOcrPayroll(source,earnings,deductions,contributions,seenItems);
@@ -485,12 +490,89 @@ class CollectionExtractor {
         }
         return count;
     }
+    private static int extractOcrCheckRows(Source source,List<Transaction> output,Set<String> seen,
+            LocalDate start,LocalDate end) {
+        int count=0;
+        for(Element header:source.collectionElements()) {
+            if(header==null || header.id()==null || !header.id().startsWith("#/local_ocr/")
+                || header.text()==null || header.confidence()==null || header.confidence()<75
+                || !headerKey(header.text()).equals("serial date amount")) continue;
+            boolean inCheckSection=source.collectionElements().stream().anyMatch(e->e!=null && e.page()==header.page()
+                && e.id()!=null && e.id().startsWith("#/local_ocr/")
+                && headerKey(e.text()).contains("checking transactions") && e.box()!=null && header.box()!=null
+                && e.box().top()<=header.box().top() && header.box().top()-e.box().bottom()<=80);
+            if(!inCheckSection) continue;
+            for(Element row:source.collectionElements()) {
+                if(row==null || row.page()!=header.page() || row.id()==null || !row.id().startsWith("#/local_ocr/")
+                    || row.text()==null || row.confidence()==null || row.confidence()<85
+                    || row.box()==null || header.box()==null || row.box().top()<=header.box().top()
+                    || row.box().top()-header.box().bottom()>60) continue;
+                var match=Pattern.compile("^(\\d{3,})\\s+(\\d{1,2}/\\d{1,2}(?:/\\d{2,4})?)\\s+([+-]?\\$?(?:\\d{1,3}(?:,\\d{3})+|\\d+)\\.\\d{2})$")
+                    .matcher(row.text().trim());
+                if(!match.matches()) continue;
+                LocalDate date=parseDate(match.group(2),start,end);
+                BigDecimal amount=parseMoney(match.group(3));
+                if(date==null || amount==null) continue;
+                String description="Check #"+match.group(1);
+                String signature=date+"|"+description+"|"+amount.abs().stripTrailingZeros()+"|DEBIT";
+                if(!seen.add(signature)) continue;
+                output.add(new Transaction(field(date,Status.EXTRACTED,row,"OCR_CHECK_DATE"),
+                    field(description,Status.EXTRACTED,row,"OCR_CHECK_SERIAL"),
+                    field(amount.abs(),Status.EXTRACTED,row,"OCR_CHECK_AMOUNT"),
+                    field("DEBIT",Status.EXTRACTED,header,"OCR_CHECK_SECTION")));
+                count++;
+            }
+        }
+        return count;
+    }
+    private static int extractOcrFeeContinuations(Source source,List<Transaction> output,Set<String> seen) {
+        int count=0;
+        var elements=source.collectionElements();
+        for(Element label:elements) {
+            if(label==null || label.id()==null || !label.id().startsWith("#/local_ocr/") || label.text()==null
+                || label.confidence()==null || label.confidence()<85 || !headerKey(label.text()).equals("fee assessed")
+                || label.box()==null) continue;
+            var continuations=elements.stream().filter(e->e!=null && e.page()==label.page() && e.id()!=null
+                && e.id().startsWith("#/local_ocr/") && e.text()!=null && e.confidence()!=null && e.confidence()>=85
+                && e.box()!=null && e.box().top()>=label.box().top() && e.box().top()-label.box().bottom()<=28
+                && e.text().trim().matches("(?i)^by\\s+non[- ]td\\s+bank\\s+[-+]?\\$?(?:\\d{1,3}(?:,\\d{3})+|\\d+)\\.\\d{2}$"))
+                .toList();
+            if(continuations.size()!=1) continue;
+            Element amountLine=continuations.get(0);
+            Matcher money=TEXT_TX_MONEY.matcher(amountLine.text());
+            if(!money.find()) continue;
+            BigDecimal amount=parseMoney(money.group());
+            if(amount==null) continue;
+            var previous=output.stream().filter(tx->tx.transactionDate().value()!=null
+                && tx.transactionDate().evidence()!=null && tx.transactionDate().evidence().page()==label.page()
+                && tx.description().value()!=null && tx.description().value().toLowerCase(Locale.ROOT).contains("withdrawal")
+                && tx.transactionDate().evidence().sourceId()!=null)
+                .filter(tx->{ Element dateElement=elements.stream().filter(e->e!=null && e.id()!=null
+                    && e.id().equals(tx.transactionDate().evidence().sourceId())).findFirst().orElse(null);
+                    return dateElement!=null && dateElement.box()!=null && dateElement.box().top()<=label.box().top()
+                        && label.box().top()-dateElement.box().bottom()<=16; })
+                .max(Comparator.comparingDouble(tx->elements.stream().filter(e->e!=null && e.id()!=null
+                    && e.id().equals(tx.transactionDate().evidence().sourceId())).findFirst().orElseThrow().box().top()))
+                .orElse(null);
+            if(previous==null) continue;
+            String description=label.text().trim()+" "+amountLine.text().trim().replaceAll("\\s+[-+]?\\$?(?:\\d{1,3}(?:,\\d{3})+|\\d+)\\.\\d{2}$","").trim();
+            String signature=previous.transactionDate().value()+"|"+description+"|"+amount.abs().stripTrailingZeros()+"|DEBIT";
+            if(!seen.add(signature)) continue;
+            var descriptionEvidence=new Evidence(label.id(),label.page(),label.text()+" | "+amountLine.text());
+            output.add(new Transaction(previous.transactionDate(),
+                new Field<>(description,Status.EXTRACTED,Origin.EXPLICIT,descriptionEvidence,null,100),
+                field(amount.abs(),Status.EXTRACTED,amountLine,"OCR_FEE_AMOUNT"),
+                field("DEBIT",Status.EXTRACTED,label,"OCR_FEE_LABEL")));
+            count++;
+        }
+        return count;
+    }
     private static Map<String,Object> bankCoverage(Type type,Source source,List<Transaction> transactions) {
         var details=new LinkedHashMap<String,Object>();
         details.put("status","UNKNOWN");
         if(type!=Type.BANK_STATEMENT) return details;
         Integer credits=null,debits=null; BigDecimal creditTotal=null,debitTotal=null;
-        Pattern countLabel=Pattern.compile("(?i)^(\\d+)\\s+(deposits?|credits?|withdrawals?|debits?)\\b.*");
+        Pattern countLabel=Pattern.compile("(?i)^(\\d+)\\s+(deposits?|credits?|withdrawals?|debits?|checks?)(?:\\s+and\\s+other\\s+(?:credits?|debits?))?(?:\\s+[-+]?\\$?(?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d{2})?\\s*-?)?\\.*$");
         for(Table table:tables(source.elements())) for(var row:rows(table,0)) {
             var cells=byColumn(row); Element label=cells.get(0),value=cells.get(1);
             if(label==null || value==null || !isMoney(value.text())) continue;
@@ -510,6 +592,34 @@ class CollectionExtractor {
             if(readings.size()!=1) continue;
             int n; try { n=Integer.parseInt(match.group(1)); } catch(NumberFormatException e) { continue; }
             BigDecimal amount=readings.get(0); boolean credit=match.group(2).matches("(?i)deposits?|credits?");
+            if(credit) {
+                if(credits!=null && (credits!=n || creditTotal.compareTo(amount)!=0)) return Map.of("status","UNKNOWN","reason","CONFLICTING_SUMMARY");
+                credits=n; creditTotal=amount;
+            } else {
+                if(debits!=null && (debits!=n || debitTotal.compareTo(amount)!=0)) return Map.of("status","UNKNOWN","reason","CONFLICTING_SUMMARY");
+                debits=n; debitTotal=amount;
+            }
+        }
+        for(Element label:source.collectionElements()) {
+            if(label==null || label.text()==null) continue;
+            var match=countLabel.matcher(label.text().trim());
+            if(!match.matches()) continue;
+            int n; try { n=Integer.parseInt(match.group(1)); } catch(NumberFormatException e) { continue; }
+            var readings=new ArrayList<BigDecimal>();
+            var inLabel=TEXT_TX_MONEY.matcher(label.text());
+            while(inLabel.find()) { BigDecimal value=parseMoney(inLabel.group()); if(value!=null) readings.add(value.abs()); }
+            if(readings.isEmpty() && label.box()!=null) {
+                double labelY=(label.box().top()+label.box().bottom())/2.0;
+                for(Element amount:source.collectionElements()) {
+                    if(amount==null || amount==label || amount.page()!=label.page() || amount.text()==null
+                        || amount.box()==null || amount.box().left()<label.box().right()
+                        || Math.abs((amount.box().top()+amount.box().bottom())/2.0-labelY)>3.0 || !isMoney(amount.text())) continue;
+                    BigDecimal value=parseMoney(amount.text()); if(value!=null) readings.add(value.abs());
+                }
+            }
+            if(readings.size()!=1) continue;
+            BigDecimal amount=readings.get(0);
+            boolean credit=match.group(2).matches("(?i)deposits?|credits?");
             if(credit) {
                 if(credits!=null && (credits!=n || creditTotal.compareTo(amount)!=0)) return Map.of("status","UNKNOWN","reason","CONFLICTING_SUMMARY");
                 credits=n; creditTotal=amount;

@@ -682,3 +682,32 @@ The [Phase 1.8 report](docs/evaluations/phase-1.8/report.md) records the results
 and remaining release gates. See [real bank evaluation](docs/evaluations/phase-1.8/real-bank-data.md)
 for the reviewed manifest format and evaluation commands. A real bank corpus
 has not yet been obtained.
+
+## Phase 1.9 focused release validation
+
+The bank transaction extractor now covers numbered check rows in a separate
+`Serial / Date / Amount` section and fee descriptions split over adjacent OCR
+lines. Run the regression suite and rebuild before evaluating documents.
+
+```sh
+mvn -o -Dmaven.repo.local=/private/tmp/document-parser-maven-repository \
+  -Dtest=PhaseOnePointEightTest,PhaseOnePointNineTest,PhaseOnePointFourTest,TransactionDiscoveryTest,CollectionContinuityTest test
+APP_VERSION=phase-1.9 GIT_COMMIT=YOUR_COMMIT_OR_WORKTREE docker compose build api
+APP_VERSION=phase-1.9 GIT_COMMIT=YOUR_COMMIT_OR_WORKTREE docker compose up -d --no-deps --force-recreate api
+# Run with JDK 21
+mvn test
+mvn -Pintegration verify
+mvn -Pevaluation verify
+python3 scripts/audit_phase18_collections.py --snapshots target/evaluation-diagnostics \
+  --output docs/evaluations/phase-1.9/collections-after.json
+python3 scripts/evaluate_phase17.py --set development --snapshots target/evaluation-diagnostics \
+  --output docs/evaluations/phase-1.9/development-results.json
+mvn -Pintegration verify
+```
+
+`bank_02` stays unverified if the statement ending balance or another
+independent completeness signal cannot be read reliably. `bank_01` still has a
+statement summary count discrepancy, even when its row-level entries match.
+The [Phase 1.9 report](docs/evaluations/phase-1.9/report.md) records both
+findings. Real-world validation requires a separate reviewed corpus. The
+security review has not been performed and its owner remains unassigned.
