@@ -711,3 +711,44 @@ statement summary count discrepancy, even when its row-level entries match.
 The [Phase 1.9 report](docs/evaluations/phase-1.9/report.md) records both
 findings. Real-world validation requires a separate reviewed corpus. The
 security review has not been performed and its owner remains unassigned.
+
+## Phase 1.10 production evidence and release governance
+
+The Phase 1.10 gate is documented in
+[`docs/evaluations/phase-1.10/release-gate.md`](docs/evaluations/phase-1.10/release-gate.md).
+It preserves `bank_01` as `INCOMPLETE` and `bank_02` as `UNKNOWN`; do not relax
+completeness checks to make release metrics pass. Phase 1.9's 67/67 synthetic
+transaction score is not independent bank validation.
+
+Run the required checks from the project root:
+
+```sh
+# Offline Java regressions, including Phase 1.9 cases
+mvn test
+
+# Live API checks against the running app, Docling and Ollama
+mvn -Pintegration verify
+
+# Full 12-document development evaluation and three should-fail fixtures
+mvn -Pevaluation verify
+
+# Existing evaluation metric regressions
+python3 scripts/test_phase18_evaluation.py
+python3 scripts/test_phase17_metrics.py
+```
+
+The integration profile has three API tests (`health`, `bankStatement`,
+`paystub`). The evaluation profile has one distinct evaluation test. The
+Phase 1.8 report's count of four is not evidence that an API test was removed:
+the checked-in API test class and integration profile have remained at three
+tests since the initial commit. Keep the suite results separate in release
+reports.
+
+Current release decision: **NO-GO**. Phase 1.9 measured four of six development
+collections complete (66.67%, below the 95% target). `bank_01` has a source
+summary/debit-row count conflict, and `bank_02` lacks independent completeness
+evidence. No qualifying independently reviewed real-bank corpus is present.
+The security review is not complete and has no named owner. A project sponsor
+must name an authorized reviewer; the review record must include scope, dates,
+findings and severity, remediation and retest evidence, and explicit sign-off.
+No security clearance is implied by this report.
