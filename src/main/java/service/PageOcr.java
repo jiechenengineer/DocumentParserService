@@ -10,10 +10,11 @@ import static service.Domain.*;
 
 /** Lazy local OCR, retaining the original TSV and page-space coordinates. */
 final class PageOcr {
+    record Word(String text,double confidence,Box box) {}
     record Page(int page,double width,double height,String rawTsv,List<Element> elements,String outcome,
-                int clockwiseRotation,Map<String,Box> originalPageBoxes) {
+                int clockwiseRotation,Map<String,Box> originalPageBoxes,List<Word> words) {
         Page(int page,double width,double height,String rawTsv,List<Element> elements,String outcome) {
-            this(page,width,height,rawTsv,elements,outcome,0,Map.of());
+            this(page,width,height,rawTsv,elements,outcome,0,Map.of(),List.of());
         }
         String text() { return String.join("\n",elements.stream().map(Element::text).toList()); }
     }
@@ -49,12 +50,16 @@ final class PageOcr {
                 }
             }
             Map<String,Box> original=new LinkedHashMap<>();
+            List<Word> words=parseWords(rotation==90?height:width,rotation==90?width:height,
+                bitmap.getWidth(),bitmap.getHeight(),tsv);
             if(rotation==90) for(Element e:elements) {
                 Box b=e.box();
-                original.put(e.id(),new Box(b.top(),height-b.right(),b.bottom(),height-b.left()));
+                original.put(e.id(),rotatedBoxToOriginal(b,height));
             }
             return new Page(number,rotation==90?height:width,rotation==90?width:height,tsv,elements,
-                elements.isEmpty()?"NO_TEXT":"READ",rotation,Map.copyOf(original));
+                elements.isEmpty()?"NO_TEXT":"READ",rotation,Map.copyOf(original),
+                rotation==90?words.stream().map(w -> new Word(w.text(),w.confidence(),
+                    rotatedBoxToOriginal(w.box(),height))).toList():words);
         } catch(InterruptedException e) {
             Thread.currentThread().interrupt(); return new Page(number,0,0,"",List.of(),"INTERRUPTED");
         } catch(Exception e) {
@@ -86,7 +91,7 @@ final class PageOcr {
         return process.exitValue()==0 ? Files.readString(output) : null;
     }
     static List<Element> parse(int page,double width,double height,int pixelWidth,int pixelHeight,String tsv) {
-        record Word(String text,double left,double top,double right,double bottom) {}
+        record Word(String text,double left,double top,double right,double bottom,double confidence) {}
         Map<String,List<Word>> lines=new LinkedHashMap<>();
         for(String line:tsv.split("\\R")) {
             String[] c=line.split("\t",12);
@@ -94,9 +99,10 @@ final class PageOcr {
             try {
                 double x=Double.parseDouble(c[6]), y=Double.parseDouble(c[7]);
                 double w=Double.parseDouble(c[8]), h=Double.parseDouble(c[9]);
+                double confidence=Double.parseDouble(c[10]);
                 String key=c[1]+"/"+c[2]+"/"+c[3]+"/"+c[4];
                 lines.computeIfAbsent(key,k->new ArrayList<>()).add(new Word(c[11].trim(),
-                    x*width/pixelWidth,y*height/pixelHeight,(x+w)*width/pixelWidth,(y+h)*height/pixelHeight));
+                    x*width/pixelWidth,y*height/pixelHeight,(x+w)*width/pixelWidth,(y+h)*height/pixelHeight,confidence));
             } catch(NumberFormatException ignored) { }
         }
         List<Element> result=new ArrayList<>();
@@ -107,9 +113,30 @@ final class PageOcr {
             double t=words.stream().mapToDouble(Word::top).min().orElse(0);
             double r=words.stream().mapToDouble(Word::right).max().orElse(0);
             double b=words.stream().mapToDouble(Word::bottom).max().orElse(0);
-            result.add(new Element("#/local_ocr/"+page+"/"+result.size(),page,text,null,null,new Box(l,t,r,b)));
+            List<Word> numericWords=words.stream().filter(w -> w.text().matches(".*\\d+\\.\\d{2}-?.*")).toList();
+            double confidence=(numericWords.isEmpty()?words:numericWords).stream()
+                .mapToDouble(Word::confidence).min().orElse(-1);
+            result.add(new Element("#/local_ocr/"+page+"/"+result.size(),page,text,null,null,new Box(l,t,r,b),confidence));
         }
         return List.copyOf(result);
+    }
+    static List<Word> parseWords(double width,double height,int pixelWidth,int pixelHeight,String tsv) {
+        List<Word> result=new ArrayList<>();
+        for(String line:tsv.split("\\R")) {
+            String[] c=line.split("\\t",12);
+            if(c.length<12 || !c[0].equals("5") || c[11].isBlank()) continue;
+            try {
+                double x=Double.parseDouble(c[6]), y=Double.parseDouble(c[7]);
+                double w=Double.parseDouble(c[8]), h=Double.parseDouble(c[9]);
+                double confidence=Double.parseDouble(c[10]);
+                result.add(new Word(c[11].trim(),confidence,new Box(x*width/pixelWidth,y*height/pixelHeight,
+                    (x+w)*width/pixelWidth,(y+h)*height/pixelHeight)));
+            } catch(NumberFormatException ignored) { }
+        }
+        return List.copyOf(result);
+    }
+    static Box rotatedBoxToOriginal(Box rotated,double originalHeight) {
+        return new Box(rotated.top(),originalHeight-rotated.right(),rotated.bottom(),originalHeight-rotated.left());
     }
     static boolean degraded(List<Element> elements,int page) {
         String text=String.join(" ",elements.stream().filter(e->e.page()==page).map(Element::text).toList());

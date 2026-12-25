@@ -410,3 +410,41 @@ The extra pay-period recovery gained two exact fields and removed ten MISSING st
 The evaluator extracted 47 bank transactions, 7 paystub earnings rows, 16 deductions, and 2 employer contribution rows. All 230 non-null collection values have source evidence. Six documents produced rows whose completeness remains UNKNOWN, three were marked INCOMPLETE, and three had no recognized collection table. These counts measure row output, not completeness or row-level accuracy. All 12 documents still route to HUMAN_REVIEW.
 
 The final offline suite passed 97 tests with the OCR helper enabled. The 3 live integration tests passed. The development evaluation completed all 12 documents and rejected all 3 should-fail fixtures. The report records 0 incorrect extracted scalar values, 9 OCR-related unreadable fields, 8 unresolved semantic association failures, and 16 fields with at least one rejected semantic candidate.
+
+## Phase 1.4: OCR, collections, and reconciliation
+
+After changing Phase 1.4 code, run the workflow from the project root in this order:
+
+```sh
+# 1. Run all offline tests
+mvn test
+
+# 2. Run the live LocalStack integration suite
+mvn -Pintegration verify
+
+# 3. Rebuild and recreate the API container so it cannot serve stale classes
+export GIT_COMMIT="$(git rev-parse --short HEAD)-phase1.4"
+docker compose build api
+docker compose up -d --no-deps --force-recreate api
+docker compose ps
+curl -i http://127.0.0.1:8080/actuator/health
+
+# 4. Run all 12 development fixtures and the 3 should-fail fixtures
+mvn -Pevaluation verify
+
+# 5. Inspect the reports and per-document snapshots
+cat target/evaluation-report.json
+python3 scripts/evaluate_collections.py
+ls -lh target/evaluation-diagnostics/
+docker compose logs --tail=100 api docling
+```
+
+The development evaluator requires the Compose API and Docling services to be up, plus the configured Ollama model available to the API. Keep the evaluation denominator at 104 scalar labels. The persisted run summary is `target/evaluation-report.json`; each request’s raw OCR, source elements, candidates, evidence, and mapped fields are saved under `target/evaluation-diagnostics/` by the local test setup. Those generated diagnostics are ignored by git.
+
+The separate collection ground truth and its exact row/field comparison are in [collection-ground-truth.json](docs/evaluations/phase-1.4/collection-ground-truth.json) and [collection-accuracy.json](docs/evaluations/phase-1.4/collection-accuracy.json). The collection reference leaves categories visibly partial when fixture labels do not establish every line item. Do not interpret a partial reference as proof that unlisted output rows are wrong or that a collection is complete. Existing scalar labels under `starter-pack/labels/` were not edited.
+
+Phase 1.4 adds word-level OCR confidence and page-space boxes. A numeric value can use this check only when it already has a valid semantic association to a Docling table cell; the OCR token must overlap that cell and read the same normalized number with confidence at least 85. This corroboration does not fix OCR digits. Conflicts and low-confidence readings remain unresolved. For generic bank `Amount` columns, direction is inferred only from an explicit sign or unambiguous description text; unknown direction stays unsupported. Yearless transaction dates can be resolved only inside an explicitly grounded statement period.
+
+Collection completeness and transaction/payroll reconciliation remain HUMAN_REVIEW gates. Missing row coverage or unverified totals remain UNKNOWN or INCOMPLETE; successful parsing does not establish completeness. See the Phase 1.4 report for current measurements and remaining limits.
+
+The final Phase 1.4 run completed 12/12 development documents with 12/12 correct classifications and rejected all 3 should-fail fixtures. Exact scalar accuracy increased from 30/104 (28.85%) to 39/104 (37.50%) with 0 incorrect extracted scalar values. Field statuses are 39 EXTRACTED, 52 MISSING, 13 UNSUPPORTED, and 0 UNREADABLE. All nine prior UNREADABLE fields became EXTRACTED using independent OCR corroboration. All 30 previously exact fields remained exact. Collection accuracy remains limited: 19/67 transaction rows, 2/7 earnings rows, 11/24 deductions, and 0/5 employer contributions matched exactly. All 235 populated collection field values retained source evidence. No collection was verified COMPLETE; all transaction and payroll reconciliation checks remained UNKNOWN. The offline suite passed 108 tests with 2 existing skips; the live integration suite passed 3 tests. The detailed findings and remaining semantic failures are in [the Phase 1.4 report](docs/evaluations/phase-1.4/report.md).

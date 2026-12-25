@@ -21,7 +21,8 @@ class PhaseOnePointThreeTest {
         assertEquals("CREDIT",result.transactions().get(1).direction().value());
         assertEquals(0,new BigDecimal("12.34").compareTo(result.transactions().get(0).amount().value()));
         assertNotNull(result.transactions().get(0).amount().evidence().sourceId());
-        assertEquals("ROWS_EXTRACTED_COMPLETENESS_UNKNOWN",result.assessment().get("status"));
+        assertEquals("UNKNOWN",result.assessment().get("status"));
+        assertEquals("ROWS_EXTRACTED",result.assessment().get("extractionStatus"));
     }
     @Test void repeatedTableHeaderDoesNotBecomeDuplicateTransaction() {
         Source source=new Source(2,List.of(cell("0",0,0,"Date"),cell("0",0,1,"Description"),cell("0",0,2,"Amount"),
@@ -53,6 +54,8 @@ class PhaseOnePointThreeTest {
         assertEquals(false,result.trustAssessment().get("acceptanceEligible"));
         assertEquals("HUMAN_REVIEW",result.decision().get("action"));
         assertEquals(25,result.trustAssessment().get("applicableWeightCoverage"));
+        var validations=(List<Map<String,Object>>)result.trustAssessment().get("validations");
+        assertEquals("UNKNOWN",validations.get(2).get("status"));
     }
     @Test void explicitPeriodPairAndFrequencyLabelsRecoverOnlyTheirLabeledValues() {
         Element period=new Element("#/texts/0",1,

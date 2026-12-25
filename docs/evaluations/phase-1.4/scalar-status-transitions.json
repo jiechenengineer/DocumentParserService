@@ -1,0 +1,272 @@
+{
+  "denominator": 104,
+  "baselineExact": 30,
+  "phase14Exact": 39,
+  "baselineAccuracy": 0.28846153846153844,
+  "phase14Accuracy": 0.375,
+  "incorrectExtractedValues": 0,
+  "statusTransitions": {
+    "MISSING->MISSING": 48,
+    "EXTRACTED->EXTRACTED": 30,
+    "UNSUPPORTED->MISSING": 4,
+    "UNSUPPORTED->UNSUPPORTED": 8,
+    "MISSING->UNSUPPORTED": 5,
+    "UNREADABLE->EXTRACTED": 9
+  },
+  "documents": [
+    {
+      "document": "bank_01",
+      "exactBefore": 1,
+      "exactAfter": 1,
+      "statusTransitions": {
+        "MISSING->MISSING": 6,
+        "EXTRACTED->EXTRACTED": 1
+      },
+      "changedFields": []
+    },
+    {
+      "document": "bank_02",
+      "exactBefore": 0,
+      "exactAfter": 0,
+      "statusTransitions": {
+        "UNSUPPORTED->MISSING": 1,
+        "MISSING->MISSING": 4,
+        "UNSUPPORTED->UNSUPPORTED": 1,
+        "MISSING->UNSUPPORTED": 1
+      },
+      "changedFields": [
+        {
+          "field": "accountHolderName",
+          "before": "UNSUPPORTED",
+          "after": "MISSING",
+          "exactAfter": false
+        },
+        {
+          "field": "endingBalance",
+          "before": "MISSING",
+          "after": "UNSUPPORTED",
+          "exactAfter": false
+        }
+      ]
+    },
+    {
+      "document": "bank_03",
+      "exactBefore": 3,
+      "exactAfter": 3,
+      "statusTransitions": {
+        "MISSING->MISSING": 5,
+        "EXTRACTED->EXTRACTED": 3
+      },
+      "changedFields": []
+    },
+    {
+      "document": "bank_04",
+      "exactBefore": 3,
+      "exactAfter": 3,
+      "statusTransitions": {
+        "MISSING->MISSING": 5,
+        "EXTRACTED->EXTRACTED": 3
+      },
+      "changedFields": []
+    },
+    {
+      "document": "bank_05",
+      "exactBefore": 3,
+      "exactAfter": 3,
+      "statusTransitions": {
+        "MISSING->MISSING": 5,
+        "EXTRACTED->EXTRACTED": 3
+      },
+      "changedFields": []
+    },
+    {
+      "document": "bank_06",
+      "exactBefore": 5,
+      "exactAfter": 5,
+      "statusTransitions": {
+        "MISSING->MISSING": 3,
+        "EXTRACTED->EXTRACTED": 5
+      },
+      "changedFields": []
+    },
+    {
+      "document": "paystub_01",
+      "exactBefore": 2,
+      "exactAfter": 2,
+      "statusTransitions": {
+        "UNSUPPORTED->UNSUPPORTED": 3,
+        "MISSING->MISSING": 4,
+        "EXTRACTED->EXTRACTED": 2
+      },
+      "changedFields": []
+    },
+    {
+      "document": "paystub_02",
+      "exactBefore": 1,
+      "exactAfter": 2,
+      "statusTransitions": {
+        "UNSUPPORTED->UNSUPPORTED": 3,
+        "MISSING->UNSUPPORTED": 2,
+        "MISSING->MISSING": 2,
+        "EXTRACTED->EXTRACTED": 1,
+        "UNREADABLE->EXTRACTED": 1
+      },
+      "changedFields": [
+        {
+          "field": "employerAddress",
+          "before": "MISSING",
+          "after": "UNSUPPORTED",
+          "exactAfter": false
+        },
+        {
+          "field": "endDate",
+          "before": "MISSING",
+          "after": "UNSUPPORTED",
+          "exactAfter": false
+        },
+        {
+          "field": "grossEarnings",
+          "before": "UNREADABLE",
+          "after": "EXTRACTED",
+          "exactAfter": true
+        }
+      ]
+    },
+    {
+      "document": "paystub_03",
+      "exactBefore": 3,
+      "exactAfter": 5,
+      "statusTransitions": {
+        "MISSING->MISSING": 5,
+        "EXTRACTED->EXTRACTED": 3,
+        "UNREADABLE->EXTRACTED": 2
+      },
+      "changedFields": [
+        {
+          "field": "grossEarnings",
+          "before": "UNREADABLE",
+          "after": "EXTRACTED",
+          "exactAfter": true
+        },
+        {
+          "field": "grossEarningsYtd",
+          "before": "UNREADABLE",
+          "after": "EXTRACTED",
+          "exactAfter": true
+        }
+      ]
+    },
+    {
+      "document": "paystub_04",
+      "exactBefore": 1,
+      "exactAfter": 3,
+      "statusTransitions": {
+        "MISSING->UNSUPPORTED": 1,
+        "MISSING->MISSING": 6,
+        "EXTRACTED->EXTRACTED": 1,
+        "UNREADABLE->EXTRACTED": 2
+      },
+      "changedFields": [
+        {
+          "field": "employerName",
+          "before": "MISSING",
+          "after": "UNSUPPORTED",
+          "exactAfter": false
+        },
+        {
+          "field": "grossEarnings",
+          "before": "UNREADABLE",
+          "after": "EXTRACTED",
+          "exactAfter": true
+        },
+        {
+          "field": "grossEarningsYtd",
+          "before": "UNREADABLE",
+          "after": "EXTRACTED",
+          "exactAfter": true
+        }
+      ]
+    },
+    {
+      "document": "paystub_05",
+      "exactBefore": 5,
+      "exactAfter": 6,
+      "statusTransitions": {
+        "UNSUPPORTED->MISSING": 2,
+        "EXTRACTED->EXTRACTED": 5,
+        "UNREADABLE->EXTRACTED": 1,
+        "UNSUPPORTED->UNSUPPORTED": 1,
+        "MISSING->UNSUPPORTED": 1
+      },
+      "changedFields": [
+        {
+          "field": "employerName",
+          "before": "UNSUPPORTED",
+          "after": "MISSING",
+          "exactAfter": false
+        },
+        {
+          "field": "employerAddress",
+          "before": "UNSUPPORTED",
+          "after": "MISSING",
+          "exactAfter": false
+        },
+        {
+          "field": "grossEarnings",
+          "before": "UNREADABLE",
+          "after": "EXTRACTED",
+          "exactAfter": true
+        },
+        {
+          "field": "netPay",
+          "before": "MISSING",
+          "after": "UNSUPPORTED",
+          "exactAfter": false
+        }
+      ]
+    },
+    {
+      "document": "paystub_06",
+      "exactBefore": 3,
+      "exactAfter": 6,
+      "statusTransitions": {
+        "UNSUPPORTED->MISSING": 1,
+        "MISSING->MISSING": 3,
+        "EXTRACTED->EXTRACTED": 3,
+        "UNREADABLE->EXTRACTED": 3
+      },
+      "changedFields": [
+        {
+          "field": "employerName",
+          "before": "UNSUPPORTED",
+          "after": "MISSING",
+          "exactAfter": false
+        },
+        {
+          "field": "grossEarnings",
+          "before": "UNREADABLE",
+          "after": "EXTRACTED",
+          "exactAfter": true
+        },
+        {
+          "field": "grossEarningsYtd",
+          "before": "UNREADABLE",
+          "after": "EXTRACTED",
+          "exactAfter": true
+        },
+        {
+          "field": "netPay",
+          "before": "UNREADABLE",
+          "after": "EXTRACTED",
+          "exactAfter": true
+        }
+      ]
+    }
+  ],
+  "fieldStatuses": {
+    "EXTRACTED": 39,
+    "MISSING": 52,
+    "UNSUPPORTED": 13,
+    "UNREADABLE": 0
+  }
+}

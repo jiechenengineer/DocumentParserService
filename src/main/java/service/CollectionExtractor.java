@@ -2,10 +2,12 @@ package service;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;
+import java.time.DateTimeException;
 import java.time.format.DateTimeFormatter;
 import java.time.format.DateTimeParseException;
 import java.util.*;
 import java.util.regex.Pattern;
+import java.util.regex.MatchResult;
 import org.springframework.stereotype.Component;
 import static service.Domain.*;
 
@@ -17,8 +19,11 @@ class CollectionExtractor {
                   Map<String,Object> assessment) {}
     private record Table(String id, List<Element> cells) {}
     private static final Pattern AMOUNT=Pattern.compile("\\$?\\s*-?(?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d{2})?-?");
+    private static final Pattern TEXT_TX_LINE=Pattern.compile("^(\\d{1,2}/\\d{1,2}/\\d{2,4})\\s+\\|?\\s*(.+)$");
+    private static final Pattern TEXT_TX_MONEY=Pattern.compile("(?<![\\p{Alnum}#])-?\\$?(?:\\d{1,3}(?:,\\d{3})+|\\d+)\\.\\d{2}-?(?!\\d)");
 
     Result extract(Type type, Source source) {
+        LocalDate periodStart=periodDate("startDate",source), periodEnd=periodDate("endDate",source);
         var tables=tables(source.elements());
         var transactions=new ArrayList<Transaction>();
         var earnings=new ArrayList<Map<String,Field<?>>>();
@@ -27,7 +32,7 @@ class CollectionExtractor {
         var seenTransactions=new HashSet<String>();
         var seenItems=new HashSet<String>();
         var tableResults=new ArrayList<Map<String,Object>>();
-        int recognized=0, malformed=0, unresolvedRows=0;
+        int recognized=0, malformed=0, unresolvedRows=0, ocrUncertainRows=0;
         for(Table table:tables) {
             if(type==Type.BANK_STATEMENT) {
                 var headers=transactionHeaders(table);
@@ -44,8 +49,7 @@ class CollectionExtractor {
                         Element credit=cells.get(header.credit());
                         Element amount=cells.get(header.amount());
                         if(description==null || description.text().isBlank()) continue;
-                        boolean debitPresent=amount!=null && (header.amountKind().equals("DEBIT")
-                            || header.amountKind().equals("AMOUNT"));
+                        boolean debitPresent=amount!=null && header.amountKind().equals("DEBIT");
                         boolean creditPresent=amount!=null && header.amountKind().equals("CREDIT");
                         if(debit!=null && isMoney(debit.text())) { amount=debit; debitPresent=true; creditPresent=false; }
                         else if(credit!=null && isMoney(credit.text())) { amount=credit; debitPresent=false; creditPresent=true; }
@@ -58,7 +62,7 @@ class CollectionExtractor {
                             amount.text().trim().endsWith("-") || amount.text().trim().startsWith("-") ? "DEBIT" :
                             descriptionText.matches(".*\\b(deposit|credit|refund|payroll)\\b.*") ? "CREDIT" :
                             descriptionText.matches(".*\\b(withdrawal|debit|purchase|check|payment|fee)\\b.*") ? "DEBIT" : null;
-                        LocalDate parsed=parseDate(date==null?null:date.text());
+                        LocalDate parsed=parseDate(date==null?null:date.text(),periodStart,periodEnd);
                         if(parsed==null || direction==null) unresolvedRows++;
                         String signature=(date==null?"":date.text().trim())+"|"+description.text().trim()+"|"+
                             numeric.stripTrailingZeros()+"|"+direction;
@@ -83,7 +87,8 @@ class CollectionExtractor {
                         if(isPaystubHeader(row)) continue;
                         Map<Integer,Element> cells=byColumn(row);
                         Element description=cells.get(section.descriptionCol());
-                        if(description==null || description.text().isBlank() || isSectionLabel(description.text())) continue;
+                        if(description==null || description.text().isBlank() || isSectionLabel(description.text())
+                            || isSummaryRow(description.text())) continue;
                         Element amount=firstMoney(cells.get(section.currentCol()));
                         Element ytd=firstMoney(cells.get(section.ytdCol()));
                         if(amount==null && ytd==null) continue;
@@ -106,13 +111,56 @@ class CollectionExtractor {
                     "status",malformed==0?"ASSESSED":"INCOMPLETE"));
             }
         }
+        if(type==Type.BANK_STATEMENT && recognized==0) {
+            int before=transactions.size();
+            int candidateLines=0;
+            for(Element element:source.elements()) {
+                if(element==null || element.id()==null || !element.id().startsWith("#/local_ocr/")
+                    || element.text()==null) continue;
+                var match=TEXT_TX_LINE.matcher(element.text().trim());
+                if(!match.matches()) continue;
+                String dateText=match.group(1), tail=match.group(2).trim();
+                var amounts=TEXT_TX_MONEY.matcher(tail); var matches=new ArrayList<MatchResult>();
+                while(amounts.find()) matches.add(amounts.toMatchResult());
+                if(matches.size()!=2) continue;
+                candidateLines++;
+                if(element.confidence()==null || element.confidence()<85) {
+                    ocrUncertainRows++; unresolvedRows++; continue;
+                }
+                String description=tail.substring(0,matches.get(0).start()).replace("|","").trim();
+                if(description.isBlank() || description.toLowerCase(Locale.ROOT).contains("opening balance")) continue;
+                String rawAmount=matches.get(0).group();
+                BigDecimal value=parseMoney(rawAmount);
+                if(value==null) { malformed++; continue; }
+                String lower=description.toLowerCase(Locale.ROOT);
+                String direction=rawAmount.trim().startsWith("-") || rawAmount.trim().endsWith("-") ? "DEBIT" :
+                    lower.matches(".*\\b(deposit|credit|refund|payroll)\\b.*") ? "CREDIT" :
+                    lower.matches(".*\\b(withdrawal|debit|purchase|check|payment|fee)\\b.*") ? "DEBIT" : null;
+                LocalDate date=parseDate(dateText,periodStart,periodEnd);
+                if(date==null || direction==null) unresolvedRows++;
+                String signature=dateText+"|"+description+"|"+value.stripTrailingZeros()+"|"+direction;
+                if(!seenTransactions.add(signature)) continue;
+                transactions.add(new Transaction(field(date,date==null?Status.UNSUPPORTED:Status.EXTRACTED,element,"OCR_LINE_DATE"),
+                    field(description,Status.EXTRACTED,element,"OCR_LINE_DESCRIPTION"),
+                    field(value,Status.EXTRACTED,element,"OCR_LINE_AMOUNT"),
+                    field(direction,direction==null?Status.UNSUPPORTED:Status.EXTRACTED,element,"OCR_LINE_DESCRIPTION_DIRECTION")));
+            }
+            if(candidateLines>0) {
+                recognized++;
+                tableResults.add(Map.of("kind","OCR_TEXT_TRANSACTIONS","rowsExtracted",transactions.size()-before,
+                    "status",unresolvedRows==0?"ASSESSED":"INCOMPLETE"));
+            }
+        }
         boolean applicable=type==Type.BANK_STATEMENT || type==Type.PAYSTUB;
-        boolean complete=recognized>0 && malformed==0 && unresolvedRows==0;
-        String status=!applicable?"NOT_APPLICABLE":recognized==0?"UNKNOWN":complete
-            ?"ROWS_EXTRACTED_COMPLETENESS_UNKNOWN":"INCOMPLETE";
+        boolean parsedWithoutKnownErrors=recognized>0 && malformed==0 && unresolvedRows==0;
+        String status=!applicable?"NOT_APPLICABLE":recognized==0?"UNKNOWN":malformed>0 || unresolvedRows>0
+            ?"INCOMPLETE":"UNKNOWN";
         var assessment=new LinkedHashMap<String,Object>();
         assessment.put("status",status); assessment.put("recognizedTables",recognized);
+        assessment.put("extractionStatus",recognized==0?"NO_RECOGNIZED_TABLE":parsedWithoutKnownErrors
+            ?"ROWS_EXTRACTED":"ROWS_EXTRACTED_WITH_UNRESOLVED_VALUES");
         assessment.put("malformedAmounts",malformed); assessment.put("unresolvedRows",unresolvedRows);
+        assessment.put("ocrUncertainRows",ocrUncertainRows);
         assessment.put("transactionCount",transactions.size()); assessment.put("otherEarningsCount",earnings.size());
         assessment.put("deductionCount",deductions.size()); assessment.put("employerContributionCount",contributions.size());
         assessment.put("tables",List.copyOf(tableResults)); assessment.put("completenessVerified",false);
@@ -194,7 +242,12 @@ class CollectionExtractor {
         String text=row.stream().map(Element::text).map(CollectionExtractor::headerKey).reduce("",(a,b)->a+" "+b);
         return text.matches(".*\\b(description|earnings|deductions)\\b.*") && text.matches(".*\\b(amount|current|ytd|year to date|this period)\\b.*");
     }
-    private static boolean isSectionLabel(String text) { return headerKey(text).matches(".*\\b(earnings|deductions|pre tax deductions|post tax deductions|taxes|contributions|benefits)\\b.*"); }
+    private static boolean isSectionLabel(String text) { return headerKey(text).matches(
+        "earnings|deductions|pre tax deductions|pre tax deduction|post tax deductions|post tax deduction|taxes|taxes withheld|contributions|benefits|employer paid benefits|other benefits and information"); }
+    private static boolean isSummaryRow(String text) {
+        String h=headerKey(text);
+        return h.matches("gross pay|net pay|total|total earnings|total deductions|total taxes|paycheck summary|gross earnings|year to date totals");
+    }
     private static String sectionKind(String text) { String h=headerKey(text);
         if(h.contains("contribution")||h.contains("benefit")) return "CONTRIBUTIONS";
         if(h.contains("deduction")||h.contains("tax")) return "DEDUCTIONS";
@@ -206,13 +259,29 @@ class CollectionExtractor {
         String s=raw.replace("$","").replace(",","").trim(); boolean trailing=s.endsWith("-");
         if(trailing) s="-"+s.substring(0,s.length()-1); return new BigDecimal(s);
     } catch(NumberFormatException ex) { return null; } }
-    private static LocalDate parseDate(String raw) {
+    private static LocalDate parseDate(String raw,LocalDate periodStart,LocalDate periodEnd) {
         if(raw==null) return null; String s=raw.trim();
         for(DateTimeFormatter f:List.of(DateTimeFormatter.ISO_LOCAL_DATE,
             DateTimeFormatter.ofPattern("M/d/uuuu"),DateTimeFormatter.ofPattern("M/d/uu"),
             DateTimeFormatter.ofPattern("MMM d, uuuu",Locale.US),DateTimeFormatter.ofPattern("MMMM d, uuuu",Locale.US)))
             try { return LocalDate.parse(s,f); } catch(DateTimeParseException ignored) { }
+        if(periodStart!=null && periodEnd!=null) {
+            var md=Pattern.compile("^(\\d{1,2})/(\\d{1,2})$").matcher(s);
+            if(md.matches()) try {
+                var monthDay=java.time.MonthDay.of(Integer.parseInt(md.group(1)),Integer.parseInt(md.group(2)));
+                LocalDate candidate=monthDay.atYear(periodStart.getYear());
+                if(candidate.isBefore(periodStart) && periodEnd.getYear()>periodStart.getYear())
+                    candidate=monthDay.atYear(periodEnd.getYear());
+                if(!candidate.isBefore(periodStart) && !candidate.isAfter(periodEnd)) return candidate;
+            } catch(DateTimeException ignored) { }
+        }
         return null;
+    }
+    private static LocalDate periodDate(String field,Source source) {
+        var proposals=EvidenceSupport.recoverAll(field,source);
+        if(proposals.size()!=1) return null;
+        try { return LocalDate.parse(proposals.get(0).value()); }
+        catch(DateTimeParseException ignored) { return null; }
     }
     private static Field<BigDecimal> missingMoney() { return new Field<>(null,Status.MISSING,null,null,null,0); }
     private static <T> Field<T> field(T value,Status status,Element source,String association) {

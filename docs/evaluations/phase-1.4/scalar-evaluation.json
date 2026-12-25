@@ -1,0 +1,846 @@
+{
+  "scope": "DEVELOPMENT_SCALAR_FIELDS_AND_COLLECTION_DIAGNOSTICS",
+  "documents": 12,
+  "completed": 12,
+  "httpStatuses": {
+    "200": 12
+  },
+  "processingErrors": {},
+  "fieldStatuses": {
+    "EXTRACTED": 39,
+    "MISSING": 52,
+    "UNSUPPORTED": 13
+  },
+  "decisions": {
+    "HUMAN_REVIEW": 12
+  },
+  "documentResults": [
+    {
+      "id": "bank_01",
+      "httpStatus": 200,
+      "outcome": "HUMAN_REVIEW",
+      "expectedType": "BANK_STATEMENT",
+      "detectedType": "BANK_STATEMENT",
+      "classificationCorrect": true,
+      "diagnosticRetained": true,
+      "collectionStatus": "INCOMPLETE",
+      "collectionCompletenessVerified": false,
+      "collectionCounts": {
+        "transactions": 6,
+        "otherEarnings": 0,
+        "deductions": 0,
+        "employerContributions": 0
+      },
+      "collectionValuesWithEvidence": 18,
+      "collectionNonNullValues": 18,
+      "fields": {
+        "accountHolderName": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "institutionName": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "accountType": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "startDate": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "endDate": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "beginningBalance": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "endingBalance": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "bank_02",
+      "httpStatus": 200,
+      "outcome": "HUMAN_REVIEW",
+      "expectedType": "BANK_STATEMENT",
+      "detectedType": "BANK_STATEMENT",
+      "classificationCorrect": true,
+      "diagnosticRetained": true,
+      "collectionStatus": "UNKNOWN",
+      "collectionCompletenessVerified": false,
+      "collectionCounts": {
+        "transactions": 8,
+        "otherEarnings": 0,
+        "deductions": 0,
+        "employerContributions": 0
+      },
+      "collectionValuesWithEvidence": 32,
+      "collectionNonNullValues": 32,
+      "fields": {
+        "accountHolderName": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "institutionName": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "accountType": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "startDate": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "endDate": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "beginningBalance": {
+          "exactMatch": false,
+          "status": "UNSUPPORTED",
+          "correct": false
+        },
+        "endingBalance": {
+          "exactMatch": false,
+          "status": "UNSUPPORTED",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "bank_03",
+      "httpStatus": 200,
+      "outcome": "HUMAN_REVIEW",
+      "expectedType": "BANK_STATEMENT",
+      "detectedType": "BANK_STATEMENT",
+      "classificationCorrect": true,
+      "diagnosticRetained": true,
+      "collectionStatus": "INCOMPLETE",
+      "collectionCompletenessVerified": false,
+      "collectionCounts": {
+        "transactions": 18,
+        "otherEarnings": 0,
+        "deductions": 0,
+        "employerContributions": 0
+      },
+      "collectionValuesWithEvidence": 54,
+      "collectionNonNullValues": 54,
+      "fields": {
+        "accountHolderName": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "institutionName": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "accountType": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "currencyCode": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "startDate": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "endDate": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "beginningBalance": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "endingBalance": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "bank_04",
+      "httpStatus": 200,
+      "outcome": "HUMAN_REVIEW",
+      "expectedType": "BANK_STATEMENT",
+      "detectedType": "BANK_STATEMENT",
+      "classificationCorrect": true,
+      "diagnosticRetained": true,
+      "collectionStatus": "INCOMPLETE",
+      "collectionCompletenessVerified": false,
+      "collectionCounts": {
+        "transactions": 6,
+        "otherEarnings": 0,
+        "deductions": 0,
+        "employerContributions": 0
+      },
+      "collectionValuesWithEvidence": 17,
+      "collectionNonNullValues": 17,
+      "fields": {
+        "accountHolderName": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "institutionName": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "accountType": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "currencyCode": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "startDate": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "endDate": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "beginningBalance": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "endingBalance": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "bank_05",
+      "httpStatus": 200,
+      "outcome": "HUMAN_REVIEW",
+      "expectedType": "BANK_STATEMENT",
+      "detectedType": "BANK_STATEMENT",
+      "classificationCorrect": true,
+      "diagnosticRetained": true,
+      "collectionStatus": "INCOMPLETE",
+      "collectionCompletenessVerified": false,
+      "collectionCounts": {
+        "transactions": 8,
+        "otherEarnings": 0,
+        "deductions": 0,
+        "employerContributions": 0
+      },
+      "collectionValuesWithEvidence": 30,
+      "collectionNonNullValues": 30,
+      "fields": {
+        "accountHolderName": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "institutionName": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "accountType": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "currencyCode": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "startDate": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "endDate": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "beginningBalance": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "endingBalance": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "bank_06",
+      "httpStatus": 200,
+      "outcome": "HUMAN_REVIEW",
+      "expectedType": "BANK_STATEMENT",
+      "detectedType": "BANK_STATEMENT",
+      "classificationCorrect": true,
+      "diagnosticRetained": true,
+      "collectionStatus": "INCOMPLETE",
+      "collectionCompletenessVerified": false,
+      "collectionCounts": {
+        "transactions": 9,
+        "otherEarnings": 0,
+        "deductions": 0,
+        "employerContributions": 0
+      },
+      "collectionValuesWithEvidence": 34,
+      "collectionNonNullValues": 34,
+      "fields": {
+        "accountHolderName": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "institutionName": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "accountType": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "currencyCode": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "startDate": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "endDate": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "beginningBalance": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "endingBalance": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "paystub_01",
+      "httpStatus": 200,
+      "outcome": "HUMAN_REVIEW",
+      "expectedType": "PAYSTUB",
+      "detectedType": "PAYSTUB",
+      "classificationCorrect": true,
+      "diagnosticRetained": true,
+      "collectionStatus": "UNKNOWN",
+      "collectionCompletenessVerified": false,
+      "collectionCounts": {
+        "transactions": 0,
+        "otherEarnings": 0,
+        "deductions": 0,
+        "employerContributions": 0
+      },
+      "collectionValuesWithEvidence": 0,
+      "collectionNonNullValues": 0,
+      "fields": {
+        "employerName": {
+          "exactMatch": false,
+          "status": "UNSUPPORTED",
+          "correct": false
+        },
+        "employerAddress": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "employeeName": {
+          "exactMatch": false,
+          "status": "UNSUPPORTED",
+          "correct": false
+        },
+        "startDate": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "endDate": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "payDate": {
+          "exactMatch": false,
+          "status": "UNSUPPORTED",
+          "correct": false
+        },
+        "grossEarnings": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "grossEarningsYtd": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "netPay": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "paystub_02",
+      "httpStatus": 200,
+      "outcome": "HUMAN_REVIEW",
+      "expectedType": "PAYSTUB",
+      "detectedType": "PAYSTUB",
+      "classificationCorrect": true,
+      "diagnosticRetained": true,
+      "collectionStatus": "UNKNOWN",
+      "collectionCompletenessVerified": false,
+      "collectionCounts": {
+        "transactions": 0,
+        "otherEarnings": 3,
+        "deductions": 3,
+        "employerContributions": 0
+      },
+      "collectionValuesWithEvidence": 18,
+      "collectionNonNullValues": 18,
+      "fields": {
+        "employerName": {
+          "exactMatch": false,
+          "status": "UNSUPPORTED",
+          "correct": false
+        },
+        "employerAddress": {
+          "exactMatch": false,
+          "status": "UNSUPPORTED",
+          "correct": false
+        },
+        "employeeName": {
+          "exactMatch": false,
+          "status": "UNSUPPORTED",
+          "correct": false
+        },
+        "startDate": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "endDate": {
+          "exactMatch": false,
+          "status": "UNSUPPORTED",
+          "correct": false
+        },
+        "payDate": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "grossEarnings": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "grossEarningsYtd": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "netPay": {
+          "exactMatch": false,
+          "status": "UNSUPPORTED",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "paystub_03",
+      "httpStatus": 200,
+      "outcome": "HUMAN_REVIEW",
+      "expectedType": "PAYSTUB",
+      "detectedType": "PAYSTUB",
+      "classificationCorrect": true,
+      "diagnosticRetained": true,
+      "collectionStatus": "UNKNOWN",
+      "collectionCompletenessVerified": false,
+      "collectionCounts": {
+        "transactions": 0,
+        "otherEarnings": 1,
+        "deductions": 4,
+        "employerContributions": 0
+      },
+      "collectionValuesWithEvidence": 15,
+      "collectionNonNullValues": 15,
+      "fields": {
+        "employerName": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "employerAddress": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "employeeName": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "startDate": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "endDate": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "payDate": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "payFrequency": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "grossEarnings": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "grossEarningsYtd": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "netPay": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "paystub_04",
+      "httpStatus": 200,
+      "outcome": "HUMAN_REVIEW",
+      "expectedType": "PAYSTUB",
+      "detectedType": "PAYSTUB",
+      "classificationCorrect": true,
+      "diagnosticRetained": true,
+      "collectionStatus": "UNKNOWN",
+      "collectionCompletenessVerified": false,
+      "collectionCounts": {
+        "transactions": 0,
+        "otherEarnings": 1,
+        "deductions": 4,
+        "employerContributions": 0
+      },
+      "collectionValuesWithEvidence": 14,
+      "collectionNonNullValues": 14,
+      "fields": {
+        "employerName": {
+          "exactMatch": false,
+          "status": "UNSUPPORTED",
+          "correct": false
+        },
+        "employerAddress": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "employeeName": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "startDate": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "endDate": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "payDate": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "payFrequency": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "grossEarnings": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "grossEarningsYtd": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "netPay": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "paystub_05",
+      "httpStatus": 200,
+      "outcome": "HUMAN_REVIEW",
+      "expectedType": "PAYSTUB",
+      "detectedType": "PAYSTUB",
+      "classificationCorrect": true,
+      "diagnosticRetained": true,
+      "collectionStatus": "UNKNOWN",
+      "collectionCompletenessVerified": false,
+      "collectionCounts": {
+        "transactions": 0,
+        "otherEarnings": 0,
+        "deductions": 0,
+        "employerContributions": 1
+      },
+      "collectionValuesWithEvidence": 3,
+      "collectionNonNullValues": 3,
+      "fields": {
+        "employerName": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "employerAddress": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "employeeName": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "startDate": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "endDate": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "payDate": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "payFrequency": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "grossEarnings": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "grossEarningsYtd": {
+          "exactMatch": false,
+          "status": "UNSUPPORTED",
+          "correct": false
+        },
+        "netPay": {
+          "exactMatch": false,
+          "status": "UNSUPPORTED",
+          "correct": false
+        }
+      }
+    },
+    {
+      "id": "paystub_06",
+      "httpStatus": 200,
+      "outcome": "HUMAN_REVIEW",
+      "expectedType": "PAYSTUB",
+      "detectedType": "PAYSTUB",
+      "classificationCorrect": true,
+      "diagnosticRetained": true,
+      "collectionStatus": "UNKNOWN",
+      "collectionCompletenessVerified": false,
+      "collectionCounts": {
+        "transactions": 0,
+        "otherEarnings": 0,
+        "deductions": 0,
+        "employerContributions": 0
+      },
+      "collectionValuesWithEvidence": 0,
+      "collectionNonNullValues": 0,
+      "fields": {
+        "employerName": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "employerAddress": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "employeeName": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "startDate": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "endDate": {
+          "exactMatch": false,
+          "status": "MISSING",
+          "correct": false
+        },
+        "payDate": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "payFrequency": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "grossEarnings": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "grossEarningsYtd": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        },
+        "netPay": {
+          "exactMatch": true,
+          "status": "EXTRACTED",
+          "correct": true
+        }
+      }
+    }
+  ],
+  "correctClassifications": 12,
+  "labeledMappedFields": 104,
+  "correctFields": 39,
+  "fieldAccuracy": 0.375,
+  "exactFalsePositiveFields": 0,
+  "exactFalseNegativeFields": 65,
+  "exactMatchFields": 39,
+  "exactMatchAccuracy": 0.375,
+  "incorrectExtractedValues": 0,
+  "classificationFailures": 0,
+  "ocrRelatedFieldFailures": 0,
+  "semanticAssociationFieldFailures": 12,
+  "fieldsWithRejectedSemanticCandidates": 18,
+  "semanticFailureDefinition": "Label or value association was rejected and no exact ground-truth value was mapped",
+  "semanticCandidateDefinition": "At least one candidate was rejected for semantic association, regardless of final field outcome",
+  "developmentDiagnosticsRetained": 12,
+  "shouldFailResults": [
+    {
+      "id": "blank_page.png",
+      "httpStatus": 422,
+      "outcome": "NO_USABLE_SOURCE_ELEMENTS"
+    },
+    {
+      "id": "not_financial_letter.png",
+      "httpStatus": 422,
+      "outcome": "DOCUMENT_TYPE_UNDETERMINED"
+    },
+    {
+      "id": "blurred_paystub.png",
+      "httpStatus": 422,
+      "outcome": "DOCUMENT_TYPE_UNDETERMINED"
+    }
+  ],
+  "missingFields": 65,
+  "valuesWithoutEvidenceReferences": 0,
+  "collectionStatuses": {
+    "INCOMPLETE": 5,
+    "UNKNOWN": 7
+  },
+  "collectionRecordCounts": {
+    "deductions": 11,
+    "employerContributions": 1,
+    "otherEarnings": 5,
+    "transactions": 55
+  },
+  "collectionNonNullValues": 235,
+  "collectionNonNullValuesWithSourceEvidence": 235,
+  "documentsWithUnevaluatedCollections": 7,
+  "documentsWithIncompleteCollections": 5,
+  "shouldFailDocuments": 3,
+  "shouldFailAccepted": 0,
+  "shouldFailHttpErrors": 3,
+  "heldOut": "PENDING",
+  "evidenceVerification": "Service checks explicit labels and local numeric references; evaluation compares labels independently",
+  "exactMatchPolicy": "Exact strings and numeric equality without tolerance; original fieldAccuracy policy retained"
+}

@@ -16,8 +16,8 @@ final class NumericVerifier {
     @FunctionalInterface interface Check {
         OcrAssessment verify(String path,String raw,Object normalized,Element element);
     }
-    private record Page(String text,String method,List<Element> elements) {
-        Page(String text,String method) { this(text,method,List.of()); }
+    private record Page(String text,String method,List<Element> elements,List<PageOcr.Word> words,int rotation) {
+        Page(String text,String method) { this(text,method,List.of(),List.of(),0); }
     }
     static Check unavailable() { return (p,r,n,e)->new OcrAssessment(r,n,"UNAVAILABLE",
         List.of("INDEPENDENT_OCR_UNAVAILABLE"),null,e.page(),e.id()); }
@@ -47,7 +47,8 @@ final class NumericVerifier {
     }
     private static Page imagePage(PageOcr ocr,int page) {
         var reading=ocr.page(page);
-        return new Page(reading.outcome().equals("READ")?reading.text():null,"LOCAL_IMAGE_OCR",reading.elements());
+        return new Page(reading.outcome().equals("READ")?reading.text():null,"LOCAL_IMAGE_OCR",
+            reading.elements(),reading.words(),reading.clockwiseRotation());
     }
     private static Page readPage(byte[] bytes,int page,PageOcr ocr) {
         try(var doc=Loader.loadPDF(bytes)) {
@@ -69,17 +70,31 @@ final class NumericVerifier {
         List<String> readings=page.elements().isEmpty() ? EvidenceSupport.numericReadings(path,page.text())
             : EvidenceSupport.recoverAll(path,new Source(e.page(),page.elements())).stream()
                 .map(Proposal::value).distinct().toList();
+        List<PageOcr.Word> cellWords=List.of();
+        if(readings.isEmpty() && page.method().equals("LOCAL_IMAGE_OCR") && e.box()!=null) {
+            cellWords=spatialNumericWords(page.words(),e.box());
+            if(!cellWords.isEmpty()) readings=cellWords.stream().map(PageOcr.Word::text).distinct().toList();
+        }
         if(page.text()!=null && readings.isEmpty()) flags.add("NO_LABELED_REFERENCE");
+        if(!cellWords.isEmpty() && cellWords.stream().anyMatch(w -> w.confidence()<85)) flags.add("LOW_SPATIAL_OCR_CONFIDENCE");
+        if(!cellWords.isEmpty()) flags.add("SPATIAL_CELL_CORROBORATION");
         Set<BigDecimal> values=new HashSet<>();
         for(String reading:readings) try { values.add(number(reading).stripTrailingZeros()); }
             catch(NumberFormatException ignored) { flags.add("INVALID_REFERENCE_NUMBER"); }
         if(values.size()>1) flags.add("CONFLICTING_REFERENCE_VALUES");
         String reference=readings.isEmpty() ? null : String.join(" | ",readings);
-        if(values.size()==1 && flags.isEmpty()) {
+        if(values.size()==1 && flags.stream().noneMatch(f -> f.equals("LOW_SPATIAL_OCR_CONFIDENCE"))) {
             try {
                 BigDecimal expected=values.iterator().next(), actual=number(raw);
-                if(expected.compareTo(actual)==0)
-                    return new OcrAssessment(raw,normalized,"VERIFIED",List.of(page.method()),reference,e.page(),e.id());
+                if(expected.compareTo(actual)==0) {
+                    var verified=new ArrayList<String>(); verified.add(page.method());
+                    if(!cellWords.isEmpty()) {
+                        verified.add("SPATIAL_CELL_CORROBORATION");
+                        verified.add("OCR_CONFIDENCE_"+(int)Math.round(cellWords.stream().mapToDouble(PageOcr.Word::confidence).min().orElse(0)));
+                        if(page.rotation()!=0) verified.add("PAGE_ROTATION_"+page.rotation());
+                    }
+                    return new OcrAssessment(raw,normalized,"VERIFIED",List.copyOf(verified),reference,e.page(),e.id());
+                }
                 flags.add("OCR_NUMERIC_MISMATCH");
                 String a=digits(raw), b=digits(readings.get(0));
                 if(a.length()>b.length()) flags.add("POSSIBLE_DIGIT_ADDITION");
@@ -97,6 +112,20 @@ final class NumericVerifier {
         flags.add(page.method());
         return new OcrAssessment(raw,normalized,page.text()==null?"UNAVAILABLE":"UNCERTAIN",
             List.copyOf(flags),reference,e.page(),e.id());
+    }
+    private static boolean overlaps(Box a,Box b) {
+        double w=Math.max(0,Math.min(a.right(),b.right())-Math.max(a.left(),b.left()));
+        double h=Math.max(0,Math.min(a.bottom(),b.bottom())-Math.max(a.top(),b.top()));
+        double area=Math.max(0,b.right()-b.left())*Math.max(0,b.bottom()-b.top());
+        return area>0 && w*h/area>=0.5;
+    }
+    static List<PageOcr.Word> spatialNumericWords(List<PageOcr.Word> words,Box cell) {
+        if(cell==null) return List.of();
+        return words.stream().filter(w -> overlaps(cell,w.box())).filter(w -> numberToken(w.text())).toList();
+    }
+    private static boolean numberToken(String text) {
+        if(text==null) return false;
+        try { number(text); return true; } catch(NumberFormatException e) { return false; }
     }
     private NumericVerifier() {}
 }

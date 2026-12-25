@@ -74,10 +74,13 @@ class Grounding {
         if(valid.isEmpty()) return finish(path,details,new Field<>(null,Status.UNSUPPORTED,null,null,0.0,0),"NO_SUPPORTED_CANDIDATE");
         if(values.stream().map(v -> v instanceof String s ? s.toLowerCase(Locale.ROOT) : v).distinct().count()!=1)
             return finish(path,details,new Field<>(null,Status.UNSUPPORTED,null,null,0.0,0),"CONFLICTING_SUPPORTED_CANDIDATES");
-        int selected=valid.get(0);
+        int selected=valid.stream().filter(i -> details.get(i).ocr()!=null
+                && "VERIFIED".equals(details.get(i).ocr().verification()))
+            .findFirst().orElse(valid.get(0));
         Candidate c=details.get(selected);
-        Element e=elements.get(0);
-        T value=values.get(0);
+        int selectedValueIndex=valid.indexOf(selected);
+        Element e=elements.get(selectedValueIndex);
+        T value=values.get(selectedValueIndex);
         OcrAssessment ocr=c.ocr();
         if(ocr!=null && !ocr.verification().equals("VERIFIED")) {
             details.set(selected,new Candidate(c.rawValue(),value,c.sourceId(),c.page(),c.sourceText(),

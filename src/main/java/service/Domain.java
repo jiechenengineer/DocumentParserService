@@ -11,8 +11,11 @@ public final class Domain {
     public enum Origin { EXPLICIT, NORMALIZED, DERIVED }
     public enum Action { ACCEPT, HUMAN_REVIEW, RETRY, REJECT }
     public record Box(double left, double top, double right, double bottom) {}
-    public record Element(String id, int page, String text, Integer row, Integer column, Box box) {
-        public Element(String id,int page,String text) { this(id,page,text,null,null,null); }
+    public record Element(String id, int page, String text, Integer row, Integer column, Box box,Double confidence) {
+        public Element(String id,int page,String text,Integer row,Integer column,Box box) {
+            this(id,page,text,row,column,box,null);
+        }
+        public Element(String id,int page,String text) { this(id,page,text,null,null,null,null); }
     }
     public record Source(int pages, List<Element> elements) {}
     public record Proposal(String path, String value, String sourceId) {}
