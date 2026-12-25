@@ -22,7 +22,13 @@ EOF
 
 run_check() {
   local name="$1"
-  shift
+  local failure_status="FAIL"
+  if [ "${2:-}" = "BLOCKED" ]; then
+    failure_status="BLOCKED"
+    shift 2
+  else
+    shift
+  fi
   local safe_name log_file rc
   safe_name="$(printf '%s' "$name" | tr ' /' '__')"
   log_file="$EVIDENCE_DIR/$RUN_ID-$safe_name.log"
@@ -35,7 +41,7 @@ run_check() {
   if [ "$rc" -eq 0 ]; then
     printf 'Result: **PASS** (exit %s)\n\n' "$rc" >> "$REPORT"
   else
-    printf 'Result: **FAIL/BLOCKED** (exit %s)\n\n' "$rc" >> "$REPORT"
+    printf 'Result: **%s** (exit %s)\n\n' "$failure_status" "$rc" >> "$REPORT"
   fi
   printf 'Log: `%s`\n\n```text\n' "$log_file" >> "$REPORT"
   tail -n 40 "$log_file" >> "$REPORT" || true
@@ -45,8 +51,8 @@ run_check() {
 
 run_check "Java version" java -version || true
 run_check "Maven version" mvn -version || true
-run_check "Docker engine access" docker info || true
-run_check "Docker Compose services" docker compose ps || true
+run_check "Docker engine access" BLOCKED docker info || true
+run_check "Docker Compose services" BLOCKED docker compose ps || true
 
 JAVA_VERSION="$(java -version 2>&1 | sed -n '1s/.*version "\([^"]*\)".*/\1/p')"
 JAVA_MAJOR="${JAVA_VERSION%%.*}"
@@ -72,6 +78,8 @@ fi
 
 run_check "Phase 1.8 evaluation checks" python3 scripts/test_phase18_evaluation.py || true
 run_check "Phase 1.7 metrics checks" python3 scripts/test_phase17_metrics.py || true
+run_check "Runner shell syntax" bash -n scripts/verify-phase111.sh || true
+run_check "Git whitespace validation" git diff --check || true
 
 printf '\n## Release invariants\n\n- `bank_01`: retain `INCOMPLETE` until source count discrepancy is resolved.\n- `bank_02`: retain `UNKNOWN` until independent completeness evidence exists.\n- Security owner and assessment: external governance gates; this script does not assign an owner or perform the assessment.\n- Real-world bank corpus: external data gate; this script does not create or relabel evaluation data.\n' >> "$REPORT"
 

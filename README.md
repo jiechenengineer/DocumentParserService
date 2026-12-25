@@ -815,3 +815,50 @@ captures this machine's run at `2026-12-25T21:12:46Z`: Java 25 was installed,
 Docker socket access was denied, Java/live/evaluation checks were blocked, and
 the two Python checks passed. It preserves `bank_01` as `INCOMPLETE` and
 `bank_02` as `UNKNOWN`. Production remains **NO-GO**.
+
+## Phase 1.12 complete release verification
+
+Phase 1.12 requires Java 21 and working Docker/OrbStack access before running
+the suites. On macOS with Homebrew, install the pinned JDK and activate it for
+the current shell:
+
+```sh
+brew install openjdk@21
+export JAVA_HOME=/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home
+export PATH="$JAVA_HOME/bin:$PATH"
+java -version
+mvn -version
+```
+
+Both version commands must report Java 21. Verify the Docker engine and Compose
+access, then confirm the API and Docling services are running:
+
+```sh
+docker info
+docker compose version
+docker compose ps
+```
+
+Run the complete evidence-producing verification script:
+
+```sh
+scripts/verify-phase111.sh
+```
+
+It records each command and exit code, distinguishes blocked environment checks
+from test failures, and writes a timestamped report and logs under
+`target/phase-1.11/`. It runs dependency resolution/compilation, the offline
+Java suite, three live API tests, the development evaluation, and both Python
+checks. It also runs `bash -n` and `git diff --check`. Review the report rather
+than treating a skipped or blocked check as passed.
+
+The [Phase 1.12 release gate](docs/evaluations/phase-1.12/release-gate.md) and
+[execution report](docs/evaluations/phase-1.12/execution.md) record the latest
+results. This run passed 157 Java tests (2 skipped), all 3 live API tests, the
+development evaluation including 3/3 should-fail rejections, and the two
+Python checks (1 and 7 tests). Development collection audit details are in
+[`collections-after.json`](docs/evaluations/phase-1.12/collections-after.json).
+
+Independent real-world bank validation and security review remain external
+gates. The development collection result is 4/6 complete; `bank_01` remains
+`INCOMPLETE` and `bank_02` remains `UNKNOWN`. Production remains **NO-GO**.
