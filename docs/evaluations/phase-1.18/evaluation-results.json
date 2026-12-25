@@ -1,0 +1,303 @@
+{
+  "phase": "1.17 evaluation executed during Phase 1.18",
+  "execution_id": "phase-1.18-20261225-233336Z",
+  "execution_timestamp_utc": "2026-12-25T23:40:47Z",
+  "frozen_parser_commit": "0670b8cd5e17142f44ecd447e3674b831edf3dd9",
+  "checkout_worktree": "/private/tmp/document-parser-phase117-eval",
+  "java": "21.0.13.1",
+  "maven": "3.10.2 (Java 21.0.13.1)",
+  "docker_engine": "29.8.2 (OrbStack context)",
+  "model": "qwen2.5:1.5b",
+  "dataset": {
+    "verified_labels": 8,
+    "excluded_incomplete_labels": 4,
+    "bank_transaction_rows": 49,
+    "paystub_deduction_rows": 14,
+    "fingerprints": "all matched recorded SHA-256"
+  },
+  "evaluation_execution": {
+    "failsafe_test": "PASS",
+    "test": "service.StarterPackEvaluationIT",
+    "tests_run": 1,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "elapsed_seconds": 279.5,
+    "command": "mvn -B -Pevaluation test-compile failsafe:integration-test failsafe:verify",
+    "exit_code": 0,
+    "full_maven_verify": "FAIL",
+    "command_full_verify": "mvn -B -Pevaluation verify",
+    "full_verify_tests_run": 157,
+    "full_verify_failures": 1,
+    "full_verify_errors": 0,
+    "full_verify_skipped": 2,
+    "failure": "ReviewLifecycleTest.approvalAndRejectionCanBeReopenedWithoutChangingMachineResult: expected REJECTED but was IN_PROGRESS",
+    "notes": "Two full-verify attempts were logged. The first used a staging copy missing starter-pack/documents/paystub_02.png, which caused PhaseOnePointOneTest to fail. That untouched fixture was then copied only into the temporary worktree for a presence assertion; the second full-verify run reached 157 tests but failed the ReviewLifecycleTest assertion listed above. The Failsafe evaluation was run directly and passed; no test or production code was changed."
+  },
+  "processing": {
+    "completed": 8,
+    "documents": 8,
+    "classifications_correct": 8,
+    "classification_denominator": 8,
+    "all_decisions_human_review": true,
+    "incorrect_extracted_scalar_values": 0,
+    "exact_scalar_fields": 34,
+    "labeled_scalar_fields": 72,
+    "exact_scalar_accuracy": 0.4722222222222222,
+    "field_status_counts": {
+      "EXTRACTED": 34,
+      "MISSING": 34,
+      "UNSUPPORTED": 4
+    },
+    "should_fail_cases": 3,
+    "should_fail_rejected": 3,
+    "should_fail_accepted": 0,
+    "should_fail_outcomes": [
+      {
+        "id": "blank_page.png",
+        "httpStatus": 422,
+        "outcome": "NO_USABLE_SOURCE_ELEMENTS"
+      },
+      {
+        "id": "not_financial_letter.png",
+        "httpStatus": 422,
+        "outcome": "DOCUMENT_TYPE_UNDETERMINED"
+      },
+      {
+        "id": "blurred_paystub.png",
+        "httpStatus": 422,
+        "outcome": "DOCUMENT_TYPE_UNDETERMINED"
+      }
+    ],
+    "collection_statuses": {
+      "COMPLETE": 4,
+      "UNKNOWN": 4
+    }
+  },
+  "bank_metrics": {
+    "status": "EXECUTED",
+    "documents": 4,
+    "expected_transaction_rows": 49,
+    "predicted_transaction_rows": 49,
+    "matching": {
+      "transaction_identity_rule": "One-to-one multiset equality on normalized ISO date, case/whitespace-normalized description, amount in cents signed from the separate debit/credit direction, and uppercased direction. For amount-only accuracy, compare absolute amount magnitudes; direction is scored separately.",
+      "row_true_positives": 49,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "field_metrics": {
+      "date": {
+        "correct": 49,
+        "denominator": 49,
+        "accuracy": 1.0
+      },
+      "description": {
+        "correct": 49,
+        "denominator": 49,
+        "accuracy": 1.0
+      },
+      "amount_magnitude": {
+        "correct": 49,
+        "denominator": 49,
+        "accuracy": 1.0
+      },
+      "debit_credit_classification": {
+        "correct": 49,
+        "denominator": 49,
+        "accuracy": 1.0
+      },
+      "beginning_and_ending_balance": {
+        "correct": 8,
+        "denominator": 8,
+        "accuracy": 1.0
+      }
+    },
+    "missing_transactions": 0,
+    "extra_transactions": 0,
+    "duplicate_transactions": 0,
+    "per_document": [
+      {
+        "document_id": "bank_03",
+        "expected_transactions": 18,
+        "predicted_transactions": 18,
+        "exact_rows": 18,
+        "missing_rows": 0,
+        "extra_rows": 0,
+        "duplicate_predictions": 0,
+        "collection_status": "COMPLETE",
+        "classification": "BANK_STATEMENT"
+      },
+      {
+        "document_id": "bank_04",
+        "expected_transactions": 10,
+        "predicted_transactions": 10,
+        "exact_rows": 10,
+        "missing_rows": 0,
+        "extra_rows": 0,
+        "duplicate_predictions": 0,
+        "collection_status": "COMPLETE",
+        "classification": "BANK_STATEMENT"
+      },
+      {
+        "document_id": "bank_05",
+        "expected_transactions": 12,
+        "predicted_transactions": 12,
+        "exact_rows": 12,
+        "missing_rows": 0,
+        "extra_rows": 0,
+        "duplicate_predictions": 0,
+        "collection_status": "COMPLETE",
+        "classification": "BANK_STATEMENT"
+      },
+      {
+        "document_id": "bank_06",
+        "expected_transactions": 9,
+        "predicted_transactions": 9,
+        "exact_rows": 9,
+        "missing_rows": 0,
+        "extra_rows": 0,
+        "duplicate_predictions": 0,
+        "collection_status": "COMPLETE",
+        "classification": "BANK_STATEMENT"
+      }
+    ]
+  },
+  "paystub_metrics": {
+    "status": "EXECUTED",
+    "documents": 4,
+    "field_level_exact_match": {
+      "correct": 20,
+      "denominator": 40,
+      "accuracy": 0.5
+    },
+    "earnings_accuracy": {
+      "scope": "gross earnings current and YTD scalar labels; no itemized earning rows exist in the verified reference labels",
+      "metric": {
+        "correct": 7,
+        "denominator": 8,
+        "accuracy": 0.875
+      }
+    },
+    "gross_pay_accuracy": {
+      "correct": 4,
+      "denominator": 4,
+      "accuracy": 1.0
+    },
+    "net_pay_accuracy": {
+      "correct": 1,
+      "denominator": 4,
+      "accuracy": 0.25
+    },
+    "deduction_accuracy": {
+      "row_exact_match": {
+        "correct": 13,
+        "denominator": 14,
+        "accuracy": 0.9285714285714286
+      },
+      "components_exact": {
+        "correct": 41,
+        "denominator": 42,
+        "accuracy": 0.9761904761904762
+      },
+      "deduction_type_match": {
+        "correct": 14,
+        "denominator": 14,
+        "accuracy": 1.0
+      },
+      "expected_rows": 14,
+      "predicted_rows": 14
+    },
+    "deduction_reconciliation": {
+      "passed_documents": 1,
+      "denominator": 4,
+      "passes": false,
+      "rule": "Per document, sum of predicted current deduction amounts equals predicted gross earnings minus predicted net pay, to the cent."
+    },
+    "per_document": [
+      {
+        "document_id": "paystub_03",
+        "scalar_fields_exact": 5,
+        "scalar_fields_total": 10,
+        "deductions_expected": 4,
+        "deductions_predicted": 4,
+        "deduction_rows_exact": 4,
+        "deduction_type_matches": 4,
+        "deduction_components_exact": 8,
+        "deduction_reconciliation_pass": false,
+        "collection_status": "UNKNOWN",
+        "classification": "PAYSTUB"
+      },
+      {
+        "document_id": "paystub_04",
+        "scalar_fields_exact": 3,
+        "scalar_fields_total": 10,
+        "deductions_expected": 4,
+        "deductions_predicted": 4,
+        "deduction_rows_exact": 3,
+        "deduction_type_matches": 4,
+        "deduction_components_exact": 7,
+        "deduction_reconciliation_pass": false,
+        "collection_status": "UNKNOWN",
+        "classification": "PAYSTUB"
+      },
+      {
+        "document_id": "paystub_05",
+        "scalar_fields_exact": 6,
+        "scalar_fields_total": 10,
+        "deductions_expected": 4,
+        "deductions_predicted": 4,
+        "deduction_rows_exact": 4,
+        "deduction_type_matches": 4,
+        "deduction_components_exact": 8,
+        "deduction_reconciliation_pass": false,
+        "collection_status": "UNKNOWN",
+        "classification": "PAYSTUB"
+      },
+      {
+        "document_id": "paystub_06",
+        "scalar_fields_exact": 6,
+        "scalar_fields_total": 10,
+        "deductions_expected": 2,
+        "deductions_predicted": 2,
+        "deduction_rows_exact": 2,
+        "deduction_type_matches": 2,
+        "deduction_components_exact": 4,
+        "deduction_reconciliation_pass": true,
+        "collection_status": "UNKNOWN",
+        "classification": "PAYSTUB"
+      }
+    ]
+  },
+  "independent_external_bank_metrics": "NOT MEASURED; starter-pack is development data",
+  "security_signoff": "NOT ESTABLISHED",
+  "production_decision": "NO-GO",
+  "limitations": [
+    "Eight labels only; four incomplete labels excluded.",
+    "No independent human reviewer sign-off.",
+    "Starter-pack development exposure; no independent external corpus.",
+    "These results are not production accuracy."
+  ],
+  "document_level_metrics": {
+    "exact_scalar_documents": {
+      "correct": 0,
+      "denominator": 8,
+      "scope": "All labeled scalar fields in a document must be exact."
+    },
+    "bank_transaction_collection_documents": {
+      "correct": 4,
+      "denominator": 4
+    },
+    "paystub_deduction_collection_documents": {
+      "correct": 3,
+      "denominator": 4
+    },
+    "paystub_all_scalar_and_deduction_documents": {
+      "correct": 0,
+      "denominator": 4
+    }
+  },
+  "artifact_recorded_utc": "2026-12-25T23:40:47Z",
+  "execution_started_utc": "2026-12-25T23:28:55Z",
+  "execution_finished_utc": "2026-12-25T23:33:36Z"
+}

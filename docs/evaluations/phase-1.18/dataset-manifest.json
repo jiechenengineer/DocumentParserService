@@ -1,0 +1,209 @@
+{
+  "manifest_version": "phase-1.18-verified-subset-v1",
+  "created_utc": "2026-12-25T23:40:47Z",
+  "source_manifest": "../starter-pack-ground-truth/ground-truth-manifest.json",
+  "selected_document_ids": [
+    "bank_03",
+    "bank_04",
+    "bank_05",
+    "bank_06",
+    "paystub_03",
+    "paystub_04",
+    "paystub_05",
+    "paystub_06"
+  ],
+  "excluded_partial_document_ids": [
+    "bank_01",
+    "bank_02",
+    "paystub_01",
+    "paystub_02"
+  ],
+  "source_fingerprints_match": true,
+  "documents": [
+    {
+      "document_id": "bank_03",
+      "document_type": "BANK_STATEMENT",
+      "source_pdfs": [
+        {
+          "path": "starter-pack/pdf/bank_03_p1.pdf",
+          "sha256": "1f8e5f2880144de5ec2feb38ecd6b28569703a63ffdc27b9aa7f52d7d948b79a"
+        },
+        {
+          "path": "starter-pack/pdf/bank_03_p2.pdf",
+          "sha256": "acfc333be4c73294d08ddc8feaff60761443c5a81513fb77f1d69ae451f38d68"
+        }
+      ],
+      "label_json": {
+        "path": "starter-pack/labels/bank_03.json",
+        "sha256": "5f9d56663d43278228bdb5bb94e4f269449f38fecb44c47deb62a5b63492cf10"
+      },
+      "label_verification_status": "VERIFIED_GROUND_TRUTH",
+      "verification_methodology": "Rendered original PDF page(s), visually inspected source layout and values, compared included JSON fields and every listed collection row. Independent of parser output.",
+      "verification_evidence": "All listed account/period/balance scalars and all 18 dated transaction rows, descriptions, signed amounts, and debit/credit types were visually compared with pages 1 and 2. Opening balance plus signed transactions reconciles exactly to closing balance.",
+      "transaction_count": 18,
+      "reviewer": "Codex visual source-to-label audit; no independent human reviewer recorded",
+      "verification_timestamp_utc": "2026-12-25T23:08:14Z",
+      "data_origin": "made up (synthetic); every value is labelled",
+      "development_exposure": "YES; synthetic development fixtures already used in project evaluation"
+    },
+    {
+      "document_id": "bank_04",
+      "document_type": "BANK_STATEMENT",
+      "source_pdfs": [
+        {
+          "path": "starter-pack/pdf/bank_04.pdf",
+          "sha256": "c9c61405220cb46b2a358ec18e56728ef64d944e2d9419be12c9754a40585cb6"
+        }
+      ],
+      "label_json": {
+        "path": "starter-pack/labels/bank_04.json",
+        "sha256": "e35e62c7cb54850f7639c6ebf8ce8d127419505ebaa5020e164b96c48cb9a3ba"
+      },
+      "label_verification_status": "VERIFIED_GROUND_TRUTH",
+      "verification_methodology": "Rendered original PDF page(s), visually inspected source layout and values, compared included JSON fields and every listed collection row. Independent of parser output.",
+      "verification_evidence": "All listed account/period/balance scalars and all 10 dated transaction rows, descriptions, signed amounts, and debit/credit types were visually compared with the page. Opening balance plus signed transactions reconciles exactly to closing balance.",
+      "transaction_count": 10,
+      "reviewer": "Codex visual source-to-label audit; no independent human reviewer recorded",
+      "verification_timestamp_utc": "2026-12-25T23:08:14Z",
+      "data_origin": "made up (synthetic); every value is labelled",
+      "development_exposure": "YES; synthetic development fixtures already used in project evaluation"
+    },
+    {
+      "document_id": "bank_05",
+      "document_type": "BANK_STATEMENT",
+      "source_pdfs": [
+        {
+          "path": "starter-pack/pdf/bank_05.pdf",
+          "sha256": "e4c0041df23ba1b7979b5acedd093614f776a7f29df04da2e4e304fa5d6ff722"
+        },
+        {
+          "path": "starter-pack/pdf/bank_05.png.pdf",
+          "sha256": "e4c0041df23ba1b7979b5acedd093614f776a7f29df04da2e4e304fa5d6ff722"
+        }
+      ],
+      "label_json": {
+        "path": "starter-pack/labels/bank_05.json",
+        "sha256": "329c460f46118e392f0c93ba9c626104999f3454b6562fcdcfbdd27fe8c88771"
+      },
+      "label_verification_status": "VERIFIED_GROUND_TRUTH",
+      "verification_methodology": "Rendered original PDF page(s), visually inspected source layout and values, compared included JSON fields and every listed collection row. Independent of parser output.",
+      "verification_evidence": "All listed account/period/balance scalars and all 12 dated transaction rows, descriptions, signed amounts, and debit/credit types were visually compared with the page. Opening balance plus signed transactions reconciles exactly to closing balance. A second PDF filename is byte-identical.",
+      "transaction_count": 12,
+      "reviewer": "Codex visual source-to-label audit; no independent human reviewer recorded",
+      "verification_timestamp_utc": "2026-12-25T23:08:14Z",
+      "data_origin": "made up (synthetic); every value is labelled",
+      "development_exposure": "YES; synthetic development fixtures already used in project evaluation"
+    },
+    {
+      "document_id": "bank_06",
+      "document_type": "BANK_STATEMENT",
+      "source_pdfs": [
+        {
+          "path": "starter-pack/pdf/bank_06.png.pdf",
+          "sha256": "1dba618a33606d32153315ea7c58765904f88aa28a4e2587b4e3dff2e27f8831"
+        }
+      ],
+      "label_json": {
+        "path": "starter-pack/labels/bank_06.json",
+        "sha256": "44a6028822bce84a9f2f893d23659e4435766b944d86fce5ae91120d27fc349d"
+      },
+      "label_verification_status": "VERIFIED_GROUND_TRUTH",
+      "verification_methodology": "Rendered original PDF page(s), visually inspected source layout and values, compared included JSON fields and every listed collection row. Independent of parser output.",
+      "verification_evidence": "All listed account/period/balance scalars and all 9 dated transaction rows, descriptions, signed amounts, and debit/credit types were visually compared with the page. Opening balance plus signed transactions reconciles exactly to closing balance.",
+      "transaction_count": 9,
+      "reviewer": "Codex visual source-to-label audit; no independent human reviewer recorded",
+      "verification_timestamp_utc": "2026-12-25T23:08:14Z",
+      "data_origin": "made up (synthetic); every value is labelled",
+      "development_exposure": "YES; synthetic development fixtures already used in project evaluation"
+    },
+    {
+      "document_id": "paystub_03",
+      "document_type": "PAYSTUB",
+      "source_pdfs": [
+        {
+          "path": "starter-pack/pdf/paystub_03.pdf",
+          "sha256": "92b0d7cb2f7e163e32bf6641e29b56751f7aaad509e3f79d86e6478a0fa179bd"
+        }
+      ],
+      "label_json": {
+        "path": "starter-pack/labels/paystub_03.json",
+        "sha256": "2e7c076bdbf69726f82de5e231248d1402329a1dadb984a05611628a426a3d95"
+      },
+      "label_verification_status": "VERIFIED_GROUND_TRUTH",
+      "verification_methodology": "Rendered original PDF page(s), visually inspected source layout and values, compared included JSON fields and every listed collection row. Independent of parser output.",
+      "verification_evidence": "Employer, employee, pay period, pay date/frequency, gross and YTD gross, net pay, and four listed deduction rows with current/YTD amounts match the visible source page. Current deductions reconcile gross to net.",
+      "transaction_count": null,
+      "reviewer": "Codex visual source-to-label audit; no independent human reviewer recorded",
+      "verification_timestamp_utc": "2026-12-25T23:08:14Z",
+      "data_origin": "made up (synthetic); every value is labelled",
+      "development_exposure": "YES; synthetic development fixtures already used in project evaluation"
+    },
+    {
+      "document_id": "paystub_04",
+      "document_type": "PAYSTUB",
+      "source_pdfs": [
+        {
+          "path": "starter-pack/pdf/paystub_04.pdf",
+          "sha256": "b44d77270e880fc0ae6d0fd1068295648ee272b98a1edc1594ac6e06c785bce5"
+        }
+      ],
+      "label_json": {
+        "path": "starter-pack/labels/paystub_04.json",
+        "sha256": "eccd829e10c8adfb7ab498a52dcb1481ad01bd2fccd64e1511c03e2bbc1bd332"
+      },
+      "label_verification_status": "VERIFIED_GROUND_TRUTH",
+      "verification_methodology": "Rendered original PDF page(s), visually inspected source layout and values, compared included JSON fields and every listed collection row. Independent of parser output.",
+      "verification_evidence": "Employer, employee, pay period, pay date/frequency, gross and YTD gross, net pay, and four listed deduction rows with current/YTD amounts match the visible source page. Current deductions reconcile gross to net.",
+      "transaction_count": null,
+      "reviewer": "Codex visual source-to-label audit; no independent human reviewer recorded",
+      "verification_timestamp_utc": "2026-12-25T23:08:14Z",
+      "data_origin": "made up (synthetic); every value is labelled",
+      "development_exposure": "YES; synthetic development fixtures already used in project evaluation"
+    },
+    {
+      "document_id": "paystub_05",
+      "document_type": "PAYSTUB",
+      "source_pdfs": [
+        {
+          "path": "starter-pack/pdf/paystub_05.pdf",
+          "sha256": "35d96da69e3ac06a107d3572e2e0a101be4f052441451762da81894b00029a76"
+        }
+      ],
+      "label_json": {
+        "path": "starter-pack/labels/paystub_05.json",
+        "sha256": "d9e4b7dc8d608fe299e59ebd51b3f6c9c316b6e04f53e06b3f637b03bc4da707"
+      },
+      "label_verification_status": "VERIFIED_GROUND_TRUTH",
+      "verification_methodology": "Rendered original PDF page(s), visually inspected source layout and values, compared included JSON fields and every listed collection row. Independent of parser output.",
+      "verification_evidence": "Employer, employee, pay period, pay date/frequency, gross and YTD gross, net pay, and four listed deduction rows with current/YTD amounts match the visible source page. Current deductions reconcile gross to net.",
+      "transaction_count": null,
+      "reviewer": "Codex visual source-to-label audit; no independent human reviewer recorded",
+      "verification_timestamp_utc": "2026-12-25T23:08:14Z",
+      "data_origin": "made up (synthetic); every value is labelled",
+      "development_exposure": "YES; synthetic development fixtures already used in project evaluation"
+    },
+    {
+      "document_id": "paystub_06",
+      "document_type": "PAYSTUB",
+      "source_pdfs": [
+        {
+          "path": "starter-pack/pdf/paystub_06.pdf",
+          "sha256": "e66d656f0dc5af6de8249572bef7eab98bf6f49bb3d9943d470b575554b4076c"
+        }
+      ],
+      "label_json": {
+        "path": "starter-pack/labels/paystub_06.json",
+        "sha256": "9250e8310bf8403948f32aac9a8a0aba7c5b51f9c87d1473f7a662bbaa4533db"
+      },
+      "label_verification_status": "VERIFIED_GROUND_TRUTH",
+      "verification_methodology": "Rendered original PDF page(s), visually inspected source layout and values, compared included JSON fields and every listed collection row. Independent of parser output.",
+      "verification_evidence": "Employer, employee, pay period, pay date/frequency, gross and YTD gross, net pay, and two listed deduction rows with current/YTD amounts match the visible source page. Current deductions reconcile gross to net.",
+      "transaction_count": null,
+      "reviewer": "Codex visual source-to-label audit; no independent human reviewer recorded",
+      "verification_timestamp_utc": "2026-12-25T23:08:14Z",
+      "data_origin": "made up (synthetic); every value is labelled",
+      "development_exposure": "YES; synthetic development fixtures already used in project evaluation"
+    }
+  ],
+  "note": "The integration test used an isolated frozen worktree with only these eight label JSON files. Original PDFs and JSON labels were read and copied unchanged."
+}

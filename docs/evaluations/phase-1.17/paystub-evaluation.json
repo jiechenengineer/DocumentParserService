@@ -1,0 +1,21 @@
+{
+  "status": "NOT_RUN_BLOCKED",
+  "population": [
+    "paystub_03",
+    "paystub_04",
+    "paystub_05",
+    "paystub_06"
+  ],
+  "verified_deduction_rows": 14,
+  "metrics": {
+    "field_level_exact_match_accuracy": null,
+    "earnings_accuracy": null,
+    "deduction_accuracy": null,
+    "gross_pay_accuracy": null,
+    "net_pay_accuracy": null,
+    "deduction_reconciliation": null,
+    "incorrect_scalar_count": null,
+    "denominator": null
+  },
+  "reason": "Evaluation stopped at prerequisite gate; no parser predictions were produced."
+}
