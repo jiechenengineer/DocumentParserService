@@ -1,0 +1,62 @@
+{
+  "baseline": "Phase 1.12 parser/configuration and development evaluation",
+  "gitCommit": "0670b8cd5e17142f44ecd447e3674b831edf3dd9",
+  "parserSourceChangesSinceCommit": false,
+  "fixtureManifest": "docs/evaluations/phase-1.13/fixture-manifest.json",
+  "directVersions": {
+    "java": "21",
+    "springBoot": "3.4.5",
+    "pdfbox": "3.0.4",
+    "doclingImage": "ghcr.io/docling-project/docling-serve:v1.0.0",
+    "ollamaModelImage": "ollama/ollama:0.6.8",
+    "configuredModelDefault": "qwen2.5:1.5b",
+    "maven": "3.10.2"
+  },
+  "configurationFiles": [
+    {
+      "path": ".java-version",
+      "sha256": "6e2ae11dad0616f66bbb2b6e6556f580bb987fd911d7132aa6bee2bfc7cc7b52"
+    },
+    {
+      "path": "pom.xml",
+      "sha256": "f047f5763d1e0c2e7e344ba8cd7c890398bc03c496794456e4edbe0d1e62c852"
+    },
+    {
+      "path": "Dockerfile",
+      "sha256": "76a1fc0428dfd2b0c46d04ff07e84e7c9fc2cb6af05300086fb84c02fd34a843"
+    },
+    {
+      "path": "compose.yml",
+      "sha256": "f664937dd2ef6c0a39528920316f4c6369c11daeecd0867d11cdcbb6c69317c7"
+    },
+    {
+      "path": "compose.override.yml",
+      "sha256": "e41de870d300e5804c378ba3859ae8629306535466e0073f81eca81340b0bdeb"
+    },
+    {
+      "path": "src/main/resources/application.yml",
+      "sha256": "37518c94967476e5973644b1ebe1b32ad374cafa4de11bd74de182a7345b3dec"
+    },
+    {
+      "path": "docs/evaluations/phase-1.12/development-results.json",
+      "sha256": "614118948722800810d68918d2881a20f8efeaa31ebf3ce6dee53f4df11ee544"
+    },
+    {
+      "path": "docs/evaluations/phase-1.12/collections-after.json",
+      "sha256": "f3fb7fbfd11c7e2a38e293110385d60de5e6bdf84b681fe57335f6ca55985929"
+    },
+    {
+      "path": "docs/evaluations/phase-1.12/verification-run.md",
+      "sha256": "edd9ac8908464aa9cc793def20bbe8b34c7bbc5d8ea1f9558246b441a123ad79"
+    },
+    {
+      "path": "docs/evaluations/phase-1.13/dependency-tree.txt",
+      "sha256": "ceeaa25097016d646d57ef982775c395cb4531a40c8e42e4311d4950bf1388de"
+    },
+    {
+      "path": "docs/evaluations/phase-1.13/fixture-manifest.json",
+      "sha256": "bf6b70a2a061908aa1a871d55751af22b3b64596151e3413da45f9fdb4d8815e"
+    }
+  ],
+  "secretValuesCopied": false
+}

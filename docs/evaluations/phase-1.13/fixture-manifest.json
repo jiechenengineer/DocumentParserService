@@ -1,0 +1,234 @@
+{
+  "manifestVersion": "phase-1.13-frozen-fixtures-v1",
+  "gitCommit": "0670b8cd5e17142f44ecd447e3674b831edf3dd9",
+  "fixtureRoot": "starter-pack",
+  "fileCount": 45,
+  "files": [
+    {
+      "path": "starter-pack/documents/bank_01_p1.png",
+      "sizeBytes": 145190,
+      "sha256": "e4e863956bd3977d1c811d498fad4ec56132e4a197e6f1e30aaa359161d9fbac"
+    },
+    {
+      "path": "starter-pack/documents/bank_01_p2.png",
+      "sizeBytes": 109309,
+      "sha256": "99c95d3d5657f0222811187fb30ec163035119beded5c9c23263139cc4ae8fdc"
+    },
+    {
+      "path": "starter-pack/documents/bank_02.png",
+      "sizeBytes": 135720,
+      "sha256": "e8af106910340e0d3c7d83c46445098b24ebf114e648f128f34c72b3172b5403"
+    },
+    {
+      "path": "starter-pack/documents/bank_03_p1.png",
+      "sizeBytes": 170030,
+      "sha256": "f0a80576c6dfac5f9795cbd59b0ed76c67b5712573e88d3e3e714aa43e89ab9c"
+    },
+    {
+      "path": "starter-pack/documents/bank_03_p2.png",
+      "sizeBytes": 121153,
+      "sha256": "60803f34986e59818bd312304c083a880a0a1194fa31e6d59e635804b90a10db"
+    },
+    {
+      "path": "starter-pack/documents/bank_04.png",
+      "sizeBytes": 184347,
+      "sha256": "87305b074abd92aaf777afd70e492de9902269ac7bc00be45ccc268a8492b9b1"
+    },
+    {
+      "path": "starter-pack/documents/bank_05.png",
+      "sizeBytes": 212905,
+      "sha256": "e995f9604d40c2970ade8d2ebb6b7e30f5b4e4f9e8a323b6b37712d8eb63d9f8"
+    },
+    {
+      "path": "starter-pack/documents/bank_06.png",
+      "sizeBytes": 199557,
+      "sha256": "34a6828e833ef8c0ef5d95988b0269e8983961e574dfa2dd41f06490aae52979"
+    },
+    {
+      "path": "starter-pack/documents/paystub_01.png",
+      "sizeBytes": 151770,
+      "sha256": "4f43ac2897fa0b9bc8f81ea9ccff57c7abd29ad3f8d3890553187c268cfa150e"
+    },
+    {
+      "path": "starter-pack/documents/paystub_02.png",
+      "sizeBytes": 339403,
+      "sha256": "767b6ae146fc09fdeef5fd31e05acd70c7db16a83d7760686940a699c9e82150"
+    },
+    {
+      "path": "starter-pack/documents/paystub_03.png",
+      "sizeBytes": 161887,
+      "sha256": "798ac89ea6a6800c91cb6da7463d92971f2c694c99050a7f2869e85294908ac0"
+    },
+    {
+      "path": "starter-pack/documents/paystub_04.png",
+      "sizeBytes": 156801,
+      "sha256": "d5fa9d01be096b8e72379ade5b95e1f712c9b16ce220e2c5be0d85a7909a4ff2"
+    },
+    {
+      "path": "starter-pack/documents/paystub_05.png",
+      "sizeBytes": 219055,
+      "sha256": "3182f1f1f409409fcde09530e8bd0fd0510dc9cee82568f81dc0ace69da16efd"
+    },
+    {
+      "path": "starter-pack/documents/paystub_06.png",
+      "sizeBytes": 139507,
+      "sha256": "dd6bab524707a4b99eaa6ed158aec01be60b36d51f03df76eae6a98903c5440b"
+    },
+    {
+      "path": "starter-pack/labels/bank_01.json",
+      "sizeBytes": 609,
+      "sha256": "e7f878ac576e6d3b4dc78e4aa71c13af4deb233c3ab89769d9d50991f600d683"
+    },
+    {
+      "path": "starter-pack/labels/bank_02.json",
+      "sizeBytes": 615,
+      "sha256": "478aac8198ad6405c1487653ff0c692ff8ba711a3dad6d4bd44f54d8ceecb219"
+    },
+    {
+      "path": "starter-pack/labels/bank_03.json",
+      "sizeBytes": 3556,
+      "sha256": "5f9d56663d43278228bdb5bb94e4f269449f38fecb44c47deb62a5b63492cf10"
+    },
+    {
+      "path": "starter-pack/labels/bank_04.json",
+      "sizeBytes": 2238,
+      "sha256": "e35e62c7cb54850f7639c6ebf8ce8d127419505ebaa5020e164b96c48cb9a3ba"
+    },
+    {
+      "path": "starter-pack/labels/bank_05.json",
+      "sizeBytes": 2569,
+      "sha256": "329c460f46118e392f0c93ba9c626104999f3454b6562fcdcfbdd27fe8c88771"
+    },
+    {
+      "path": "starter-pack/labels/bank_06.json",
+      "sizeBytes": 2104,
+      "sha256": "44a6028822bce84a9f2f893d23659e4435766b944d86fce5ae91120d27fc349d"
+    },
+    {
+      "path": "starter-pack/labels/paystub_01.json",
+      "sizeBytes": 689,
+      "sha256": "15eed4326706f80a3dd8e3698e014d5a9954b851a8f0773b5ff61fa84e46059e"
+    },
+    {
+      "path": "starter-pack/labels/paystub_02.json",
+      "sizeBytes": 654,
+      "sha256": "bc20aa53e9277b84bacc1ea2169661c0faece7c39ecf35b7c738e755d247f658"
+    },
+    {
+      "path": "starter-pack/labels/paystub_03.json",
+      "sizeBytes": 1043,
+      "sha256": "2e7c076bdbf69726f82de5e231248d1402329a1dadb984a05611628a426a3d95"
+    },
+    {
+      "path": "starter-pack/labels/paystub_04.json",
+      "sizeBytes": 1022,
+      "sha256": "eccd829e10c8adfb7ab498a52dcb1481ad01bd2fccd64e1511c03e2bbc1bd332"
+    },
+    {
+      "path": "starter-pack/labels/paystub_05.json",
+      "sizeBytes": 1023,
+      "sha256": "d9e4b7dc8d608fe299e59ebd51b3f6c9c316b6e04f53e06b3f637b03bc4da707"
+    },
+    {
+      "path": "starter-pack/labels/paystub_06.json",
+      "sizeBytes": 815,
+      "sha256": "9250e8310bf8403948f32aac9a8a0aba7c5b51f9c87d1473f7a662bbaa4533db"
+    },
+    {
+      "path": "starter-pack/pdf/bank_01_p1.pdf",
+      "sizeBytes": 170065,
+      "sha256": "066d09c36fa43df6d8be3e133c4751353afabc04ab0ca6bc7a6633ce51505b54"
+    },
+    {
+      "path": "starter-pack/pdf/bank_01_p2.pdf",
+      "sizeBytes": 136536,
+      "sha256": "35f23279205cd047fc10f42ae8fc66a354b1c64c8f275b28abf9a355d12f5f1f"
+    },
+    {
+      "path": "starter-pack/pdf/bank_02.pdf",
+      "sizeBytes": 137532,
+      "sha256": "2608c462830fe203e73831f6ee1fb02646878d8fbd157d0df1c7584979efc562"
+    },
+    {
+      "path": "starter-pack/pdf/bank_03_p1.pdf",
+      "sizeBytes": 202662,
+      "sha256": "1f8e5f2880144de5ec2feb38ecd6b28569703a63ffdc27b9aa7f52d7d948b79a"
+    },
+    {
+      "path": "starter-pack/pdf/bank_03_p2.pdf",
+      "sizeBytes": 154633,
+      "sha256": "acfc333be4c73294d08ddc8feaff60761443c5a81513fb77f1d69ae451f38d68"
+    },
+    {
+      "path": "starter-pack/pdf/bank_04.pdf",
+      "sizeBytes": 217305,
+      "sha256": "c9c61405220cb46b2a358ec18e56728ef64d944e2d9419be12c9754a40585cb6"
+    },
+    {
+      "path": "starter-pack/pdf/bank_05.pdf",
+      "sizeBytes": 245738,
+      "sha256": "e4c0041df23ba1b7979b5acedd093614f776a7f29df04da2e4e304fa5d6ff722"
+    },
+    {
+      "path": "starter-pack/pdf/bank_05.png.pdf",
+      "sizeBytes": 245738,
+      "sha256": "e4c0041df23ba1b7979b5acedd093614f776a7f29df04da2e4e304fa5d6ff722"
+    },
+    {
+      "path": "starter-pack/pdf/bank_06.png.pdf",
+      "sizeBytes": 232812,
+      "sha256": "1dba618a33606d32153315ea7c58765904f88aa28a4e2587b4e3dff2e27f8831"
+    },
+    {
+      "path": "starter-pack/pdf/paystub_01.pdf",
+      "sizeBytes": 149816,
+      "sha256": "5a9e9ddbea65efb538c8ee282c099fa27addef038aa48be3f100ea4fdb57919a"
+    },
+    {
+      "path": "starter-pack/pdf/paystub_02.pdf",
+      "sizeBytes": 319806,
+      "sha256": "a617fcbfebb44cfdd28dc6576ec84e94effe3e0e188ad91f94eba152a0ca4e88"
+    },
+    {
+      "path": "starter-pack/pdf/paystub_03.pdf",
+      "sizeBytes": 202348,
+      "sha256": "92b0d7cb2f7e163e32bf6641e29b56751f7aaad509e3f79d86e6478a0fa179bd"
+    },
+    {
+      "path": "starter-pack/pdf/paystub_04.pdf",
+      "sizeBytes": 196556,
+      "sha256": "b44d77270e880fc0ae6d0fd1068295648ee272b98a1edc1594ac6e06c785bce5"
+    },
+    {
+      "path": "starter-pack/pdf/paystub_05.pdf",
+      "sizeBytes": 253305,
+      "sha256": "35d96da69e3ac06a107d3572e2e0a101be4f052441451762da81894b00029a76"
+    },
+    {
+      "path": "starter-pack/pdf/paystub_06.pdf",
+      "sizeBytes": 179102,
+      "sha256": "e66d656f0dc5af6de8249572bef7eab98bf6f49bb3d9943d470b575554b4076c"
+    },
+    {
+      "path": "starter-pack/should_fail/blank_page.png",
+      "sizeBytes": 9781,
+      "sha256": "d1112349ffee8e8308d41f1db3927cc45f862f06a2dda76debef1633f2a17a59"
+    },
+    {
+      "path": "starter-pack/should_fail/blurred_paystub.png",
+      "sizeBytes": 245365,
+      "sha256": "5598f26165fc0ed871aab7eb9e47dfceecd25dae8dcb5ad86ed53d1fbad23917"
+    },
+    {
+      "path": "starter-pack/should_fail/expected.json",
+      "sizeBytes": 235,
+      "sha256": "3b2caaf74c87588194a8ca31a6f33a1013da078c972c8ed4481e19d8f79e3a15"
+    },
+    {
+      "path": "starter-pack/should_fail/not_financial_letter.png",
+      "sizeBytes": 63084,
+      "sha256": "75e1bbc264cbb15e5d369ecf0e69039193dc2657ccde2b4b2dd20c47309fb083"
+    }
+  ],
+  "contentSha256": "07c90aba4c0e17c4e08bc5bc62e39e6cc61cd3afa8c4f24ded25b828e1bb5827"
+}

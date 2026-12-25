@@ -15,6 +15,7 @@ cat > "$REPORT" <<EOF
 
 - Execution timestamp (UTC): $(date -u +%Y-%m-%dT%H:%M:%SZ)
 - Repository: $ROOT_DIR
+- Git commit: $(git rev-parse HEAD)
 - Required Java version: $(cat .java-version)
 - Evidence directory: $EVIDENCE_DIR
 

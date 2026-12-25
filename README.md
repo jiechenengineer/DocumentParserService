@@ -862,3 +862,26 @@ Python checks (1 and 7 tests). Development collection audit details are in
 Independent real-world bank validation and security review remain external
 gates. The development collection result is 4/6 complete; `bank_01` remains
 `INCOMPLETE` and `bank_02` remains `UNKNOWN`. Production remains **NO-GO**.
+
+## Phase 1.13 frozen baseline and independent gates
+
+The Phase 1.13 baseline records parser commit
+`0670b8cd5e17142f44ecd447e3674b831edf3dd9`, the starter-pack fixture SHA-256
+manifest, resolved Maven dependency tree, and preserved Phase 1.12 evaluation
+artifacts. See
+[`docs/evaluations/phase-1.13/baseline-manifest.json`](docs/evaluations/phase-1.13/baseline-manifest.json).
+No parser behavior or validation thresholds changed.
+
+Run the Java 21 and Docker-backed regression workflow using the Phase 1.12
+procedure above (`scripts/verify-phase111.sh`). The current run's timestamped
+report records each command, output, and exit code; results are linked from the
+[Phase 1.13 execution report](docs/evaluations/phase-1.13/execution.md).
+
+Independent bank metrics are null in
+[`independent-bank-evaluation.json`](docs/evaluations/phase-1.13/independent-bank-evaluation.json)
+because no qualifying independently reviewed corpus is available. The
+[security review record](docs/evaluations/phase-1.13/security-review.md)
+remains `UNASSIGNED`; no review or sign-off is claimed. The six-bank
+[collection audit](docs/evaluations/phase-1.13/collections-after.json)
+preserves `bank_01` as `INCOMPLETE` and `bank_02` as `UNKNOWN`. Production
+remains **NO-GO** until these evidence gates close.
