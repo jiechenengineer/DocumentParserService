@@ -1,0 +1,696 @@
+{
+  "scope" : "DEVELOPMENT_SCALAR_FIELDS_ONLY",
+  "documents" : 12,
+  "completed" : 10,
+  "httpStatuses" : {
+    "200" : 10,
+    "422" : 2
+  },
+  "processingErrors" : {
+    "DOCUMENT_TYPE_UNDETERMINED" : 2
+  },
+  "fieldStatuses" : {
+    "EXTRACTED" : 10,
+    "MISSING" : 55,
+    "NO_RESPONSE_FIELD" : 16,
+    "UNREADABLE" : 3,
+    "UNSUPPORTED" : 20
+  },
+  "decisions" : {
+    "HUMAN_REVIEW" : 10
+  },
+  "documentResults" : [ {
+    "id" : "bank_01",
+    "httpStatus" : 200,
+    "outcome" : "HUMAN_REVIEW",
+    "expectedType" : "BANK_STATEMENT",
+    "detectedType" : "BANK_STATEMENT",
+    "classificationCorrect" : true,
+    "diagnosticRetained" : true,
+    "fields" : {
+      "accountHolderName" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "institutionName" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "accountType" : {
+        "status" : "UNSUPPORTED",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "startDate" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "endDate" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "beginningBalance" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "endingBalance" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      }
+    }
+  }, {
+    "id" : "bank_02",
+    "httpStatus" : 422,
+    "outcome" : "DOCUMENT_TYPE_UNDETERMINED",
+    "expectedType" : "BANK_STATEMENT",
+    "detectedType" : "UNDETERMINED",
+    "classificationCorrect" : false,
+    "diagnosticRetained" : true,
+    "fields" : {
+      "accountHolderName" : {
+        "status" : "NO_RESPONSE_FIELD",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "institutionName" : {
+        "status" : "NO_RESPONSE_FIELD",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "accountType" : {
+        "status" : "NO_RESPONSE_FIELD",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "startDate" : {
+        "status" : "NO_RESPONSE_FIELD",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "endDate" : {
+        "status" : "NO_RESPONSE_FIELD",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "beginningBalance" : {
+        "status" : "NO_RESPONSE_FIELD",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "endingBalance" : {
+        "status" : "NO_RESPONSE_FIELD",
+        "exactMatch" : false,
+        "correct" : false
+      }
+    }
+  }, {
+    "id" : "bank_03",
+    "httpStatus" : 200,
+    "outcome" : "HUMAN_REVIEW",
+    "expectedType" : "BANK_STATEMENT",
+    "detectedType" : "BANK_STATEMENT",
+    "classificationCorrect" : true,
+    "diagnosticRetained" : true,
+    "fields" : {
+      "accountHolderName" : {
+        "status" : "UNSUPPORTED",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "institutionName" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "accountType" : {
+        "status" : "UNSUPPORTED",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "currencyCode" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "startDate" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "endDate" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "beginningBalance" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "endingBalance" : {
+        "status" : "EXTRACTED",
+        "exactMatch" : true,
+        "correct" : true
+      }
+    }
+  }, {
+    "id" : "bank_04",
+    "httpStatus" : 200,
+    "outcome" : "HUMAN_REVIEW",
+    "expectedType" : "BANK_STATEMENT",
+    "detectedType" : "BANK_STATEMENT",
+    "classificationCorrect" : true,
+    "diagnosticRetained" : true,
+    "fields" : {
+      "accountHolderName" : {
+        "status" : "UNSUPPORTED",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "institutionName" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "accountType" : {
+        "status" : "UNSUPPORTED",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "currencyCode" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "startDate" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "endDate" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "beginningBalance" : {
+        "status" : "EXTRACTED",
+        "exactMatch" : true,
+        "correct" : true
+      },
+      "endingBalance" : {
+        "status" : "EXTRACTED",
+        "exactMatch" : true,
+        "correct" : true
+      }
+    }
+  }, {
+    "id" : "bank_05",
+    "httpStatus" : 200,
+    "outcome" : "HUMAN_REVIEW",
+    "expectedType" : "BANK_STATEMENT",
+    "detectedType" : "BANK_STATEMENT",
+    "classificationCorrect" : true,
+    "diagnosticRetained" : true,
+    "fields" : {
+      "accountHolderName" : {
+        "status" : "UNSUPPORTED",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "institutionName" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "accountType" : {
+        "status" : "UNSUPPORTED",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "currencyCode" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "startDate" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "endDate" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "beginningBalance" : {
+        "status" : "EXTRACTED",
+        "exactMatch" : true,
+        "correct" : true
+      },
+      "endingBalance" : {
+        "status" : "EXTRACTED",
+        "exactMatch" : true,
+        "correct" : true
+      }
+    }
+  }, {
+    "id" : "bank_06",
+    "httpStatus" : 200,
+    "outcome" : "HUMAN_REVIEW",
+    "expectedType" : "BANK_STATEMENT",
+    "detectedType" : "BANK_STATEMENT",
+    "classificationCorrect" : true,
+    "diagnosticRetained" : true,
+    "fields" : {
+      "accountHolderName" : {
+        "status" : "UNSUPPORTED",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "institutionName" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "accountType" : {
+        "status" : "UNSUPPORTED",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "currencyCode" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "startDate" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "endDate" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "beginningBalance" : {
+        "status" : "EXTRACTED",
+        "exactMatch" : true,
+        "correct" : true
+      },
+      "endingBalance" : {
+        "status" : "EXTRACTED",
+        "exactMatch" : true,
+        "correct" : true
+      }
+    }
+  }, {
+    "id" : "paystub_01",
+    "httpStatus" : 422,
+    "outcome" : "DOCUMENT_TYPE_UNDETERMINED",
+    "expectedType" : "PAYSTUB",
+    "detectedType" : "UNDETERMINED",
+    "classificationCorrect" : false,
+    "diagnosticRetained" : true,
+    "fields" : {
+      "employerName" : {
+        "status" : "NO_RESPONSE_FIELD",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "employerAddress" : {
+        "status" : "NO_RESPONSE_FIELD",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "employeeName" : {
+        "status" : "NO_RESPONSE_FIELD",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "startDate" : {
+        "status" : "NO_RESPONSE_FIELD",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "endDate" : {
+        "status" : "NO_RESPONSE_FIELD",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "payDate" : {
+        "status" : "NO_RESPONSE_FIELD",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "grossEarnings" : {
+        "status" : "NO_RESPONSE_FIELD",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "grossEarningsYtd" : {
+        "status" : "NO_RESPONSE_FIELD",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "netPay" : {
+        "status" : "NO_RESPONSE_FIELD",
+        "exactMatch" : false,
+        "correct" : false
+      }
+    }
+  }, {
+    "id" : "paystub_02",
+    "httpStatus" : 200,
+    "outcome" : "HUMAN_REVIEW",
+    "expectedType" : "PAYSTUB",
+    "detectedType" : "PAYSTUB",
+    "classificationCorrect" : true,
+    "diagnosticRetained" : true,
+    "fields" : {
+      "employerName" : {
+        "status" : "UNSUPPORTED",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "employerAddress" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "employeeName" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "startDate" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "endDate" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "payDate" : {
+        "status" : "UNSUPPORTED",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "grossEarnings" : {
+        "status" : "UNREADABLE",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "grossEarningsYtd" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "netPay" : {
+        "status" : "UNSUPPORTED",
+        "exactMatch" : false,
+        "correct" : false
+      }
+    }
+  }, {
+    "id" : "paystub_03",
+    "httpStatus" : 200,
+    "outcome" : "HUMAN_REVIEW",
+    "expectedType" : "PAYSTUB",
+    "detectedType" : "PAYSTUB",
+    "classificationCorrect" : true,
+    "diagnosticRetained" : true,
+    "fields" : {
+      "employerName" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "employerAddress" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "employeeName" : {
+        "status" : "UNSUPPORTED",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "startDate" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "endDate" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "payDate" : {
+        "status" : "UNSUPPORTED",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "payFrequency" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "grossEarnings" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "grossEarningsYtd" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "netPay" : {
+        "status" : "UNSUPPORTED",
+        "exactMatch" : false,
+        "correct" : false
+      }
+    }
+  }, {
+    "id" : "paystub_04",
+    "httpStatus" : 200,
+    "outcome" : "HUMAN_REVIEW",
+    "expectedType" : "PAYSTUB",
+    "detectedType" : "PAYSTUB",
+    "classificationCorrect" : true,
+    "diagnosticRetained" : true,
+    "fields" : {
+      "employerName" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "employerAddress" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "employeeName" : {
+        "status" : "UNSUPPORTED",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "startDate" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "endDate" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "payDate" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "payFrequency" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "grossEarnings" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "grossEarningsYtd" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "netPay" : {
+        "status" : "UNSUPPORTED",
+        "exactMatch" : false,
+        "correct" : false
+      }
+    }
+  }, {
+    "id" : "paystub_05",
+    "httpStatus" : 200,
+    "outcome" : "HUMAN_REVIEW",
+    "expectedType" : "PAYSTUB",
+    "detectedType" : "PAYSTUB",
+    "classificationCorrect" : true,
+    "diagnosticRetained" : true,
+    "fields" : {
+      "employerName" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "employerAddress" : {
+        "status" : "UNSUPPORTED",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "employeeName" : {
+        "status" : "EXTRACTED",
+        "exactMatch" : true,
+        "correct" : true
+      },
+      "startDate" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "endDate" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "payDate" : {
+        "status" : "UNSUPPORTED",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "payFrequency" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "grossEarnings" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "grossEarningsYtd" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "netPay" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      }
+    }
+  }, {
+    "id" : "paystub_06",
+    "httpStatus" : 200,
+    "outcome" : "HUMAN_REVIEW",
+    "expectedType" : "PAYSTUB",
+    "detectedType" : "PAYSTUB",
+    "classificationCorrect" : true,
+    "diagnosticRetained" : true,
+    "fields" : {
+      "employerName" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "employerAddress" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "employeeName" : {
+        "status" : "EXTRACTED",
+        "exactMatch" : true,
+        "correct" : true
+      },
+      "startDate" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "endDate" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "payDate" : {
+        "status" : "EXTRACTED",
+        "exactMatch" : true,
+        "correct" : true
+      },
+      "payFrequency" : {
+        "status" : "UNSUPPORTED",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "grossEarnings" : {
+        "status" : "UNREADABLE",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "grossEarningsYtd" : {
+        "status" : "MISSING",
+        "exactMatch" : false,
+        "correct" : false
+      },
+      "netPay" : {
+        "status" : "UNREADABLE",
+        "exactMatch" : false,
+        "correct" : false
+      }
+    }
+  } ],
+  "correctClassifications" : 10,
+  "labeledMappedFields" : 104,
+  "correctFields" : 10,
+  "fieldAccuracy" : 0.09615384615384616,
+  "exactMatchFields" : 10,
+  "exactMatchAccuracy" : 0.09615384615384616,
+  "incorrectExtractedValues" : 0,
+  "classificationFailures" : 2,
+  "ocrRelatedFieldFailures" : 3,
+  "semanticAssociationFieldFailures" : 21,
+  "developmentDiagnosticsRetained" : 12,
+  "shouldFailResults" : [ {
+    "httpStatus" : 422,
+    "id" : "blank_page.png",
+    "outcome" : "NO_USABLE_SOURCE_ELEMENTS"
+  }, {
+    "httpStatus" : 422,
+    "id" : "not_financial_letter.png",
+    "outcome" : "DOCUMENT_TYPE_UNDETERMINED"
+  }, {
+    "httpStatus" : 422,
+    "id" : "blurred_paystub.png",
+    "outcome" : "DOCUMENT_TYPE_UNDETERMINED"
+  } ],
+  "missingFields" : 94,
+  "valuesWithoutEvidenceReferences" : 0,
+  "documentsWithUnevaluatedCollections" : 8,
+  "shouldFailDocuments" : 3,
+  "shouldFailAccepted" : 0,
+  "shouldFailHttpErrors" : 3,
+  "heldOut" : "PENDING",
+  "evidenceVerification" : "Service checks explicit labels and local numeric references; evaluation compares labels independently",
+  "exactMatchPolicy" : "Exact strings and numeric equality without tolerance; original fieldAccuracy policy retained"
+}

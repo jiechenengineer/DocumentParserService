@@ -1,0 +1,32 @@
+spring:
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 21MB
+      file-size-threshold: 21MB
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      probes:
+        enabled: true
+parser:
+  docling-url: ${DOCLING_URL:http://localhost:5001}
+  model-url: ${OLLAMA_URL:http://localhost:11434}
+  model: ${OLLAMA_MODEL:qwen2.5:1.5b}
+  max-pages: 100
+  concurrency: 2
+  waiting: 2
+  docling-timeout: 90
+  model-timeout: ${OLLAMA_TIMEOUT_SECONDS:600}
+  deadline: 180
+  min-score: 90
+  min-coverage: 70
+  critical-score: 90
+  grounding-min: 80
+  tolerance: 0.01
+  weights: [10, 25, 10, 10, 15, 30]
+  diagnostics-directory: ${PARSER_DIAGNOSTICS_DIR:./diagnostics}

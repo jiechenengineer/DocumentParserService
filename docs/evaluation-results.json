@@ -1,0 +1,81 @@
+{
+  "scope" : "DEVELOPMENT_SCALAR_FIELDS_ONLY",
+  "documents" : 12,
+  "completed" : 11,
+  "httpStatuses" : {
+    "200" : 11,
+    "422" : 1
+  },
+  "processingErrors" : {
+    "DOCUMENT_TYPE_UNDETERMINED" : 1
+  },
+  "fieldStatuses" : {
+    "EXTRACTED" : 8,
+    "MISSING" : 21,
+    "NO_RESPONSE_FIELD" : 33,
+    "UNSUPPORTED" : 42
+  },
+  "decisions" : {
+    "HUMAN_REVIEW" : 11
+  },
+  "documentResults" : [ {
+    "id" : "bank_01",
+    "httpStatus" : 200,
+    "outcome" : "HUMAN_REVIEW"
+  }, {
+    "id" : "bank_02",
+    "httpStatus" : 200,
+    "outcome" : "HUMAN_REVIEW"
+  }, {
+    "id" : "bank_03",
+    "httpStatus" : 200,
+    "outcome" : "HUMAN_REVIEW"
+  }, {
+    "id" : "bank_04",
+    "httpStatus" : 200,
+    "outcome" : "HUMAN_REVIEW"
+  }, {
+    "id" : "bank_05",
+    "httpStatus" : 200,
+    "outcome" : "HUMAN_REVIEW"
+  }, {
+    "id" : "bank_06",
+    "httpStatus" : 200,
+    "outcome" : "HUMAN_REVIEW"
+  }, {
+    "id" : "paystub_01",
+    "httpStatus" : 200,
+    "outcome" : "HUMAN_REVIEW"
+  }, {
+    "id" : "paystub_02",
+    "httpStatus" : 200,
+    "outcome" : "HUMAN_REVIEW"
+  }, {
+    "id" : "paystub_03",
+    "httpStatus" : 200,
+    "outcome" : "HUMAN_REVIEW"
+  }, {
+    "id" : "paystub_04",
+    "httpStatus" : 200,
+    "outcome" : "HUMAN_REVIEW"
+  }, {
+    "id" : "paystub_05",
+    "httpStatus" : 200,
+    "outcome" : "HUMAN_REVIEW"
+  }, {
+    "id" : "paystub_06",
+    "httpStatus" : 422,
+    "outcome" : "DOCUMENT_TYPE_UNDETERMINED"
+  } ],
+  "labeledMappedFields" : 104,
+  "correctFields" : 2,
+  "fieldAccuracy" : 0.019230769230769232,
+  "missingFields" : 96,
+  "valuesWithoutEvidenceReferences" : 0,
+  "documentsWithUnevaluatedCollections" : 8,
+  "shouldFailDocuments" : 3,
+  "shouldFailAccepted" : 0,
+  "shouldFailHttpErrors" : 2,
+  "heldOut" : "PENDING",
+  "evidenceVerification" : "Reference presence only; source support not independently verified"
+}

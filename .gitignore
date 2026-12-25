@@ -1,0 +1,36 @@
+target/
+starter-pack/
+out/
+build/
+diagnostics/
+*.log
+*.class
+*.jar
+*.hprof
+hs_err_pid*
+.coverage
+coverage/
+
+# Local credentials and environment overrides
+.env
+.env.*
+!.env.example
+
+# Local diagnostic snapshots contain uploaded document text
+docs/evaluations/**/diagnostics/
+docs/evaluations/**/field-audit.json
+
+# IDE and operating-system files
+.idea/
+.vscode/
+.fleet/
+*.iml
+.classpath
+.project
+.settings/
+.metadata/
+.gradle/
+.DS_Store
+._*
+*.swp
+*.swo

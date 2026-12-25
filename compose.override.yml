@@ -1,0 +1,13 @@
+services:
+  ollama:
+    profiles: ["container-ollama"]
+  ollama-model:
+    profiles: ["container-ollama"]
+  api:
+    environment:
+      OLLAMA_URL: http://host.docker.internal:11434
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    depends_on: !override
+      docling:
+        condition: service_started

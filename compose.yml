@@ -1,0 +1,50 @@
+services:
+  docling:
+    image: ghcr.io/docling-project/docling-serve:v1.0.0
+    ports:
+      - "127.0.0.1:5001:5001"
+  ollama:
+    image: ollama/ollama:0.6.8
+    ports:
+      - "127.0.0.1:11434:11434"
+    volumes:
+      - ollama-models:/root/.ollama
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 10s
+  ollama-model:
+    image: ollama/ollama:0.6.8
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+    entrypoint: ["ollama", "pull"]
+    command: ["${OLLAMA_MODEL:-qwen2.5:1.5b}"]
+    depends_on:
+      ollama:
+        condition: service_healthy
+    restart: "no"
+  api:
+    build:
+      context: .
+      args:
+        APP_VERSION: ${APP_VERSION:-1.0.0}
+        GIT_COMMIT: ${GIT_COMMIT:-unknown}
+    environment:
+      DOCLING_URL: http://docling:5001
+      OLLAMA_URL: http://ollama:11434
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen2.5:1.5b}
+      OLLAMA_TIMEOUT_SECONDS: ${OLLAMA_TIMEOUT_SECONDS:-600}
+    volumes:
+      - ./diagnostics:/app/diagnostics
+    ports:
+      - "127.0.0.1:8080:8080"
+    depends_on:
+      docling:
+        condition: service_started
+      ollama-model:
+        condition: service_completed_successfully
+
+volumes:
+  ollama-models:

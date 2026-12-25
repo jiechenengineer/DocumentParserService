@@ -1,0 +1,48 @@
+openapi: 3.0.3
+info:
+  title: DocumentParserService
+  version: 1.0.0
+paths:
+  /api/v1/documents/parse:
+    post:
+      summary: Parse one PDF income document
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              required: [file]
+              properties:
+                file: {type: string, format: binary}
+                documentType:
+                  type: string
+                  enum: [BANK_STATEMENT, PAYSTUB]
+      responses:
+        '200':
+          description: Completed assessment
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  documentId: {type: string}
+                  processingStatus: {type: string}
+                  documentType: {type: string}
+                  schemaVersion: {type: string}
+                  extractedDocument: {type: object}
+                  trustAssessment: {type: object}
+                  decision:
+                    type: object
+                    properties:
+                      action:
+                        type: string
+                        enum: [ACCEPT, HUMAN_REVIEW, RETRY, REJECT]
+                  processingMetadata: {type: object}
+        '415': {description: PDF required}
+        '422': {description: Unusable document or undetermined type}
+        '503': {description: Processing unavailable or capacity exceeded}
+  /actuator/health:
+    get:
+      responses:
+        '200': {description: Application health}

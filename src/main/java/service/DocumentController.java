@@ -1,0 +1,155 @@
+package service;
+
+import org.springframework.web.bind.annotation.*;
+import org.springframework.web.multipart.MultipartFile;
+import org.springframework.http.*;
+
+import java.util.*;
+import java.util.concurrent.*;
+import org.apache.pdfbox.Loader;
+import static service.Domain.*;
+
+@RestController
+class DocumentController {
+    private final DoclingClient docling;
+    private final ModelClient model;
+    private final Assessment assessment;
+    private final Settings settings;
+    private final DiagnosticStore diagnostics;
+    private final DocumentClassifier classifier=new DocumentClassifier();
+    private final Semaphore slots, admission;
+    DocumentController(DoclingClient docling,ModelClient model,Assessment assessment,Settings settings,DiagnosticStore diagnostics) {
+        this.docling=docling; this.model=model; this.assessment=assessment; this.settings=settings;
+        this.diagnostics=diagnostics;
+        slots=new Semaphore(settings.concurrency(),true);
+        admission=new Semaphore(settings.concurrency()+settings.waiting(),true);
+    }
+    @PostMapping(value="/api/v1/documents/parse", consumes=MediaType.MULTIPART_FORM_DATA_VALUE)
+    ResponseEntity<?> parse(@RequestParam("file") MultipartFile file,
+                            @RequestParam(value="documentType",required=false) Type requested) {
+        UUID id=UUID.randomUUID();
+        var audit=new LinkedHashMap<String,Object>();
+        audit.put("documentId",id.toString());
+        audit.put("schemaVersion","phase-1.3");
+        audit.put("executionStartedAt",java.time.Instant.now().toString());
+        audit.put("model",settings.model());
+        audit.put("requestedType",requested);
+        var pending=new TreeMap<String,Object>();
+        var paths=new HashSet<String>();
+        if(requested==null) { paths.addAll(DocumentClassifier.BANK); paths.addAll(DocumentClassifier.PAY); }
+        else paths.addAll(DocumentClassifier.fields(requested));
+        for(String path:paths) pending.put(path,Map.of("field",path,"status","NOT_EVALUATED","reason","PROCESSING_INCOMPLETE","candidates",List.of()));
+        audit.put("fields",pending);
+        ResponseEntity<?> response=process(file,requested,id,audit);
+        audit.put("httpStatus",response.getStatusCode().value());
+        audit.put("response",response.getBody());
+        try { diagnostics.save(id,audit); }
+        catch(java.io.IOException | RuntimeException e) {
+            FailureLog.error("DIAGNOSTIC_PERSISTENCE_FAILED",e);
+            return error(503,"DIAGNOSTIC_PERSISTENCE_FAILED");
+        }
+        if(response.getBody() instanceof Map<?,?> body && !body.containsKey("documentId")) {
+            var enriched=new LinkedHashMap<Object,Object>(body);
+            enriched.put("documentId",id.toString());
+            return ResponseEntity.status(response.getStatusCode()).body(enriched);
+        }
+        return response;
+    }
+    private ResponseEntity<?> process(MultipartFile file,Type requested,UUID id,Map<String,Object> audit) {
+        if(!admission.tryAcquire()) { FailureLog.warn("CAPACITY_EXCEEDED"); return error(503,"CAPACITY_EXCEEDED"); }
+        boolean acquired=false;
+        String stage="ADMISSION";
+        try {
+            acquired=slots.tryAcquire(settings.deadline(),TimeUnit.SECONDS);
+            if(!acquired) { FailureLog.warn("CAPACITY_EXCEEDED"); return error(503,"CAPACITY_EXCEEDED"); }
+            stage="PDF_READ";
+            byte[] bytes=file.getBytes();
+            if(bytes.length<5 || !new String(bytes,0,5,java.nio.charset.StandardCharsets.US_ASCII).equals("%PDF-"))
+                return error(415,"PDF_REQUIRED");
+            int pageCount;
+            try(var pdf=Loader.loadPDF(bytes)) {
+                pageCount=pdf.getNumberOfPages();
+                if(pdf.isEncrypted()) return error(422,"ENCRYPTED_PDF");
+                if(pdf.getNumberOfPages()>settings.maxPages()) return error(413,"PAGE_LIMIT_EXCEEDED");
+            } catch(java.io.IOException e) { FailureLog.error("INVALID_PDF",e); return error(422,"INVALID_PDF"); }
+            if (!model.configured()) throw new ProcessingFailure("OLLAMA_NOT_CONFIGURED");
+            stage="DOCLING";
+            Source original=docling.convert(file);
+            PageOcr ocr=new PageOcr(bytes);
+            List<Element> augmented=new ArrayList<>(original.elements());
+            List<DocumentClassifier.Classification> imageClassifications=new ArrayList<>();
+            for(int page=1;page<=pageCount;page++) {
+                if(!PageOcr.degraded(original.elements(),page)) continue;
+                var reading=ocr.page(page);
+                var imageType=classifier.classifyImage(reading);
+                imageClassifications.add(imageType);
+                if(imageType.outcome()==DocumentClassifier.Outcome.SUPPORTED)
+                    augmented.addAll(reading.elements());
+            }
+            Source source=new Source(pageCount,List.copyOf(augmented));
+            audit.put("doclingSourceElements",original.elements());
+            audit.put("sourceElements",source.elements());
+            audit.put("imageClassifications",imageClassifications);
+            audit.put("ocrPages",ocr.snapshots());
+            if(source.elements().isEmpty()) return error(422,"NO_USABLE_SOURCE_ELEMENTS");
+            stage="CLASSIFICATION";
+            var classification=classifier.classify(original);
+            var supportedImages=imageClassifications.stream()
+                .filter(c -> c.outcome()==DocumentClassifier.Outcome.SUPPORTED).map(DocumentClassifier.Classification::type)
+                .distinct().toList();
+            Type originalType=classification.type();
+            boolean conflictingOriginal=classification.indicators().stream().anyMatch(x -> x.startsWith("BANK_"))
+                && classification.indicators().stream().anyMatch(x -> x.startsWith("PAY_"));
+            if(supportedImages.size()>1 || conflictingOriginal || (originalType!=null &&
+                supportedImages.stream().anyMatch(t -> t!=originalType))) {
+                classification=new DocumentClassifier.Classification(DocumentClassifier.Outcome.AMBIGUOUS,null,
+                    List.of("CONFLICTING_TEXT_AND_IMAGE_TYPES"));
+            } else if(classification.outcome()==DocumentClassifier.Outcome.AMBIGUOUS && supportedImages.size()==1) {
+                classification=imageClassifications.stream().filter(c -> c.type()==supportedImages.get(0)).findFirst().orElseThrow();
+            }
+            audit.put("classification",classification);
+            if(classification.outcome()!=DocumentClassifier.Outcome.SUPPORTED)
+                return error(422,classification.outcome()==DocumentClassifier.Outcome.OTHER
+                    ? "DOCUMENT_TYPE_UNSUPPORTED" : "DOCUMENT_TYPE_UNDETERMINED");
+            Type detected=classification.type();
+            stage="MODEL";
+            var reply=model.extract(source,detected);
+            audit.put("modelReply",reply);
+            if(!classifier.compatible(detected,reply))
+                return error(422,"DOCUMENT_SCHEMA_MISMATCH");
+            stage="ASSESSMENT";
+            Grounding session=new Grounding(NumericVerifier.forPdf(bytes,ocr));
+            var result=assessment.assess(detected,reply,source,session);
+            audit.put("fields",session.diagnostics());
+            audit.put("collectionAssessment",result.collectionAssessment());
+            audit.put("ocrPages",ocr.snapshots());
+            var decision=new LinkedHashMap<>(result.decision());
+            if(requested!=null && requested!=detected) {
+                decision.put("reasonCodes",List.of("DOCUMENT_TYPE_MISMATCH"));
+            }
+            if(requested!=null && requested!=detected)
+                decision.put("reasonCodes",List.of("DOCUMENT_TYPE_MISMATCH","ASSESSMENT_INCOMPLETE"));
+            return ResponseEntity.ok(Map.of("documentId",id.toString(),
+                "processingStatus","COMPLETED","documentType",detected,"schemaVersion","1.0",
+                "extractedDocument",result.extractedDocument(),"trustAssessment",result.trustAssessment(),
+                "decision",decision,"processingMetadata",Map.of("parser","Docling","provider","Ollama",
+                "model",settings.model(),"chunkCount",1,"executionId",id.toString(),
+                "executionStartedAt",audit.get("executionStartedAt"),
+                "buildVersion",System.getenv().getOrDefault("APP_VERSION","1.0.0"),
+                "gitCommit",System.getenv().getOrDefault("GIT_COMMIT","unknown"))));
+        } catch(InterruptedException e) {
+            Thread.currentThread().interrupt(); FailureLog.warn("INTERRUPTED", e); return error(503,"INTERRUPTED");
+        } catch(ProcessingFailure e) {
+            return error(503,e.code());
+        } catch(Exception e) {
+            String code=stage + "_FAILED";
+            FailureLog.error(code,e);
+            return error(503,code);
+        }
+        finally { if(acquired) slots.release(); admission.release(); }
+    }
+    private ResponseEntity<?> error(int status,String code) {
+        if (status >= 400 && status < 500) FailureLog.warn(code);
+        return ResponseEntity.status(status).body(Map.of("error",code));
+    }
+}

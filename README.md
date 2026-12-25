@@ -1,0 +1,412 @@
+# DocumentParserService
+
+A Java 21 and Spring Boot prototype for extracting income fields from PDF bank statements and pay stubs. Docling converts PDFs into text and table elements. Local Ollama proposes values with source references. Java checks that each quoted value occurs in its cited element and performs limited validation.
+
+**This prototype is not ready for automatic acceptance.** Completed requests currently return `HUMAN_REVIEW`. Collection extraction, field association and the full trust policy remain incomplete. See the results and production sections below.
+
+## Requirements
+
+- JDK 21 and Maven 3.9 or newer for local builds
+- Docker with Compose for Docling and the API container
+- On macOS, Homebrew and native Ollama for the default Compose configuration
+- Enough memory for the model and Docling. The default `qwen2.5:1.5b` download is approximately 1 GB.
+
+Run commands from the directory containing `pom.xml` and `compose.yml`. From the workspace root, run `cd DocumentParserService`.
+
+## Compile and run
+
+Check the tool versions and build the executable JAR.
+
+```sh
+java -version
+mvn -version
+mvn clean package
+```
+
+The JAR is written to `target/document-parser-1.0.0.jar`. Packaging also runs the offline tests.
+
+### Repeat this workflow after a phase change
+
+Run commands from this directory after changing Java code, prompts, schemas, OCR handling, classification, or evaluation logic. The forced recreation step replaces a running API container that may still use an older image.
+
+```sh
+# Compile and run all offline tests
+mvn clean test
+
+# macOS: enable the independent rendered-page OCR regression
+mkdir -p target
+swiftc scripts/verify-ocr.swift -o target/verify-ocr
+export PARSER_OCR_EXECUTABLE="$PWD/target/verify-ocr"
+mvn test
+
+# Build and replace the API container with the current source
+docker compose build api
+docker compose up -d --no-deps --force-recreate api
+docker compose ps
+curl -i http://127.0.0.1:8080/actuator/health
+docker compose logs --tail=100 api docling
+
+# Run live API checks against the running stack
+mvn -Pintegration verify
+
+# Run all 12 development documents and 3 should-fail fixtures
+export PARSER_BASE_URL=http://127.0.0.1:8080
+export PARSER_DIAGNOSTICS_DIR="$PWD/diagnostics"
+mvn -Pevaluation verify
+python3 scripts/analyze-evaluation.py target
+```
+
+The OCR executable setting is needed for the macOS Vision regression when testing the JAR locally. The Docker image includes Tesseract for API requests. Keep the same model and evaluation denominator when comparing phase results. Review `target/evaluation-report.json`, generated `diagnostics/` snapshots and `target/field-audit.json` after each evaluation. The report may be written even if Maven exits nonzero because a document did not complete or a should-fail assertion failed.
+
+To apply a changed model or Compose environment setting, recreate the API with `docker compose up -d --no-deps --force-recreate api`. If the model name changed, pull it in native Ollama first with `ollama pull "$OLLAMA_MODEL"` (or use the model name configured in `.env`).
+
+### macOS with Docker Compose
+
+Install and start Ollama if it is not already installed and running.
+
+```sh
+brew install ollama
+brew services start ollama
+ollama pull qwen2.5:1.5b
+ollama list
+```
+
+Build and start the API and Docling. The default `compose.override.yml` points the API to native Ollama through `host.docker.internal:11434`. This lets Ollama use the Mac GPU.
+
+```sh
+docker compose up -d --build api
+docker compose ps
+curl http://127.0.0.1:8080/actuator/health
+docker compose logs -f api docling
+```
+
+The first build downloads container images and Maven dependencies. The health endpoint reports application health only. It does not check the model or Docling.
+
+### Run the JAR directly
+
+Start native Ollama and pull the model as above. Start Docling, then run the JAR in another terminal.
+
+```sh
+docker compose up -d docling
+mvn package
+export DOCLING_URL=http://127.0.0.1:5001
+export OLLAMA_URL=http://127.0.0.1:11434
+export OLLAMA_MODEL=qwen2.5:1.5b
+java -jar target/document-parser-1.0.0.jar
+```
+
+Stop the JAR with Ctrl+C. Stop Docling with `docker compose down`.
+
+### Containerized Ollama
+
+To run Ollama in Docker instead, explicitly select the base Compose file. The initialization service downloads the model to the `ollama-models` volume before starting the API.
+
+```sh
+docker compose -f compose.yml up -d --build api
+docker compose -f compose.yml logs -f ollama-model
+```
+
+On macOS, this runner may use CPU and be much slower than native Ollama. The 7B model and the 1.5B model both timed out during earlier CPU runs. Stop this variant with `docker compose -f compose.yml down`.
+
+### Stop and restart
+
+Press Ctrl+C to stop following logs. To stop the default containers and the native Ollama service, run
+
+```sh
+docker compose down
+brew services stop ollama
+```
+
+Start them again with `brew services start ollama` and `docker compose up -d api`. After changing Java code, use the phase workflow above so the image is rebuilt and the container is forcibly recreated. `docker compose down` preserves the Ollama model volume. The Homebrew service is configured to start at login until stopped.
+
+## Use the API
+
+Submit one PDF per request. The optional `documentType` is `BANK_STATEMENT` or `PAYSTUB`. Omit it to use model classification.
+
+```sh
+curl -i -F 'file=@starter-pack/pdf/bank_01_p1.pdf' \
+  -F 'documentType=BANK_STATEMENT' http://127.0.0.1:8080/api/v1/documents/parse
+
+curl -i -F 'file=@starter-pack/pdf/paystub_01.pdf' \
+  -F 'documentType=PAYSTUB' http://127.0.0.1:8080/api/v1/documents/parse
+```
+
+A completed response includes `extractedDocument`, `trustAssessment`, `decision` and `processingMetadata`. A field contains its value, status, origin and evidence when available. Missing and unsupported values are null. A request can return HTTP 415 for a non-PDF, 422 for an invalid PDF or undetermined type, 413 for a page limit, or 503 for a processing or capacity failure. Spring may return its standard 400 response for missing or invalid request parameters.
+
+```sh
+curl -i -F 'file=@README.md' http://127.0.0.1:8080/api/v1/documents/parse
+curl http://127.0.0.1:8080/openapi.yaml
+```
+
+The first command should return 415. The OpenAPI description covers the main endpoint and is partial.
+
+## Configuration and troubleshooting
+
+Defaults are in `src/main/resources/application.yml`. Compose reads `.env` for variable substitution. Copy `.env.example` only if you do not already have an environment file.
+
+| Setting | Default | Purpose |
+| --- | --- | --- |
+| `OLLAMA_MODEL` | `qwen2.5:1.5b` | Installed model name |
+| `OLLAMA_URL` | `http://localhost:11434` for the JAR | Ollama server base URL |
+| `OLLAMA_TIMEOUT_SECONDS` | 600 | Ollama connection and read timeout |
+| `DOCLING_URL` | `http://localhost:5001` for the JAR | Docling server base URL |
+
+Compose sets the service URLs itself. The default macOS override uses the host address, and the base file uses the `ollama` and `docling` service names. After editing `.env`, recreate the API with `docker compose up -d --force-recreate api`. Pull a newly selected model before sending requests.
+
+```sh
+docker compose logs -f api docling
+ollama list
+curl http://127.0.0.1:11434/api/tags
+lsof -nP -iTCP:8080 -sTCP:LISTEN
+```
+
+- `OLLAMA_UNAVAILABLE` indicates a connection failure. Confirm Ollama is running and the API is using the intended URL.
+- `OLLAMA_TIMEOUT` indicates a read timeout. Check CPU and GPU availability, the model size and the configured timeout.
+- `OLLAMA_HTTP_404` may indicate a missing model. Check `ollama list` and pull the configured model.
+- `OLLAMA_EXTRACTION_FAILED` can indicate an invalid or incomplete model response.
+- `DOCLING_NO_SOURCE_ELEMENTS` means conversion returned no usable text or table elements.
+- `CAPACITY_EXCEEDED` indicates the bounded request capacity is full.
+
+Log4j2 records request paths, caller locations and exception details. HTTP error logs can contain full provider response bodies and document data. Restrict access to logs and set an appropriate retention policy.
+
+## Design
+
+1. The controller checks the PDF signature, loads it with PDFBox and checks the page limit. Semaphores bound active requests and waiting requests.
+2. `DoclingClient` sends the PDF to Docling and maps text and table cells into source elements with IDs and page numbers.
+3. `ModelClient` sends those elements to Ollama's `/api/chat` endpoint. It requests JSON using a schema and limits output to 1024 tokens.
+4. `Grounding` checks that proposed values occur in the cited element and parses ISO dates and monetary values.
+5. `Assessment` computes a preliminary grounding measure and checks bank balance arithmetic when all totals are present. Other signals remain unknown, so the action is `HUMAN_REVIEW`.
+
+Bank fields cover account holder, institution, account type, currency, period and balances. Pay stub fields cover employer, employee, pay period, gross and net pay. These fields identify the document subject and period and support basic income reconciliation.
+
+The default model was selected for local CPU and GPU practicality. Its quality on the development pack is poor, as shown below. Native Ollama and Docling receive document content locally in the documented setup. Changing service URLs can change where data is sent.
+
+## Tests and evaluation
+
+See the [test case inventory](docs/test-cases.md) for individual cases and coverage gaps.
+
+### Offline tests
+
+```sh
+mvn test
+```
+
+No running services are required. Reports are in `target/surefire-reports/`.
+
+| Test class | Cases | Coverage |
+| --- | ---: | --- |
+| GroundingTest | 3 | Normalization, unsupported and missing values |
+| GroundingExtendedTest | 6 | Dates, evidence, conflicts, nulls and references |
+| AssessmentTest | 5 | Bank reconciliation, missing values, pay stubs and signal weights |
+| DoclingClientTest | 7 | Text, tables, encoded JSON, HTTP and conversion failures |
+| ModelClientTest | 5 | Chat format, HTTP errors, timeout and invalid output |
+| DocumentControllerTest | 9 | Input validation, both types, mismatch, failures and concurrency |
+| SettingsTest | 2 | Invalid concurrency and weights |
+| PhaseOneRegressionTest | 11 | Source references, semantic association, classification and labeled recovery |
+
+### Live smoke tests
+
+Start the stack first. These tests generate fictional PDFs in memory and call the running service.
+
+```sh
+mvn -Pintegration verify
+```
+
+The profile runs health, bank statement and pay stub checks. Reports are in `target/failsafe-reports/`. Set `PARSER_BASE_URL` to change the default `http://127.0.0.1:8080`.
+
+### Development evaluation
+
+```sh
+mvn -Pevaluation verify
+cat target/evaluation-report.json
+```
+
+This profile submits the starter pack PDFs to the running local stack. It combines pages in label order and converts the three should-fail images to PDF. It compares mapped, non-null scalar labels using case and whitespace normalization and a 0.01 numeric tolerance. Unmapped fields and collections are excluded. A failed HTTP request contributes missing fields to the end-to-end accuracy denominator.
+
+The report counts completed documents, field statuses, correct and missing fields, missing evidence references, decisions and HTTP errors. It includes document IDs and outcomes without extracted field values. Evidence reference presence alone does not prove source support. A should-fail document counts as accepted only when the response explicitly says `ACCEPT`. HTTP errors are reported separately. The test fails if any development document fails to complete or any should-fail document is accepted. It records the report before asserting, so a failing run still leaves the report for inspection. Accuracy is reported for review and has no passing threshold yet.
+
+The starter pack is development data. Held-out evaluation is **PENDING**. No calibrated trust score or independent source support metric has been established.
+
+### Phase 1 grounding and classification results
+
+The original baseline is in [docs/evaluation-results.json](docs/evaluation-results.json). The Phase 1 report is in [docs/phase1-evaluation.json](docs/phase1-evaluation.json), with per-document classification and field outcomes. The first Phase 1 attempt without explicit-label recovery is in [docs/phase1-first-evaluation.json](docs/phase1-first-evaluation.json).
+
+| Metric | Original | Phase 1 |
+| --- | ---: | ---: |
+| Documents loaded | 12 | 12 |
+| Completed | 11 | 10 |
+| Correct scalar fields | 2 / 104 | 17 / 104 |
+| Field accuracy | 1.92% | 16.35% |
+| EXTRACTED | 8 | 24 |
+| MISSING | 21 | 56 |
+| NO_RESPONSE_FIELD | 33 | 16 |
+| UNSUPPORTED | 42 | 8 |
+| Correct classifications recorded | Not recorded | 10 / 12 |
+| Documents with unevaluated collections | 8 | 8 |
+
+The Phase 1 evaluation failed its completion assertion. Bank 02 and pay stub 01 had insufficient OCR text for classification. Pay stub 06 now classified as PAYSTUB. All ten returned types matched their labels. Seven extracted scalar values were incorrect, including institution names on bank 03–06, employer name and net pay on pay stub 02, and employee name on pay stub 03. These require further field association work. The original report did not retain detected types per document, so exact classification changes cannot be calculated.
+
+The evaluation counts 3 should-fail HTTP errors and zero automatic acceptances. All completed documents still require review. The report checks evidence reference presence independently, not semantic correctness. Model and OCR results may vary. The evaluation uses the same local model and scalar scoring rules as the baseline.
+
+Phase 1 adds an independent indicator-based classifier, checks the selected schema against every proposal, and constrains Ollama references to IDs supplied by Docling. Grounding checks the cited element and its label, including a limited same-page, same-table adjacent-label case. Original element text and page are retained. When a field is omitted by the model, a deterministic recovery step can use an unambiguous explicitly labeled value. It never replaces a rejected model proposal. These checks remain conservative and cannot resolve all layouts.
+
+The offline suite passed 48 tests, including 11 Phase 1 regression cases. The 3 live integration tests passed. The regression tests include representative OCR excerpts for pay stub 01, 05 and 06. The development evaluation still exits nonzero because two documents did not complete.
+
+## Phase 1.1 evidence and OCR verification
+
+The service requires an explicit field label and a matching value in the same element or a compatible layout position. It rejects prose fragments, unsupported value formats and conflicting supported candidates. Table coordinates and available bounding boxes are retained with Docling elements. Consecutive text elements without geometry are a conservative fallback.
+
+Monetary values are checked against an independent local PDF text layer or rendered-page OCR reading. The primary parser remains Docling and extraction remains Ollama. A disagreement, ambiguous reference or unavailable verifier returns `UNREADABLE` with a null mapped value and an `ocrAssessment` containing the raw candidate, normalized candidate, page, source ID and indicators. The service never edits a digit to make it agree. All completed documents continue to require human review under the existing scoring policy.
+
+The Docker image installs local Tesseract for rendered-page verification. For a native Java run, install Tesseract with English language data and ensure `tesseract` is on PATH. Alternatively, macOS can use the included local Vision helper.
+
+```sh
+mkdir -p target
+swiftc scripts/verify-ocr.swift -o target/verify-ocr
+export PARSER_OCR_EXECUTABLE="$PWD/target/verify-ocr"
+mvn test
+```
+
+The helper reads only a local rendered page. The optional image regression runs when `PARSER_OCR_EXECUTABLE` is set. It checks the supplied pay stub image against a deliberately incorrect Docling reading. Without a working independent OCR executable, image-only numeric candidates require review. Independent OCR can also be wrong, and complex layouts may remain unverified.
+
+### Diagnostic snapshots
+
+Each parse response contains a document ID. The service writes a JSON snapshot to `PARSER_DIAGNOSTICS_DIR`, which defaults to `./diagnostics`. Compose bind-mounts the local `diagnostics/` directory to `/app/diagnostics`. Snapshots include source elements, classification, model proposals, candidate values and evidence, label associations, rejection reasons, OCR checks and final mapped fields. Failed processing records unevaluated fields and the available evidence.
+
+Snapshots contain sensitive document text. Restrict filesystem and volume access, set retention and deletion policies, and keep them out of source control. A failure to persist a snapshot returns `DIAGNOSTIC_PERSISTENCE_FAILED`.
+
+The evaluation copies accessible snapshots into `target/evaluation-diagnostics/`. Set `PARSER_DIAGNOSTICS_DIR` for the evaluator to the same `diagnostics/` directory mounted into the API container. The report marks diagnostics as partial when files are inaccessible.
+
+```sh
+export PARSER_BASE_URL=http://127.0.0.1:8080
+export PARSER_DIAGNOSTICS_DIR="$PWD/diagnostics"
+mvn -Pevaluation verify
+cat target/evaluation-report.json
+```
+
+The report retains the original 104-field denominator and baseline comparison metric. It also reports strict exact matches, incorrect extracted values, classification failures, numeric OCR uncertainty and semantic-association failures. The candidate metric counts fields with a rejected alternative, including fields where another candidate succeeds. Final semantic failures count fields left without an exact value after semantic rejection. OCR failures count fields returned as unreadable by the numeric check. The categories can overlap. Should-fail HTTP outcomes are listed individually. The evaluation can exit nonzero when documents do not complete, while still writing its report and snapshots.
+
+### Phase 1.1 evaluation results
+
+The [report](docs/evaluations/phase-1.1/report.json) retains the final run summary. Diagnostic snapshots include supplied development document text and are local-only under ignored paths. The run used the existing `qwen2.5:1.5b` Ollama model, Docling and the macOS local Vision verifier.
+
+| Metric | Phase 1 | Phase 1.1 |
+| --- | ---: | ---: |
+| Documents submitted | 12 | 12 |
+| Completed | 10 | 10 |
+| Exact matches | Not recorded | 10 / 104 |
+| Baseline field accuracy | 16.35% | 9.62% |
+| Incorrect extracted values | 7 | 0 |
+| EXTRACTED | 24 | 10 |
+| MISSING | 56 | 55 |
+| NO_RESPONSE_FIELD | 16 | 16 |
+| UNSUPPORTED | 8 | 20 |
+| UNREADABLE | Not available | 3 |
+
+The stricter checks reduced measured recall. No incorrect extracted values were observed in this run. All ten completed documents received `HUMAN_REVIEW`; the evaluation does not establish automatic acceptance safety. The evaluation exited nonzero because the existing completion assertion expected 12 completed documents. The denominator remains 104.
+
+The report recorded two classification failures, three numeric OCR uncertainty failures and 21 fields with at least one semantic rejection or conflict. These diagnostic categories can overlap field statuses. The three numeric failures lacked a labeled independent reading. No digit mismatch was confirmed in those three fields. The dedicated image regression separately verified rejection of the `8678.81` reading for the `678.81` source.
+
+Bank 02 and pay stub 01 changed from the original completed responses to undetermined classification. Their saved Docling elements contained mostly isolated digits and symbols, with 14 and 15 elements respectively. Independent inspection of the original images found the titles “Sample Bank Statement” and “Earnings Statement”. The classifier uses the Docling source, which lacked those indicators. It continues to abstain when that evidence is absent.
+
+All three should-fail fixtures returned HTTP 422. The blank page returned `NO_USABLE_SOURCE_ELEMENTS` and the letter and blurred pay stub returned `DOCUMENT_TYPE_UNDETERMINED`. None received `ACCEPT`.
+
+The final offline suite passed 60 tests, including the native image regression. The live integration suite passed three tests. Eight documents still have unevaluated collections. Held-out evaluation remains pending.
+
+## Limits and scope cuts
+
+- Only PDF input is supported. A request represents one logical document.
+- Label association is limited to explicit labels and adjacent elements. Complex tables and layouts can still produce incorrect associations.
+- Transactions, deductions, other earnings and employer contributions are not extracted. Empty lists do not establish collection completeness.
+- Bank reconciliation uses printed totals when all four values are present. Pay stub reconciliation is not implemented.
+- Most trust signals remain unknown. The preliminary score and coverage are placeholders. All completed assessments require review.
+- Dates support ISO and common US numeric formats. Ambiguous dates, currencies and layouts need more work.
+- There is no chunking, full deadline propagation, retry policy, dependency readiness check or durable job storage.
+- The evaluation does not measure collection accuracy, independently verified unsupported values, score calibration or held-out performance.
+- No eligibility or document authenticity decision is made. The service has no review UI or production authentication.
+
+## Path to production
+
+1. Improve extraction and field association using a larger annotated development set. Preserve table rows and assess collection completeness.
+2. Implement the full deterministic validation, trust signals and acceptance gates in Codex.md. Evaluate false acceptance and review rates on a separate held-out set before enabling automatic acceptance.
+3. Add page-aware chunking, deadline propagation, bounded retries and dependency readiness. Measure latency and resource use by document size.
+4. Add authenticated access, encryption, retention controls and audit events. Review log content and remove raw provider bodies from production logs.
+5. Move long-running work to durable queues and isolated workers with object storage and a result store. Scale workers from measured throughput and peak demand. Ten million documents per year averages about 0.32 documents per second before peaks and retries.
+6. Monitor errors, latency, queue depth, extraction quality and review outcomes. Test recovery and capacity before rollout.
+
+## Phase 1.2 evidence-driven extraction
+
+The final run report is retained in [docs/evaluations/phase-1.2/report.json](docs/evaluations/phase-1.2/report.json). Diagnostic snapshots and the generated field audit contain source document text and are kept locally under ignored paths (`diagnostics/`, `target/evaluation-diagnostics/`, and `target/field-audit.json`). Regenerate the audit with `python3 scripts/analyze-evaluation.py target`. The concise investigation is in [docs/phase-1.2-root-cause.md](docs/phase-1.2-root-cause.md).
+
+| Metric | Phase 1.1 | Phase 1.2 |
+| --- | ---: | ---: |
+| Evaluated documents | 12 | 12 |
+| Completed | 10 | 12 |
+| Exact correct fields | 10 / 104 | 28 / 104 |
+| Exact accuracy | 9.62% | 26.92% |
+| Incorrect extracted values | 0 | 0 |
+| EXTRACTED | 10 | 28 |
+| MISSING | 55 | 63 |
+| UNSUPPORTED | 20 | 11 |
+| UNREADABLE | 3 | 2 |
+| Classification failures | 2 | 0 |
+| Fields with rejected semantic candidates | 21 | 13 |
+| Final semantic association failures | Not separately reported | 6 |
+| OCR-related unreadable fields | 3 | 2 |
+| Should-fail accepted | 0 / 3 | 0 / 3 |
+
+Semantic candidate counts include fields where one proposal was rejected while another produced the correct value. Final semantic association failures count fields where rejected associations left no exact ground truth value. The two unresolved numeric fields are marked UNREADABLE.
+
+The final offline suite passed 91 tests and the live integration suite passed 3 tests. The Docker API image built successfully and contains Tesseract 5.3.4. The evaluation passed its completion and should-fail assertions. Exact false positives were 0 and exact false negatives were 76.
+
+| Document | Detected type | Exact fields | Field status counts |
+| --- | --- | ---: | --- |
+| bank_01 | BANK_STATEMENT | 1/7 | 1 EXTRACTED, 4 MISSING, 2 UNSUPPORTED |
+| bank_02 | BANK_STATEMENT | 0/7 | 6 MISSING, 1 UNSUPPORTED |
+| bank_03 | BANK_STATEMENT | 2/8 | 2 EXTRACTED, 6 MISSING |
+| bank_04 | BANK_STATEMENT | 3/8 | 3 EXTRACTED, 5 MISSING |
+| bank_05 | BANK_STATEMENT | 3/8 | 3 EXTRACTED, 5 MISSING |
+| bank_06 | BANK_STATEMENT | 3/8 | 3 EXTRACTED, 5 MISSING |
+| paystub_01 | PAYSTUB | 2/9 | 2 EXTRACTED, 6 MISSING, 1 UNSUPPORTED |
+| paystub_02 | PAYSTUB | 1/9 | 1 EXTRACTED, 3 MISSING, 4 UNSUPPORTED, 1 UNREADABLE |
+| paystub_03 | PAYSTUB | 3/10 | 3 EXTRACTED, 6 MISSING, 1 UNSUPPORTED |
+| paystub_04 | PAYSTUB | 3/10 | 3 EXTRACTED, 7 MISSING |
+| paystub_05 | PAYSTUB | 2/10 | 2 EXTRACTED, 6 MISSING, 2 UNSUPPORTED |
+| paystub_06 | PAYSTUB | 5/10 | 5 EXTRACTED, 4 MISSING, 1 UNREADABLE |
+
+All 12 documents remain routed to HUMAN_REVIEW. The image fallback classified bank_02 and paystub_01 from title plus account or earnings structure. It abstains if that evidence is absent. The two unresolved numeric fields remain UNREADABLE because independent OCR did not return one unambiguous labeled value. Eight documents still have unevaluated transaction or deduction collections. Held-out results remain pending.
+
+## Phase 1.3 collection and runtime diagnostics
+
+Structured Docling table cells are now retained as bank transaction rows and paystub earnings, deduction, and employer contribution rows. Each populated record field carries its source ID, page, and original cell text. Bank transaction direction comes from debit/credit columns, explicit signs, or a description with a clear debit/credit term. Ambiguous dates, directions, and malformed amounts remain unresolved. Repeated table headers and duplicate rows are handled conservatively.
+
+Collection output is separate from scalar scoring. The response includes row counts and a collection assessment. A status of `ROWS_EXTRACTED_COMPLETENESS_UNKNOWN` means the recognized rows were extracted with source references; it does not mean all document rows were found. `INCOMPLETE` signals unresolved table rows. The trust assessment keeps collection completeness UNKNOWN and mandatory, so collection output does not qualify the document for automatic acceptance.
+
+The API response’s `processingMetadata` now includes `buildVersion`, `gitCommit`, a unique `executionId`, and `executionStartedAt`. The diagnostic snapshot for each request is persisted before the response returns `COMPLETED`. There is no result cache. For a locally built image, pass an identifiable revision into Compose before rebuilding:
+
+```sh
+export GIT_COMMIT="$(git rev-parse --short HEAD)-phase1.3"
+docker compose build api
+docker compose up -d --no-deps --force-recreate api
+curl -i http://127.0.0.1:8080/actuator/health
+```
+
+The Phase 1.2 pre-change field-by-field findings are in [docs/phase-1.3-phase-1.2-audit.md](docs/phase-1.3-phase-1.2-audit.md). The final Phase 1.3 evaluation report is retained in [docs/evaluations/phase-1.3/report.json](docs/evaluations/phase-1.3/report.json). Collection row evaluation has no labeled collection ground truth in the starter pack; scalar accuracy continues to use the original 104-field denominator.
+
+| Metric | Phase 1.2 | Phase 1.3 |
+| --- | ---: | ---: |
+| Exact scalar fields | 28 / 104 | 30 / 104 |
+| Exact scalar accuracy | 26.92% | 28.85% |
+| Incorrect extracted values | 0 | 0 |
+| MISSING | 63 | 53 |
+| UNSUPPORTED | 11 | 12 |
+| UNREADABLE | 2 | 9 |
+| Unresolved semantic associations | 6 | 8 |
+| Completed documents | 12 / 12 | 12 / 12 |
+| Should-fail fixtures rejected | 3 / 3 | 3 / 3 |
+
+The extra pay-period recovery gained two exact fields and removed ten MISSING statuses, while seven more numeric fields became UNREADABLE under the container’s independent OCR check. The service preserved zero incorrect scalar extractions. The remaining unreadable fields are `paystub_02.grossEarnings`, `paystub_03.grossEarnings`, `paystub_03.grossEarningsYtd`, `paystub_04.grossEarnings`, `paystub_04.grossEarningsYtd`, `paystub_05.grossEarnings`, `paystub_06.grossEarnings`, `paystub_06.grossEarningsYtd`, and `paystub_06.netPay`. They remain null for review because the verifier could not establish one unambiguous labeled reading. The Phase 1.2 and 1.3 exact-match results use the same denominator and policy, but OCR outcomes can vary with the local OCR runtime.
+
+The evaluator extracted 47 bank transactions, 7 paystub earnings rows, 16 deductions, and 2 employer contribution rows. All 230 non-null collection values have source evidence. Six documents produced rows whose completeness remains UNKNOWN, three were marked INCOMPLETE, and three had no recognized collection table. These counts measure row output, not completeness or row-level accuracy. All 12 documents still route to HUMAN_REVIEW.
+
+The final offline suite passed 97 tests with the OCR helper enabled. The 3 live integration tests passed. The development evaluation completed all 12 documents and rejected all 3 should-fail fixtures. The report records 0 incorrect extracted scalar values, 9 OCR-related unreadable fields, 8 unresolved semantic association failures, and 16 fields with at least one rejected semantic candidate.
