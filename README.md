@@ -885,3 +885,25 @@ remains `UNASSIGNED`; no review or sign-off is claimed. The six-bank
 [collection audit](docs/evaluations/phase-1.13/collections-after.json)
 preserves `bank_01` as `INCOMPLETE` and `bank_02` as `UNKNOWN`. Production
 remains **NO-GO** until these evidence gates close.
+
+## Phase 1.14 independent evidence and release readiness
+
+The Phase 1.14 work keeps the Java parser baseline immutable at
+`0670b8cd5e17142f44ecd447e3674b831edf3dd9`. No Java parser or validation files
+were changed. To reproduce the Java 21, live API, development, should-fail,
+Python, shell, and diff checks, follow the Java 21/Docker setup above and run:
+
+```sh
+scripts/verify-phase111.sh
+```
+
+The latest Phase 1.14 run, with command outputs and exit codes, is linked from
+[`docs/evaluations/phase-1.14/execution.md`](docs/evaluations/phase-1.14/execution.md).
+The [release gate](docs/evaluations/phase-1.14/release-gate.md) is **NO-GO**:
+there is no independently sourced and reviewed real-world bank corpus, so
+blind metrics are not measured; security ownership is `UNASSIGNED`; and
+development completeness remains 4/6. See the
+[independent evaluation record](docs/evaluations/phase-1.14/independent-bank-evaluation.json),
+[six-bank audit](docs/evaluations/phase-1.14/collections-after.json), and
+[security review record](docs/evaluations/phase-1.14/security-review.md).
+`bank_01` remains `INCOMPLETE`, and `bank_02` remains `UNKNOWN`.

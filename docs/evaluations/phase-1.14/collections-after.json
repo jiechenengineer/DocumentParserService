@@ -1,0 +1,718 @@
+{
+  "bank_01": {
+    "rowScore": {
+      "expected": 10,
+      "predicted": 10,
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exactMatchRate": 1.0,
+      "fieldAccuracy": 1.0,
+      "duplicateCount": 0,
+      "duplicateRate": 0.0,
+      "falsePositiveRate": 0.0
+    },
+    "status": "INCOMPLETE",
+    "coverage": {
+      "status": "INCOMPLETE",
+      "expectedCredits": 3,
+      "expectedDebits": 6,
+      "observedCredits": 3,
+      "observedDebits": 7,
+      "expectedCreditAmount": 211.5,
+      "expectedDebitAmount": 149.7,
+      "observedCreditAmount": 211.5,
+      "observedDebitAmount": 149.7
+    },
+    "unresolvedRows": 0,
+    "malformedAmounts": 0,
+    "balanceConflicts": 0,
+    "balanceDiscrepancies": [],
+    "possibleBoundaryGaps": 0,
+    "discoveryReasons": {
+      "AMBIGUOUS_ROW": 6,
+      "UNRESOLVED_COLUMN_GEOMETRY": 1
+    },
+    "discoveryIntegrity": {
+      "unresolvedCandidates": 0,
+      "representedCandidates": 5,
+      "summaryCandidates": 2,
+      "findings": [
+        {
+          "sourceIds": [
+            "#/local_ocr/1/25"
+          ],
+          "transactionIndex": 0,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/28"
+          ],
+          "transactionIndex": 2,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/2/9"
+          ],
+          "transactionIndex": 7,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/2/11"
+          ],
+          "transactionIndex": 8,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/2/12"
+          ],
+          "transactionIndex": 9,
+          "result": "REPRESENTED"
+        },
+        {
+          "result": "SUMMARY",
+          "sourceIds": [
+            "#/local_ocr/2/14"
+          ]
+        },
+        {
+          "result": "SUMMARY",
+          "sourceIds": [
+            "#/local_ocr/2/15"
+          ]
+        }
+      ]
+    },
+    "sourceEvidenceReferences": {
+      "diagnosticSnapshot": "target/evaluation-diagnostics/bank_01.json",
+      "summaryAndBoundarySourceIds": [
+        "#/texts/14",
+        "#/texts/16",
+        "#/local_ocr/1/13",
+        "#/local_ocr/1/14"
+      ],
+      "transactionDiscoverySourceIds": [
+        "#/local_ocr/1/25",
+        "#/local_ocr/1/28",
+        "#/local_ocr/2/9",
+        "#/local_ocr/2/11",
+        "#/local_ocr/2/12",
+        "#/local_ocr/2/14",
+        "#/local_ocr/2/15"
+      ]
+    }
+  },
+  "bank_02": {
+    "rowScore": {
+      "expected": 8,
+      "predicted": 8,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exactMatchRate": 1.0,
+      "fieldAccuracy": 1.0,
+      "duplicateCount": 0,
+      "duplicateRate": 0.0,
+      "falsePositiveRate": 0.0
+    },
+    "status": "UNKNOWN",
+    "coverage": {
+      "status": "UNKNOWN"
+    },
+    "unresolvedRows": 0,
+    "malformedAmounts": 0,
+    "balanceConflicts": 0,
+    "balanceDiscrepancies": [],
+    "possibleBoundaryGaps": 0,
+    "discoveryReasons": {
+      "AMBIGUOUS_ROW": 9
+    },
+    "discoveryIntegrity": {
+      "unresolvedCandidates": 0,
+      "representedCandidates": 8,
+      "summaryCandidates": 1,
+      "findings": [
+        {
+          "result": "SUMMARY",
+          "sourceIds": [
+            "#/local_ocr/1/13"
+          ]
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/14"
+          ],
+          "transactionIndex": 0,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/15"
+          ],
+          "transactionIndex": 1,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/16"
+          ],
+          "transactionIndex": 2,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/18"
+          ],
+          "transactionIndex": 3,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/19"
+          ],
+          "transactionIndex": 4,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/20"
+          ],
+          "transactionIndex": 5,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/21"
+          ],
+          "transactionIndex": 6,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/22"
+          ],
+          "transactionIndex": 7,
+          "result": "REPRESENTED"
+        }
+      ]
+    },
+    "sourceEvidenceReferences": {
+      "diagnosticSnapshot": "target/evaluation-diagnostics/bank_02.json",
+      "summaryAndBoundarySourceIds": [
+        "#/local_ocr/1/13",
+        "#/local_ocr/1/24"
+      ],
+      "transactionDiscoverySourceIds": [
+        "#/local_ocr/1/13",
+        "#/local_ocr/1/14",
+        "#/local_ocr/1/15",
+        "#/local_ocr/1/16",
+        "#/local_ocr/1/18",
+        "#/local_ocr/1/19",
+        "#/local_ocr/1/20",
+        "#/local_ocr/1/21",
+        "#/local_ocr/1/22"
+      ]
+    }
+  },
+  "bank_03": {
+    "rowScore": {
+      "expected": 18,
+      "predicted": 18,
+      "tp": 18,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exactMatchRate": 1.0,
+      "fieldAccuracy": 1.0,
+      "duplicateCount": 0,
+      "duplicateRate": 0.0,
+      "falsePositiveRate": 0.0
+    },
+    "status": "COMPLETE",
+    "coverage": {
+      "status": "COMPLETE",
+      "expectedCredits": 7,
+      "expectedDebits": 11,
+      "observedCredits": 7,
+      "observedDebits": 11,
+      "expectedCreditAmount": 7793.02,
+      "expectedDebitAmount": 6035.8,
+      "observedCreditAmount": 7793.02,
+      "observedDebitAmount": 6035.8
+    },
+    "unresolvedRows": 0,
+    "malformedAmounts": 0,
+    "balanceConflicts": 0,
+    "balanceDiscrepancies": [],
+    "possibleBoundaryGaps": 0,
+    "discoveryReasons": {
+      "AMBIGUOUS_ROW": 18
+    },
+    "discoveryIntegrity": {
+      "unresolvedCandidates": 0,
+      "representedCandidates": 18,
+      "summaryCandidates": 0,
+      "findings": [
+        {
+          "sourceIds": [
+            "#/local_ocr/1/13"
+          ],
+          "transactionIndex": 0,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/14"
+          ],
+          "transactionIndex": 1,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/15"
+          ],
+          "transactionIndex": 2,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/16"
+          ],
+          "transactionIndex": 3,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/17"
+          ],
+          "transactionIndex": 4,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/18"
+          ],
+          "transactionIndex": 5,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/19"
+          ],
+          "transactionIndex": 6,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/20"
+          ],
+          "transactionIndex": 7,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/21"
+          ],
+          "transactionIndex": 8,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/22"
+          ],
+          "transactionIndex": 9,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/2/7"
+          ],
+          "transactionIndex": 10,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/2/8"
+          ],
+          "transactionIndex": 11,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/2/9"
+          ],
+          "transactionIndex": 12,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/2/10"
+          ],
+          "transactionIndex": 13,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/2/11"
+          ],
+          "transactionIndex": 14,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/2/12"
+          ],
+          "transactionIndex": 15,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/2/13"
+          ],
+          "transactionIndex": 16,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/2/14"
+          ],
+          "transactionIndex": 17,
+          "result": "REPRESENTED"
+        }
+      ]
+    },
+    "sourceEvidenceReferences": {
+      "diagnosticSnapshot": "target/evaluation-diagnostics/bank_03.json",
+      "summaryAndBoundarySourceIds": [
+        "#/tables/0/data/table_cells/7",
+        "#/local_ocr/1/10"
+      ],
+      "transactionDiscoverySourceIds": [
+        "#/local_ocr/1/13",
+        "#/local_ocr/1/14",
+        "#/local_ocr/1/15",
+        "#/local_ocr/1/16",
+        "#/local_ocr/1/17",
+        "#/local_ocr/1/18",
+        "#/local_ocr/1/19",
+        "#/local_ocr/1/20",
+        "#/local_ocr/1/21",
+        "#/local_ocr/1/22",
+        "#/local_ocr/2/7",
+        "#/local_ocr/2/8",
+        "#/local_ocr/2/9",
+        "#/local_ocr/2/10",
+        "#/local_ocr/2/11",
+        "#/local_ocr/2/12",
+        "#/local_ocr/2/13",
+        "#/local_ocr/2/14"
+      ]
+    }
+  },
+  "bank_04": {
+    "rowScore": {
+      "expected": 10,
+      "predicted": 10,
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exactMatchRate": 1.0,
+      "fieldAccuracy": 1.0,
+      "duplicateCount": 0,
+      "duplicateRate": 0.0,
+      "falsePositiveRate": 0.0
+    },
+    "status": "COMPLETE",
+    "coverage": {
+      "status": "COMPLETE",
+      "expectedCredits": 2,
+      "expectedDebits": 8,
+      "observedCredits": 2,
+      "observedDebits": 8,
+      "expectedCreditAmount": 1919.2,
+      "expectedDebitAmount": 4619.35,
+      "observedCreditAmount": 1919.2,
+      "observedDebitAmount": 4619.35
+    },
+    "unresolvedRows": 0,
+    "malformedAmounts": 0,
+    "balanceConflicts": 0,
+    "balanceDiscrepancies": [],
+    "possibleBoundaryGaps": 0,
+    "discoveryReasons": {
+      "AMBIGUOUS_ROW": 10
+    },
+    "discoveryIntegrity": {
+      "unresolvedCandidates": 0,
+      "representedCandidates": 9,
+      "summaryCandidates": 1,
+      "findings": [
+        {
+          "result": "SUMMARY",
+          "sourceIds": [
+            "#/local_ocr/1/12"
+          ]
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/14"
+          ],
+          "transactionIndex": 1,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/15"
+          ],
+          "transactionIndex": 2,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/16"
+          ],
+          "transactionIndex": 3,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/17"
+          ],
+          "transactionIndex": 4,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/18"
+          ],
+          "transactionIndex": 5,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/19"
+          ],
+          "transactionIndex": 6,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/20"
+          ],
+          "transactionIndex": 7,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/21"
+          ],
+          "transactionIndex": 8,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/22"
+          ],
+          "transactionIndex": 9,
+          "result": "REPRESENTED"
+        }
+      ]
+    },
+    "sourceEvidenceReferences": {
+      "diagnosticSnapshot": "target/evaluation-diagnostics/bank_04.json",
+      "summaryAndBoundarySourceIds": [
+        "#/tables/0/data/table_cells/1",
+        "#/tables/0/data/table_cells/7",
+        "#/local_ocr/1/6",
+        "#/local_ocr/1/9"
+      ],
+      "transactionDiscoverySourceIds": [
+        "#/local_ocr/1/12",
+        "#/local_ocr/1/14",
+        "#/local_ocr/1/15",
+        "#/local_ocr/1/16",
+        "#/local_ocr/1/17",
+        "#/local_ocr/1/18",
+        "#/local_ocr/1/19",
+        "#/local_ocr/1/20",
+        "#/local_ocr/1/21",
+        "#/local_ocr/1/22"
+      ]
+    }
+  },
+  "bank_05": {
+    "rowScore": {
+      "expected": 12,
+      "predicted": 12,
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exactMatchRate": 1.0,
+      "fieldAccuracy": 1.0,
+      "duplicateCount": 0,
+      "duplicateRate": 0.0,
+      "falsePositiveRate": 0.0
+    },
+    "status": "COMPLETE",
+    "coverage": {
+      "status": "COMPLETE",
+      "expectedCredits": 3,
+      "expectedDebits": 9,
+      "observedCredits": 3,
+      "observedDebits": 9,
+      "expectedCreditAmount": 3540.84,
+      "expectedDebitAmount": 5020.94,
+      "observedCreditAmount": 3540.84,
+      "observedDebitAmount": 5020.94
+    },
+    "unresolvedRows": 0,
+    "malformedAmounts": 0,
+    "balanceConflicts": 0,
+    "balanceDiscrepancies": [],
+    "possibleBoundaryGaps": 0,
+    "discoveryReasons": {
+      "AMBIGUOUS_AMOUNT_COLUMN": 2,
+      "AMBIGUOUS_ROW": 1
+    },
+    "discoveryIntegrity": {
+      "unresolvedCandidates": 0,
+      "representedCandidates": 2,
+      "summaryCandidates": 1,
+      "findings": [
+        {
+          "sourceIds": [
+            "#/local_ocr/1/13"
+          ],
+          "transactionIndex": 0,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/29"
+          ],
+          "transactionIndex": 11,
+          "result": "REPRESENTED"
+        },
+        {
+          "result": "SUMMARY",
+          "sourceIds": [
+            "#/local_ocr/1/30"
+          ]
+        }
+      ]
+    },
+    "sourceEvidenceReferences": {
+      "diagnosticSnapshot": "target/evaluation-diagnostics/bank_05.json",
+      "summaryAndBoundarySourceIds": [
+        "#/texts/4",
+        "#/texts/7",
+        "#/tables/0/data/table_cells/1",
+        "#/tables/0/data/table_cells/7",
+        "#/local_ocr/1/7",
+        "#/local_ocr/1/10",
+        "#/local_ocr/1/16",
+        "#/local_ocr/1/21"
+      ],
+      "transactionDiscoverySourceIds": [
+        "#/local_ocr/1/13",
+        "#/local_ocr/1/29",
+        "#/local_ocr/1/30"
+      ]
+    }
+  },
+  "bank_06": {
+    "rowScore": {
+      "expected": 9,
+      "predicted": 9,
+      "tp": 9,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exactMatchRate": 1.0,
+      "fieldAccuracy": 1.0,
+      "duplicateCount": 0,
+      "duplicateRate": 0.0,
+      "falsePositiveRate": 0.0
+    },
+    "status": "COMPLETE",
+    "coverage": {
+      "status": "COMPLETE",
+      "expectedCredits": 5,
+      "expectedDebits": 4,
+      "observedCredits": 5,
+      "observedDebits": 4,
+      "expectedCreditAmount": 7800.51,
+      "expectedDebitAmount": 2490.03,
+      "observedCreditAmount": 7800.51,
+      "observedDebitAmount": 2490.03
+    },
+    "unresolvedRows": 0,
+    "malformedAmounts": 0,
+    "balanceConflicts": 0,
+    "balanceDiscrepancies": [],
+    "possibleBoundaryGaps": 0,
+    "discoveryReasons": {
+      "AMBIGUOUS_AMOUNT_COLUMN": 1,
+      "AMBIGUOUS_ROW": 1
+    },
+    "discoveryIntegrity": {
+      "unresolvedCandidates": 0,
+      "representedCandidates": 2,
+      "summaryCandidates": 0,
+      "findings": [
+        {
+          "sourceIds": [
+            "#/local_ocr/1/16"
+          ],
+          "transactionIndex": 3,
+          "result": "REPRESENTED"
+        },
+        {
+          "sourceIds": [
+            "#/local_ocr/1/23"
+          ],
+          "transactionIndex": 4,
+          "result": "REPRESENTED"
+        }
+      ]
+    },
+    "sourceEvidenceReferences": {
+      "diagnosticSnapshot": "target/evaluation-diagnostics/bank_06.json",
+      "summaryAndBoundarySourceIds": [
+        "#/tables/0/data/table_cells/1",
+        "#/tables/0/data/table_cells/7",
+        "#/tables/1/data/table_cells/18",
+        "#/tables/2/data/table_cells/15",
+        "#/local_ocr/1/8",
+        "#/local_ocr/1/11",
+        "#/local_ocr/1/19",
+        "#/local_ocr/1/26"
+      ],
+      "transactionDiscoverySourceIds": [
+        "#/local_ocr/1/16",
+        "#/local_ocr/1/23"
+      ]
+    }
+  }
+}
