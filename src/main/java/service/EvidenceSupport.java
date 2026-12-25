@@ -39,6 +39,9 @@ final class EvidenceSupport {
     private static final Pattern PERSON=Pattern.compile("[\\p{L}][\\p{L}'’.-]*(?: +[\\p{L}][\\p{L}'’.-]*){1,5}");
     private static final Pattern ORG=Pattern.compile("[\\p{L}][\\p{L} &'’.,-]{2,79}");
     private static final Pattern FREQUENCY=Pattern.compile("weekly|bi-weekly|biweekly|semi-monthly|semimonthly|monthly|annually",Pattern.CASE_INSENSITIVE);
+    private static final Set<String> PAY_AMOUNTS=Set.of("grossEarnings","grossEarningsYtd","netPay","netPayYtd");
+    private static final Pattern YTD_HEADER=Pattern.compile("(?i)^(?:ytd|year\\s*to\\s*date|total\\s*to\\s*date)(?:\\s*\\([^)]*\\))?$");
+    private static final Pattern CURRENT_HEADER=Pattern.compile("(?i)^(?:current|this\\s*pay\\s*period|current\\s*period|this\\s*period)(?:\\s*\\([^)]*\\))?$");
     record Association(boolean supported,String reason,String labelSourceId) {}
     private static Pattern label(String path) {
         String label=LABELS.get(path);
@@ -133,7 +136,11 @@ final class EvidenceSupport {
         // Explicit delimiters permit multiple independent fields in a single OCR element.
         var marked=Pattern.compile("(?<![\\p{L}\\d])(?:"+pattern+")\\s*[:=]\\s*",
             Pattern.CASE_INSENSITIVE).matcher(text);
-        while(marked.find()) addSpan(path,text.substring(marked.end()),out);
+        while(marked.find()) {
+            if(PAY_AMOUNTS.contains(path) && !path.endsWith("Ytd") &&
+                text.substring(0,marked.start()).matches("(?is).*(?:ytd|year\\s*to\\s*date)\\s*$")) continue;
+            addSpan(path,text.substring(marked.end()),out);
+        }
         // Unpunctuated labels must begin the element. Only bounded value shapes are accepted.
         var initial=label(path).matcher(text.trim());
         if(initial.matches()) {
@@ -209,8 +216,8 @@ final class EvidenceSupport {
         if(!currentOrYtd && amounts.size()==1 && amounts.get(0).equals(value))
             return new Association(true,"NUMERIC_ROW_LABEL",label.id());
         List<Element> headers=source.elements().stream().filter(e -> e!=null && e.text()!=null && e.page()==value.page()
-            && (ytd ? e.text().trim().matches("(?i)ytd|year to date|total to date")
-                    : e.text().trim().matches("(?i)current|this period|current period"))
+            && (ytd ? YTD_HEADER.matcher(e.text().trim()).matches()
+                    : CURRENT_HEADER.matcher(e.text().trim()).matches())
             && ((e.box()!=null && value.box()!=null && label.box()!=null && top(e.box())<top(label.box())
                     && top(label.box())-bottom(e.box())<150 && columnAligned(e,value))
                 || (e.row()!=null && e.column()!=null && value.row()!=null && value.column()!=null
@@ -220,12 +227,11 @@ final class EvidenceSupport {
             return new Association(true,"NUMERIC_ROW_AND_COLUMN_LABEL",label.id());
         if(currentOrYtd && !ytd && amounts.size()==1 && amounts.get(0).equals(value)) {
             boolean ytdHeader=source.elements().stream().anyMatch(e -> e!=null && e.page()==value.page()
-                && e.text()!=null && e.text().trim().matches("(?i)ytd|year to date|total to date")
-                && ((e.box()!=null && value.box()!=null && label.box()!=null && top(e.box())<top(label.box())
-                        && top(label.box())-bottom(e.box())<150 && columnAligned(e,value))
-                    || (e.row()!=null && e.column()!=null && value.row()!=null && value.column()!=null
-                        && label.row()!=null && group(e.id()).equals(group(value.id()))
-                        && e.column().equals(value.column()) && e.row()<label.row() && label.row()-e.row()<=3)));
+                && e.text()!=null && YTD_HEADER.matcher(e.text().trim()).matches()
+                && ((e.box()!=null && label.box()!=null && top(e.box())<top(label.box())
+                        && top(label.box())-bottom(e.box())<150)
+                    || (e.row()!=null && label.row()!=null && group(e.id()).equals(group(value.id()))
+                        && e.row()<label.row() && label.row()-e.row()<=3)));
             return new Association(!ytdHeader,ytdHeader?"YTD_COLUMN_FOR_CURRENT_FIELD":"NUMERIC_ROW_LABEL",
                 ytdHeader?null:label.id());
         }
@@ -251,6 +257,8 @@ final class EvidenceSupport {
         if(!text.equals(value.trim())) return new Association(false,"NO_EXPLICIT_LABEL",null);
         Association grid=numericGrid(path,element,source);
         if(grid!=null) return grid;
+        // A nearby label alone cannot establish which payroll column contains the value.
+        if(PAY_AMOUNTS.contains(path)) return new Association(false,"PAY_COLUMN_NOT_ESTABLISHED",null);
         List<Element> labels=source.elements().stream().filter(e -> e!=null && labelOnly(path,e.text())
             && related(e,element,source.elements())).toList();
         if(labels.size()!=1) return new Association(false,labels.isEmpty()?"NO_LAYOUT_LABEL":"AMBIGUOUS_LAYOUT_LABEL",null);

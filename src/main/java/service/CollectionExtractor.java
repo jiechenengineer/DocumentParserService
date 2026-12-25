@@ -34,6 +34,7 @@ class CollectionExtractor {
         var seenItems=new HashSet<String>();
         var tableResults=new ArrayList<Map<String,Object>>();
         var balanceChecks=new ArrayList<Map<String,Object>>();
+        var balanceDiscrepancies=new ArrayList<Map<String,Object>>();
         var supplementalEvidence=new ArrayList<Map<String,Object>>();
         int recognized=0, malformed=0, unresolvedRows=0, ocrUncertainRows=0, balanceConflicts=0;
         for(Table table:tables) {
@@ -78,6 +79,16 @@ class CollectionExtractor {
                             RecoveredDescription ordered=orderedDescription(source,date,descriptionValue,numeric,periodStart,periodEnd);
                             if(ordered!=null) { descriptionValue=ordered.value(); description=ordered.evidence(); }
                         }
+                        if(balance!=null && balanceCell!=null && date!=null) {
+                            Element signed=corroboratedBalance(source,date,descriptionValue,numeric,balance,balanceCell);
+                            if(signed!=null) {
+                                BigDecimal original=balance;
+                                balance=lastOcrMoney(signed.text()); balanceCell=signed;
+                                supplementalEvidence.add(Map.of("kind","SIGNED_RUNNING_BALANCE",
+                                    "tableSourceId",cells.get(header.balance()).id(),"sourceId",signed.id(),
+                                    "tableValue",original,"observedValue",balance));
+                            }
+                        }
                         String descriptionText=descriptionValue.toLowerCase(Locale.ROOT);
                         String direction=debitPresent ? "DEBIT" : creditPresent ? "CREDIT" :
                             amount.text().trim().endsWith("-") || amount.text().trim().startsWith("-") ? "DEBIT" :
@@ -96,11 +107,30 @@ class CollectionExtractor {
                                 else { direction=balanceDirection; directionEvidence=balanceCell; }
                                 balanceChecks.add(Map.of("previousSourceId",previousBalanceCell.id(),"currentSourceId",balanceCell.id(),
                                     "amountSourceId",amount.id(),"delta",delta,"status","PASS"));
-                            } else if(delta.signum()!=0) { balanceConflicts++; }
+                            } else if(delta.signum()!=0) {
+                                balanceConflicts++;
+                                balanceDiscrepancies.add(Map.of("previousSourceId",previousBalanceCell.id(),
+                                    "currentSourceId",balanceCell.id(),"amountSourceId",amount.id(),
+                                    "balanceDelta",delta,"transactionAmount",numeric));
+                            }
                         }
                         if(balance!=null) { previousBalance=balance; previousBalanceCell=balanceCell; }
                         LocalDate parsed=parseDate(date==null?null:date.text(),periodStart,periodEnd);
-                        if(parsed==null || direction==null) unresolvedRows++;
+                        if(parsed==null && date!=null) {
+                            Element corroborated=corroboratedDate(source,date,descriptionValue,numeric);
+                            if(corroborated!=null) {
+                                var token=Pattern.compile("(?i)^([a-z]{3,9}\\s+\\d{1,2})\\b").matcher(corroborated.text().trim());
+                                if(token.find()) parsed=parseDate(token.group(1),periodStart,periodEnd);
+                                if(parsed!=null) {
+                                    supplementalEvidence.add(Map.of("kind","TRANSACTION_DATE","tableSourceId",date.id(),
+                                        "sourceId",corroborated.id(),"date",parsed.toString()));
+                                    date=corroborated;
+                                }
+                            }
+                        }
+                        if(parsed==null) { unresolvedRows++; continue; }
+                        // Preserve a partial row for review when the direction is unknown.
+                        if(direction==null) unresolvedRows++;
                         String signature=(date==null?"":date.text().trim())+"|"+descriptionValue+"|"+
                             numeric.stripTrailingZeros()+"|"+direction;
                         if(!seenTransactions.add(signature)) continue;
@@ -240,8 +270,10 @@ class CollectionExtractor {
         var coverage=bankCoverage(type,source,transactions);
         var boundaryGaps=type==Type.BANK_STATEMENT?CollectionContinuity.possibleGaps(source,transactions)
             :List.<Map<String,Object>>of();
+        var discoveryIntegrity=type==Type.BANK_STATEMENT
+            ?CollectionIntegrity.assess(source,transactions,transactionDiscovery):Map.<String,Object>of();
         String status=!applicable?"NOT_APPLICABLE":malformed>0 || unresolvedRows>0 ||
-            ((Number)transactionDiscovery.getOrDefault("rejectedCandidates",0)).intValue()>0 ||
+            ((Number)discoveryIntegrity.getOrDefault("unresolvedCandidates",0)).intValue()>0 ||
             "INCOMPLETE".equals(coverage.get("status"))
             ?"INCOMPLETE":balanceConflicts==0 && boundaryGaps.isEmpty() && "COMPLETE".equals(coverage.get("status"))?"COMPLETE":"UNKNOWN";
         var assessment=new LinkedHashMap<String,Object>();
@@ -256,9 +288,11 @@ class CollectionExtractor {
         assessment.put("runningBalanceChecks",List.copyOf(balanceChecks));
         assessment.put("supplementalEvidence",List.copyOf(supplementalEvidence));
         assessment.put("runningBalanceConflicts",balanceConflicts);
+        assessment.put("runningBalanceDiscrepancies",List.copyOf(balanceDiscrepancies));
         assessment.put("coverage",coverage);
         assessment.put("possibleUnrepresentedRows",boundaryGaps);
         assessment.put("transactionDiscovery",transactionDiscovery);
+        assessment.put("discoveryIntegrity",discoveryIntegrity);
         assessment.put("completenessLimit","Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts.");
         return new Result(List.copyOf(transactions),List.copyOf(earnings),List.copyOf(deductions),
             List.copyOf(contributions),assessment);
@@ -267,6 +301,49 @@ class CollectionExtractor {
     private record TxHeader(int row,int date,int description,int debit,int credit,int amount,String amountKind,int balance) {}
     private record PayHeader(int headerRow,int endRow,int descriptionCol,int currentCol,int ytdCol,String kind,boolean combinedAmount) {}
     private record RecoveredDescription(String value,Element evidence) {}
+    private static BigDecimal lastOcrMoney(String text) {
+        var m=TEXT_TX_MONEY.matcher(text); BigDecimal last=null;
+        while(m.find()) last=parseMoney(m.group());
+        return last;
+    }
+    private static Element corroboratedDate(Source source,Element date,String description,BigDecimal amount) {
+        if(date.text()==null || !date.text().trim().matches("\\d{1,2}") || amount==null) return null;
+        String desc=description.toLowerCase(Locale.ROOT).replaceAll("[^\\p{L}\\p{N}]+"," ").trim();
+        var matches=new ArrayList<Element>();
+        for(Element e:source.collectionElements()) {
+            if(e==null || e.page()!=date.page() || e.id()==null || !e.id().startsWith("#/local_ocr/")
+                || e.confidence()==null || e.confidence()<85 || e.text()==null) continue;
+            var token=Pattern.compile("(?i)^[a-z]{3,9}\\s+(\\d{1,2})\\b").matcher(e.text().trim());
+            if(!token.find() || Integer.parseInt(token.group(1))!=Integer.parseInt(date.text().trim()) ||
+                !e.text().toLowerCase(Locale.ROOT).replaceAll("[^\\p{L}\\p{N}]+"," ").contains(desc)) continue;
+            var money=TEXT_TX_MONEY.matcher(e.text());
+            while(money.find()) {
+                BigDecimal n=parseMoney(money.group());
+                if(n!=null && n.abs().compareTo(amount.abs())==0) { matches.add(e); break; }
+            }
+        }
+        return matches.size()==1?matches.get(0):null;
+    }
+    /** Preserve a balance sign only when the same row independently displays both amounts. */
+    private static Element corroboratedBalance(Source source,Element date,String description,BigDecimal amount,
+                                                BigDecimal tableBalance,Element tableCell) {
+        String desc=description.toLowerCase(Locale.ROOT).replaceAll("[^\\p{L}\\p{N}]+"," ").trim();
+        if(desc.length()<4 || date.text()==null) return null;
+        var matches=new ArrayList<Element>();
+        for(Element e:source.collectionElements()) {
+            if(e==null || e.page()!=tableCell.page() || e.id()==null || !e.id().startsWith("#/local_ocr/")
+                || e.confidence()==null || e.confidence()<85 || e.text()==null) continue;
+            String text=e.text().trim();
+            if(!text.regionMatches(true,0,date.text().trim(),0,date.text().trim().length()) ||
+                !text.toLowerCase(Locale.ROOT).replaceAll("[^\\p{L}\\p{N}]+"," ").contains(desc)) continue;
+            var m=TEXT_TX_MONEY.matcher(text); var numbers=new ArrayList<BigDecimal>();
+            while(m.find()) { BigDecimal n=parseMoney(m.group()); if(n!=null) numbers.add(n); }
+            if(numbers.size()!=2 || numbers.get(0).abs().compareTo(amount.abs())!=0) continue;
+            BigDecimal observed=numbers.get(1);
+            if(observed.abs().compareTo(tableBalance.abs())==0 && observed.signum()!=tableBalance.signum()) matches.add(e);
+        }
+        return matches.size()==1?matches.get(0):null;
+    }
     private static Element wrappedContinuation(Source source,Element line) {
         if(line.box()==null) return null;
         double height=line.box().bottom()-line.box().top(); if(height<=0) return null;

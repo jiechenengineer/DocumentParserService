@@ -100,11 +100,39 @@ class Assessment {
                 null,collectionStatus));
         }
         trust.put("validations",validations);
+        trust.put("dataIntegrity",integrity(document,collectionResult,validations,valid));
         var decision=Map.<String,Object>of("action","HUMAN_REVIEW",
             "reasonCodes",List.of("ASSESSMENT_INCOMPLETE"),"affectedFields",List.of(),
             "explanation","Collection completeness and mandatory signals require review.",
             "nextStep","Review the source and extracted values.");
         return new Result(document,trust,decision,collectionResult.assessment());
+    }
+
+    private static Map<String,Object> integrity(Object document,CollectionExtractor.Result collections,
+                                                List<Map<String,Object>> validations,boolean balanceValid) {
+        boolean complete="COMPLETE".equals(collections.assessment().get("status"));
+        var fields=new LinkedHashMap<String,Field<?>>();
+        if(document instanceof Bank b) {
+            fields.put("beginningBalance",b.beginningBalance()); fields.put("endingBalance",b.endingBalance());
+            fields.put("totalCredits",b.totalCredits()); fields.put("totalDebits",b.totalDebits());
+        } else if(document instanceof Paystub p) {
+            fields.put("grossEarnings",p.grossEarnings()); fields.put("grossEarningsYtd",p.grossEarningsYtd());
+            fields.put("netPay",p.netPay()); fields.put("netPayYtd",p.netPayYtd());
+        }
+        boolean payrollReconciled=validations.stream().anyMatch(v->"payrollGrossLessDeductionsEqualsNet".equals(v.get("rule"))
+            && "PASS".equals(v.get("status"))) && validations.stream().anyMatch(v->"earningsToGross".equals(v.get("rule"))
+            && "PASS".equals(v.get("status")));
+        var values=new LinkedHashMap<String,Object>();
+        fields.forEach((name,f)->{
+            boolean supported=f.status()==Status.EXTRACTED && f.value()!=null && f.evidence()!=null && f.grounding()>0
+                && f.ocrAssessment()!=null && "VERIFIED".equals(f.ocrAssessment().verification());
+            boolean reconciled=document instanceof Bank ? complete && balanceValid : complete && payrollReconciled
+                && (name.equals("grossEarnings") || name.equals("netPay"));
+            values.put(name,Map.of("extractionStatus",f.status().name(),"verificationStatus",
+                supported && reconciled?"VERIFIED":"UNVERIFIED"));
+        });
+        return Map.of("financialFields",values,"collectionVerification",complete?"VERIFIED":"UNVERIFIED",
+            "collectionStatus",collections.assessment().get("status"),"scope","SOURCE_AND_RECONCILIATION");
     }
 
     private Map<String,Object> bankTransactionReconciliation(Bank bank,

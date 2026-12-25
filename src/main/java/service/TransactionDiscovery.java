@@ -93,6 +93,11 @@ final class TransactionDiscovery {
                     rejected++; findings.add(finding(page.getKey(),line,"AMBIGUOUS_ROW")); continue;
                 }
                 Element dateSource=dates.get(0).getKey();
+                // A single OCR box spanning several numeric columns has no reliable
+                // amount position. Use the table path or leave the row unresolved.
+                if(amounts.size()>1 && amounts.stream().map(AmountToken::source).distinct().count()==1) {
+                    rejected++; findings.add(finding(page.getKey(),line,"UNRESOLVED_COLUMN_GEOMETRY")); continue;
+                }
                 var choices=new ArrayList<Map.Entry<AmountToken,Direction>>();
                 for(AmountToken token:amounts) {
                     Direction dir=direction(header,token,line);
@@ -115,7 +120,7 @@ final class TransactionDiscovery {
                 }
                 String description=String.join(" ",descriptions).trim();
                 if(date==null || amount==null || direction==null || parts.size()!=1 ||
-                    !description.matches(".*[\\p{L}].*") ||
+                    !description.matches(".*[\\p{L}]{2,}.*") ||
                     description.matches("(?i).*(?:balance|summary|total|payment instructions|page \\d+).*")) {
                     rejected++; findings.add(finding(page.getKey(),line,"UNSUPPORTED_ASSOCIATION")); continue;
                 }

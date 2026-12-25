@@ -1,0 +1,11 @@
+{
+  "method": "Saved proposals and OCR assessments, no new model calls",
+  "counts": {
+    "documents": 126,
+    "labeled": 182,
+    "correct": 4,
+    "incorrect": 0,
+    "missing": 178
+  },
+  "incorrectValues": []
+}

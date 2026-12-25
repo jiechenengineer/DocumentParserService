@@ -657,3 +657,28 @@ become INTERRUPTED when checked. Unfinished stages currently run again on retry.
 
 See [Phase 1.7 results](docs/evaluations/phase-1.7/report.md) for measured
 results and outstanding release gates.
+
+## Phase 1.8 data integrity
+
+The response includes `trustAssessment.dataIntegrity` with financial field
+extraction and verification states and a separate collection verification state.
+Verification requires source support and applicable reconciliation. OCR agreement
+alone does not verify a financial value. Review remains required.
+
+Run the local regression and development checks after rebuilding the API.
+
+```sh
+APP_VERSION=phase-1.8 GIT_COMMIT=YOUR_COMMIT_OR_WORKTREE docker compose build api
+APP_VERSION=phase-1.8 GIT_COMMIT=YOUR_COMMIT_OR_WORKTREE docker compose up -d --no-deps --force-recreate api
+mvn test
+mvn -Pintegration verify
+mvn -Pevaluation verify
+python3 scripts/test_phase18_evaluation.py
+python3 scripts/audit_phase18_collections.py --snapshots target/evaluation-diagnostics \
+  --output docs/evaluations/phase-1.8/collections-after.json
+```
+
+The [Phase 1.8 report](docs/evaluations/phase-1.8/report.md) records the results
+and remaining release gates. See [real bank evaluation](docs/evaluations/phase-1.8/real-bank-data.md)
+for the reviewed manifest format and evaluation commands. A real bank corpus
+has not yet been obtained.

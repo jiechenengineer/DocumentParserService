@@ -1,0 +1,217 @@
+{
+  "bank_01": {
+    "rowScore": {
+      "expected": 10,
+      "predicted": 7,
+      "tp": 6,
+      "fp": 1,
+      "fn": 4,
+      "precision": 0.8571428571428571,
+      "recall": 0.6,
+      "f1": 0.7058823529411765,
+      "exactMatchRate": 0.6,
+      "fieldAccuracy": 0.6,
+      "duplicateCount": 0,
+      "duplicateRate": 0.0,
+      "falsePositiveRate": 0.14285714285714285
+    },
+    "status": "INCOMPLETE",
+    "coverage": {
+      "status": "UNKNOWN"
+    },
+    "unresolvedRows": 0,
+    "malformedAmounts": 0,
+    "balanceConflicts": 0,
+    "balanceDiscrepancies": null,
+    "possibleBoundaryGaps": 0,
+    "discoveryReasons": {
+      "AMBIGUOUS_ROW": 6,
+      "ROW_ACCEPTED": 1
+    },
+    "discoveryIntegrity": null
+  },
+  "bank_02": {
+    "rowScore": {
+      "expected": 8,
+      "predicted": 8,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exactMatchRate": 1.0,
+      "fieldAccuracy": 1.0,
+      "duplicateCount": 0,
+      "duplicateRate": 0.0,
+      "falsePositiveRate": 0.0
+    },
+    "status": "INCOMPLETE",
+    "coverage": {
+      "status": "UNKNOWN"
+    },
+    "unresolvedRows": 0,
+    "malformedAmounts": 0,
+    "balanceConflicts": 0,
+    "balanceDiscrepancies": null,
+    "possibleBoundaryGaps": 0,
+    "discoveryReasons": {
+      "AMBIGUOUS_ROW": 9
+    },
+    "discoveryIntegrity": null
+  },
+  "bank_03": {
+    "rowScore": {
+      "expected": 18,
+      "predicted": 18,
+      "tp": 18,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exactMatchRate": 1.0,
+      "fieldAccuracy": 1.0,
+      "duplicateCount": 0,
+      "duplicateRate": 0.0,
+      "falsePositiveRate": 0.0
+    },
+    "status": "INCOMPLETE",
+    "coverage": {
+      "status": "COMPLETE",
+      "expectedCredits": 7,
+      "expectedDebits": 11,
+      "observedCredits": 7,
+      "observedDebits": 11,
+      "expectedCreditAmount": 7793.02,
+      "expectedDebitAmount": 6035.8,
+      "observedCreditAmount": 7793.02,
+      "observedDebitAmount": 6035.8
+    },
+    "unresolvedRows": 0,
+    "malformedAmounts": 0,
+    "balanceConflicts": 4,
+    "balanceDiscrepancies": null,
+    "possibleBoundaryGaps": 0,
+    "discoveryReasons": {
+      "AMBIGUOUS_ROW": 18
+    },
+    "discoveryIntegrity": null
+  },
+  "bank_04": {
+    "rowScore": {
+      "expected": 10,
+      "predicted": 10,
+      "tp": 9,
+      "fp": 1,
+      "fn": 1,
+      "precision": 0.9,
+      "recall": 0.9,
+      "f1": 0.9,
+      "exactMatchRate": 0.9,
+      "fieldAccuracy": 0.9,
+      "duplicateCount": 0,
+      "duplicateRate": 0.0,
+      "falsePositiveRate": 0.1
+    },
+    "status": "INCOMPLETE",
+    "coverage": {
+      "status": "INCOMPLETE",
+      "expectedCredits": 2,
+      "expectedDebits": 8,
+      "observedCredits": 2,
+      "observedDebits": 7,
+      "expectedCreditAmount": 1919.2,
+      "expectedDebitAmount": 4619.35,
+      "observedCreditAmount": 1919.2,
+      "observedDebitAmount": 4215.6
+    },
+    "unresolvedRows": 1,
+    "malformedAmounts": 0,
+    "balanceConflicts": 0,
+    "balanceDiscrepancies": null,
+    "possibleBoundaryGaps": 0,
+    "discoveryReasons": {
+      "AMBIGUOUS_ROW": 10
+    },
+    "discoveryIntegrity": null
+  },
+  "bank_05": {
+    "rowScore": {
+      "expected": 12,
+      "predicted": 12,
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exactMatchRate": 1.0,
+      "fieldAccuracy": 1.0,
+      "duplicateCount": 0,
+      "duplicateRate": 0.0,
+      "falsePositiveRate": 0.0
+    },
+    "status": "INCOMPLETE",
+    "coverage": {
+      "status": "COMPLETE",
+      "expectedCredits": 3,
+      "expectedDebits": 9,
+      "observedCredits": 3,
+      "observedDebits": 9,
+      "expectedCreditAmount": 3540.84,
+      "expectedDebitAmount": 5020.94,
+      "observedCreditAmount": 3540.84,
+      "observedDebitAmount": 5020.94
+    },
+    "unresolvedRows": 0,
+    "malformedAmounts": 0,
+    "balanceConflicts": 0,
+    "balanceDiscrepancies": null,
+    "possibleBoundaryGaps": 0,
+    "discoveryReasons": {
+      "AMBIGUOUS_AMOUNT_COLUMN": 2,
+      "AMBIGUOUS_ROW": 1
+    },
+    "discoveryIntegrity": null
+  },
+  "bank_06": {
+    "rowScore": {
+      "expected": 9,
+      "predicted": 9,
+      "tp": 9,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exactMatchRate": 1.0,
+      "fieldAccuracy": 1.0,
+      "duplicateCount": 0,
+      "duplicateRate": 0.0,
+      "falsePositiveRate": 0.0
+    },
+    "status": "INCOMPLETE",
+    "coverage": {
+      "status": "COMPLETE",
+      "expectedCredits": 5,
+      "expectedDebits": 4,
+      "observedCredits": 5,
+      "observedDebits": 4,
+      "expectedCreditAmount": 7800.51,
+      "expectedDebitAmount": 2490.03,
+      "observedCreditAmount": 7800.51,
+      "observedDebitAmount": 2490.03
+    },
+    "unresolvedRows": 0,
+    "malformedAmounts": 0,
+    "balanceConflicts": 0,
+    "balanceDiscrepancies": null,
+    "possibleBoundaryGaps": 0,
+    "discoveryReasons": {
+      "AMBIGUOUS_AMOUNT_COLUMN": 1,
+      "AMBIGUOUS_ROW": 1
+    },
+    "discoveryIntegrity": null
+  }
+}
