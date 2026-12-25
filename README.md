@@ -907,3 +907,23 @@ development completeness remains 4/6. See the
 [six-bank audit](docs/evaluations/phase-1.14/collections-after.json), and
 [security review record](docs/evaluations/phase-1.14/security-review.md).
 `bank_01` remains `INCOMPLETE`, and `bank_02` remains `UNKNOWN`.
+
+## Phase 1.15 external validation and security sign-off
+
+The Java baseline is frozen at
+`0670b8cd5e17142f44ecd447e3674b831edf3dd9`; no Java source or test files were
+changed. The Phase 1.14 full verification remains the latest successful full
+suite run. Phase 1.15 did not rerun unchanged suites; fresh JDK/Maven, frozen
+source-diff, shell syntax, and git diff checks are recorded in the
+[Phase 1.15 verification record](docs/evaluations/phase-1.15/verification-run-20261225T223142Z.md).
+
+The [Phase 1.15 release gate](docs/evaluations/phase-1.15/release-gate.md) is
+**NO-GO**. No authorized independent bank corpus or security reviewer was
+available. Independent metrics are `UNMEASURED`; they are not replaced by the
+synthetic development results. `bank_01` remains `INCOMPLETE`, and `bank_02`
+remains `UNKNOWN`. The [execution report](docs/evaluations/phase-1.15/execution.md),
+[corpus manifest](docs/evaluations/phase-1.15/independent-corpus-manifest.json),
+[bank_01 reconciliation](docs/evaluations/phase-1.15/bank-01-reconciliation.md),
+[bank_02 reconciliation](docs/evaluations/phase-1.15/bank-02-reconciliation.md),
+and [security record](docs/evaluations/phase-1.15/security-review.md) document
+the remaining external actions.
