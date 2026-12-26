@@ -9,17 +9,28 @@ import java.util.concurrent.*;
 import org.apache.pdfbox.Loader;
 import static service.Domain.*;
 
+/** Coordinates bounded PDF ingestion, conversion, classification, extraction, assessment, and diagnostics. */
 @RestController
 class DocumentController {
+    /** Converts request PDFs into source elements while preserving Docling IDs. */
     private final DoclingClient docling;
+    /** Produces candidate scalar values; grounding remains a separate deterministic stage. */
     private final ModelClient model;
+    /** Maps grounded fields and collection results into response and decision objects. */
     private final Assessment assessment;
+    /** Runtime limits and dependency endpoints. */
     private final Settings settings;
+    /** Persists restricted local snapshots and originals for review. */
     private final DiagnosticStore diagnostics;
+    /** Tracks request idempotency and execution attempts. */
     private final JobStore jobs;
+    /** Retries only coded transient dependency failures. */
     private final RetryExecutor retries;
+    /** Counts aggregate request outcomes without document identifiers or contents. */
     private final OperationalTelemetry telemetry=new OperationalTelemetry();
+    /** Applies deterministic text and image-based type classification. */
     private final DocumentClassifier classifier=new DocumentClassifier();
+    /** Limits active processing work and the number of requests allowed to wait for a slot. */
     private final Semaphore slots, admission;
     DocumentController(DoclingClient docling,ModelClient model,Assessment assessment,Settings settings,DiagnosticStore diagnostics) {
         this(docling,model,assessment,settings,diagnostics,new RetryExecutor(3,150,1500));
@@ -33,6 +44,12 @@ class DocumentController {
         slots=new Semaphore(settings.concurrency(),true);
         admission=new Semaphore(settings.concurrency()+settings.waiting(),true);
     }
+    /**
+     * HTTP entry point for parsing; optionally applies request-level idempotency.
+     * @param file uploaded PDF
+     * @param requested optional caller schema hint, checked against source classification
+     * @param key optional idempotency key for safe request retries
+     */
     @PostMapping(value="/api/v1/documents/parse", consumes=MediaType.MULTIPART_FORM_DATA_VALUE)
     ResponseEntity<?> parseRequest(@RequestParam("file") MultipartFile file,
             @RequestParam(value="documentType",required=false) Type requested,
@@ -54,6 +71,7 @@ class DocumentController {
             return error(503,"JOB_PERSISTENCE_FAILED");
         }
     }
+    /** Returns persisted processing attempts for an idempotency key. */
     @GetMapping("/api/v1/jobs/{key}")
     ResponseEntity<?> job(@PathVariable UUID key) {
         try {
@@ -100,6 +118,7 @@ class DocumentController {
         }
         return response;
     }
+    /** Runs one admitted parse attempt and records stage-level outcomes for diagnostics. */
     private ResponseEntity<?> process(MultipartFile file,Type requested,UUID id,Map<String,Object> audit) {
         if(!admission.tryAcquire()) { FailureLog.warn("CAPACITY_EXCEEDED"); return error(503,"CAPACITY_EXCEEDED"); }
         boolean acquired=false;
@@ -227,6 +246,7 @@ class DocumentController {
             },attempts);
         } catch(ProcessingFailure e) { return ocr.page(page); }
     }
+    /** Returns the stable, minimal error body expected by API clients. */
     private ResponseEntity<?> error(int status,String code) {
         if (status >= 400 && status < 500) FailureLog.warn(code);
         return ResponseEntity.status(status).body(Map.of("error",code));

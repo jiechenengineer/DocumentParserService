@@ -10,7 +10,9 @@ import static service.Domain.*;
 
 /** Lazy local OCR, retaining the original TSV and page-space coordinates. */
 final class PageOcr {
+    /** OCR token text, confidence, and original page-space geometry. */
     record Word(String text,double confidence,Box box) {}
+    /** One cached page OCR result, retaining raw TSV and coordinate transformation details. */
     record Page(int page,double width,double height,String rawTsv,List<Element> elements,String outcome,
                 int clockwiseRotation,Map<String,Box> originalPageBoxes,List<Word> words) {
         Page(int page,double width,double height,String rawTsv,List<Element> elements,String outcome) {
@@ -22,7 +24,9 @@ final class PageOcr {
     private final Map<Integer,Page> cache=new TreeMap<>();
     PageOcr(byte[] pdf) { this.pdf=pdf; }
     boolean hasPage(int number) { return cache.containsKey(number); }
+    /** Returns a cached OCR result or performs OCR once for the one-based page number. */
     Page page(int number) { return cache.computeIfAbsent(number,this::read); }
+    /** Retries a previously unavailable page; successful and definitive results remain cached. */
     Page retryPage(int number) {
         Page previous=cache.get(number);
         if(previous!=null && previous.outcome().equals("UNAVAILABLE")) cache.remove(number);
@@ -144,6 +148,7 @@ final class PageOcr {
     static Box rotatedBoxToOriginal(Box rotated,double originalHeight) {
         return new Box(rotated.top(),originalHeight-rotated.right(),rotated.bottom(),originalHeight-rotated.left());
     }
+    /** Indicates a page whose Docling text is too sparse for reliable field discovery. */
     static boolean degraded(List<Element> elements,int page) {
         String text=String.join(" ",elements.stream().filter(e->e.page()==page).map(Element::text).toList());
         long letters=text.chars().filter(Character::isLetter).count();

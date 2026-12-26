@@ -13,9 +13,13 @@ import org.springframework.web.server.ResponseStatusException;
 /** PostgreSQL serializes each document's review transitions on its head row. */
 @Repository
 final class JdbcReviewRepository implements ReviewRepository {
+    /** Database connection settings injected from parser review configuration. */
     private final String url,user,password;
+    /** JSON codec used to persist and restore event payloads. */
     private final ObjectMapper json;
+    /** Source of legacy file-based review events during one-time migration. */
     private final DiagnosticStore store;
+    /** Guards one-time creation of the review schema in this application instance. */
     private volatile boolean initialized;
     JdbcReviewRepository(ObjectMapper json,DiagnosticStore store,
             @Value("${parser.review-jdbc-url}") String url,
@@ -67,6 +71,7 @@ final class JdbcReviewRepository implements ReviewRepository {
             if(s.executeUpdate()!=1) throw new SQLException("Review revision changed");
         }
     }
+    /** Locks one document revision, applies the operation, and commits its event append atomically. */
     @Override public <T> T transaction(UUID id,Function<Session,T> operation) {
         try {
             initialize();

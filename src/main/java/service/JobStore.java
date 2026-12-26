@@ -8,9 +8,13 @@ import java.util.*;
 
 /** Single-instance job coordination. Each attempt has its own persisted execution record. */
 final class JobStore {
+    /** One persisted execution attempt for a client idempotency key. */
     record Attempt(UUID key,UUID executionId,String fingerprint,String state,Instant updatedAt,Integer httpStatus) {}
+    /** Result of checking whether a key starts, replays, or conflicts with an attempt. */
     record Start(Attempt attempt,JsonNode replay,String conflict) {}
+    /** Diagnostic persistence shared with processing snapshots. */
     private final DiagnosticStore store;
+    /** Process-local in-flight key set; durable attempt metadata remains under diagnostics. */
     private final Set<UUID> active=new HashSet<>();
     JobStore(DiagnosticStore store) { this.store=store; }
     private Path dir(UUID key) { return store.directory().resolve("jobs").resolve(key.toString()); }
@@ -46,6 +50,7 @@ final class JobStore {
         }
         return history;
     }
+    /** Begins a new attempt, returns an idempotent replay, or reports an in-flight/conflict result. */
     synchronized Start begin(UUID key,String fingerprint) throws IOException {
         var history=status(key);
         if(!history.isEmpty()) {
@@ -58,6 +63,7 @@ final class JobStore {
         write(attempt); active.add(key);
         return new Start(attempt,null,null);
     }
+    /** Persists the final HTTP outcome and releases the process-local in-flight marker. */
     synchronized void finish(Attempt a,int status) throws IOException {
         try { write(new Attempt(a.key(),a.executionId(),a.fingerprint(),status==200?"COMPLETED":"FAILED",Instant.now(),status)); }
         finally { active.remove(a.key()); }

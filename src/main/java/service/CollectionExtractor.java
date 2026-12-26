@@ -12,9 +12,10 @@ import java.util.regex.Matcher;
 import org.springframework.stereotype.Component;
 import static service.Domain.*;
 
-/** Extracts repeated records only from Docling tables with identifiable column headers. */
+/** Extracts bank transactions and paystub line items while retaining source evidence and uncertainty. */
 @Component
 class CollectionExtractor {
+    /** Extracted row collections and diagnostics describing their source coverage. */
     record Result(List<Transaction> transactions, List<Map<String,Field<?>>> earnings,
                   List<Map<String,Field<?>>> deductions, List<Map<String,Field<?>>> contributions,
                   Map<String,Object> assessment) {}
@@ -23,6 +24,7 @@ class CollectionExtractor {
     private static final Pattern TEXT_TX_LINE=Pattern.compile("^(\\d{1,2}/\\d{1,2}/\\d{2,4})\\s+\\|?\\s*(.+)$");
     private static final Pattern TEXT_TX_MONEY=Pattern.compile("(?<![\\p{Alnum}#])-?\\$?(?:\\d{1,3}(?:,\\d{3})+|\\d+)\\.\\d{2}-?(?!\\d)");
 
+    /** Selects document-specific tables, maps their rows, and computes collection diagnostics. */
     Result extract(Type type, Source source) {
         LocalDate[] period=statementPeriod(source);
         LocalDate periodStart=period[0], periodEnd=period[1];

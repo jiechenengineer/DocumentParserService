@@ -5,9 +5,11 @@
 Phase 1.25 is an isolated copy at `DocumentParserService-phase-1.25` on branch
 `phase-1.25-submission`, based on frozen Git commit
 `0670b8cd5e17142f44ecd447e3674b831edf3dd9`. The Phase 1.24 directory was not
-modified. Comparison against that directory shows Phase 1.25 changes only
-README/API/architecture/test documentation, the OpenAPI document, this report
-and Maven's test JVM setting. No production Java or test source changed.
+modified. Comparison against that directory shows Phase 1.25 changes README,
+API/architecture/test documentation, the OpenAPI document, this report, Maven's
+test JVM setting, and Java documentation comments on production classes,
+methods, and important fields. No Java implementation behavior or Java test
+source changed.
 
 ## Environment
 
@@ -36,6 +38,16 @@ mvn -B -Dmaven.repo.local=/private/tmp/phase1-m2 -Pevaluation verify
 
 The local cache argument only avoids the observed shared-cache lock. The
 profile, project build, unit tests and Failsafe evaluation are unchanged.
+
+After the README and Java documentation review, Java 21 compilation was
+rechecked with:
+
+```bash
+mvn -B -Dmaven.repo.local=/private/tmp/phase1-m2 -DskipTests compile
+```
+
+It completed with `BUILD SUCCESS`. Tests were not rerun for this follow-up
+because the changes were documentation comments and README text only.
 
 ## Results
 

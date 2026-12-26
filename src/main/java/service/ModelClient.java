@@ -15,11 +15,16 @@ import org.springframework.web.client.RestClientResponseException;
 import java.util.*;
 import static service.Domain.*;
 
+/** Sends a constrained extraction request to Ollama; its output remains an untrusted proposal. */
 @Component
 class ModelClient {
+    /** Logger for model endpoint failures and response status metadata. */
     private static final Logger LOG = LogManager.getLogger(ModelClient.class);
+    /** Model name, endpoint, and timeout settings. */
     private final Settings settings;
+    /** Configured HTTP client for Ollama's chat endpoint. */
     private final RestClient client;
+    /** JSON encoder/decoder for constrained prompts and model response payloads. */
     private final ObjectMapper json;
 
     @Autowired
@@ -50,8 +55,10 @@ class ModelClient {
         return false;
     }
 
+    /** Parsed model reply; proposals are not trusted until deterministic validation completes. */
     record Reply(String documentType, List<Proposal> proposals) {}
 
+    /** Requests scalar proposals for the selected schema using exact source-ID choices. */
     Reply extract(Source source, Type requested) {
         if (!configured()) throw new ProcessingFailure("OLLAMA_NOT_CONFIGURED");
         long started = System.nanoTime();

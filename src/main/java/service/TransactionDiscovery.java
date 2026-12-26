@@ -19,6 +19,7 @@ final class TransactionDiscovery {
     private record Direction(String value,Element evidence) {}
     record Result(List<Transaction> rows,Map<String,Object> diagnostics) {}
 
+    /** Discovers OCR transaction candidates from spatial rows and returns rejected-row diagnostics too. */
     static Result discover(Source source,List<Transaction> existing,LocalDate start,LocalDate end) {
         var byPage=new TreeMap<Integer,List<Element>>();
         for(Element e:source.collectionElements()) if(e!=null && e.id()!=null && e.id().startsWith("#/local_ocr/")

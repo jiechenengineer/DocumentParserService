@@ -72,6 +72,7 @@ final class CollectionIntegrity {
         }
         return false;
     }
+    /** Assesses source coverage and corroboration without treating a partial match as complete. */
     static Map<String,Object> assess(Source source,List<Transaction> transactions,Map<String,Object> discovery) {
         var byId=new HashMap<String,Element>();
         for(Element e:source.collectionElements()) if(e!=null && e.id()!=null) byId.put(e.id(),e);

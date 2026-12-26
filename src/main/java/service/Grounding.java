@@ -7,19 +7,23 @@ import java.math.BigDecimal;
 import java.time.LocalDate;
 import static service.Domain.*;
 
+/** Rejects unsupported model proposals and builds scalar fields backed by source evidence. */
 @Component
 class Grounding {
     record Candidate(String rawValue,Object normalizedValue,String sourceId,Integer page,String sourceText,
                      String labelSourceId,String labelSourceText,String association,String semanticResult,String rejectionReason,
                      OcrAssessment ocr) {}
     record Diagnostic(String field,List<Candidate> candidates,String status,Object mappedValue,String reason) {}
+    /** Numeric/image corroborator used to identify OCR substitutions or conflicts. */
     private final NumericVerifier.Check numeric;
+    /** Per-field decision detail retained for the diagnostic snapshot. */
     private final Map<String,Diagnostic> diagnostics=new LinkedHashMap<>();
     Grounding() { this(NumericVerifier.unavailable()); }
     Grounding(NumericVerifier.Check numeric) { this.numeric=numeric; }
     Grounding session(NumericVerifier.Check check) { return new Grounding(check); }
     Map<String,Diagnostic> diagnostics() { return Map.copyOf(diagnostics); }
 
+    /** Validates proposals, discovers additional source candidates, and preserves unresolved ambiguity. */
     List<Proposal> complete(Type type,List<Proposal> proposals,Source source) {
         var result=new ArrayList<Proposal>(proposals==null ? List.of() : proposals);
         for(String path:DocumentClassifier.fields(type)) {

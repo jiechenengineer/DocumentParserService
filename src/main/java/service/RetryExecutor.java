@@ -11,9 +11,13 @@ import org.springframework.web.client.ResourceAccessException;
 /** Bounded retries for transient processing dependencies. */
 @Component
 class RetryExecutor {
+    /** Injectable delay abstraction so retry timing can be tested without sleeping. */
     interface Sleeper { void sleep(long millis) throws InterruptedException; }
+    /** Maximum dependency attempts, including the first call. */
     private final int attempts;
+    /** Initial and maximum exponential backoff delay in milliseconds. */
     private final long initial,cap;
+    /** Sleeper used between retryable failures. */
     private final Sleeper sleeper;
     @org.springframework.beans.factory.annotation.Autowired
     RetryExecutor(@Value("${parser.retry-attempts:3}") int attempts,
@@ -25,6 +29,7 @@ class RetryExecutor {
         if(attempts<1 || initial<0 || cap<initial) throw new IllegalArgumentException("Invalid retry settings");
         this.attempts=attempts; this.initial=initial; this.cap=cap; this.sleeper=sleeper;
     }
+    /** Returns whether the failure code or cause indicates a transient dependency issue. */
     static boolean retryable(ProcessingFailure e) {
         String code=e.code();
         if(Set.of("OLLAMA_TIMEOUT","OLLAMA_UNAVAILABLE","OCR_UNAVAILABLE").contains(code)) return true;
@@ -33,6 +38,7 @@ class RetryExecutor {
             if(cause instanceof ResourceAccessException || cause instanceof SocketTimeoutException) return true;
         return false;
     }
+    /** Runs an operation with bounded jittered backoff and appends each attempt to diagnostic history. */
     <T> T run(String stage,Supplier<T> operation,List<Map<String,Object>> history) throws InterruptedException {
         long delay=initial;
         for(int n=1;n<=attempts;n++) {
