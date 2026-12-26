@@ -1,0 +1,1294 @@
+{
+  "phase": "1.20",
+  "parserCommit": "0670b8cd5e17142f44ecd447e3674b831edf3dd9",
+  "scope": "Twenty paystub scalar mismatches from Phase 1.19; Phase 1.20 frozen replay diagnostics were added where available.",
+  "datasetExposure": "Eight synthetic starter-pack reference documents already used during development/evaluation. Not independent external validation.",
+  "summary": {
+    "omissions": 20,
+    "rootCauseCounts": {
+      "CANDIDATE_GENERATION_FAILURE": 6,
+      "LAYOUT_ASSOCIATION_FAILURE": 3,
+      "SOURCE_EXTRACTION_FAILURE": 8,
+      "TABLE_ASSOCIATION_FAILURE": 3
+    },
+    "normalizationFailures": 0,
+    "fieldAssignmentFailures": 0,
+    "unknown": 0,
+    "note": "Some source/layout mechanisms are confirmed by the source and diagnostic records; model proposal sets vary between runs. The earliest loss is assigned to the first stage supported by evidence."
+  },
+  "fields": [
+    {
+      "documentId": "paystub_03",
+      "field": "employer.name",
+      "apiField": "employerName",
+      "expectedValue": "Coastal Health Partners",
+      "phase119Status": "MISSING",
+      "phase120ReplayStatus": "MISSING",
+      "phase120ReplayValue": null,
+      "earliestLossStage": "CANDIDATE_GENERATION_FAILURE",
+      "rootCause": "Docling contains the unlabeled company name at #/texts/0, but the Ollama reply had no employerName proposal. recoverAll only proposes explicit label spans or explicitly labeled table neighbors, so the standalone organization text did not become a candidate.",
+      "confidence": "HIGH",
+      "stageTrace": {
+        "sourceEvidence": {
+          "doclingSourceMatches": [
+            {
+              "sourceId": "#/texts/0",
+              "text": "Coastal Health Partners"
+            }
+          ],
+          "ocrLineMatches": [
+            "Coastal Health Partners"
+          ],
+          "visualGroundTruthEvidence": "Original page 1 was visually source-checked for the reference audit; labels were not inferred from parser output."
+        },
+        "modelProposals": [],
+        "recoveredOrValidatedCandidates": [],
+        "normalization": "NOT_REACHED: the expected value did not arrive as a grounded candidate.",
+        "layoutAssociation": "See candidate association/rejection reasons. If no candidates, the source layout rule prevented a grounded proposal from being created.",
+        "validationAndConflict": {
+          "fieldReason": "NO_CANDIDATE",
+          "status": "MISSING",
+          "candidateCount": 0
+        },
+        "finalAssignment": {
+          "value": null,
+          "status": "MISSING"
+        }
+      },
+      "classificationNotes": "Phase 1.19 and Phase 1.20 replay can differ in Ollama proposals. Both runs returned null for this field; the replay trace is preserved, and phase119Status records the original evaluation outcome.",
+      "implementationReferences": [
+        "src/main/java/service/Grounding.java:23-41 (proposal/recovery gating)",
+        "src/main/java/service/EvidenceSupport.java:120-161 and 270-295 (label span and recoverAll rules)"
+      ],
+      "phase119Diagnostic": {
+        "status": "MISSING",
+        "reason": "NO_CANDIDATE",
+        "candidateCount": 0,
+        "sourceEvidence": {
+          "page": 1,
+          "quote": "Coastal Health Partners (top employer block; Docling source #/texts/0).",
+          "sourceId": null,
+          "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+        }
+      }
+    },
+    {
+      "documentId": "paystub_03",
+      "field": "employer.address",
+      "apiField": "employerAddress",
+      "expectedValue": "12 Ocean Ave, Portland, ME 04102",
+      "phase119Status": "MISSING",
+      "phase120ReplayStatus": "MISSING",
+      "phase120ReplayValue": null,
+      "earliestLossStage": "SOURCE_EXTRACTION_FAILURE",
+      "rootCause": "The address is visually present and OCR words appear in the page OCR, but no exact address element is in scalar sourceElements and no employerAddress proposal was produced. OCR data was retained in ocrPages but not admitted to field Grounding because this page was not considered degraded.",
+      "confidence": "HIGH",
+      "stageTrace": {
+        "sourceEvidence": {
+          "doclingSourceMatches": [],
+          "ocrLineMatches": [
+            "12 Ocean Ave, Portland, ME 04102"
+          ],
+          "visualGroundTruthEvidence": "Original page 1 was visually source-checked for the reference audit; labels were not inferred from parser output."
+        },
+        "modelProposals": [],
+        "recoveredOrValidatedCandidates": [],
+        "normalization": "NOT_REACHED: the expected value did not arrive as a grounded candidate.",
+        "layoutAssociation": "See candidate association/rejection reasons. If no candidates, the source layout rule prevented a grounded proposal from being created.",
+        "validationAndConflict": {
+          "fieldReason": "NO_CANDIDATE",
+          "status": "MISSING",
+          "candidateCount": 0
+        },
+        "finalAssignment": {
+          "value": null,
+          "status": "MISSING"
+        }
+      },
+      "classificationNotes": "Phase 1.19 and Phase 1.20 replay can differ in Ollama proposals. Both runs returned null for this field; the replay trace is preserved, and phase119Status records the original evaluation outcome.",
+      "implementationReferences": [
+        "src/main/java/service/DocumentController.java:125-138 (OCR augmentation only when PageOcr.degraded is true)",
+        "src/main/java/service/DocumentController.java:169-175 (collection OCR is added after model extraction, for collections only)"
+      ],
+      "phase119Diagnostic": {
+        "status": "MISSING",
+        "reason": "NO_CANDIDATE",
+        "candidateCount": 0,
+        "sourceEvidence": {
+          "page": 1,
+          "quote": "12 Ocean Ave, Portland, ME 04102 (employer block, visually legible on page 1).",
+          "sourceId": null,
+          "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+        }
+      }
+    },
+    {
+      "documentId": "paystub_03",
+      "field": "pay_period.pay_date",
+      "apiField": "payDate",
+      "expectedValue": "2026-09-02",
+      "phase119Status": "UNSUPPORTED",
+      "phase120ReplayStatus": "MISSING",
+      "phase120ReplayValue": null,
+      "earliestLossStage": "SOURCE_EXTRACTION_FAILURE",
+      "rootCause": "The date is present in OCR TSV but absent from scalar sourceElements and from the model proposals. The OCR page snapshot is diagnostic evidence only for this non-degraded page; scalar Grounding receives Docling elements plus OCR only when PageOcr.degraded is true.",
+      "confidence": "HIGH",
+      "stageTrace": {
+        "sourceEvidence": {
+          "doclingSourceMatches": [],
+          "ocrLineMatches": [
+            "Pay Date 2026-09-02 Check No. 166233"
+          ],
+          "visualGroundTruthEvidence": "Original page 1 was visually source-checked for the reference audit; labels were not inferred from parser output."
+        },
+        "modelProposals": [],
+        "recoveredOrValidatedCandidates": [],
+        "normalization": "NOT_REACHED: the expected value did not arrive as a grounded candidate.",
+        "layoutAssociation": "See candidate association/rejection reasons. If no candidates, the source layout rule prevented a grounded proposal from being created.",
+        "validationAndConflict": {
+          "fieldReason": "NO_CANDIDATE",
+          "status": "MISSING",
+          "candidateCount": 0
+        },
+        "finalAssignment": {
+          "value": null,
+          "status": "MISSING"
+        }
+      },
+      "classificationNotes": "Phase 1.19 and Phase 1.20 replay can differ in Ollama proposals. Both runs returned null for this field; the replay trace is preserved, and phase119Status records the original evaluation outcome.",
+      "implementationReferences": [
+        "src/main/java/service/DocumentController.java:125-138 (OCR augmentation only when PageOcr.degraded is true)",
+        "src/main/java/service/DocumentController.java:169-175 (collection OCR is added after model extraction, for collections only)"
+      ],
+      "phase119Diagnostic": {
+        "status": "UNSUPPORTED",
+        "reason": "NO_SUPPORTED_CANDIDATE",
+        "candidateCount": 8,
+        "sourceEvidence": {
+          "page": 1,
+          "quote": "Pay Date 2026-09-02 Check No. 166233 (OCR/page text); diagnostics rejected available proposals as invalid date candidates.",
+          "sourceId": "#/tables/0/data/table_cells/0",
+          "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+        }
+      }
+    },
+    {
+      "documentId": "paystub_03",
+      "field": "pay_period.pay_frequency",
+      "apiField": "payFrequency",
+      "expectedValue": "monthly",
+      "phase119Status": "MISSING",
+      "phase120ReplayStatus": "MISSING",
+      "phase120ReplayValue": null,
+      "earliestLossStage": "SOURCE_EXTRACTION_FAILURE",
+      "rootCause": "\u201cmonthly\u201d is present as an OCR word but absent from scalar sourceElements and model proposals. Page OCR was not added to field Grounding because the page was not marked degraded.",
+      "confidence": "HIGH",
+      "stageTrace": {
+        "sourceEvidence": {
+          "doclingSourceMatches": [],
+          "ocrLineMatches": [
+            "Pay Period 2026-07-30 to 2026-08-28 Pay Frequency monthly"
+          ],
+          "visualGroundTruthEvidence": "Original page 1 was visually source-checked for the reference audit; labels were not inferred from parser output."
+        },
+        "modelProposals": [],
+        "recoveredOrValidatedCandidates": [],
+        "normalization": "NOT_REACHED: the expected value did not arrive as a grounded candidate.",
+        "layoutAssociation": "See candidate association/rejection reasons. If no candidates, the source layout rule prevented a grounded proposal from being created.",
+        "validationAndConflict": {
+          "fieldReason": "NO_CANDIDATE",
+          "status": "MISSING",
+          "candidateCount": 0
+        },
+        "finalAssignment": {
+          "value": null,
+          "status": "MISSING"
+        }
+      },
+      "classificationNotes": "Phase 1.19 and Phase 1.20 replay can differ in Ollama proposals. Both runs returned null for this field; the replay trace is preserved, and phase119Status records the original evaluation outcome.",
+      "implementationReferences": [
+        "src/main/java/service/DocumentController.java:125-138 (OCR augmentation only when PageOcr.degraded is true)",
+        "src/main/java/service/DocumentController.java:169-175 (collection OCR is added after model extraction, for collections only)"
+      ],
+      "phase119Diagnostic": {
+        "status": "MISSING",
+        "reason": "NO_CANDIDATE",
+        "candidateCount": 0,
+        "sourceEvidence": {
+          "page": 1,
+          "quote": "Pay Period 2026-07-30 to 2026-08-28 Pay Frequency monthly (page 1 OCR).",
+          "sourceId": null,
+          "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+        }
+      }
+    },
+    {
+      "documentId": "paystub_03",
+      "field": "pay_period.net_pay",
+      "apiField": "netPay",
+      "expectedValue": 4289.55,
+      "phase119Status": "UNSUPPORTED",
+      "phase120ReplayStatus": "MISSING",
+      "phase120ReplayValue": null,
+      "earliestLossStage": "TABLE_ASSOCIATION_FAILURE",
+      "rootCause": "The `Net Pay` label and 4289.55 cell are present in Docling table cells 41 and 42. Candidate recovery requires a numeric row label plus a Current/YTD column header; the header is 14 table rows above and outside numericGrid\u2019s 3-row/150-layout-unit association window, so no supported candidate is generated.",
+      "confidence": "HIGH",
+      "stageTrace": {
+        "sourceEvidence": {
+          "doclingSourceMatches": [
+            {
+              "sourceId": "#/tables/0/data/table_cells/42",
+              "text": "4289.55"
+            }
+          ],
+          "ocrLineMatches": [
+            "Net Pay 4289.55 34316.40"
+          ],
+          "visualGroundTruthEvidence": "Original page 1 was visually source-checked for the reference audit; labels were not inferred from parser output."
+        },
+        "modelProposals": [],
+        "recoveredOrValidatedCandidates": [],
+        "normalization": "NOT_REACHED: the expected value did not arrive as a grounded candidate.",
+        "layoutAssociation": "See candidate association/rejection reasons. If no candidates, the source layout rule prevented a grounded proposal from being created.",
+        "validationAndConflict": {
+          "fieldReason": "NO_CANDIDATE",
+          "status": "MISSING",
+          "candidateCount": 0
+        },
+        "finalAssignment": {
+          "value": null,
+          "status": "MISSING"
+        }
+      },
+      "classificationNotes": "Phase 1.19 and Phase 1.20 replay can differ in Ollama proposals. Both runs returned null for this field; the replay trace is preserved, and phase119Status records the original evaluation outcome.",
+      "implementationReferences": [
+        "src/main/java/service/EvidenceSupport.java:196-238 (numericGrid label/current/YTD association)",
+        "src/main/java/service/Grounding.java:73-76 (empty, unsupported and conflicting candidate outcomes)"
+      ],
+      "phase119Diagnostic": {
+        "status": "UNSUPPORTED",
+        "reason": "NO_SUPPORTED_CANDIDATE",
+        "candidateCount": 1,
+        "sourceEvidence": {
+          "page": 1,
+          "quote": "Net Pay 4289.55 34316.40; source table cells #/tables/0/data/table_cells/41 and /42.",
+          "sourceId": "#/texts/1",
+          "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+        }
+      }
+    },
+    {
+      "documentId": "paystub_04",
+      "field": "employer.name",
+      "apiField": "employerName",
+      "expectedValue": "Acme Corp",
+      "phase119Status": "MISSING",
+      "phase120ReplayStatus": "UNSUPPORTED",
+      "phase120ReplayValue": null,
+      "earliestLossStage": "LAYOUT_ASSOCIATION_FAILURE",
+      "rootCause": "The model proposed Acme Corp from #/texts/0, but semantic validation rejected it as NO_LAYOUT_LABEL. The source block has no explicit employer label or supported spatial relationship tying the organization name to the employer field.",
+      "confidence": "HIGH",
+      "stageTrace": {
+        "sourceEvidence": {
+          "doclingSourceMatches": [
+            {
+              "sourceId": "#/texts/0",
+              "text": "Acme Corp"
+            }
+          ],
+          "ocrLineMatches": [
+            "Acme Corp"
+          ],
+          "visualGroundTruthEvidence": "Original page 1 was visually source-checked for the reference audit; labels were not inferred from parser output."
+        },
+        "modelProposals": [
+          {
+            "rawValue": "Acme Corp",
+            "sourceId": "#/texts/0"
+          }
+        ],
+        "recoveredOrValidatedCandidates": [
+          {
+            "rawValue": "Acme Corp",
+            "normalizedValue": "Acme Corp",
+            "sourceId": "#/texts/0",
+            "page": 1,
+            "sourceText": "Acme Corp",
+            "association": "NO_LAYOUT_LABEL",
+            "semanticResult": "REJECTED",
+            "rejectionReason": "NO_LAYOUT_LABEL"
+          }
+        ],
+        "normalization": "Expected value candidate was normalized; see candidate record.",
+        "layoutAssociation": "See candidate association/rejection reasons. If no candidates, the source layout rule prevented a grounded proposal from being created.",
+        "validationAndConflict": {
+          "fieldReason": "NO_SUPPORTED_CANDIDATE",
+          "status": "UNSUPPORTED",
+          "candidateCount": 1
+        },
+        "finalAssignment": {
+          "value": null,
+          "status": "UNSUPPORTED"
+        }
+      },
+      "classificationNotes": "Phase 1.19 and Phase 1.20 replay can differ in Ollama proposals. Both runs returned null for this field; the replay trace is preserved, and phase119Status records the original evaluation outcome.",
+      "implementationReferences": [
+        "src/main/java/service/EvidenceSupport.java:87-113 (related layout criteria)",
+        "src/main/java/service/EvidenceSupport.java:240-265 (label and layout association)"
+      ],
+      "phase119Diagnostic": {
+        "status": "MISSING",
+        "reason": "NO_CANDIDATE",
+        "candidateCount": 0,
+        "sourceEvidence": {
+          "page": 1,
+          "quote": "Acme Corp (top employer block; visible on page 1).",
+          "sourceId": null,
+          "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+        }
+      }
+    },
+    {
+      "documentId": "paystub_04",
+      "field": "employer.address",
+      "apiField": "employerAddress",
+      "expectedValue": "123 Main St, Portland, ME 04101",
+      "phase119Status": "MISSING",
+      "phase120ReplayStatus": "MISSING",
+      "phase120ReplayValue": null,
+      "earliestLossStage": "SOURCE_EXTRACTION_FAILURE",
+      "rootCause": "The printed address is visually present, but no exact address element is present in Docling scalar sourceElements and no employerAddress proposal was generated. Page OCR has fragmented words, but was not added to field Grounding because the page was not considered degraded.",
+      "confidence": "HIGH",
+      "stageTrace": {
+        "sourceEvidence": {
+          "doclingSourceMatches": [],
+          "ocrLineMatches": [
+            "123 Main St, Portland, ME 04101"
+          ],
+          "visualGroundTruthEvidence": "Original page 1 was visually source-checked for the reference audit; labels were not inferred from parser output."
+        },
+        "modelProposals": [],
+        "recoveredOrValidatedCandidates": [],
+        "normalization": "NOT_REACHED: the expected value did not arrive as a grounded candidate.",
+        "layoutAssociation": "See candidate association/rejection reasons. If no candidates, the source layout rule prevented a grounded proposal from being created.",
+        "validationAndConflict": {
+          "fieldReason": "NO_CANDIDATE",
+          "status": "MISSING",
+          "candidateCount": 0
+        },
+        "finalAssignment": {
+          "value": null,
+          "status": "MISSING"
+        }
+      },
+      "classificationNotes": "Phase 1.19 and Phase 1.20 replay can differ in Ollama proposals. Both runs returned null for this field; the replay trace is preserved, and phase119Status records the original evaluation outcome.",
+      "implementationReferences": [
+        "src/main/java/service/DocumentController.java:125-138 (OCR augmentation only when PageOcr.degraded is true)",
+        "src/main/java/service/DocumentController.java:169-175 (collection OCR is added after model extraction, for collections only)"
+      ],
+      "phase119Diagnostic": {
+        "status": "MISSING",
+        "reason": "NO_CANDIDATE",
+        "candidateCount": 0,
+        "sourceEvidence": {
+          "page": 1,
+          "quote": "123 Main St, Portland, ME 04101 (top employer block; visible on page 1).",
+          "sourceId": null,
+          "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+        }
+      }
+    },
+    {
+      "documentId": "paystub_04",
+      "field": "pay_period.pay_date",
+      "apiField": "payDate",
+      "expectedValue": "2026-04-06",
+      "phase119Status": "MISSING",
+      "phase120ReplayStatus": "MISSING",
+      "phase120ReplayValue": null,
+      "earliestLossStage": "SOURCE_EXTRACTION_FAILURE",
+      "rootCause": "The date is present in OCR TSV, but not in scalar Docling sourceElements or model proposals. OCR page snapshots were not added to field Grounding for this non-degraded page.",
+      "confidence": "HIGH",
+      "stageTrace": {
+        "sourceEvidence": {
+          "doclingSourceMatches": [],
+          "ocrLineMatches": [
+            "Pay Date 2026-04-06 Check No. 981029"
+          ],
+          "visualGroundTruthEvidence": "Original page 1 was visually source-checked for the reference audit; labels were not inferred from parser output."
+        },
+        "modelProposals": [],
+        "recoveredOrValidatedCandidates": [],
+        "normalization": "NOT_REACHED: the expected value did not arrive as a grounded candidate.",
+        "layoutAssociation": "See candidate association/rejection reasons. If no candidates, the source layout rule prevented a grounded proposal from being created.",
+        "validationAndConflict": {
+          "fieldReason": "NO_CANDIDATE",
+          "status": "MISSING",
+          "candidateCount": 0
+        },
+        "finalAssignment": {
+          "value": null,
+          "status": "MISSING"
+        }
+      },
+      "classificationNotes": "Phase 1.19 and Phase 1.20 replay can differ in Ollama proposals. Both runs returned null for this field; the replay trace is preserved, and phase119Status records the original evaluation outcome.",
+      "implementationReferences": [
+        "src/main/java/service/DocumentController.java:125-138 (OCR augmentation only when PageOcr.degraded is true)",
+        "src/main/java/service/DocumentController.java:169-175 (collection OCR is added after model extraction, for collections only)"
+      ],
+      "phase119Diagnostic": {
+        "status": "MISSING",
+        "reason": "NO_CANDIDATE",
+        "candidateCount": 0,
+        "sourceEvidence": {
+          "page": 1,
+          "quote": "Pay Date 2026-04-06 Check No. 981029 (OCR page 1).",
+          "sourceId": null,
+          "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+        }
+      }
+    },
+    {
+      "documentId": "paystub_04",
+      "field": "pay_period.pay_frequency",
+      "apiField": "payFrequency",
+      "expectedValue": "weekly",
+      "phase119Status": "MISSING",
+      "phase120ReplayStatus": "MISSING",
+      "phase120ReplayValue": null,
+      "earliestLossStage": "SOURCE_EXTRACTION_FAILURE",
+      "rootCause": "The value is present in OCR TSV, but not in scalar Docling sourceElements or model proposals. OCR page snapshots were not added to field Grounding for this non-degraded page.",
+      "confidence": "HIGH",
+      "stageTrace": {
+        "sourceEvidence": {
+          "doclingSourceMatches": [],
+          "ocrLineMatches": [
+            "Pay Period 2026-03-26 to 2026-04-01 Pay Frequency weekly"
+          ],
+          "visualGroundTruthEvidence": "Original page 1 was visually source-checked for the reference audit; labels were not inferred from parser output."
+        },
+        "modelProposals": [],
+        "recoveredOrValidatedCandidates": [],
+        "normalization": "NOT_REACHED: the expected value did not arrive as a grounded candidate.",
+        "layoutAssociation": "See candidate association/rejection reasons. If no candidates, the source layout rule prevented a grounded proposal from being created.",
+        "validationAndConflict": {
+          "fieldReason": "NO_CANDIDATE",
+          "status": "MISSING",
+          "candidateCount": 0
+        },
+        "finalAssignment": {
+          "value": null,
+          "status": "MISSING"
+        }
+      },
+      "classificationNotes": "Phase 1.19 and Phase 1.20 replay can differ in Ollama proposals. Both runs returned null for this field; the replay trace is preserved, and phase119Status records the original evaluation outcome.",
+      "implementationReferences": [
+        "src/main/java/service/DocumentController.java:125-138 (OCR augmentation only when PageOcr.degraded is true)",
+        "src/main/java/service/DocumentController.java:169-175 (collection OCR is added after model extraction, for collections only)"
+      ],
+      "phase119Diagnostic": {
+        "status": "MISSING",
+        "reason": "NO_CANDIDATE",
+        "candidateCount": 0,
+        "sourceEvidence": {
+          "page": 1,
+          "quote": "Pay Frequency weekly (OCR page 1).",
+          "sourceId": null,
+          "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+        }
+      }
+    },
+    {
+      "documentId": "paystub_04",
+      "field": "pay_period.start_date",
+      "apiField": "startDate",
+      "expectedValue": "2026-03-26",
+      "phase119Status": "MISSING",
+      "phase120ReplayStatus": "MISSING",
+      "phase120ReplayValue": null,
+      "earliestLossStage": "SOURCE_EXTRACTION_FAILURE",
+      "rootCause": "The date is present in OCR TSV, but not in scalar Docling sourceElements or model proposals. OCR page snapshots were not added to field Grounding for this non-degraded page.",
+      "confidence": "HIGH",
+      "stageTrace": {
+        "sourceEvidence": {
+          "doclingSourceMatches": [],
+          "ocrLineMatches": [
+            "Pay Period 2026-03-26 to 2026-04-01 Pay Frequency weekly"
+          ],
+          "visualGroundTruthEvidence": "Original page 1 was visually source-checked for the reference audit; labels were not inferred from parser output."
+        },
+        "modelProposals": [],
+        "recoveredOrValidatedCandidates": [],
+        "normalization": "NOT_REACHED: the expected value did not arrive as a grounded candidate.",
+        "layoutAssociation": "See candidate association/rejection reasons. If no candidates, the source layout rule prevented a grounded proposal from being created.",
+        "validationAndConflict": {
+          "fieldReason": "NO_CANDIDATE",
+          "status": "MISSING",
+          "candidateCount": 0
+        },
+        "finalAssignment": {
+          "value": null,
+          "status": "MISSING"
+        }
+      },
+      "classificationNotes": "Phase 1.19 and Phase 1.20 replay can differ in Ollama proposals. Both runs returned null for this field; the replay trace is preserved, and phase119Status records the original evaluation outcome.",
+      "implementationReferences": [
+        "src/main/java/service/DocumentController.java:125-138 (OCR augmentation only when PageOcr.degraded is true)",
+        "src/main/java/service/DocumentController.java:169-175 (collection OCR is added after model extraction, for collections only)"
+      ],
+      "phase119Diagnostic": {
+        "status": "MISSING",
+        "reason": "NO_CANDIDATE",
+        "candidateCount": 0,
+        "sourceEvidence": {
+          "page": 1,
+          "quote": "Pay Period 2026-03-26 to 2026-04-01 (OCR page 1; not retained as a candidate by Docling).",
+          "sourceId": null,
+          "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+        }
+      }
+    },
+    {
+      "documentId": "paystub_04",
+      "field": "pay_period.end_date",
+      "apiField": "endDate",
+      "expectedValue": "2026-04-01",
+      "phase119Status": "MISSING",
+      "phase120ReplayStatus": "MISSING",
+      "phase120ReplayValue": null,
+      "earliestLossStage": "SOURCE_EXTRACTION_FAILURE",
+      "rootCause": "The date is present in OCR TSV, but not in scalar Docling sourceElements or model proposals. OCR page snapshots were not added to field Grounding for this non-degraded page.",
+      "confidence": "HIGH",
+      "stageTrace": {
+        "sourceEvidence": {
+          "doclingSourceMatches": [],
+          "ocrLineMatches": [
+            "Pay Period 2026-03-26 to 2026-04-01 Pay Frequency weekly"
+          ],
+          "visualGroundTruthEvidence": "Original page 1 was visually source-checked for the reference audit; labels were not inferred from parser output."
+        },
+        "modelProposals": [],
+        "recoveredOrValidatedCandidates": [],
+        "normalization": "NOT_REACHED: the expected value did not arrive as a grounded candidate.",
+        "layoutAssociation": "See candidate association/rejection reasons. If no candidates, the source layout rule prevented a grounded proposal from being created.",
+        "validationAndConflict": {
+          "fieldReason": "NO_CANDIDATE",
+          "status": "MISSING",
+          "candidateCount": 0
+        },
+        "finalAssignment": {
+          "value": null,
+          "status": "MISSING"
+        }
+      },
+      "classificationNotes": "Phase 1.19 and Phase 1.20 replay can differ in Ollama proposals. Both runs returned null for this field; the replay trace is preserved, and phase119Status records the original evaluation outcome.",
+      "implementationReferences": [
+        "src/main/java/service/DocumentController.java:125-138 (OCR augmentation only when PageOcr.degraded is true)",
+        "src/main/java/service/DocumentController.java:169-175 (collection OCR is added after model extraction, for collections only)"
+      ],
+      "phase119Diagnostic": {
+        "status": "MISSING",
+        "reason": "NO_CANDIDATE",
+        "candidateCount": 0,
+        "sourceEvidence": {
+          "page": 1,
+          "quote": "Pay Period 2026-03-26 to 2026-04-01 (OCR page 1; not retained as a candidate by Docling).",
+          "sourceId": null,
+          "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+        }
+      }
+    },
+    {
+      "documentId": "paystub_04",
+      "field": "pay_period.net_pay",
+      "apiField": "netPay",
+      "expectedValue": 1324.62,
+      "phase119Status": "UNSUPPORTED",
+      "phase120ReplayStatus": "MISSING",
+      "phase120ReplayValue": null,
+      "earliestLossStage": "TABLE_ASSOCIATION_FAILURE",
+      "rootCause": "The labeled Net Pay row and amount are present in Docling table cells, but no model candidate was proposed and recovery did not associate the numeric value with a Current column because the table-wide header exceeds numericGrid\u2019s limited header proximity window.",
+      "confidence": "HIGH",
+      "stageTrace": {
+        "sourceEvidence": {
+          "doclingSourceMatches": [
+            {
+              "sourceId": "#/tables/0/data/table_cells/41",
+              "text": "1324.62"
+            }
+          ],
+          "ocrLineMatches": [
+            "Net Pay 1324.62 17220.06"
+          ],
+          "visualGroundTruthEvidence": "Original page 1 was visually source-checked for the reference audit; labels were not inferred from parser output."
+        },
+        "modelProposals": [],
+        "recoveredOrValidatedCandidates": [],
+        "normalization": "NOT_REACHED: the expected value did not arrive as a grounded candidate.",
+        "layoutAssociation": "See candidate association/rejection reasons. If no candidates, the source layout rule prevented a grounded proposal from being created.",
+        "validationAndConflict": {
+          "fieldReason": "NO_CANDIDATE",
+          "status": "MISSING",
+          "candidateCount": 0
+        },
+        "finalAssignment": {
+          "value": null,
+          "status": "MISSING"
+        }
+      },
+      "classificationNotes": "Phase 1.19 and Phase 1.20 replay can differ in Ollama proposals. Both runs returned null for this field; the replay trace is preserved, and phase119Status records the original evaluation outcome.",
+      "implementationReferences": [
+        "src/main/java/service/EvidenceSupport.java:196-238 (numericGrid label/current/YTD association)",
+        "src/main/java/service/Grounding.java:73-76 (empty, unsupported and conflicting candidate outcomes)"
+      ],
+      "phase119Diagnostic": {
+        "status": "UNSUPPORTED",
+        "reason": "NO_SUPPORTED_CANDIDATE",
+        "candidateCount": 1,
+        "sourceEvidence": {
+          "page": 1,
+          "quote": "Net Pay row amount 1324.62 (table cells #/tables/0/data/table_cells/40-41; diagnostic candidate was unrelated disclaimer).",
+          "sourceId": "#/texts/1",
+          "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+        }
+      }
+    },
+    {
+      "documentId": "paystub_05",
+      "field": "employer.name",
+      "apiField": "employerName",
+      "expectedValue": "Acme Corp",
+      "phase119Status": "MISSING",
+      "phase120ReplayStatus": "MISSING",
+      "phase120ReplayValue": null,
+      "earliestLossStage": "CANDIDATE_GENERATION_FAILURE",
+      "rootCause": "Acme Corp is present in Docling text elements (#/texts/0 and #/texts/6), but no employerName proposal was returned in this replay. The recovery rules do not promote an unlabeled standalone organization to employerName.",
+      "confidence": "HIGH",
+      "stageTrace": {
+        "sourceEvidence": {
+          "doclingSourceMatches": [
+            {
+              "sourceId": "#/texts/0",
+              "text": "Acme Corp"
+            },
+            {
+              "sourceId": "#/texts/6",
+              "text": "Acme Corp"
+            }
+          ],
+          "ocrLineMatches": [
+            "Acme Corp Pay Frequency: semi-monthly",
+            "Acme Corp"
+          ],
+          "visualGroundTruthEvidence": "Original page 1 was visually source-checked for the reference audit; labels were not inferred from parser output."
+        },
+        "modelProposals": [],
+        "recoveredOrValidatedCandidates": [],
+        "normalization": "NOT_REACHED: the expected value did not arrive as a grounded candidate.",
+        "layoutAssociation": "See candidate association/rejection reasons. If no candidates, the source layout rule prevented a grounded proposal from being created.",
+        "validationAndConflict": {
+          "fieldReason": "NO_CANDIDATE",
+          "status": "MISSING",
+          "candidateCount": 0
+        },
+        "finalAssignment": {
+          "value": null,
+          "status": "MISSING"
+        }
+      },
+      "classificationNotes": "Phase 1.19 and Phase 1.20 replay can differ in Ollama proposals. Both runs returned null for this field; the replay trace is preserved, and phase119Status records the original evaluation outcome.",
+      "implementationReferences": [
+        "src/main/java/service/Grounding.java:23-41 (proposal/recovery gating)",
+        "src/main/java/service/EvidenceSupport.java:120-161 and 270-295 (label span and recoverAll rules)"
+      ],
+      "phase119Diagnostic": {
+        "status": "MISSING",
+        "reason": "NO_CANDIDATE",
+        "candidateCount": 0,
+        "sourceEvidence": {
+          "page": 1,
+          "quote": "Acme Corp (page 1 employer block; Docling source #/texts/0 or #/texts/6).",
+          "sourceId": null,
+          "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+        }
+      }
+    },
+    {
+      "documentId": "paystub_05",
+      "field": "employer.address",
+      "apiField": "employerAddress",
+      "expectedValue": "123 Main St, Portland, ME 04101",
+      "phase119Status": "UNSUPPORTED",
+      "phase120ReplayStatus": "MISSING",
+      "phase120ReplayValue": null,
+      "earliestLossStage": "LAYOUT_ASSOCIATION_FAILURE",
+      "rootCause": "The address is present in Docling text elements #/texts/1 and #/texts/7. Phase 1.19 candidates were rejected with NO_LAYOUT_LABEL; the Phase 1.20 replay generated none. No source label/layout relation distinguishes this employer address from another address.",
+      "confidence": "HIGH",
+      "stageTrace": {
+        "sourceEvidence": {
+          "doclingSourceMatches": [
+            {
+              "sourceId": "#/texts/1",
+              "text": "123 Main St, Portland, ME 04101"
+            },
+            {
+              "sourceId": "#/texts/7",
+              "text": "123 Main St, Portland, ME 04101"
+            }
+          ],
+          "ocrLineMatches": [
+            "123 Main St, Portland, ME 04101",
+            "123 Main St, Portland, ME 04101"
+          ],
+          "visualGroundTruthEvidence": "Original page 1 was visually source-checked for the reference audit; labels were not inferred from parser output."
+        },
+        "modelProposals": [],
+        "recoveredOrValidatedCandidates": [],
+        "normalization": "NOT_REACHED: the expected value did not arrive as a grounded candidate.",
+        "layoutAssociation": "See candidate association/rejection reasons. If no candidates, the source layout rule prevented a grounded proposal from being created.",
+        "validationAndConflict": {
+          "fieldReason": "NO_CANDIDATE",
+          "status": "MISSING",
+          "candidateCount": 0
+        },
+        "finalAssignment": {
+          "value": null,
+          "status": "MISSING"
+        }
+      },
+      "classificationNotes": "Phase 1.19 and Phase 1.20 replay can differ in Ollama proposals. Both runs returned null for this field; the replay trace is preserved, and phase119Status records the original evaluation outcome.",
+      "implementationReferences": [
+        "src/main/java/service/EvidenceSupport.java:87-113 (related layout criteria)",
+        "src/main/java/service/EvidenceSupport.java:240-265 (label and layout association)"
+      ],
+      "phase119Diagnostic": {
+        "status": "UNSUPPORTED",
+        "reason": "NO_SUPPORTED_CANDIDATE",
+        "candidateCount": 3,
+        "sourceEvidence": {
+          "page": 1,
+          "quote": "123 Main St, Portland, ME 04101 (page 1; candidates at #/texts/1 and #/texts/7 rejected NO_LAYOUT_LABEL).",
+          "sourceId": "#/texts/1",
+          "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+        }
+      }
+    },
+    {
+      "documentId": "paystub_05",
+      "field": "pay_period.net_pay",
+      "apiField": "netPay",
+      "expectedValue": 2428.69,
+      "phase119Status": "MISSING",
+      "phase120ReplayStatus": "UNSUPPORTED",
+      "phase120ReplayValue": null,
+      "earliestLossStage": "CANDIDATE_GENERATION_FAILURE",
+      "rootCause": "The source text combines the label/value as \u201cNet $ 2428.69 Pay\u201d; the netPay label matcher requires contiguous \u201cNet Pay\u201d and did not derive the value. The model instead proposed 36109.92 from the YTD gross cell; all ten proposals were rejected as PAY_COLUMN_NOT_ESTABLISHED.",
+      "confidence": "HIGH",
+      "stageTrace": {
+        "sourceEvidence": {
+          "doclingSourceMatches": [
+            {
+              "sourceId": "#/texts/4",
+              "text": "Net $ 2428.69 Pay"
+            }
+          ],
+          "ocrLineMatches": [
+            "Net Pay $2428.69",
+            "$ 2,428.69"
+          ],
+          "visualGroundTruthEvidence": "Original page 1 was visually source-checked for the reference audit; labels were not inferred from parser output."
+        },
+        "modelProposals": [
+          {
+            "rawValue": "36109.92",
+            "sourceId": "#/tables/1/data/table_cells/15"
+          },
+          {
+            "rawValue": "36109.92",
+            "sourceId": "#/tables/1/data/table_cells/15"
+          },
+          {
+            "rawValue": "36109.92",
+            "sourceId": "#/tables/1/data/table_cells/15"
+          },
+          {
+            "rawValue": "36109.92",
+            "sourceId": "#/tables/1/data/table_cells/15"
+          },
+          {
+            "rawValue": "36109.92",
+            "sourceId": "#/tables/1/data/table_cells/15"
+          },
+          {
+            "rawValue": "36109.92",
+            "sourceId": "#/tables/1/data/table_cells/15"
+          },
+          {
+            "rawValue": "36109.92",
+            "sourceId": "#/tables/1/data/table_cells/15"
+          },
+          {
+            "rawValue": "36109.92",
+            "sourceId": "#/tables/1/data/table_cells/15"
+          },
+          {
+            "rawValue": "36109.92",
+            "sourceId": "#/tables/1/data/table_cells/15"
+          },
+          {
+            "rawValue": "36109.92",
+            "sourceId": "#/tables/1/data/table_cells/15"
+          }
+        ],
+        "recoveredOrValidatedCandidates": [
+          {
+            "rawValue": "36109.92",
+            "normalizedValue": 36109.92,
+            "sourceId": "#/tables/1/data/table_cells/15",
+            "page": 1,
+            "sourceText": "36109.92",
+            "association": "PAY_COLUMN_NOT_ESTABLISHED",
+            "semanticResult": "REJECTED",
+            "rejectionReason": "PAY_COLUMN_NOT_ESTABLISHED"
+          },
+          {
+            "rawValue": "36109.92",
+            "normalizedValue": 36109.92,
+            "sourceId": "#/tables/1/data/table_cells/15",
+            "page": 1,
+            "sourceText": "36109.92",
+            "association": "PAY_COLUMN_NOT_ESTABLISHED",
+            "semanticResult": "REJECTED",
+            "rejectionReason": "PAY_COLUMN_NOT_ESTABLISHED"
+          },
+          {
+            "rawValue": "36109.92",
+            "normalizedValue": 36109.92,
+            "sourceId": "#/tables/1/data/table_cells/15",
+            "page": 1,
+            "sourceText": "36109.92",
+            "association": "PAY_COLUMN_NOT_ESTABLISHED",
+            "semanticResult": "REJECTED",
+            "rejectionReason": "PAY_COLUMN_NOT_ESTABLISHED"
+          },
+          {
+            "rawValue": "36109.92",
+            "normalizedValue": 36109.92,
+            "sourceId": "#/tables/1/data/table_cells/15",
+            "page": 1,
+            "sourceText": "36109.92",
+            "association": "PAY_COLUMN_NOT_ESTABLISHED",
+            "semanticResult": "REJECTED",
+            "rejectionReason": "PAY_COLUMN_NOT_ESTABLISHED"
+          },
+          {
+            "rawValue": "36109.92",
+            "normalizedValue": 36109.92,
+            "sourceId": "#/tables/1/data/table_cells/15",
+            "page": 1,
+            "sourceText": "36109.92",
+            "association": "PAY_COLUMN_NOT_ESTABLISHED",
+            "semanticResult": "REJECTED",
+            "rejectionReason": "PAY_COLUMN_NOT_ESTABLISHED"
+          },
+          {
+            "rawValue": "36109.92",
+            "normalizedValue": 36109.92,
+            "sourceId": "#/tables/1/data/table_cells/15",
+            "page": 1,
+            "sourceText": "36109.92",
+            "association": "PAY_COLUMN_NOT_ESTABLISHED",
+            "semanticResult": "REJECTED",
+            "rejectionReason": "PAY_COLUMN_NOT_ESTABLISHED"
+          },
+          {
+            "rawValue": "36109.92",
+            "normalizedValue": 36109.92,
+            "sourceId": "#/tables/1/data/table_cells/15",
+            "page": 1,
+            "sourceText": "36109.92",
+            "association": "PAY_COLUMN_NOT_ESTABLISHED",
+            "semanticResult": "REJECTED",
+            "rejectionReason": "PAY_COLUMN_NOT_ESTABLISHED"
+          },
+          {
+            "rawValue": "36109.92",
+            "normalizedValue": 36109.92,
+            "sourceId": "#/tables/1/data/table_cells/15",
+            "page": 1,
+            "sourceText": "36109.92",
+            "association": "PAY_COLUMN_NOT_ESTABLISHED",
+            "semanticResult": "REJECTED",
+            "rejectionReason": "PAY_COLUMN_NOT_ESTABLISHED"
+          },
+          {
+            "rawValue": "36109.92",
+            "normalizedValue": 36109.92,
+            "sourceId": "#/tables/1/data/table_cells/15",
+            "page": 1,
+            "sourceText": "36109.92",
+            "association": "PAY_COLUMN_NOT_ESTABLISHED",
+            "semanticResult": "REJECTED",
+            "rejectionReason": "PAY_COLUMN_NOT_ESTABLISHED"
+          },
+          {
+            "rawValue": "36109.92",
+            "normalizedValue": 36109.92,
+            "sourceId": "#/tables/1/data/table_cells/15",
+            "page": 1,
+            "sourceText": "36109.92",
+            "association": "PAY_COLUMN_NOT_ESTABLISHED",
+            "semanticResult": "REJECTED",
+            "rejectionReason": "PAY_COLUMN_NOT_ESTABLISHED"
+          }
+        ],
+        "normalization": "NOT_REACHED: the expected value did not arrive as a grounded candidate.",
+        "layoutAssociation": "See candidate association/rejection reasons. If no candidates, the source layout rule prevented a grounded proposal from being created.",
+        "validationAndConflict": {
+          "fieldReason": "NO_SUPPORTED_CANDIDATE",
+          "status": "UNSUPPORTED",
+          "candidateCount": 10
+        },
+        "finalAssignment": {
+          "value": null,
+          "status": "UNSUPPORTED"
+        }
+      },
+      "classificationNotes": "Phase 1.19 and Phase 1.20 replay can differ in Ollama proposals. Both runs returned null for this field; the replay trace is preserved, and phase119Status records the original evaluation outcome.",
+      "implementationReferences": [
+        "src/main/java/service/Grounding.java:23-41 (proposal/recovery gating)",
+        "src/main/java/service/EvidenceSupport.java:120-161 and 270-295 (label span and recoverAll rules)"
+      ],
+      "phase119Diagnostic": {
+        "status": "MISSING",
+        "reason": "NO_CANDIDATE",
+        "candidateCount": 0,
+        "sourceEvidence": {
+          "page": 1,
+          "quote": "Net $ 2428.69 Pay and check stub $2,428.69 are visible on page 1.",
+          "sourceId": null,
+          "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+        }
+      }
+    },
+    {
+      "documentId": "paystub_05",
+      "field": "pay_period.gross_earnings_ytd",
+      "apiField": "grossEarningsYtd",
+      "expectedValue": 36109.92,
+      "phase119Status": "UNSUPPORTED",
+      "phase120ReplayStatus": "UNSUPPORTED",
+      "phase120ReplayValue": null,
+      "earliestLossStage": "TABLE_ASSOCIATION_FAILURE",
+      "rootCause": "36109.92 is correctly associated with Gross Pay YTD, but 17.43 from the distinct Loan Amt Paid column is also accepted as NUMERIC_ROW_AND_COLUMN_LABEL. numericGrid treats all numeric cells to the right of Gross Pay in the same table row as row amounts despite the intervening Loan Amt Paid label. The two supported values then cause CONFLICTING_SUPPORTED_CANDIDATES and the field abstains.",
+      "confidence": "HIGH",
+      "stageTrace": {
+        "sourceEvidence": {
+          "doclingSourceMatches": [
+            {
+              "sourceId": "#/tables/1/data/table_cells/10",
+              "text": "36109.92 Group Term Life"
+            },
+            {
+              "sourceId": "#/tables/1/data/table_cells/15",
+              "text": "36109.92"
+            }
+          ],
+          "ocrLineMatches": [
+            "Salary 3282.72 36109.92 Group Term Life 0.74 8.14",
+            "Gross Pay $ 3282.72 36109.92 Loan Amt Paid 17.43"
+          ],
+          "visualGroundTruthEvidence": "Original page 1 was visually source-checked for the reference audit; labels were not inferred from parser output."
+        },
+        "modelProposals": [],
+        "recoveredOrValidatedCandidates": [
+          {
+            "rawValue": "36109.92",
+            "normalizedValue": 36109.92,
+            "sourceId": "#/tables/1/data/table_cells/15",
+            "page": 1,
+            "sourceText": "36109.92",
+            "association": "NUMERIC_ROW_AND_COLUMN_LABEL",
+            "semanticResult": "SUPPORTED",
+            "rejectionReason": null
+          },
+          {
+            "rawValue": "17.43",
+            "normalizedValue": 17.43,
+            "sourceId": "#/tables/1/data/table_cells/17",
+            "page": 1,
+            "sourceText": "17.43",
+            "association": "NUMERIC_ROW_AND_COLUMN_LABEL",
+            "semanticResult": "SUPPORTED",
+            "rejectionReason": null
+          }
+        ],
+        "normalization": "Expected 36109.92 candidate normalized; competing 17.43 candidate also normalized. Both passed semantic association, so normalization did not cause the final abstention.",
+        "layoutAssociation": "See candidate association/rejection reasons. If no candidates, the source layout rule prevented a grounded proposal from being created.",
+        "validationAndConflict": {
+          "fieldReason": "CONFLICTING_SUPPORTED_CANDIDATES",
+          "status": "UNSUPPORTED",
+          "candidateCount": 2
+        },
+        "finalAssignment": {
+          "value": null,
+          "status": "UNSUPPORTED"
+        }
+      },
+      "classificationNotes": "Phase 1.19 and Phase 1.20 replay can differ in Ollama proposals. Both runs returned null for this field; the replay trace is preserved, and phase119Status records the original evaluation outcome.",
+      "implementationReferences": [
+        "src/main/java/service/EvidenceSupport.java:196-238 (numericGrid label/current/YTD association)",
+        "src/main/java/service/Grounding.java:73-76 (empty, unsupported and conflicting candidate outcomes)"
+      ],
+      "phase119Diagnostic": {
+        "status": "UNSUPPORTED",
+        "reason": "CONFLICTING_SUPPORTED_CANDIDATES",
+        "candidateCount": 2,
+        "sourceEvidence": {
+          "page": 1,
+          "quote": "Gross Pay YTD 36109.92 at #/tables/1/data/table_cells/15. Competing 17.43 is Loan Amt Paid at cell 17; source layout distinguishes the columns/rows.",
+          "sourceId": "#/tables/1/data/table_cells/15",
+          "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+        }
+      }
+    },
+    {
+      "documentId": "paystub_06",
+      "field": "employer.name",
+      "apiField": "employerName",
+      "expectedValue": "Northeast Grocers Inc",
+      "phase119Status": "MISSING",
+      "phase120ReplayStatus": "MISSING",
+      "phase120ReplayValue": null,
+      "earliestLossStage": "CANDIDATE_GENERATION_FAILURE",
+      "rootCause": "Northeast Grocers Inc is present in Docling #/texts/0, but no employerName proposal was returned in the replay and label-based recovery does not promote a standalone organization name.",
+      "confidence": "HIGH",
+      "stageTrace": {
+        "sourceEvidence": {
+          "doclingSourceMatches": [
+            {
+              "sourceId": "#/texts/0",
+              "text": "Northeast Grocers Inc"
+            }
+          ],
+          "ocrLineMatches": [
+            "Northeast Grocers Inc"
+          ],
+          "visualGroundTruthEvidence": "Original page 1 was visually source-checked for the reference audit; labels were not inferred from parser output."
+        },
+        "modelProposals": [],
+        "recoveredOrValidatedCandidates": [],
+        "normalization": "NOT_REACHED: the expected value did not arrive as a grounded candidate.",
+        "layoutAssociation": "See candidate association/rejection reasons. If no candidates, the source layout rule prevented a grounded proposal from being created.",
+        "validationAndConflict": {
+          "fieldReason": "NO_CANDIDATE",
+          "status": "MISSING",
+          "candidateCount": 0
+        },
+        "finalAssignment": {
+          "value": null,
+          "status": "MISSING"
+        }
+      },
+      "classificationNotes": "Phase 1.19 and Phase 1.20 replay can differ in Ollama proposals. Both runs returned null for this field; the replay trace is preserved, and phase119Status records the original evaluation outcome.",
+      "implementationReferences": [
+        "src/main/java/service/Grounding.java:23-41 (proposal/recovery gating)",
+        "src/main/java/service/EvidenceSupport.java:120-161 and 270-295 (label span and recoverAll rules)"
+      ],
+      "phase119Diagnostic": {
+        "status": "MISSING",
+        "reason": "NO_CANDIDATE",
+        "candidateCount": 0,
+        "sourceEvidence": {
+          "page": 1,
+          "quote": "Northeast Grocers Inc (top employer block; Docling source #/texts/0).",
+          "sourceId": null,
+          "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+        }
+      }
+    },
+    {
+      "documentId": "paystub_06",
+      "field": "employer.address",
+      "apiField": "employerAddress",
+      "expectedValue": "48 Harbor Rd, Bangor, ME 04401",
+      "phase119Status": "UNSUPPORTED",
+      "phase120ReplayStatus": "MISSING",
+      "phase120ReplayValue": null,
+      "earliestLossStage": "LAYOUT_ASSOCIATION_FAILURE",
+      "rootCause": "The full address is present in Docling #/texts/1. Phase 1.19 proposed it but rejected it with NO_LAYOUT_LABEL; the replay returned no proposal. There is no explicit employer-address label or accepted employer-block association.",
+      "confidence": "HIGH",
+      "stageTrace": {
+        "sourceEvidence": {
+          "doclingSourceMatches": [
+            {
+              "sourceId": "#/texts/1",
+              "text": "48 Harbor Rd, Bangor, ME 04401"
+            }
+          ],
+          "ocrLineMatches": [
+            "48 Harbor Rd, Bangor, ME 04401"
+          ],
+          "visualGroundTruthEvidence": "Original page 1 was visually source-checked for the reference audit; labels were not inferred from parser output."
+        },
+        "modelProposals": [],
+        "recoveredOrValidatedCandidates": [],
+        "normalization": "NOT_REACHED: the expected value did not arrive as a grounded candidate.",
+        "layoutAssociation": "See candidate association/rejection reasons. If no candidates, the source layout rule prevented a grounded proposal from being created.",
+        "validationAndConflict": {
+          "fieldReason": "NO_CANDIDATE",
+          "status": "MISSING",
+          "candidateCount": 0
+        },
+        "finalAssignment": {
+          "value": null,
+          "status": "MISSING"
+        }
+      },
+      "classificationNotes": "Phase 1.19 and Phase 1.20 replay can differ in Ollama proposals. Both runs returned null for this field; the replay trace is preserved, and phase119Status records the original evaluation outcome.",
+      "implementationReferences": [
+        "src/main/java/service/EvidenceSupport.java:87-113 (related layout criteria)",
+        "src/main/java/service/EvidenceSupport.java:240-265 (label and layout association)"
+      ],
+      "phase119Diagnostic": {
+        "status": "UNSUPPORTED",
+        "reason": "NO_SUPPORTED_CANDIDATE",
+        "candidateCount": 1,
+        "sourceEvidence": {
+          "page": 1,
+          "quote": "48 Harbor Rd, Bangor, ME 04401 (page 1; candidate #/texts/1 rejected NO_LAYOUT_LABEL).",
+          "sourceId": "#/texts/1",
+          "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+        }
+      }
+    },
+    {
+      "documentId": "paystub_06",
+      "field": "pay_period.start_date",
+      "apiField": "startDate",
+      "expectedValue": "2026-07-02",
+      "phase119Status": "MISSING",
+      "phase120ReplayStatus": "MISSING",
+      "phase120ReplayValue": null,
+      "earliestLossStage": "CANDIDATE_GENERATION_FAILURE",
+      "rootCause": "Docling source #/texts/37 contains only \u201c2026-07-02 to 2026-07-15\u201d, without the Pay Period label. The date-span recovery regex requires a Pay/Statement Period prefix, so it creates no startDate candidate.",
+      "confidence": "HIGH",
+      "stageTrace": {
+        "sourceEvidence": {
+          "doclingSourceMatches": [
+            {
+              "sourceId": "#/texts/37",
+              "text": "2026-07-02 to 2026-07-15"
+            }
+          ],
+          "ocrLineMatches": [
+            "Pay Period 2026-07-02 to 2026-07-15 Pay Frequency bi-weekly"
+          ],
+          "visualGroundTruthEvidence": "Original page 1 was visually source-checked for the reference audit; labels were not inferred from parser output."
+        },
+        "modelProposals": [],
+        "recoveredOrValidatedCandidates": [],
+        "normalization": "NOT_REACHED: the expected value did not arrive as a grounded candidate.",
+        "layoutAssociation": "See candidate association/rejection reasons. If no candidates, the source layout rule prevented a grounded proposal from being created.",
+        "validationAndConflict": {
+          "fieldReason": "NO_CANDIDATE",
+          "status": "MISSING",
+          "candidateCount": 0
+        },
+        "finalAssignment": {
+          "value": null,
+          "status": "MISSING"
+        }
+      },
+      "classificationNotes": "Phase 1.19 and Phase 1.20 replay can differ in Ollama proposals. Both runs returned null for this field; the replay trace is preserved, and phase119Status records the original evaluation outcome.",
+      "implementationReferences": [
+        "src/main/java/service/Grounding.java:23-41 (proposal/recovery gating)",
+        "src/main/java/service/EvidenceSupport.java:120-161 and 270-295 (label span and recoverAll rules)"
+      ],
+      "phase119Diagnostic": {
+        "status": "MISSING",
+        "reason": "NO_CANDIDATE",
+        "candidateCount": 0,
+        "sourceEvidence": {
+          "page": 1,
+          "quote": "Pay Period 2026-07-02 to 2026-07-15; source #/texts/37 contains the date range.",
+          "sourceId": null,
+          "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+        }
+      }
+    },
+    {
+      "documentId": "paystub_06",
+      "field": "pay_period.end_date",
+      "apiField": "endDate",
+      "expectedValue": "2026-07-15",
+      "phase119Status": "MISSING",
+      "phase120ReplayStatus": "MISSING",
+      "phase120ReplayValue": null,
+      "earliestLossStage": "CANDIDATE_GENERATION_FAILURE",
+      "rootCause": "Docling source #/texts/37 contains only \u201c2026-07-02 to 2026-07-15\u201d, without the Pay Period label. The date-span recovery regex requires a Pay/Statement Period prefix, so it creates no endDate candidate.",
+      "confidence": "HIGH",
+      "stageTrace": {
+        "sourceEvidence": {
+          "doclingSourceMatches": [
+            {
+              "sourceId": "#/texts/37",
+              "text": "2026-07-02 to 2026-07-15"
+            }
+          ],
+          "ocrLineMatches": [
+            "Pay Period 2026-07-02 to 2026-07-15 Pay Frequency bi-weekly"
+          ],
+          "visualGroundTruthEvidence": "Original page 1 was visually source-checked for the reference audit; labels were not inferred from parser output."
+        },
+        "modelProposals": [],
+        "recoveredOrValidatedCandidates": [],
+        "normalization": "NOT_REACHED: the expected value did not arrive as a grounded candidate.",
+        "layoutAssociation": "See candidate association/rejection reasons. If no candidates, the source layout rule prevented a grounded proposal from being created.",
+        "validationAndConflict": {
+          "fieldReason": "NO_CANDIDATE",
+          "status": "MISSING",
+          "candidateCount": 0
+        },
+        "finalAssignment": {
+          "value": null,
+          "status": "MISSING"
+        }
+      },
+      "classificationNotes": "Phase 1.19 and Phase 1.20 replay can differ in Ollama proposals. Both runs returned null for this field; the replay trace is preserved, and phase119Status records the original evaluation outcome.",
+      "implementationReferences": [
+        "src/main/java/service/Grounding.java:23-41 (proposal/recovery gating)",
+        "src/main/java/service/EvidenceSupport.java:120-161 and 270-295 (label span and recoverAll rules)"
+      ],
+      "phase119Diagnostic": {
+        "status": "MISSING",
+        "reason": "NO_CANDIDATE",
+        "candidateCount": 0,
+        "sourceEvidence": {
+          "page": 1,
+          "quote": "Pay Period 2026-07-02 to 2026-07-15; source #/texts/37 contains the date range.",
+          "sourceId": null,
+          "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+        }
+      }
+    }
+  ],
+  "implementationReferences": {
+    "SOURCE_EXTRACTION_FAILURE": [
+      "src/main/java/service/DocumentController.java:125-138 (OCR augmentation only when PageOcr.degraded is true)",
+      "src/main/java/service/DocumentController.java:169-175 (collection OCR is added after model extraction, for collections only)"
+    ],
+    "CANDIDATE_GENERATION_FAILURE": [
+      "src/main/java/service/Grounding.java:23-41 (proposal/recovery gating)",
+      "src/main/java/service/EvidenceSupport.java:120-161 and 270-295 (label span and recoverAll rules)"
+    ],
+    "LAYOUT_ASSOCIATION_FAILURE": [
+      "src/main/java/service/EvidenceSupport.java:87-113 (related layout criteria)",
+      "src/main/java/service/EvidenceSupport.java:240-265 (label and layout association)"
+    ],
+    "TABLE_ASSOCIATION_FAILURE": [
+      "src/main/java/service/EvidenceSupport.java:196-238 (numericGrid label/current/YTD association)",
+      "src/main/java/service/Grounding.java:73-76 (empty, unsupported and conflicting candidate outcomes)"
+    ]
+  }
+}
