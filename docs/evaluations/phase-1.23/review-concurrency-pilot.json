@@ -1,0 +1,91 @@
+{
+  "configuration": {
+    "instances": [
+      "http://127.0.0.1:18082",
+      "http://127.0.0.1:18083"
+    ],
+    "database": "PostgreSQL",
+    "criticalSection": "Both requests observed waiting on the held database row lock before release",
+    "arrivalOrder": "seeded shuffle",
+    "trialsRequested": 3
+  },
+  "completed": 3,
+  "failures": 0,
+  "doubleAcceptances": 0,
+  "staleAcceptances": 0,
+  "inconsistentStates": 0,
+  "trials": [
+    {
+      "trial": 0,
+      "documentId": "0f26a95b-431a-4bc1-9997-1e206df5d253",
+      "instances": [
+        1,
+        0
+      ],
+      "expectedRevision": 0,
+      "submissionIds": [
+        "59e398e5-df17-45d0-893a-900a3e592b0b",
+        "e11c4fd8-f0b9-4092-b678-f8b8a091322a"
+      ],
+      "outcomes": {
+        "1": 201,
+        "0": 409
+      },
+      "databaseWaiters": 2,
+      "replay": 200,
+      "stale": 409,
+      "headRevision": 1,
+      "events": 1,
+      "distinctSubmissions": 1,
+      "pass": true
+    },
+    {
+      "trial": 1,
+      "documentId": "b5160418-a282-4ebe-b17b-bc250ec4006c",
+      "instances": [
+        0,
+        1
+      ],
+      "expectedRevision": 0,
+      "submissionIds": [
+        "b5e2dcce-849b-43d0-b617-d30c2ddf0799",
+        "f6cc1ae1-14cd-447a-b442-989ec1242822"
+      ],
+      "outcomes": {
+        "0": 201,
+        "1": 409
+      },
+      "databaseWaiters": 2,
+      "replay": 200,
+      "stale": 409,
+      "headRevision": 1,
+      "events": 1,
+      "distinctSubmissions": 1,
+      "pass": true
+    },
+    {
+      "trial": 2,
+      "documentId": "75594607-4b48-4e8c-9952-c19003c46aad",
+      "instances": [
+        1,
+        0
+      ],
+      "expectedRevision": 0,
+      "submissionIds": [
+        "642684a5-6b33-4584-8501-e980c5284d12",
+        "29a56ea8-435d-4f13-8ba3-eecab4812fc8"
+      ],
+      "outcomes": {
+        "1": 201,
+        "0": 409
+      },
+      "databaseWaiters": 2,
+      "replay": 200,
+      "stale": 409,
+      "headRevision": 1,
+      "events": 1,
+      "distinctSubmissions": 1,
+      "pass": true
+    }
+  ]
+}

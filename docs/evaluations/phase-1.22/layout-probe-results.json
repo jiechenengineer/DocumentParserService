@@ -1,0 +1,300 @@
+{
+  "scope": "Controlled synthetic transformations of one document",
+  "results": [
+    {
+      "id": "native",
+      "httpStatus": 200,
+      "fields": {
+        "payDate": {
+          "value": "2026-04-06",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        },
+        "grossEarnings": {
+          "value": 3200.0,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        },
+        "netPay": {
+          "value": 2428.69,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        }
+      }
+    },
+    {
+      "id": "raster72",
+      "httpStatus": 200,
+      "fields": {
+        "payDate": {
+          "value": "2026-04-06",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        },
+        "grossEarnings": {
+          "value": 3200.0,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        },
+        "netPay": {
+          "value": 2428.69,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        }
+      }
+    },
+    {
+      "id": "raster150",
+      "httpStatus": 200,
+      "fields": {
+        "payDate": {
+          "value": "2026-04-06",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        },
+        "grossEarnings": {
+          "value": 3200.0,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        },
+        "netPay": {
+          "value": 2428.69,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        }
+      }
+    },
+    {
+      "id": "raster300",
+      "httpStatus": 200,
+      "fields": {
+        "payDate": {
+          "value": "2026-04-06",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        },
+        "grossEarnings": {
+          "value": 3200.0,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        },
+        "netPay": {
+          "value": 2428.69,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        }
+      }
+    },
+    {
+      "id": "jpeg20",
+      "httpStatus": 200,
+      "fields": {
+        "payDate": {
+          "value": "2026-04-06",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        },
+        "grossEarnings": {
+          "value": 3200.0,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        },
+        "netPay": {
+          "value": 2428.69,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        }
+      }
+    },
+    {
+      "id": "rotate90",
+      "httpStatus": 422,
+      "fields": {
+        "payDate": {
+          "value": null,
+          "status": null,
+          "outcome": "ABSTAINED"
+        },
+        "grossEarnings": {
+          "value": null,
+          "status": null,
+          "outcome": "ABSTAINED"
+        },
+        "netPay": {
+          "value": null,
+          "status": null,
+          "outcome": "ABSTAINED"
+        }
+      }
+    },
+    {
+      "id": "skew4",
+      "httpStatus": 200,
+      "fields": {
+        "payDate": {
+          "value": "2026-04-06",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        },
+        "grossEarnings": {
+          "value": 3200.0,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        },
+        "netPay": {
+          "value": 2428.69,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        }
+      }
+    },
+    {
+      "id": "lowcontrast",
+      "httpStatus": 200,
+      "fields": {
+        "payDate": {
+          "value": "2026-04-06",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        },
+        "grossEarnings": {
+          "value": 3200.0,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        },
+        "netPay": {
+          "value": 2428.69,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        }
+      }
+    },
+    {
+      "id": "smallfont",
+      "httpStatus": 200,
+      "fields": {
+        "payDate": {
+          "value": "2026-04-06",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        },
+        "grossEarnings": {
+          "value": 3200.0,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        },
+        "netPay": {
+          "value": 2428.69,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        }
+      }
+    },
+    {
+      "id": "tightrows",
+      "httpStatus": 200,
+      "fields": {
+        "payDate": {
+          "value": "2026-04-06",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        },
+        "grossEarnings": {
+          "value": 3200.0,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        },
+        "netPay": {
+          "value": 2428.69,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        }
+      }
+    },
+    {
+      "id": "widecolumns",
+      "httpStatus": 200,
+      "fields": {
+        "payDate": {
+          "value": "2026-04-06",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        },
+        "grossEarnings": {
+          "value": 3200.0,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        },
+        "netPay": {
+          "value": 2428.69,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        }
+      }
+    },
+    {
+      "id": "tableborders",
+      "httpStatus": 200,
+      "fields": {
+        "payDate": {
+          "value": "2026-04-06",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        },
+        "grossEarnings": {
+          "value": 3200.0,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        },
+        "netPay": {
+          "value": 2428.69,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        }
+      }
+    },
+    {
+      "id": "smallpage",
+      "httpStatus": 200,
+      "fields": {
+        "payDate": {
+          "value": "2026-04-06",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        },
+        "grossEarnings": {
+          "value": 3200.0,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        },
+        "netPay": {
+          "value": 2428.69,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        }
+      }
+    },
+    {
+      "id": "multipage",
+      "httpStatus": 200,
+      "fields": {
+        "payDate": {
+          "value": "2026-04-06",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        },
+        "grossEarnings": {
+          "value": 3200.0,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        },
+        "netPay": {
+          "value": 2428.69,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT"
+        }
+      }
+    }
+  ],
+  "predictionsSha256": "eebfdb48df2bb306c274f69038f2fd4971ff8a9c2a5e5366721e80c60be76eaf"
+}

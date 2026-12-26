@@ -1,0 +1,68 @@
+{
+  "transitions": {
+    "status": 200,
+    "state": "APPROVED",
+    "revision": 5
+  },
+  "sameRevisionConcurrent": {
+    "statuses": [
+      409,
+      409,
+      409,
+      409,
+      409,
+      409,
+      409,
+      409,
+      409,
+      409,
+      409,
+      201
+    ],
+    "revision": 1,
+    "state": "IN_PROGRESS"
+  },
+  "duplicateDelivery": {
+    "statuses": [
+      200,
+      200,
+      201,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200
+    ],
+    "revision": 1
+  },
+  "outOfOrder": {
+    "revisions": [
+      1,
+      2,
+      3
+    ],
+    "state": "REJECTED"
+  },
+  "conflictingRevision": {
+    "status": 409
+  },
+  "persistenceFailureAndRetry": {
+    "failureStatus": 500,
+    "retryStatus": 201,
+    "replayStatus": 200,
+    "revision": 1,
+    "visibilityStatuses": [
+      200
+    ]
+  },
+  "legacy": {
+    "status": 201,
+    "state": "REJECTED",
+    "revision": 2
+  },
+  "status": "PASS"
+}

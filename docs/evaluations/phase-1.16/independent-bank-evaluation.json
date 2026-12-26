@@ -1,0 +1,52 @@
+{
+  "status": "UNMEASURED",
+  "reason": "No eligible independent corpus or independently reviewed ground truth is available.",
+  "corpusManifest": "independent-corpus-manifest.json",
+  "methodology": "Blind evaluation not run. Synthetic development and historical holdout fixtures are excluded.",
+  "metrics": {
+    "precision": {
+      "numerator": null,
+      "denominator": null,
+      "value": null,
+      "threshold": 0.99
+    },
+    "recall": {
+      "numerator": null,
+      "denominator": null,
+      "value": null,
+      "threshold": 0.95
+    },
+    "f1": {
+      "numerator": null,
+      "denominator": null,
+      "value": null,
+      "threshold": 0.97
+    },
+    "collectionCompleteness": {
+      "numerator": null,
+      "denominator": null,
+      "value": null,
+      "threshold": 0.95
+    },
+    "incorrectScalarValues": {
+      "count": null,
+      "threshold": 0
+    },
+    "duplicateTransactions": {
+      "count": null,
+      "threshold": 0
+    }
+  },
+  "aggregate": null,
+  "perInstitution": [],
+  "perDocument": [],
+  "falsePositives": null,
+  "falseNegatives": null,
+  "missingTransactionAnalysis": null,
+  "scalarFieldAccuracy": null,
+  "limitations": [
+    "No authorized independent corpus is available.",
+    "No independent denominators or ground-truth labels are available.",
+    "Null means unmeasured, not zero or passing."
+  ]
+}

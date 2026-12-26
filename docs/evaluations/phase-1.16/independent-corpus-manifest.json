@@ -1,0 +1,48 @@
+{
+  "status": "BLOCKED",
+  "corpus": null,
+  "provenance": null,
+  "authorization": null,
+  "permittedEvaluationUse": null,
+  "independentGroundTruth": null,
+  "nonOverlapVerification": null,
+  "documentHashes": null,
+  "institutionDistribution": null,
+  "actualCoverage": {
+    "documents": null,
+    "institutions": null,
+    "statements": null,
+    "transactions": null
+  },
+  "minimumCoverage": {
+    "documents": 100,
+    "institutions": 5,
+    "statements": 30,
+    "transactions": 500
+  },
+  "workspaceInventory": [
+    {
+      "path": "starter-pack/",
+      "classification": "synthetic development fixtures",
+      "eligible": false
+    },
+    {
+      "path": "holdout/phase-1.6/",
+      "classification": "synthetic historical holdouts",
+      "eligible": false
+    },
+    {
+      "path": "datasets/payslips-layout-v1/",
+      "classification": "payslip dataset, not bank statements",
+      "eligible": false
+    }
+  ],
+  "missingDependencies": [
+    "authorized source corpus",
+    "provenance and permitted-use documentation",
+    "independently produced and reviewed ground truth",
+    "verified institution distribution and fixture non-overlap",
+    "document hashes and corpus manifest"
+  ],
+  "hashes": null
+}

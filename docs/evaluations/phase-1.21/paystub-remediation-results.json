@@ -1,0 +1,802 @@
+{
+  "parserBaseCommit": "0670b8cd5e17142f44ecd447e3674b831edf3dd9",
+  "comparison": "Phase 1.20 replay versus Phase 1.21 live API, exact value equality against unchanged source-checked labels.",
+  "total": 20,
+  "correct": 20,
+  "fields": [
+    {
+      "documentId": "paystub_03",
+      "field": "employer.name",
+      "apiField": "employerName",
+      "expectedValue": "Coastal Health Partners",
+      "originalRootCause": "CANDIDATE_GENERATION_FAILURE",
+      "before": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "after": {
+        "value": "Coastal Health Partners",
+        "status": "EXTRACTED",
+        "evidence": {
+          "sourceId": "#/local_ocr/1/0",
+          "page": 1,
+          "quote": "Coastal Health Partners"
+        },
+        "ocrAssessment": null
+      },
+      "candidates": [
+        {
+          "rawValue": "Coastal Health Partners",
+          "normalizedValue": "Coastal Health Partners",
+          "sourceId": "#/local_ocr/1/0",
+          "association": "EMPLOYER_HEADING_BLOCK",
+          "rejectionReason": null
+        }
+      ],
+      "regressionTests": [
+        "StarterPackEvaluationIT.evaluateDevelopmentPack (reference field assertion)",
+        "PhaseOnePointTwentyOneTest.employerHeadingRequiresAdjacentAddressInLeadingBlock / splitNetLabelRequiresWholeElement"
+      ],
+      "assessment": "CORRECT",
+      "diagnosticReason": null
+    },
+    {
+      "documentId": "paystub_03",
+      "field": "employer.address",
+      "apiField": "employerAddress",
+      "expectedValue": "12 Ocean Ave, Portland, ME 04102",
+      "originalRootCause": "SOURCE_EXTRACTION_FAILURE",
+      "before": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "after": {
+        "value": "12 Ocean Ave, Portland, ME 04102",
+        "status": "EXTRACTED",
+        "evidence": {
+          "sourceId": "#/local_ocr/1/1",
+          "page": 1,
+          "quote": "12 Ocean Ave, Portland, ME 04102"
+        },
+        "ocrAssessment": null
+      },
+      "candidates": [
+        {
+          "rawValue": "12 Ocean Ave, Portland, ME 04102",
+          "normalizedValue": "12 Ocean Ave, Portland, ME 04102",
+          "sourceId": "#/local_ocr/1/1",
+          "association": "EMPLOYER_HEADING_BLOCK",
+          "rejectionReason": null
+        }
+      ],
+      "regressionTests": [
+        "StarterPackEvaluationIT.evaluateDevelopmentPack (reference field assertion)",
+        "PhaseOnePointTwentyOneTest.labeledOcrDatesAndFrequencyRecoverWithoutModelProposals"
+      ],
+      "assessment": "CORRECT",
+      "diagnosticReason": null
+    },
+    {
+      "documentId": "paystub_03",
+      "field": "pay_period.pay_date",
+      "apiField": "payDate",
+      "expectedValue": "2026-09-02",
+      "originalRootCause": "SOURCE_EXTRACTION_FAILURE",
+      "before": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "after": {
+        "value": "2026-09-02",
+        "status": "EXTRACTED",
+        "evidence": {
+          "sourceId": "#/local_ocr/1/6",
+          "page": 1,
+          "quote": "Pay Date 2026-09-02 Check No. 166233"
+        },
+        "ocrAssessment": null
+      },
+      "candidates": [
+        {
+          "rawValue": "2026-09-02",
+          "normalizedValue": "2026-09-02",
+          "sourceId": "#/local_ocr/1/6",
+          "association": "EXPLICIT_BOUNDED_LABEL",
+          "rejectionReason": null
+        }
+      ],
+      "regressionTests": [
+        "StarterPackEvaluationIT.evaluateDevelopmentPack (reference field assertion)",
+        "PhaseOnePointTwentyOneTest.labeledOcrDatesAndFrequencyRecoverWithoutModelProposals"
+      ],
+      "assessment": "CORRECT",
+      "diagnosticReason": null
+    },
+    {
+      "documentId": "paystub_03",
+      "field": "pay_period.pay_frequency",
+      "apiField": "payFrequency",
+      "expectedValue": "monthly",
+      "originalRootCause": "SOURCE_EXTRACTION_FAILURE",
+      "before": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "after": {
+        "value": "monthly",
+        "status": "EXTRACTED",
+        "evidence": {
+          "sourceId": "#/local_ocr/1/5",
+          "page": 1,
+          "quote": "Pay Period 2026-07-30 to 2026-08-28 Pay Frequency monthly"
+        },
+        "ocrAssessment": null
+      },
+      "candidates": [
+        {
+          "rawValue": "monthly",
+          "normalizedValue": "monthly",
+          "sourceId": "#/local_ocr/1/5",
+          "association": "EXPLICIT_BOUNDED_LABEL",
+          "rejectionReason": null
+        }
+      ],
+      "regressionTests": [
+        "StarterPackEvaluationIT.evaluateDevelopmentPack (reference field assertion)",
+        "PhaseOnePointTwentyOneTest.labeledOcrDatesAndFrequencyRecoverWithoutModelProposals"
+      ],
+      "assessment": "CORRECT",
+      "diagnosticReason": null
+    },
+    {
+      "documentId": "paystub_03",
+      "field": "pay_period.net_pay",
+      "apiField": "netPay",
+      "expectedValue": 4289.55,
+      "originalRootCause": "TABLE_ASSOCIATION_FAILURE",
+      "before": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "after": {
+        "value": 4289.55,
+        "status": "EXTRACTED",
+        "evidence": {
+          "sourceId": "#/tables/0/data/table_cells/42",
+          "page": 1,
+          "quote": "4289.55"
+        },
+        "ocrAssessment": {
+          "rawText": "4289.55",
+          "normalizedValue": 4289.55,
+          "verification": "VERIFIED",
+          "indicators": [
+            "LOCAL_IMAGE_OCR",
+            "SPATIAL_CELL_CORROBORATION",
+            "OCR_CONFIDENCE_96"
+          ],
+          "referenceText": "4289.55",
+          "page": 1,
+          "sourceId": "#/tables/0/data/table_cells/42"
+        }
+      },
+      "candidates": [
+        {
+          "rawValue": "4289.55",
+          "normalizedValue": 4289.55,
+          "sourceId": "#/tables/0/data/table_cells/42",
+          "association": "NUMERIC_ROW_AND_COLUMN_LABEL",
+          "rejectionReason": null
+        }
+      ],
+      "regressionTests": [
+        "StarterPackEvaluationIT.evaluateDevelopmentPack (reference field assertion)",
+        "PhaseOnePointTwentyOneTest.separateLabelStopsNumericAssociationAndDistantHeaderStillApplies"
+      ],
+      "assessment": "CORRECT",
+      "diagnosticReason": null
+    },
+    {
+      "documentId": "paystub_04",
+      "field": "employer.name",
+      "apiField": "employerName",
+      "expectedValue": "Acme Corp",
+      "originalRootCause": "LAYOUT_ASSOCIATION_FAILURE",
+      "before": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "after": {
+        "value": "Acme Corp",
+        "status": "EXTRACTED",
+        "evidence": {
+          "sourceId": "#/local_ocr/1/0",
+          "page": 1,
+          "quote": "Acme Corp"
+        },
+        "ocrAssessment": null
+      },
+      "candidates": [
+        {
+          "rawValue": "Acme Corp",
+          "normalizedValue": "Acme Corp",
+          "sourceId": "#/local_ocr/1/0",
+          "association": "EMPLOYER_HEADING_BLOCK",
+          "rejectionReason": null
+        }
+      ],
+      "regressionTests": [
+        "StarterPackEvaluationIT.evaluateDevelopmentPack (reference field assertion)",
+        "PhaseOnePointTwentyOneTest.employerHeadingRequiresAdjacentAddressInLeadingBlock / employeeNameBesideLabelCannotBeEmployerHeading"
+      ],
+      "assessment": "CORRECT",
+      "diagnosticReason": null
+    },
+    {
+      "documentId": "paystub_04",
+      "field": "employer.address",
+      "apiField": "employerAddress",
+      "expectedValue": "123 Main St, Portland, ME 04101",
+      "originalRootCause": "SOURCE_EXTRACTION_FAILURE",
+      "before": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "after": {
+        "value": "123 Main St, Portland, ME 04101",
+        "status": "EXTRACTED",
+        "evidence": {
+          "sourceId": "#/local_ocr/1/1",
+          "page": 1,
+          "quote": "123 Main St, Portland, ME 04101"
+        },
+        "ocrAssessment": null
+      },
+      "candidates": [
+        {
+          "rawValue": "123 Main St, Portland, ME 04101",
+          "normalizedValue": "123 Main St, Portland, ME 04101",
+          "sourceId": "#/local_ocr/1/1",
+          "association": "EMPLOYER_HEADING_BLOCK",
+          "rejectionReason": null
+        }
+      ],
+      "regressionTests": [
+        "StarterPackEvaluationIT.evaluateDevelopmentPack (reference field assertion)",
+        "PhaseOnePointTwentyOneTest.labeledOcrDatesAndFrequencyRecoverWithoutModelProposals"
+      ],
+      "assessment": "CORRECT",
+      "diagnosticReason": null
+    },
+    {
+      "documentId": "paystub_04",
+      "field": "pay_period.pay_date",
+      "apiField": "payDate",
+      "expectedValue": "2026-04-06",
+      "originalRootCause": "SOURCE_EXTRACTION_FAILURE",
+      "before": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "after": {
+        "value": "2026-04-06",
+        "status": "EXTRACTED",
+        "evidence": {
+          "sourceId": "#/local_ocr/1/6",
+          "page": 1,
+          "quote": "Pay Date 2026-04-06 Check No. 981029"
+        },
+        "ocrAssessment": null
+      },
+      "candidates": [
+        {
+          "rawValue": "2026-04-06",
+          "normalizedValue": "2026-04-06",
+          "sourceId": "#/local_ocr/1/6",
+          "association": "EXPLICIT_BOUNDED_LABEL",
+          "rejectionReason": null
+        }
+      ],
+      "regressionTests": [
+        "StarterPackEvaluationIT.evaluateDevelopmentPack (reference field assertion)",
+        "PhaseOnePointTwentyOneTest.labeledOcrDatesAndFrequencyRecoverWithoutModelProposals"
+      ],
+      "assessment": "CORRECT",
+      "diagnosticReason": null
+    },
+    {
+      "documentId": "paystub_04",
+      "field": "pay_period.pay_frequency",
+      "apiField": "payFrequency",
+      "expectedValue": "weekly",
+      "originalRootCause": "SOURCE_EXTRACTION_FAILURE",
+      "before": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "after": {
+        "value": "weekly",
+        "status": "EXTRACTED",
+        "evidence": {
+          "sourceId": "#/local_ocr/1/5",
+          "page": 1,
+          "quote": "Pay Period 2026-03-26 to 2026-04-01 Pay Frequency weekly"
+        },
+        "ocrAssessment": null
+      },
+      "candidates": [
+        {
+          "rawValue": "weekly",
+          "normalizedValue": "weekly",
+          "sourceId": "#/local_ocr/1/5",
+          "association": "EXPLICIT_BOUNDED_LABEL",
+          "rejectionReason": null
+        }
+      ],
+      "regressionTests": [
+        "StarterPackEvaluationIT.evaluateDevelopmentPack (reference field assertion)",
+        "PhaseOnePointTwentyOneTest.labeledOcrDatesAndFrequencyRecoverWithoutModelProposals"
+      ],
+      "assessment": "CORRECT",
+      "diagnosticReason": null
+    },
+    {
+      "documentId": "paystub_04",
+      "field": "pay_period.start_date",
+      "apiField": "startDate",
+      "expectedValue": "2026-03-26",
+      "originalRootCause": "SOURCE_EXTRACTION_FAILURE",
+      "before": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "after": {
+        "value": "2026-03-26",
+        "status": "EXTRACTED",
+        "evidence": {
+          "sourceId": "#/local_ocr/1/5",
+          "page": 1,
+          "quote": "Pay Period 2026-03-26 to 2026-04-01 Pay Frequency weekly"
+        },
+        "ocrAssessment": null
+      },
+      "candidates": [
+        {
+          "rawValue": "2026-03-26",
+          "normalizedValue": "2026-03-26",
+          "sourceId": "#/local_ocr/1/5",
+          "association": "EXPLICIT_BOUNDED_LABEL",
+          "rejectionReason": null
+        }
+      ],
+      "regressionTests": [
+        "StarterPackEvaluationIT.evaluateDevelopmentPack (reference field assertion)",
+        "PhaseOnePointTwentyOneTest.labeledOcrDatesAndFrequencyRecoverWithoutModelProposals"
+      ],
+      "assessment": "CORRECT",
+      "diagnosticReason": null
+    },
+    {
+      "documentId": "paystub_04",
+      "field": "pay_period.end_date",
+      "apiField": "endDate",
+      "expectedValue": "2026-04-01",
+      "originalRootCause": "SOURCE_EXTRACTION_FAILURE",
+      "before": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "after": {
+        "value": "2026-04-01",
+        "status": "EXTRACTED",
+        "evidence": {
+          "sourceId": "#/local_ocr/1/5",
+          "page": 1,
+          "quote": "Pay Period 2026-03-26 to 2026-04-01 Pay Frequency weekly"
+        },
+        "ocrAssessment": null
+      },
+      "candidates": [
+        {
+          "rawValue": "2026-04-01",
+          "normalizedValue": "2026-04-01",
+          "sourceId": "#/local_ocr/1/5",
+          "association": "EXPLICIT_BOUNDED_LABEL",
+          "rejectionReason": null
+        }
+      ],
+      "regressionTests": [
+        "StarterPackEvaluationIT.evaluateDevelopmentPack (reference field assertion)",
+        "PhaseOnePointTwentyOneTest.labeledOcrDatesAndFrequencyRecoverWithoutModelProposals"
+      ],
+      "assessment": "CORRECT",
+      "diagnosticReason": null
+    },
+    {
+      "documentId": "paystub_04",
+      "field": "pay_period.net_pay",
+      "apiField": "netPay",
+      "expectedValue": 1324.62,
+      "originalRootCause": "TABLE_ASSOCIATION_FAILURE",
+      "before": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "after": {
+        "value": 1324.62,
+        "status": "EXTRACTED",
+        "evidence": {
+          "sourceId": "#/tables/0/data/table_cells/41",
+          "page": 1,
+          "quote": "1324.62"
+        },
+        "ocrAssessment": {
+          "rawText": "1324.62",
+          "normalizedValue": 1324.62,
+          "verification": "VERIFIED",
+          "indicators": [
+            "LOCAL_IMAGE_OCR",
+            "SPATIAL_CELL_CORROBORATION",
+            "OCR_CONFIDENCE_97"
+          ],
+          "referenceText": "1324.62",
+          "page": 1,
+          "sourceId": "#/tables/0/data/table_cells/41"
+        }
+      },
+      "candidates": [
+        {
+          "rawValue": "1324.62",
+          "normalizedValue": 1324.62,
+          "sourceId": "#/tables/0/data/table_cells/41",
+          "association": "NUMERIC_ROW_AND_COLUMN_LABEL",
+          "rejectionReason": null
+        }
+      ],
+      "regressionTests": [
+        "StarterPackEvaluationIT.evaluateDevelopmentPack (reference field assertion)",
+        "PhaseOnePointTwentyOneTest.separateLabelStopsNumericAssociationAndDistantHeaderStillApplies"
+      ],
+      "assessment": "CORRECT",
+      "diagnosticReason": null
+    },
+    {
+      "documentId": "paystub_05",
+      "field": "employer.name",
+      "apiField": "employerName",
+      "expectedValue": "Acme Corp",
+      "originalRootCause": "CANDIDATE_GENERATION_FAILURE",
+      "before": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "after": {
+        "value": "Acme Corp",
+        "status": "EXTRACTED",
+        "evidence": {
+          "sourceId": "#/texts/0",
+          "page": 1,
+          "quote": "Acme Corp"
+        },
+        "ocrAssessment": null
+      },
+      "candidates": [
+        {
+          "rawValue": "Acme Corp",
+          "normalizedValue": "Acme Corp",
+          "sourceId": "#/texts/0",
+          "association": "EMPLOYER_HEADING_BLOCK",
+          "rejectionReason": null
+        },
+        {
+          "rawValue": "Acme Corp",
+          "normalizedValue": "Acme Corp",
+          "sourceId": "#/texts/6",
+          "association": "EMPLOYER_HEADING_BLOCK",
+          "rejectionReason": null
+        }
+      ],
+      "regressionTests": [
+        "StarterPackEvaluationIT.evaluateDevelopmentPack (reference field assertion)",
+        "PhaseOnePointTwentyOneTest.employerHeadingRequiresAdjacentAddressInLeadingBlock / splitNetLabelRequiresWholeElement"
+      ],
+      "assessment": "CORRECT",
+      "diagnosticReason": null
+    },
+    {
+      "documentId": "paystub_05",
+      "field": "employer.address",
+      "apiField": "employerAddress",
+      "expectedValue": "123 Main St, Portland, ME 04101",
+      "originalRootCause": "LAYOUT_ASSOCIATION_FAILURE",
+      "before": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "after": {
+        "value": "123 Main St, Portland, ME 04101",
+        "status": "EXTRACTED",
+        "evidence": {
+          "sourceId": "#/texts/1",
+          "page": 1,
+          "quote": "123 Main St, Portland, ME 04101"
+        },
+        "ocrAssessment": null
+      },
+      "candidates": [
+        {
+          "rawValue": "123 Main St, Portland, ME 04101",
+          "normalizedValue": "123 Main St, Portland, ME 04101",
+          "sourceId": "#/texts/1",
+          "association": "EMPLOYER_HEADING_BLOCK",
+          "rejectionReason": null
+        },
+        {
+          "rawValue": "123 Main St, Portland, ME 04101",
+          "normalizedValue": "123 Main St, Portland, ME 04101",
+          "sourceId": "#/texts/7",
+          "association": "EMPLOYER_HEADING_BLOCK",
+          "rejectionReason": null
+        }
+      ],
+      "regressionTests": [
+        "StarterPackEvaluationIT.evaluateDevelopmentPack (reference field assertion)",
+        "PhaseOnePointTwentyOneTest.employerHeadingRequiresAdjacentAddressInLeadingBlock / employeeNameBesideLabelCannotBeEmployerHeading"
+      ],
+      "assessment": "CORRECT",
+      "diagnosticReason": null
+    },
+    {
+      "documentId": "paystub_05",
+      "field": "pay_period.net_pay",
+      "apiField": "netPay",
+      "expectedValue": 2428.69,
+      "originalRootCause": "CANDIDATE_GENERATION_FAILURE",
+      "before": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "after": {
+        "value": 2428.69,
+        "status": "EXTRACTED",
+        "evidence": {
+          "sourceId": "#/texts/4",
+          "page": 1,
+          "quote": "Net $ 2428.69 Pay"
+        },
+        "ocrAssessment": {
+          "rawText": "$ 2428.69",
+          "normalizedValue": 2428.69,
+          "verification": "VERIFIED",
+          "indicators": [
+            "LOCAL_IMAGE_OCR"
+          ],
+          "referenceText": "$2428.69",
+          "page": 1,
+          "sourceId": "#/texts/4"
+        }
+      },
+      "candidates": [
+        {
+          "rawValue": "$ 2428.69",
+          "normalizedValue": 2428.69,
+          "sourceId": "#/texts/4",
+          "association": "EXPLICIT_BOUNDED_LABEL",
+          "rejectionReason": null
+        }
+      ],
+      "regressionTests": [
+        "StarterPackEvaluationIT.evaluateDevelopmentPack (reference field assertion)",
+        "PhaseOnePointTwentyOneTest.employerHeadingRequiresAdjacentAddressInLeadingBlock / splitNetLabelRequiresWholeElement"
+      ],
+      "assessment": "CORRECT",
+      "diagnosticReason": null
+    },
+    {
+      "documentId": "paystub_05",
+      "field": "pay_period.gross_earnings_ytd",
+      "apiField": "grossEarningsYtd",
+      "expectedValue": 36109.92,
+      "originalRootCause": "TABLE_ASSOCIATION_FAILURE",
+      "before": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "after": {
+        "value": 36109.92,
+        "status": "EXTRACTED",
+        "evidence": {
+          "sourceId": "#/tables/1/data/table_cells/15",
+          "page": 1,
+          "quote": "36109.92"
+        },
+        "ocrAssessment": {
+          "rawText": "36109.92",
+          "normalizedValue": 36109.92,
+          "verification": "VERIFIED",
+          "indicators": [
+            "LOCAL_IMAGE_OCR",
+            "SPATIAL_CELL_CORROBORATION",
+            "OCR_CONFIDENCE_92"
+          ],
+          "referenceText": "36109.92",
+          "page": 1,
+          "sourceId": "#/tables/1/data/table_cells/15"
+        }
+      },
+      "candidates": [
+        {
+          "rawValue": "36109.92",
+          "normalizedValue": 36109.92,
+          "sourceId": "#/tables/1/data/table_cells/15",
+          "association": "NUMERIC_ROW_AND_COLUMN_LABEL",
+          "rejectionReason": null
+        }
+      ],
+      "regressionTests": [
+        "StarterPackEvaluationIT.evaluateDevelopmentPack (reference field assertion)",
+        "PhaseOnePointTwentyOneTest.separateLabelStopsNumericAssociationAndDistantHeaderStillApplies"
+      ],
+      "assessment": "CORRECT",
+      "diagnosticReason": null
+    },
+    {
+      "documentId": "paystub_06",
+      "field": "employer.name",
+      "apiField": "employerName",
+      "expectedValue": "Northeast Grocers Inc",
+      "originalRootCause": "CANDIDATE_GENERATION_FAILURE",
+      "before": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "after": {
+        "value": "Northeast Grocers Inc",
+        "status": "EXTRACTED",
+        "evidence": {
+          "sourceId": "#/texts/0",
+          "page": 1,
+          "quote": "Northeast Grocers Inc"
+        },
+        "ocrAssessment": null
+      },
+      "candidates": [
+        {
+          "rawValue": "Northeast Grocers Inc",
+          "normalizedValue": "Northeast Grocers Inc",
+          "sourceId": "#/texts/0",
+          "association": "EMPLOYER_HEADING_BLOCK",
+          "rejectionReason": null
+        },
+        {
+          "rawValue": "Northeast Grocers Inc",
+          "normalizedValue": "Northeast Grocers Inc",
+          "sourceId": "#/local_ocr/1/0",
+          "association": "EMPLOYER_HEADING_BLOCK",
+          "rejectionReason": null
+        }
+      ],
+      "regressionTests": [
+        "StarterPackEvaluationIT.evaluateDevelopmentPack (reference field assertion)",
+        "PhaseOnePointTwentyOneTest.employerHeadingRequiresAdjacentAddressInLeadingBlock / splitNetLabelRequiresWholeElement"
+      ],
+      "assessment": "CORRECT",
+      "diagnosticReason": null
+    },
+    {
+      "documentId": "paystub_06",
+      "field": "employer.address",
+      "apiField": "employerAddress",
+      "expectedValue": "48 Harbor Rd, Bangor, ME 04401",
+      "originalRootCause": "LAYOUT_ASSOCIATION_FAILURE",
+      "before": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "after": {
+        "value": "48 Harbor Rd, Bangor, ME 04401",
+        "status": "EXTRACTED",
+        "evidence": {
+          "sourceId": "#/texts/1",
+          "page": 1,
+          "quote": "48 Harbor Rd, Bangor, ME 04401"
+        },
+        "ocrAssessment": null
+      },
+      "candidates": [
+        {
+          "rawValue": "48 Harbor Rd, Bangor, ME 04401",
+          "normalizedValue": "48 Harbor Rd, Bangor, ME 04401",
+          "sourceId": "#/texts/1",
+          "association": "EMPLOYER_HEADING_BLOCK",
+          "rejectionReason": null
+        },
+        {
+          "rawValue": "48 Harbor Rd, Bangor, ME 04401",
+          "normalizedValue": "48 Harbor Rd, Bangor, ME 04401",
+          "sourceId": "#/local_ocr/1/1",
+          "association": "EMPLOYER_HEADING_BLOCK",
+          "rejectionReason": null
+        }
+      ],
+      "regressionTests": [
+        "StarterPackEvaluationIT.evaluateDevelopmentPack (reference field assertion)",
+        "PhaseOnePointTwentyOneTest.employerHeadingRequiresAdjacentAddressInLeadingBlock / employeeNameBesideLabelCannotBeEmployerHeading"
+      ],
+      "assessment": "CORRECT",
+      "diagnosticReason": null
+    },
+    {
+      "documentId": "paystub_06",
+      "field": "pay_period.start_date",
+      "apiField": "startDate",
+      "expectedValue": "2026-07-02",
+      "originalRootCause": "CANDIDATE_GENERATION_FAILURE",
+      "before": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "after": {
+        "value": "2026-07-02",
+        "status": "EXTRACTED",
+        "evidence": {
+          "sourceId": "#/local_ocr/1/5",
+          "page": 1,
+          "quote": "Pay Period 2026-07-02 to 2026-07-15 Pay Frequency bi-weekly"
+        },
+        "ocrAssessment": null
+      },
+      "candidates": [
+        {
+          "rawValue": "2026-07-02",
+          "normalizedValue": "2026-07-02",
+          "sourceId": "#/local_ocr/1/5",
+          "association": "EXPLICIT_BOUNDED_LABEL",
+          "rejectionReason": null
+        }
+      ],
+      "regressionTests": [
+        "StarterPackEvaluationIT.evaluateDevelopmentPack (reference field assertion)",
+        "PhaseOnePointTwentyOneTest.employerHeadingRequiresAdjacentAddressInLeadingBlock / splitNetLabelRequiresWholeElement"
+      ],
+      "assessment": "CORRECT",
+      "diagnosticReason": null
+    },
+    {
+      "documentId": "paystub_06",
+      "field": "pay_period.end_date",
+      "apiField": "endDate",
+      "expectedValue": "2026-07-15",
+      "originalRootCause": "CANDIDATE_GENERATION_FAILURE",
+      "before": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "after": {
+        "value": "2026-07-15",
+        "status": "EXTRACTED",
+        "evidence": {
+          "sourceId": "#/local_ocr/1/5",
+          "page": 1,
+          "quote": "Pay Period 2026-07-02 to 2026-07-15 Pay Frequency bi-weekly"
+        },
+        "ocrAssessment": null
+      },
+      "candidates": [
+        {
+          "rawValue": "2026-07-15",
+          "normalizedValue": "2026-07-15",
+          "sourceId": "#/local_ocr/1/5",
+          "association": "EXPLICIT_BOUNDED_LABEL",
+          "rejectionReason": null
+        }
+      ],
+      "regressionTests": [
+        "StarterPackEvaluationIT.evaluateDevelopmentPack (reference field assertion)",
+        "PhaseOnePointTwentyOneTest.employerHeadingRequiresAdjacentAddressInLeadingBlock / splitNetLabelRequiresWholeElement"
+      ],
+      "assessment": "CORRECT",
+      "diagnosticReason": null
+    }
+  ]
+}

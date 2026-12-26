@@ -1,0 +1,1907 @@
+{
+  "documents": 30,
+  "fields": 89,
+  "categories": {
+    "PROCESSING_422": 3,
+    "UNRESOLVED_MISSING": 42,
+    "UNRESOLVED_UNSUPPORTED": 34,
+    "CORRECT": 6,
+    "UNRESOLVED_UNREADABLE": 4
+  },
+  "limitation": "Prior predictions did not retain per-field candidate diagnostics. Source annotation spans are not parser evidence. Unresolved causes require a fresh instrumented run.",
+  "rows": [
+    {
+      "document": "validation-0000",
+      "pdfSha256": "3a79f9fe25cb85aa0a16a692a12c5f1eb12fd0855e014883506cff019402ac5d",
+      "field": "startDate",
+      "expected": "2020-12-26",
+      "actual": null,
+      "status": null,
+      "httpStatus": 422,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "26-DEC-2020",
+          "normalized": "2020-12-26"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "PROCESSING_422",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0000",
+      "pdfSha256": "3a79f9fe25cb85aa0a16a692a12c5f1eb12fd0855e014883506cff019402ac5d",
+      "field": "grossEarnings",
+      "expected": 4722.8,
+      "actual": null,
+      "status": null,
+      "httpStatus": 422,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "$4722.80",
+          "normalized": 4722.8
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "PROCESSING_422",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0000",
+      "pdfSha256": "3a79f9fe25cb85aa0a16a692a12c5f1eb12fd0855e014883506cff019402ac5d",
+      "field": "netPay",
+      "expected": 3452.8,
+      "actual": null,
+      "status": null,
+      "httpStatus": 422,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "$3452.80",
+          "normalized": 3452.8
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "PROCESSING_422",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0001",
+      "pdfSha256": "ebe7610ef01e89c498ae07e636717c349baff7fb69fb78f3499d77f8f704dc17",
+      "field": "endDate",
+      "expected": "2021-01-22",
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "22-JAN-2021",
+          "normalized": "2021-01-22"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0001",
+      "pdfSha256": "ebe7610ef01e89c498ae07e636717c349baff7fb69fb78f3499d77f8f704dc17",
+      "field": "grossEarnings",
+      "expected": 432.5,
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "$432.50",
+          "normalized": 432.5
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0001",
+      "pdfSha256": "ebe7610ef01e89c498ae07e636717c349baff7fb69fb78f3499d77f8f704dc17",
+      "field": "netPay",
+      "expected": 3208.8,
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "$3208.80",
+          "normalized": 3208.8
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0001",
+      "pdfSha256": "ebe7610ef01e89c498ae07e636717c349baff7fb69fb78f3499d77f8f704dc17",
+      "field": "payDate",
+      "expected": "2021-01-22",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "22-JAN-2021",
+          "normalized": "2021-01-22"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0002",
+      "pdfSha256": "599e79b79a1ec54680cf7042595f5db585b20a4816e29175746a84048780f643",
+      "field": "startDate",
+      "expected": "2021-01-23",
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "23-JAN-2021",
+          "normalized": "2021-01-23"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0002",
+      "pdfSha256": "599e79b79a1ec54680cf7042595f5db585b20a4816e29175746a84048780f643",
+      "field": "netPay",
+      "expected": 3208.8,
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "$3208.80",
+          "normalized": 3208.8
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0002",
+      "pdfSha256": "599e79b79a1ec54680cf7042595f5db585b20a4816e29175746a84048780f643",
+      "field": "payDate",
+      "expected": "2021-02-05",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "05-FEB-2021",
+          "normalized": "2021-02-05"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0003",
+      "pdfSha256": "7721eae1ddc6d809dc3d8fe97535a2743eb48c904334b8ee0f61a3eadb195f30",
+      "field": "startDate",
+      "expected": "2021-02-06",
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "06-FEB-2021",
+          "normalized": "2021-02-06"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0003",
+      "pdfSha256": "7721eae1ddc6d809dc3d8fe97535a2743eb48c904334b8ee0f61a3eadb195f30",
+      "field": "netPay",
+      "expected": 3208.2,
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "$3208.20",
+          "normalized": 3208.2
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0003",
+      "pdfSha256": "7721eae1ddc6d809dc3d8fe97535a2743eb48c904334b8ee0f61a3eadb195f30",
+      "field": "payDate",
+      "expected": "2021-02-19",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "19-FEB-2021",
+          "normalized": "2021-02-19"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0003",
+      "pdfSha256": "7721eae1ddc6d809dc3d8fe97535a2743eb48c904334b8ee0f61a3eadb195f30",
+      "field": "endDate",
+      "expected": "2021-02-19",
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "19-FEB-2021",
+          "normalized": "2021-02-19"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0004",
+      "pdfSha256": "80880299be7d31df680e10254fb727e45807b8e3f6d10ed863a299c0d093991c",
+      "field": "netPay",
+      "expected": 3532.8,
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "3532.80",
+          "normalized": 3532.8
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0005",
+      "pdfSha256": "d027ba39a43d734a8e3b83a31fceb40c8b74d0519b5145ed9fea395942d41acb",
+      "field": "netPay",
+      "expected": 3532.9,
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "3532.90",
+          "normalized": 3532.9
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0005",
+      "pdfSha256": "d027ba39a43d734a8e3b83a31fceb40c8b74d0519b5145ed9fea395942d41acb",
+      "field": "grossEarnings",
+      "expected": 6332.6,
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "6332.60",
+          "normalized": 6332.6
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0006",
+      "pdfSha256": "166634c10ce44684d201ce21977981439249e646dbefdcd17f1b36f571ae6743",
+      "field": "grossEarnings",
+      "expected": 6332.6,
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "6332.60",
+          "normalized": 6332.6
+        },
+        {
+          "text": "6332.60",
+          "normalized": 6332.6
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0006",
+      "pdfSha256": "166634c10ce44684d201ce21977981439249e646dbefdcd17f1b36f571ae6743",
+      "field": "netPay",
+      "expected": 3532.84,
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "3532.84",
+          "normalized": 3532.84
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0007",
+      "pdfSha256": "f8a1ca69050696e6bd2e626a285f71eeecc08c403a4bffdb94448053e846cc15",
+      "field": "startDate",
+      "expected": "2022-05-14",
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "14/05/2022",
+          "normalized": "2022-05-14"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0007",
+      "pdfSha256": "f8a1ca69050696e6bd2e626a285f71eeecc08c403a4bffdb94448053e846cc15",
+      "field": "endDate",
+      "expected": "2022-05-27",
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "27/05/2022",
+          "normalized": "2022-05-27"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0007",
+      "pdfSha256": "f8a1ca69050696e6bd2e626a285f71eeecc08c403a4bffdb94448053e846cc15",
+      "field": "payDate",
+      "expected": "2022-05-27",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "27/05/2022",
+          "normalized": "2022-05-27"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0007",
+      "pdfSha256": "f8a1ca69050696e6bd2e626a285f71eeecc08c403a4bffdb94448053e846cc15",
+      "field": "grossEarnings",
+      "expected": 1605.68,
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "1605.68",
+          "normalized": 1605.68
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0007",
+      "pdfSha256": "f8a1ca69050696e6bd2e626a285f71eeecc08c403a4bffdb94448053e846cc15",
+      "field": "netPay",
+      "expected": 1175.68,
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "1175.68",
+          "normalized": 1175.68
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0008",
+      "pdfSha256": "2c19723d24ed5bbb430c6dcd8adbce24e550d9db8d3b16a89ef1bcfb4979a528",
+      "field": "startDate",
+      "expected": "2022-04-30",
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "30/04/2022",
+          "normalized": "2022-04-30"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0008",
+      "pdfSha256": "2c19723d24ed5bbb430c6dcd8adbce24e550d9db8d3b16a89ef1bcfb4979a528",
+      "field": "endDate",
+      "expected": "2022-05-13",
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "13/05/2022",
+          "normalized": "2022-05-13"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0008",
+      "pdfSha256": "2c19723d24ed5bbb430c6dcd8adbce24e550d9db8d3b16a89ef1bcfb4979a528",
+      "field": "payDate",
+      "expected": "2022-05-13",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "13/05/2022",
+          "normalized": "2022-05-13"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0008",
+      "pdfSha256": "2c19723d24ed5bbb430c6dcd8adbce24e550d9db8d3b16a89ef1bcfb4979a528",
+      "field": "grossEarnings",
+      "expected": 707.1,
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "707.10",
+          "normalized": 707.1
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0008",
+      "pdfSha256": "2c19723d24ed5bbb430c6dcd8adbce24e550d9db8d3b16a89ef1bcfb4979a528",
+      "field": "netPay",
+      "expected": 549.1,
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "549.10",
+          "normalized": 549.1
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0011",
+      "pdfSha256": "d2d23f0e799bd5a9bc75ce6dcc353368656a6659b2f7f374b833b9bed4ae054a",
+      "field": "grossEarnings",
+      "expected": 14597.85,
+      "actual": 14597.85,
+      "status": "EXTRACTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "$14,597.85",
+          "normalized": 14597.85
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "CORRECT",
+      "causeConfidence": "OBSERVED",
+      "abstentionCorrect": false,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0011",
+      "pdfSha256": "d2d23f0e799bd5a9bc75ce6dcc353368656a6659b2f7f374b833b9bed4ae054a",
+      "field": "netPay",
+      "expected": 10147.85,
+      "actual": 10147.85,
+      "status": "EXTRACTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "$10,147.85",
+          "normalized": 10147.85
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "CORRECT",
+      "causeConfidence": "OBSERVED",
+      "abstentionCorrect": false,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0012",
+      "pdfSha256": "53dad46afacf0aa64baa55a63182008ce1fdde3aadc3cb9c624610cfd64b3b13",
+      "field": "grossEarnings",
+      "expected": 14597.85,
+      "actual": 14597.85,
+      "status": "EXTRACTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "$14,597.85",
+          "normalized": 14597.85
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "CORRECT",
+      "causeConfidence": "OBSERVED",
+      "abstentionCorrect": false,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0012",
+      "pdfSha256": "53dad46afacf0aa64baa55a63182008ce1fdde3aadc3cb9c624610cfd64b3b13",
+      "field": "netPay",
+      "expected": 10147.85,
+      "actual": 10147.85,
+      "status": "EXTRACTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "$10,147.85",
+          "normalized": 10147.85
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "CORRECT",
+      "causeConfidence": "OBSERVED",
+      "abstentionCorrect": false,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0013",
+      "pdfSha256": "ac1a47fe8a77bc3ca6e15ba39f4c73888b1b17b85ac2b6ce9a697d150c53c8a6",
+      "field": "payDate",
+      "expected": "2022-06-16",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "16/06/2022",
+          "normalized": "2022-06-16"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0013",
+      "pdfSha256": "ac1a47fe8a77bc3ca6e15ba39f4c73888b1b17b85ac2b6ce9a697d150c53c8a6",
+      "field": "endDate",
+      "expected": "2022-06-17",
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "17/06/2022",
+          "normalized": "2022-06-17"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0013",
+      "pdfSha256": "ac1a47fe8a77bc3ca6e15ba39f4c73888b1b17b85ac2b6ce9a697d150c53c8a6",
+      "field": "grossEarnings",
+      "expected": 16010.58,
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "16,010.58",
+          "normalized": 16010.58
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0013",
+      "pdfSha256": "ac1a47fe8a77bc3ca6e15ba39f4c73888b1b17b85ac2b6ce9a697d150c53c8a6",
+      "field": "netPay",
+      "expected": 8938.28,
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "8,938.28",
+          "normalized": 8938.28
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0014",
+      "pdfSha256": "a24fbea8a80818a96b3ea25bd072223129342883053e86829f9c0447eb706fde",
+      "field": "startDate",
+      "expected": "2022-02-16",
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "16/02/2022",
+          "normalized": "2022-02-16"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0014",
+      "pdfSha256": "a24fbea8a80818a96b3ea25bd072223129342883053e86829f9c0447eb706fde",
+      "field": "endDate",
+      "expected": "2022-02-28",
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "28/02/2022",
+          "normalized": "2022-02-28"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0014",
+      "pdfSha256": "a24fbea8a80818a96b3ea25bd072223129342883053e86829f9c0447eb706fde",
+      "field": "payDate",
+      "expected": "2022-02-28",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "28/02/2022",
+          "normalized": "2022-02-28"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0014",
+      "pdfSha256": "a24fbea8a80818a96b3ea25bd072223129342883053e86829f9c0447eb706fde",
+      "field": "grossEarnings",
+      "expected": 13750.5,
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "$13,750.50",
+          "normalized": 13750.5
+        },
+        {
+          "text": "$13,750.50",
+          "normalized": 13750.5
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0014",
+      "pdfSha256": "a24fbea8a80818a96b3ea25bd072223129342883053e86829f9c0447eb706fde",
+      "field": "netPay",
+      "expected": 6507.5,
+      "actual": 6507.5,
+      "status": "EXTRACTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "$6,507.50",
+          "normalized": 6507.5
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "CORRECT",
+      "causeConfidence": "OBSERVED",
+      "abstentionCorrect": false,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0015",
+      "pdfSha256": "9b214993f156082c71a7239920bd18de3b2e7f53e1623eb0250549ecf8f2dd37",
+      "field": "endDate",
+      "expected": "2022-03-15",
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "15/03/2022",
+          "normalized": "2022-03-15"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0015",
+      "pdfSha256": "9b214993f156082c71a7239920bd18de3b2e7f53e1623eb0250549ecf8f2dd37",
+      "field": "payDate",
+      "expected": "2022-03-15",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "15/03/2022",
+          "normalized": "2022-03-15"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0015",
+      "pdfSha256": "9b214993f156082c71a7239920bd18de3b2e7f53e1623eb0250549ecf8f2dd37",
+      "field": "grossEarnings",
+      "expected": 13750.5,
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "$13,750.50",
+          "normalized": 13750.5
+        },
+        {
+          "text": "$13,750.50",
+          "normalized": 13750.5
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0015",
+      "pdfSha256": "9b214993f156082c71a7239920bd18de3b2e7f53e1623eb0250549ecf8f2dd37",
+      "field": "netPay",
+      "expected": 6507.5,
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "$6,507.50",
+          "normalized": 6507.5
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0016",
+      "pdfSha256": "4e7e906041434357172926c5825437e11abcd5f50b3ca2af40f902fd20cbf265",
+      "field": "endDate",
+      "expected": "2022-05-15",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "15/05/2022",
+          "normalized": "2022-05-15"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0016",
+      "pdfSha256": "4e7e906041434357172926c5825437e11abcd5f50b3ca2af40f902fd20cbf265",
+      "field": "payDate",
+      "expected": "2022-05-13",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "13/05/2022",
+          "normalized": "2022-05-13"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0016",
+      "pdfSha256": "4e7e906041434357172926c5825437e11abcd5f50b3ca2af40f902fd20cbf265",
+      "field": "grossEarnings",
+      "expected": 1407.43,
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "1407.43",
+          "normalized": 1407.43
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0017",
+      "pdfSha256": "de6f56813a279a342545335a100d7b97311e9f2a3dd4fc5742b6d666b61659b8",
+      "field": "endDate",
+      "expected": "2022-05-15",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "15/05/2022",
+          "normalized": "2022-05-15"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0017",
+      "pdfSha256": "de6f56813a279a342545335a100d7b97311e9f2a3dd4fc5742b6d666b61659b8",
+      "field": "payDate",
+      "expected": "2022-05-13",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "13/05/2022",
+          "normalized": "2022-05-13"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0017",
+      "pdfSha256": "de6f56813a279a342545335a100d7b97311e9f2a3dd4fc5742b6d666b61659b8",
+      "field": "netPay",
+      "expected": 965.04,
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "965.04",
+          "normalized": 965.04
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0018",
+      "pdfSha256": "abc738aff26cb647a49bde4bed66a610d44103ff0fe3164f2920618c1eab180a",
+      "field": "startDate",
+      "expected": "2022-05-16",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "16/05/2022",
+          "normalized": "2022-05-16"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0018",
+      "pdfSha256": "abc738aff26cb647a49bde4bed66a610d44103ff0fe3164f2920618c1eab180a",
+      "field": "endDate",
+      "expected": "2022-05-29",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "29/05/2022",
+          "normalized": "2022-05-29"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0018",
+      "pdfSha256": "abc738aff26cb647a49bde4bed66a610d44103ff0fe3164f2920618c1eab180a",
+      "field": "payDate",
+      "expected": "2022-05-27",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "27/05/2022",
+          "normalized": "2022-05-27"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0019",
+      "pdfSha256": "d4da88dca28fe4e0fb04bb49952748eea07ed2c31e2a16d3703fd2cf44933028",
+      "field": "startDate",
+      "expected": "2022-05-16",
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "16/05/2022",
+          "normalized": "2022-05-16"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0019",
+      "pdfSha256": "d4da88dca28fe4e0fb04bb49952748eea07ed2c31e2a16d3703fd2cf44933028",
+      "field": "endDate",
+      "expected": "2022-05-29",
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "29/05/2022",
+          "normalized": "2022-05-29"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0019",
+      "pdfSha256": "d4da88dca28fe4e0fb04bb49952748eea07ed2c31e2a16d3703fd2cf44933028",
+      "field": "payDate",
+      "expected": "2022-05-27",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "27/05/2022",
+          "normalized": "2022-05-27"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0019",
+      "pdfSha256": "d4da88dca28fe4e0fb04bb49952748eea07ed2c31e2a16d3703fd2cf44933028",
+      "field": "netPay",
+      "expected": 588.48,
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "588.48",
+          "normalized": 588.48
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0020",
+      "pdfSha256": "0ddc2dfe3525bdcfe435b43dd96a799889065bfd6160cc54b7c20ed7d7c9e467",
+      "field": "endDate",
+      "expected": "2022-06-26",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "26/06/2022",
+          "normalized": "2022-06-26"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0020",
+      "pdfSha256": "0ddc2dfe3525bdcfe435b43dd96a799889065bfd6160cc54b7c20ed7d7c9e467",
+      "field": "payDate",
+      "expected": "2022-06-28",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "28/06/2022",
+          "normalized": "2022-06-28"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0020",
+      "pdfSha256": "0ddc2dfe3525bdcfe435b43dd96a799889065bfd6160cc54b7c20ed7d7c9e467",
+      "field": "netPay",
+      "expected": 1273.2,
+      "actual": 1273.2,
+      "status": "EXTRACTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "$1,273.20",
+          "normalized": 1273.2
+        },
+        {
+          "text": "$1,273.20",
+          "normalized": 1273.2
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "CORRECT",
+      "causeConfidence": "OBSERVED",
+      "abstentionCorrect": false,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0020",
+      "pdfSha256": "0ddc2dfe3525bdcfe435b43dd96a799889065bfd6160cc54b7c20ed7d7c9e467",
+      "field": "grossEarnings",
+      "expected": 1520.0,
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "$1,520.00",
+          "normalized": 1520.0
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0022",
+      "pdfSha256": "31f900ac1f396f40fc720e6919203d152993c3627025b431ee5969aba17c96ee",
+      "field": "netPay",
+      "expected": 5146.52,
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "5,146.52",
+          "normalized": 5146.52
+        },
+        {
+          "text": "5,146.52",
+          "normalized": 5146.52
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0022",
+      "pdfSha256": "31f900ac1f396f40fc720e6919203d152993c3627025b431ee5969aba17c96ee",
+      "field": "payDate",
+      "expected": "2022-06-29",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "29/06/2022",
+          "normalized": "2022-06-29"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0023",
+      "pdfSha256": "32303ecb67805f490999e09fd93e411029d0b04166e284494b4c39b115fbfab8",
+      "field": "endDate",
+      "expected": "2022-07-17",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "17/07/2022",
+          "normalized": "2022-07-17"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0023",
+      "pdfSha256": "32303ecb67805f490999e09fd93e411029d0b04166e284494b4c39b115fbfab8",
+      "field": "payDate",
+      "expected": "2022-07-20",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "20/07/2022",
+          "normalized": "2022-07-20"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0023",
+      "pdfSha256": "32303ecb67805f490999e09fd93e411029d0b04166e284494b4c39b115fbfab8",
+      "field": "grossEarnings",
+      "expected": 18659.55,
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "18,659.55",
+          "normalized": 18659.55
+        },
+        {
+          "text": "18,659.55",
+          "normalized": 18659.55
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0023",
+      "pdfSha256": "32303ecb67805f490999e09fd93e411029d0b04166e284494b4c39b115fbfab8",
+      "field": "netPay",
+      "expected": 11063.5,
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "11,063.50",
+          "normalized": 11063.5
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0024",
+      "pdfSha256": "a43addcaa82afd6710e86e85ddda198360cdd07c8d43433d14c8c8a6411ce2ce",
+      "field": "endDate",
+      "expected": "2022-07-18",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "18/07/2022",
+          "normalized": "2022-07-18"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0024",
+      "pdfSha256": "a43addcaa82afd6710e86e85ddda198360cdd07c8d43433d14c8c8a6411ce2ce",
+      "field": "netPay",
+      "expected": 11063.5,
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "11,063.50",
+          "normalized": 11063.5
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0025",
+      "pdfSha256": "3ad78ab4ef1f303022e5ce8f8a278b145605c0b5a54279d142469cad0c7cc100",
+      "field": "endDate",
+      "expected": "2022-07-31",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "31/07/2022",
+          "normalized": "2022-07-31"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0025",
+      "pdfSha256": "3ad78ab4ef1f303022e5ce8f8a278b145605c0b5a54279d142469cad0c7cc100",
+      "field": "grossEarnings",
+      "expected": 18659.55,
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "18,659.55",
+          "normalized": 18659.55
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0025",
+      "pdfSha256": "3ad78ab4ef1f303022e5ce8f8a278b145605c0b5a54279d142469cad0c7cc100",
+      "field": "netPay",
+      "expected": 11063.5,
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "11,063.50",
+          "normalized": 11063.5
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0026",
+      "pdfSha256": "afea8ca8bd2a0eac1fc29b310b2530b32688d5b35883f9821c565877cad99296",
+      "field": "payDate",
+      "expected": "2022-07-19",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "19/7/2022",
+          "normalized": "2022-07-19"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0026",
+      "pdfSha256": "afea8ca8bd2a0eac1fc29b310b2530b32688d5b35883f9821c565877cad99296",
+      "field": "endDate",
+      "expected": "2022-07-17",
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "17/7/2022",
+          "normalized": "2022-07-17"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0026",
+      "pdfSha256": "afea8ca8bd2a0eac1fc29b310b2530b32688d5b35883f9821c565877cad99296",
+      "field": "grossEarnings",
+      "expected": 6063.45,
+      "actual": null,
+      "status": "UNREADABLE",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "$6,063.45",
+          "normalized": 6063.45
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNREADABLE",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0026",
+      "pdfSha256": "afea8ca8bd2a0eac1fc29b310b2530b32688d5b35883f9821c565877cad99296",
+      "field": "netPay",
+      "expected": 4311.45,
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "$4,311.45",
+          "normalized": 4311.45
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0027",
+      "pdfSha256": "95549ca977f9cb35d3e2829db731e6c2de26e1eaea96892332b082bad68bf71f",
+      "field": "payDate",
+      "expected": "2022-07-19",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "19/7/2022",
+          "normalized": "2022-07-19"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0027",
+      "pdfSha256": "95549ca977f9cb35d3e2829db731e6c2de26e1eaea96892332b082bad68bf71f",
+      "field": "grossEarnings",
+      "expected": 6063.45,
+      "actual": null,
+      "status": "UNREADABLE",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "$6,063.45",
+          "normalized": 6063.45
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNREADABLE",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0027",
+      "pdfSha256": "95549ca977f9cb35d3e2829db731e6c2de26e1eaea96892332b082bad68bf71f",
+      "field": "netPay",
+      "expected": 4311.45,
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "$4,311.45",
+          "normalized": 4311.45
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0028",
+      "pdfSha256": "95549ca977f9cb35d3e2829db731e6c2de26e1eaea96892332b082bad68bf71f",
+      "field": "payDate",
+      "expected": "2022-07-19",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "19/7/2022",
+          "normalized": "2022-07-19"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0028",
+      "pdfSha256": "95549ca977f9cb35d3e2829db731e6c2de26e1eaea96892332b082bad68bf71f",
+      "field": "endDate",
+      "expected": "2022-07-17",
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "17/7/2022",
+          "normalized": "2022-07-17"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0028",
+      "pdfSha256": "95549ca977f9cb35d3e2829db731e6c2de26e1eaea96892332b082bad68bf71f",
+      "field": "grossEarnings",
+      "expected": 6063.45,
+      "actual": null,
+      "status": "UNREADABLE",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "$6,063.45",
+          "normalized": 6063.45
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNREADABLE",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0028",
+      "pdfSha256": "95549ca977f9cb35d3e2829db731e6c2de26e1eaea96892332b082bad68bf71f",
+      "field": "netPay",
+      "expected": 4311.45,
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "$4,311.45",
+          "normalized": 4311.45
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0029",
+      "pdfSha256": "95549ca977f9cb35d3e2829db731e6c2de26e1eaea96892332b082bad68bf71f",
+      "field": "payDate",
+      "expected": "2022-07-19",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "19/7/2022",
+          "normalized": "2022-07-19"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0029",
+      "pdfSha256": "95549ca977f9cb35d3e2829db731e6c2de26e1eaea96892332b082bad68bf71f",
+      "field": "endDate",
+      "expected": "2022-07-17",
+      "actual": null,
+      "status": "MISSING",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "17/7/2022",
+          "normalized": "2022-07-17"
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_MISSING",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0029",
+      "pdfSha256": "95549ca977f9cb35d3e2829db731e6c2de26e1eaea96892332b082bad68bf71f",
+      "field": "grossEarnings",
+      "expected": 6063.45,
+      "actual": null,
+      "status": "UNREADABLE",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "$6,063.45",
+          "normalized": 6063.45
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNREADABLE",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    },
+    {
+      "document": "validation-0029",
+      "pdfSha256": "95549ca977f9cb35d3e2829db731e6c2de26e1eaea96892332b082bad68bf71f",
+      "field": "netPay",
+      "expected": 4311.45,
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "httpStatus": 200,
+      "sourceAnnotationEvidence": [
+        {
+          "text": "$4,311.45",
+          "normalized": 4311.45
+        }
+      ],
+      "candidateEvidence": null,
+      "rootCause": "UNRESOLVED_UNSUPPORTED",
+      "causeConfidence": "OUTCOME_ONLY",
+      "abstentionCorrect": null,
+      "generalizableFix": null,
+      "regressionReference": null
+    }
+  ]
+}

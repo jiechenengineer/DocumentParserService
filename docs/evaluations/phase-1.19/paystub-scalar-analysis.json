@@ -1,0 +1,790 @@
+{
+  "evaluation": "Phase 1.19 frozen-parser paystub scalar exact-match audit",
+  "parserCommit": "0670b8cd5e17142f44ecd447e3674b831edf3dd9",
+  "dataset": "four VERIFIED_GROUND_TRUTH synthetic starter-pack paystub labels",
+  "comparisonCount": 40,
+  "exactMatches": 20,
+  "mismatches": 20,
+  "exactMatchAccuracy": 0.5,
+  "mismatchStatusCounts": {
+    "MISSING": 14,
+    "UNSUPPORTED": 6
+  },
+  "mismatchClassificationCounts": {
+    "INCORRECT_EXTRACTION_OMISSION_OR_ABSTENTION": 20,
+    "INCORRECT_NORMALIZATION": 0,
+    "FORMATTING_ONLY": 0,
+    "ROUNDING_OR_PRECISION": 0,
+    "GROUND_TRUTH_AMBIGUITY": 0,
+    "EVALUATION_MATCHING_DEFECT": 0,
+    "UNKNOWN": 0
+  },
+  "method": "Exact typed JSON value equality, one label scalar per mapped API scalar. Null, MISSING, or UNSUPPORTED never counts as a match. No normalization was added during this audit. Ground truth was previously source-checked against original PDFs; source quotes below are direct visual/OCR evidence, not parser output used as ground truth.",
+  "limitations": [
+    "Synthetic development data, previously exposed to development/evaluation; not independent external validation.",
+    "Visual review was not independently signed off by a second reviewer.",
+    "Some page evidence is OCR text corroborated by direct PDF visual inspection; sourceId absent when Docling did not expose the text."
+  ],
+  "comparisons": [
+    {
+      "documentId": "paystub_03",
+      "field": "employer.name",
+      "apiField": "employerName",
+      "expectedValue": "Coastal Health Partners",
+      "actualValue": null,
+      "actualStatus": "MISSING",
+      "exactMatch": false,
+      "difference": "Expected source value was not returned (actual null).",
+      "mismatchClass": "INCORRECT_EXTRACTION_OMISSION_OR_ABSTENTION",
+      "diagnosticReason": "NO_CANDIDATE",
+      "candidateCount": 0,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Coastal Health Partners (top employer block; Docling source #/texts/0).",
+        "sourceId": null,
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_03",
+      "field": "employer.address",
+      "apiField": "employerAddress",
+      "expectedValue": "12 Ocean Ave, Portland, ME 04102",
+      "actualValue": null,
+      "actualStatus": "MISSING",
+      "exactMatch": false,
+      "difference": "Expected source value was not returned (actual null).",
+      "mismatchClass": "INCORRECT_EXTRACTION_OMISSION_OR_ABSTENTION",
+      "diagnosticReason": "NO_CANDIDATE",
+      "candidateCount": 0,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "12 Ocean Ave, Portland, ME 04102 (employer block, visually legible on page 1).",
+        "sourceId": null,
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_03",
+      "field": "employee_name",
+      "apiField": "employeeName",
+      "expectedValue": "Jane Jones",
+      "actualValue": "Jane Jones",
+      "actualStatus": "EXTRACTED",
+      "exactMatch": true,
+      "difference": null,
+      "mismatchClass": null,
+      "diagnosticReason": null,
+      "candidateCount": 4,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Employee Jane Jones Address 679 Congress St, Augusta, ME 04330 Pay Period 2026-07-30 to 2026-08-28",
+        "sourceId": "#/tables/0/data/table_cells/0",
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_03",
+      "field": "pay_period.start_date",
+      "apiField": "startDate",
+      "expectedValue": "2026-07-30",
+      "actualValue": "2026-07-30",
+      "actualStatus": "EXTRACTED",
+      "exactMatch": true,
+      "difference": null,
+      "mismatchClass": null,
+      "diagnosticReason": null,
+      "candidateCount": 1,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Employee Jane Jones Address 679 Congress St, Augusta, ME 04330 Pay Period 2026-07-30 to 2026-08-28",
+        "sourceId": "#/tables/0/data/table_cells/0",
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_03",
+      "field": "pay_period.end_date",
+      "apiField": "endDate",
+      "expectedValue": "2026-08-28",
+      "actualValue": "2026-08-28",
+      "actualStatus": "EXTRACTED",
+      "exactMatch": true,
+      "difference": null,
+      "mismatchClass": null,
+      "diagnosticReason": null,
+      "candidateCount": 1,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Employee Jane Jones Address 679 Congress St, Augusta, ME 04330 Pay Period 2026-07-30 to 2026-08-28",
+        "sourceId": "#/tables/0/data/table_cells/0",
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_03",
+      "field": "pay_period.pay_date",
+      "apiField": "payDate",
+      "expectedValue": "2026-09-02",
+      "actualValue": null,
+      "actualStatus": "UNSUPPORTED",
+      "exactMatch": false,
+      "difference": "Expected source value was not returned (actual null).",
+      "mismatchClass": "INCORRECT_EXTRACTION_OMISSION_OR_ABSTENTION",
+      "diagnosticReason": "NO_SUPPORTED_CANDIDATE",
+      "candidateCount": 8,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Pay Date 2026-09-02 Check No. 166233 (OCR/page text); diagnostics rejected available proposals as invalid date candidates.",
+        "sourceId": "#/tables/0/data/table_cells/0",
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_03",
+      "field": "pay_period.pay_frequency",
+      "apiField": "payFrequency",
+      "expectedValue": "monthly",
+      "actualValue": null,
+      "actualStatus": "MISSING",
+      "exactMatch": false,
+      "difference": "Expected source value was not returned (actual null).",
+      "mismatchClass": "INCORRECT_EXTRACTION_OMISSION_OR_ABSTENTION",
+      "diagnosticReason": "NO_CANDIDATE",
+      "candidateCount": 0,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Pay Period 2026-07-30 to 2026-08-28 Pay Frequency monthly (page 1 OCR).",
+        "sourceId": null,
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_03",
+      "field": "pay_period.gross_earnings",
+      "apiField": "grossEarnings",
+      "expectedValue": 5168.78,
+      "actualValue": 5168.78,
+      "actualStatus": "EXTRACTED",
+      "exactMatch": true,
+      "difference": null,
+      "mismatchClass": null,
+      "diagnosticReason": null,
+      "candidateCount": 1,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "5168.78",
+        "sourceId": "#/tables/0/data/table_cells/11",
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_03",
+      "field": "pay_period.gross_earnings_ytd",
+      "apiField": "grossEarningsYtd",
+      "expectedValue": 41350.24,
+      "actualValue": 41350.24,
+      "actualStatus": "EXTRACTED",
+      "exactMatch": true,
+      "difference": null,
+      "mismatchClass": null,
+      "diagnosticReason": null,
+      "candidateCount": 1,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "41350.24",
+        "sourceId": "#/tables/0/data/table_cells/12",
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_03",
+      "field": "pay_period.net_pay",
+      "apiField": "netPay",
+      "expectedValue": 4289.55,
+      "actualValue": null,
+      "actualStatus": "UNSUPPORTED",
+      "exactMatch": false,
+      "difference": "Expected source value was not returned (actual null); numeric delta not applicable.",
+      "mismatchClass": "INCORRECT_EXTRACTION_OMISSION_OR_ABSTENTION",
+      "diagnosticReason": "NO_SUPPORTED_CANDIDATE",
+      "candidateCount": 1,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Net Pay 4289.55 34316.40; source table cells #/tables/0/data/table_cells/41 and /42.",
+        "sourceId": "#/texts/1",
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_04",
+      "field": "employer.name",
+      "apiField": "employerName",
+      "expectedValue": "Acme Corp",
+      "actualValue": null,
+      "actualStatus": "MISSING",
+      "exactMatch": false,
+      "difference": "Expected source value was not returned (actual null).",
+      "mismatchClass": "INCORRECT_EXTRACTION_OMISSION_OR_ABSTENTION",
+      "diagnosticReason": "NO_CANDIDATE",
+      "candidateCount": 0,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Acme Corp (top employer block; visible on page 1).",
+        "sourceId": null,
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_04",
+      "field": "employer.address",
+      "apiField": "employerAddress",
+      "expectedValue": "123 Main St, Portland, ME 04101",
+      "actualValue": null,
+      "actualStatus": "MISSING",
+      "exactMatch": false,
+      "difference": "Expected source value was not returned (actual null).",
+      "mismatchClass": "INCORRECT_EXTRACTION_OMISSION_OR_ABSTENTION",
+      "diagnosticReason": "NO_CANDIDATE",
+      "candidateCount": 0,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "123 Main St, Portland, ME 04101 (top employer block; visible on page 1).",
+        "sourceId": null,
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_04",
+      "field": "employee_name",
+      "apiField": "employeeName",
+      "expectedValue": "Jane Smith",
+      "actualValue": "Jane Smith",
+      "actualStatus": "EXTRACTED",
+      "exactMatch": true,
+      "difference": null,
+      "mismatchClass": null,
+      "diagnosticReason": null,
+      "candidateCount": 12,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Employee Jane Smith Address 680 Sherman St, Augusta, ME 04330",
+        "sourceId": "#/tables/0/data/table_cells/0",
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_04",
+      "field": "pay_period.start_date",
+      "apiField": "startDate",
+      "expectedValue": "2026-03-26",
+      "actualValue": null,
+      "actualStatus": "MISSING",
+      "exactMatch": false,
+      "difference": "Expected source value was not returned (actual null).",
+      "mismatchClass": "INCORRECT_EXTRACTION_OMISSION_OR_ABSTENTION",
+      "diagnosticReason": "NO_CANDIDATE",
+      "candidateCount": 0,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Pay Period 2026-03-26 to 2026-04-01 (OCR page 1; not retained as a candidate by Docling).",
+        "sourceId": null,
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_04",
+      "field": "pay_period.end_date",
+      "apiField": "endDate",
+      "expectedValue": "2026-04-01",
+      "actualValue": null,
+      "actualStatus": "MISSING",
+      "exactMatch": false,
+      "difference": "Expected source value was not returned (actual null).",
+      "mismatchClass": "INCORRECT_EXTRACTION_OMISSION_OR_ABSTENTION",
+      "diagnosticReason": "NO_CANDIDATE",
+      "candidateCount": 0,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Pay Period 2026-03-26 to 2026-04-01 (OCR page 1; not retained as a candidate by Docling).",
+        "sourceId": null,
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_04",
+      "field": "pay_period.pay_date",
+      "apiField": "payDate",
+      "expectedValue": "2026-04-06",
+      "actualValue": null,
+      "actualStatus": "MISSING",
+      "exactMatch": false,
+      "difference": "Expected source value was not returned (actual null).",
+      "mismatchClass": "INCORRECT_EXTRACTION_OMISSION_OR_ABSTENTION",
+      "diagnosticReason": "NO_CANDIDATE",
+      "candidateCount": 0,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Pay Date 2026-04-06 Check No. 981029 (OCR page 1).",
+        "sourceId": null,
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_04",
+      "field": "pay_period.pay_frequency",
+      "apiField": "payFrequency",
+      "expectedValue": "weekly",
+      "actualValue": null,
+      "actualStatus": "MISSING",
+      "exactMatch": false,
+      "difference": "Expected source value was not returned (actual null).",
+      "mismatchClass": "INCORRECT_EXTRACTION_OMISSION_OR_ABSTENTION",
+      "diagnosticReason": "NO_CANDIDATE",
+      "candidateCount": 0,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Pay Frequency weekly (OCR page 1).",
+        "sourceId": null,
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_04",
+      "field": "pay_period.gross_earnings",
+      "apiField": "grossEarnings",
+      "expectedValue": 1671.75,
+      "actualValue": 1671.75,
+      "actualStatus": "EXTRACTED",
+      "exactMatch": true,
+      "difference": null,
+      "mismatchClass": null,
+      "diagnosticReason": null,
+      "candidateCount": 1,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "1671.75",
+        "sourceId": "#/tables/0/data/table_cells/11",
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_04",
+      "field": "pay_period.gross_earnings_ytd",
+      "apiField": "grossEarningsYtd",
+      "expectedValue": 21732.75,
+      "actualValue": 21732.75,
+      "actualStatus": "EXTRACTED",
+      "exactMatch": true,
+      "difference": null,
+      "mismatchClass": null,
+      "diagnosticReason": null,
+      "candidateCount": 1,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "21732.75",
+        "sourceId": "#/tables/0/data/table_cells/12",
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_04",
+      "field": "pay_period.net_pay",
+      "apiField": "netPay",
+      "expectedValue": 1324.62,
+      "actualValue": null,
+      "actualStatus": "UNSUPPORTED",
+      "exactMatch": false,
+      "difference": "Expected source value was not returned (actual null); numeric delta not applicable.",
+      "mismatchClass": "INCORRECT_EXTRACTION_OMISSION_OR_ABSTENTION",
+      "diagnosticReason": "NO_SUPPORTED_CANDIDATE",
+      "candidateCount": 1,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Net Pay row amount 1324.62 (table cells #/tables/0/data/table_cells/40-41; diagnostic candidate was unrelated disclaimer).",
+        "sourceId": "#/texts/1",
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_05",
+      "field": "employer.name",
+      "apiField": "employerName",
+      "expectedValue": "Acme Corp",
+      "actualValue": null,
+      "actualStatus": "MISSING",
+      "exactMatch": false,
+      "difference": "Expected source value was not returned (actual null).",
+      "mismatchClass": "INCORRECT_EXTRACTION_OMISSION_OR_ABSTENTION",
+      "diagnosticReason": "NO_CANDIDATE",
+      "candidateCount": 0,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Acme Corp (page 1 employer block; Docling source #/texts/0 or #/texts/6).",
+        "sourceId": null,
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_05",
+      "field": "employer.address",
+      "apiField": "employerAddress",
+      "expectedValue": "123 Main St, Portland, ME 04101",
+      "actualValue": null,
+      "actualStatus": "UNSUPPORTED",
+      "exactMatch": false,
+      "difference": "Expected source value was not returned (actual null).",
+      "mismatchClass": "INCORRECT_EXTRACTION_OMISSION_OR_ABSTENTION",
+      "diagnosticReason": "NO_SUPPORTED_CANDIDATE",
+      "candidateCount": 3,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "123 Main St, Portland, ME 04101 (page 1; candidates at #/texts/1 and #/texts/7 rejected NO_LAYOUT_LABEL).",
+        "sourceId": "#/texts/1",
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_05",
+      "field": "employee_name",
+      "apiField": "employeeName",
+      "expectedValue": "Jane Doe",
+      "actualValue": "Jane Doe",
+      "actualStatus": "EXTRACTED",
+      "exactMatch": true,
+      "difference": null,
+      "mismatchClass": null,
+      "diagnosticReason": null,
+      "candidateCount": 4,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Jane Doe",
+        "sourceId": "#/texts/9",
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_05",
+      "field": "pay_period.start_date",
+      "apiField": "startDate",
+      "expectedValue": "2026-05-31",
+      "actualValue": "2026-05-31",
+      "actualStatus": "EXTRACTED",
+      "exactMatch": true,
+      "difference": null,
+      "mismatchClass": null,
+      "diagnosticReason": null,
+      "candidateCount": 1,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Pay Period: 2026-05-31 2026-06-14 date: 2026-06-19 Frequency: semi-monthly Pay Pay",
+        "sourceId": "#/texts/24",
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_05",
+      "field": "pay_period.end_date",
+      "apiField": "endDate",
+      "expectedValue": "2026-06-14",
+      "actualValue": "2026-06-14",
+      "actualStatus": "EXTRACTED",
+      "exactMatch": true,
+      "difference": null,
+      "mismatchClass": null,
+      "diagnosticReason": null,
+      "candidateCount": 1,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Pay Period: 2026-05-31 2026-06-14 date: 2026-06-19 Frequency: semi-monthly Pay Pay",
+        "sourceId": "#/texts/24",
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_05",
+      "field": "pay_period.pay_date",
+      "apiField": "payDate",
+      "expectedValue": "2026-06-19",
+      "actualValue": "2026-06-19",
+      "actualStatus": "EXTRACTED",
+      "exactMatch": true,
+      "difference": null,
+      "mismatchClass": null,
+      "diagnosticReason": null,
+      "candidateCount": 6,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Pay Period: 2026-05-31 2026-06-14 date: 2026-06-19 Frequency: semi-monthly Pay Pay",
+        "sourceId": "#/texts/24",
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_05",
+      "field": "pay_period.pay_frequency",
+      "apiField": "payFrequency",
+      "expectedValue": "semi-monthly",
+      "actualValue": "semi-monthly",
+      "actualStatus": "EXTRACTED",
+      "exactMatch": true,
+      "difference": null,
+      "mismatchClass": null,
+      "diagnosticReason": null,
+      "candidateCount": 1,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Pay Period: 2026-05-31 2026-06-14 date: 2026-06-19 Frequency: semi-monthly Pay Pay",
+        "sourceId": "#/texts/24",
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_05",
+      "field": "pay_period.gross_earnings",
+      "apiField": "grossEarnings",
+      "expectedValue": 3282.72,
+      "actualValue": 3282.72,
+      "actualStatus": "EXTRACTED",
+      "exactMatch": true,
+      "difference": null,
+      "mismatchClass": null,
+      "diagnosticReason": null,
+      "candidateCount": 1,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "$ 3282.72",
+        "sourceId": "#/tables/1/data/table_cells/14",
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_05",
+      "field": "pay_period.gross_earnings_ytd",
+      "apiField": "grossEarningsYtd",
+      "expectedValue": 36109.92,
+      "actualValue": null,
+      "actualStatus": "UNSUPPORTED",
+      "exactMatch": false,
+      "difference": "Expected source value was not returned (actual null); numeric delta not applicable.",
+      "mismatchClass": "INCORRECT_EXTRACTION_OMISSION_OR_ABSTENTION",
+      "diagnosticReason": "CONFLICTING_SUPPORTED_CANDIDATES",
+      "candidateCount": 2,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Gross Pay YTD 36109.92 at #/tables/1/data/table_cells/15. Competing 17.43 is Loan Amt Paid at cell 17; source layout distinguishes the columns/rows.",
+        "sourceId": "#/tables/1/data/table_cells/15",
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_05",
+      "field": "pay_period.net_pay",
+      "apiField": "netPay",
+      "expectedValue": 2428.69,
+      "actualValue": null,
+      "actualStatus": "MISSING",
+      "exactMatch": false,
+      "difference": "Expected source value was not returned (actual null); numeric delta not applicable.",
+      "mismatchClass": "INCORRECT_EXTRACTION_OMISSION_OR_ABSTENTION",
+      "diagnosticReason": "NO_CANDIDATE",
+      "candidateCount": 0,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Net $ 2428.69 Pay and check stub $2,428.69 are visible on page 1.",
+        "sourceId": null,
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_06",
+      "field": "employer.name",
+      "apiField": "employerName",
+      "expectedValue": "Northeast Grocers Inc",
+      "actualValue": null,
+      "actualStatus": "MISSING",
+      "exactMatch": false,
+      "difference": "Expected source value was not returned (actual null).",
+      "mismatchClass": "INCORRECT_EXTRACTION_OMISSION_OR_ABSTENTION",
+      "diagnosticReason": "NO_CANDIDATE",
+      "candidateCount": 0,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Northeast Grocers Inc (top employer block; Docling source #/texts/0).",
+        "sourceId": null,
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_06",
+      "field": "employer.address",
+      "apiField": "employerAddress",
+      "expectedValue": "48 Harbor Rd, Bangor, ME 04401",
+      "actualValue": null,
+      "actualStatus": "UNSUPPORTED",
+      "exactMatch": false,
+      "difference": "Expected source value was not returned (actual null).",
+      "mismatchClass": "INCORRECT_EXTRACTION_OMISSION_OR_ABSTENTION",
+      "diagnosticReason": "NO_SUPPORTED_CANDIDATE",
+      "candidateCount": 1,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "48 Harbor Rd, Bangor, ME 04401 (page 1; candidate #/texts/1 rejected NO_LAYOUT_LABEL).",
+        "sourceId": "#/texts/1",
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_06",
+      "field": "employee_name",
+      "apiField": "employeeName",
+      "expectedValue": "Linda Doe",
+      "actualValue": "Linda Doe",
+      "actualStatus": "EXTRACTED",
+      "exactMatch": true,
+      "difference": null,
+      "mismatchClass": null,
+      "diagnosticReason": null,
+      "candidateCount": 1,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Linda Doe",
+        "sourceId": "#/texts/4",
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_06",
+      "field": "pay_period.start_date",
+      "apiField": "startDate",
+      "expectedValue": "2026-07-02",
+      "actualValue": null,
+      "actualStatus": "MISSING",
+      "exactMatch": false,
+      "difference": "Expected source value was not returned (actual null).",
+      "mismatchClass": "INCORRECT_EXTRACTION_OMISSION_OR_ABSTENTION",
+      "diagnosticReason": "NO_CANDIDATE",
+      "candidateCount": 0,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Pay Period 2026-07-02 to 2026-07-15; source #/texts/37 contains the date range.",
+        "sourceId": null,
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_06",
+      "field": "pay_period.end_date",
+      "apiField": "endDate",
+      "expectedValue": "2026-07-15",
+      "actualValue": null,
+      "actualStatus": "MISSING",
+      "exactMatch": false,
+      "difference": "Expected source value was not returned (actual null).",
+      "mismatchClass": "INCORRECT_EXTRACTION_OMISSION_OR_ABSTENTION",
+      "diagnosticReason": "NO_CANDIDATE",
+      "candidateCount": 0,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Pay Period 2026-07-02 to 2026-07-15; source #/texts/37 contains the date range.",
+        "sourceId": null,
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_06",
+      "field": "pay_period.pay_date",
+      "apiField": "payDate",
+      "expectedValue": "2026-07-20",
+      "actualValue": "2026-07-20",
+      "actualStatus": "EXTRACTED",
+      "exactMatch": true,
+      "difference": null,
+      "mismatchClass": null,
+      "diagnosticReason": null,
+      "candidateCount": 1,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "2026-07-20",
+        "sourceId": "#/texts/38",
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_06",
+      "field": "pay_period.pay_frequency",
+      "apiField": "payFrequency",
+      "expectedValue": "bi-weekly",
+      "actualValue": "bi-weekly",
+      "actualStatus": "EXTRACTED",
+      "exactMatch": true,
+      "difference": null,
+      "mismatchClass": null,
+      "diagnosticReason": null,
+      "candidateCount": 11,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "Pay Frequency bi-weekly",
+        "sourceId": "#/texts/19",
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_06",
+      "field": "pay_period.gross_earnings",
+      "apiField": "grossEarnings",
+      "expectedValue": 2735.73,
+      "actualValue": 2735.73,
+      "actualStatus": "EXTRACTED",
+      "exactMatch": true,
+      "difference": null,
+      "mismatchClass": null,
+      "diagnosticReason": null,
+      "candidateCount": 2,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "2735.73",
+        "sourceId": "#/tables/0/data/table_cells/3",
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_06",
+      "field": "pay_period.gross_earnings_ytd",
+      "apiField": "grossEarningsYtd",
+      "expectedValue": 38300.22,
+      "actualValue": 38300.22,
+      "actualStatus": "EXTRACTED",
+      "exactMatch": true,
+      "difference": null,
+      "mismatchClass": null,
+      "diagnosticReason": null,
+      "candidateCount": 2,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "38300.22",
+        "sourceId": "#/tables/0/data/table_cells/4",
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    },
+    {
+      "documentId": "paystub_06",
+      "field": "pay_period.net_pay",
+      "apiField": "netPay",
+      "expectedValue": 2532.73,
+      "actualValue": 2532.73,
+      "actualStatus": "EXTRACTED",
+      "exactMatch": true,
+      "difference": null,
+      "mismatchClass": null,
+      "diagnosticReason": null,
+      "candidateCount": 1,
+      "supportingEvidence": {
+        "page": 1,
+        "quote": "2532.73",
+        "sourceId": "#/tables/0/data/table_cells/9",
+        "evidenceOrigin": "Frozen run diagnostic when present; otherwise direct visual inspection of original PDF page 1."
+      }
+    }
+  ]
+}

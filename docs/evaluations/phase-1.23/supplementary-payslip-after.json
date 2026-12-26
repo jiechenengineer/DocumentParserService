@@ -1,0 +1,4297 @@
+{
+  "scope": "Previously exposed validation split; development evidence only",
+  "documents": 30,
+  "fields": 89,
+  "outcomes": {
+    "PROCESSING_FAILED": 3,
+    "WITHHELD": 57,
+    "CORRECT": 29
+  },
+  "byField": {
+    "startDate": {
+      "PROCESSING_FAILED": 1,
+      "WITHHELD": 6,
+      "CORRECT": 1
+    },
+    "grossEarnings": {
+      "PROCESSING_FAILED": 1,
+      "WITHHELD": 14,
+      "CORRECT": 4
+    },
+    "netPay": {
+      "PROCESSING_FAILED": 1,
+      "WITHHELD": 20,
+      "CORRECT": 4
+    },
+    "endDate": {
+      "WITHHELD": 11,
+      "CORRECT": 7
+    },
+    "payDate": {
+      "WITHHELD": 6,
+      "CORRECT": 13
+    }
+  },
+  "results": [
+    {
+      "id": "validation-0000",
+      "sha256": "3a79f9fe25cb85aa0a16a692a12c5f1eb12fd0855e014883506cff019402ac5d",
+      "httpStatus": 422,
+      "documentType": null,
+      "documentId": "6aadde96-76c1-41d9-a557-aea54e7926f0",
+      "unscoredAcceptedFields": {},
+      "fields": {
+        "startDate": {
+          "expected": "2020-12-26",
+          "actual": null,
+          "status": null,
+          "outcome": "PROCESSING_FAILED",
+          "diagnostic": {
+            "reason": "PROCESSING_INCOMPLETE",
+            "status": "NOT_EVALUATED",
+            "field": "startDate",
+            "candidates": []
+          }
+        },
+        "grossEarnings": {
+          "expected": 4722.8,
+          "actual": null,
+          "status": null,
+          "outcome": "PROCESSING_FAILED",
+          "diagnostic": {
+            "reason": "PROCESSING_INCOMPLETE",
+            "status": "NOT_EVALUATED",
+            "field": "grossEarnings",
+            "candidates": []
+          }
+        },
+        "netPay": {
+          "expected": 3452.8,
+          "actual": null,
+          "status": null,
+          "outcome": "PROCESSING_FAILED",
+          "diagnostic": {
+            "reason": "PROCESSING_INCOMPLETE",
+            "status": "NOT_EVALUATED",
+            "field": "netPay",
+            "candidates": []
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-0001",
+      "sha256": "ebe7610ef01e89c498ae07e636717c349baff7fb69fb78f3499d77f8f704dc17",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "55568e1d-4080-4b61-9c2b-430e2e3421e4",
+      "unscoredAcceptedFields": {},
+      "fields": {
+        "endDate": {
+          "expected": "2021-01-22",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "endDate",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        },
+        "grossEarnings": {
+          "expected": 432.5,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "grossEarnings",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        },
+        "netPay": {
+          "expected": 3208.8,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "netPay",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        },
+        "payDate": {
+          "expected": "2021-01-22",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "payDate",
+            "candidates": [
+              {
+                "rawValue": "22-JAN-2021",
+                "normalizedValue": "2021-01-22",
+                "sourceId": "#/tables/0/data/table_cells/2",
+                "page": 1,
+                "sourceText": "Step",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "O9-JAN-2021",
+                "normalizedValue": null,
+                "sourceId": "#/tables/0/data/table_cells/3",
+                "page": 1,
+                "sourceText": "as",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "22-JAN-2021",
+                "normalizedValue": "2021-01-22",
+                "sourceId": "#/tables/0/data/table_cells/2",
+                "page": 1,
+                "sourceText": "Step",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "22-JAN-2021",
+                "normalizedValue": "2021-01-22",
+                "sourceId": "#/tables/0/data/table_cells/4",
+                "page": 1,
+                "sourceText": "Teaciers:",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "22-JAN-2021",
+                "normalizedValue": "2021-01-22",
+                "sourceId": "#/tables/0/data/table_cells/5",
+                "page": 1,
+                "sourceText": "Awara) Non- Middeleader Tier 2",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "22-JAN-2021",
+                "normalizedValue": "2021-01-22",
+                "sourceId": "#/tables/0/data/table_cells/6",
+                "page": 1,
+                "sourceText": "PAY STIMIMIATY",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "22-JAN-2021",
+                "normalizedValue": "2021-01-22",
+                "sourceId": "#/tables/0/data/table_cells/7",
+                "page": 1,
+                "sourceText": "Current PayTotals-",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "22-JAN-2021",
+                "normalizedValue": "2021-01-22",
+                "sourceId": "#/tables/0/data/table_cells/8",
+                "page": 1,
+                "sourceText": "Yiu! Pay Tota's.",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "22-JAN-2021",
+                "normalizedValue": "2021-01-22",
+                "sourceId": "#/tables/0/data/table_cells/9",
+                "page": 1,
+                "sourceText": "Tota' Payments:",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "22-JAN-2021",
+                "normalizedValue": "2021-01-22",
+                "sourceId": "#/tables/0/data/table_cells/10",
+                "page": 1,
+                "sourceText": "$432.50",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              }
+            ],
+            "status": "UNSUPPORTED",
+            "mappedValue": null,
+            "reason": "NO_SUPPORTED_CANDIDATE"
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-0002",
+      "sha256": "599e79b79a1ec54680cf7042595f5db585b20a4816e29175746a84048780f643",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "01c81d35-b567-4cab-b9be-6497664b6e22",
+      "unscoredAcceptedFields": {},
+      "fields": {
+        "startDate": {
+          "expected": "2021-01-23",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "startDate",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        },
+        "netPay": {
+          "expected": 3208.8,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "netPay",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        },
+        "payDate": {
+          "expected": "2021-02-05",
+          "actual": "2021-02-05",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "payDate",
+            "candidates": [
+              {
+                "rawValue": "05-FEB-2021",
+                "normalizedValue": "2021-02-05",
+                "sourceId": "#/texts/6",
+                "page": 1,
+                "sourceText": "Cd)",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "23-JAN-2021",
+                "normalizedValue": "2021-01-23",
+                "sourceId": "#/texts/7",
+                "page": 1,
+                "sourceText": "05-FEB-2021",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "05-FEB-2021",
+                "normalizedValue": "2021-02-05",
+                "sourceId": "#/texts/8",
+                "page": 1,
+                "sourceText": "23-JAN-2021 05-FEB-2021 To",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "NO_EXPLICIT_LABEL",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "NO_EXPLICIT_LABEL",
+                "ocr": null
+              },
+              {
+                "rawValue": "23-JAN-2021",
+                "normalizedValue": "2021-01-23",
+                "sourceId": "#/texts/9",
+                "page": 1,
+                "sourceText": "}",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "05-FEB-2021",
+                "normalizedValue": "2021-02-05",
+                "sourceId": "#/texts/10",
+                "page": 1,
+                "sourceText": "i",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "23-JAN-2021",
+                "normalizedValue": "2021-01-23",
+                "sourceId": "#/texts/11",
+                "page": 1,
+                "sourceText": ";",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "05-FEB-2021",
+                "normalizedValue": "2021-02-05",
+                "sourceId": "#/texts/12",
+                "page": 1,
+                "sourceText": "|",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "23-JAN-2021",
+                "normalizedValue": "2021-01-23",
+                "sourceId": "#/texts/13",
+                "page": 1,
+                "sourceText": "Employee",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "05-FEB-2021",
+                "normalizedValue": "2021-02-05",
+                "sourceId": "#/texts/14",
+                "page": 1,
+                "sourceText": "Cd)",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "23-JAN-2021",
+                "normalizedValue": "2021-01-23",
+                "sourceId": "#/texts/15",
+                "page": 1,
+                "sourceText": "|",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "05-FEB-2021",
+                "normalizedValue": "2021-02-05",
+                "sourceId": "#/texts/1",
+                "page": 1,
+                "sourceText": "<",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "23-JAN-2021",
+                "normalizedValue": "2021-01-23",
+                "sourceId": "#/texts/2",
+                "page": 1,
+                "sourceText": "ee",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "05-FEB-2021",
+                "normalizedValue": "2021-02-05",
+                "sourceId": "#/texts/7",
+                "page": 1,
+                "sourceText": "05-FEB-2021",
+                "labelSourceId": "#/texts/3",
+                "labelSourceText": "Pay Date:",
+                "association": "LAYOUT_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": null
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": "2021-02-05",
+            "reason": null
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-0003",
+      "sha256": "7721eae1ddc6d809dc3d8fe97535a2743eb48c904334b8ee0f61a3eadb195f30",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "28b74670-409d-4a9e-a939-389f6f466834",
+      "unscoredAcceptedFields": {},
+      "fields": {
+        "startDate": {
+          "expected": "2021-02-06",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "startDate",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        },
+        "netPay": {
+          "expected": 3208.2,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "netPay",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        },
+        "payDate": {
+          "expected": "2021-02-19",
+          "actual": "2021-02-19",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "payDate",
+            "candidates": [
+              {
+                "rawValue": "06-FEB-2021 To 19-FEB-2021",
+                "normalizedValue": null,
+                "sourceId": "#/texts/3",
+                "page": 1,
+                "sourceText": "06-FEB-2021 To 19-FEB-2021",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "19-FEB-2021",
+                "normalizedValue": "2021-02-19",
+                "sourceId": "#/texts/5",
+                "page": 1,
+                "sourceText": "19-FEB-2021",
+                "labelSourceId": "#/texts/1",
+                "labelSourceText": "Pay Date:",
+                "association": "LAYOUT_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": null
+              },
+              {
+                "rawValue": "19-FEB-2021",
+                "normalizedValue": "2021-02-19",
+                "sourceId": "#/texts/5",
+                "page": 1,
+                "sourceText": "19-FEB-2021",
+                "labelSourceId": "#/texts/1",
+                "labelSourceText": "Pay Date:",
+                "association": "LAYOUT_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": null
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": "2021-02-19",
+            "reason": null
+          }
+        },
+        "endDate": {
+          "expected": "2021-02-19",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "endDate",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-0004",
+      "sha256": "80880299be7d31df680e10254fb727e45807b8e3f6d10ed863a299c0d093991c",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "1bd915fd-4480-4def-b238-055ea507d2cd",
+      "unscoredAcceptedFields": {},
+      "fields": {
+        "netPay": {
+          "expected": 3532.8,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "netPay",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-0005",
+      "sha256": "d027ba39a43d734a8e3b83a31fceb40c8b74d0519b5145ed9fea395942d41acb",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "01f0ea3d-b106-416c-b868-a9f943fd1844",
+      "unscoredAcceptedFields": {},
+      "fields": {
+        "netPay": {
+          "expected": 3532.9,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "netPay",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        },
+        "grossEarnings": {
+          "expected": 6332.6,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "grossEarnings",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-0006",
+      "sha256": "166634c10ce44684d201ce21977981439249e646dbefdcd17f1b36f571ae6743",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "83302924-6f7b-4fd1-9d03-b66f43da9cbf",
+      "unscoredAcceptedFields": {
+        "startDate": {
+          "value": "2020-07-20",
+          "status": "EXTRACTED",
+          "origin": "NORMALIZED",
+          "evidence": {
+            "sourceId": "#/texts/4",
+            "page": 1,
+            "quote": "Pay Period 20 Jul 2020to 02 Aug 2020"
+          },
+          "trustScore": null,
+          "grounding": 100.0,
+          "ocrAssessment": null
+        },
+        "endDate": {
+          "value": "2020-08-02",
+          "status": "EXTRACTED",
+          "origin": "NORMALIZED",
+          "evidence": {
+            "sourceId": "#/texts/4",
+            "page": 1,
+            "quote": "Pay Period 20 Jul 2020to 02 Aug 2020"
+          },
+          "trustScore": null,
+          "grounding": 100.0,
+          "ocrAssessment": null
+        }
+      },
+      "fields": {
+        "grossEarnings": {
+          "expected": 6332.6,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "grossEarnings",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        },
+        "netPay": {
+          "expected": 3532.84,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "netPay",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-0007",
+      "sha256": "f8a1ca69050696e6bd2e626a285f71eeecc08c403a4bffdb94448053e846cc15",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "15ba0d37-585e-4ff2-a1d1-c898cddc63aa",
+      "unscoredAcceptedFields": {},
+      "fields": {
+        "startDate": {
+          "expected": "2022-05-14",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "startDate",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        },
+        "endDate": {
+          "expected": "2022-05-27",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "endDate",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        },
+        "payDate": {
+          "expected": "2022-05-27",
+          "actual": "2022-05-27",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "payDate",
+            "candidates": [
+              {
+                "rawValue": "14/05/2022",
+                "normalizedValue": "2022-05-14",
+                "sourceId": "#/texts/11",
+                "page": 1,
+                "sourceText": "PaymentDetails",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "To 27/05/2022",
+                "normalizedValue": null,
+                "sourceId": "#/texts/16",
+                "page": 1,
+                "sourceText": "To 27/05/2022",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "27/05/2022",
+                "normalizedValue": "2022-05-27",
+                "sourceId": "#/texts/18",
+                "page": 1,
+                "sourceText": "27/05/2022",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "NO_LAYOUT_LABEL",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "NO_LAYOUT_LABEL",
+                "ocr": null
+              },
+              {
+                "rawValue": "14/05/2022",
+                "normalizedValue": "2022-05-14",
+                "sourceId": "#/texts/11",
+                "page": 1,
+                "sourceText": "PaymentDetails",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "To 27/05/2022",
+                "normalizedValue": null,
+                "sourceId": "#/texts/16",
+                "page": 1,
+                "sourceText": "To 27/05/2022",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "27/05/2022",
+                "normalizedValue": "2022-05-27",
+                "sourceId": "#/texts/18",
+                "page": 1,
+                "sourceText": "27/05/2022",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "NO_LAYOUT_LABEL",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "NO_LAYOUT_LABEL",
+                "ocr": null
+              },
+              {
+                "rawValue": "14/05/2022",
+                "normalizedValue": "2022-05-14",
+                "sourceId": "#/texts/11",
+                "page": 1,
+                "sourceText": "PaymentDetails",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "To 27/05/2022",
+                "normalizedValue": null,
+                "sourceId": "#/texts/16",
+                "page": 1,
+                "sourceText": "To 27/05/2022",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "27/05/2022",
+                "normalizedValue": "2022-05-27",
+                "sourceId": "#/texts/18",
+                "page": 1,
+                "sourceText": "27/05/2022",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "NO_LAYOUT_LABEL",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "NO_LAYOUT_LABEL",
+                "ocr": null
+              },
+              {
+                "rawValue": "14/05/2022",
+                "normalizedValue": "2022-05-14",
+                "sourceId": "#/texts/11",
+                "page": 1,
+                "sourceText": "PaymentDetails",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "To 27/05/2022",
+                "normalizedValue": null,
+                "sourceId": "#/texts/16",
+                "page": 1,
+                "sourceText": "To 27/05/2022",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "27/05/2022",
+                "normalizedValue": "2022-05-27",
+                "sourceId": "#/texts/18",
+                "page": 1,
+                "sourceText": "27/05/2022",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "NO_LAYOUT_LABEL",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "NO_LAYOUT_LABEL",
+                "ocr": null
+              },
+              {
+                "rawValue": "27/05/2022",
+                "normalizedValue": "2022-05-27",
+                "sourceId": "#/local_ocr/1/74",
+                "page": 1,
+                "sourceText": "27/05/2022",
+                "labelSourceId": "#/local_ocr/1/61",
+                "labelSourceText": "Payment Date",
+                "association": "LAYOUT_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": null
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": "2022-05-27",
+            "reason": null
+          }
+        },
+        "grossEarnings": {
+          "expected": 1605.68,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "grossEarnings",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        },
+        "netPay": {
+          "expected": 1175.68,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "netPay",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-0008",
+      "sha256": "2c19723d24ed5bbb430c6dcd8adbce24e550d9db8d3b16a89ef1bcfb4979a528",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "64b6dd1c-d6c3-4c50-a509-54a12ee72db7",
+      "unscoredAcceptedFields": {},
+      "fields": {
+        "startDate": {
+          "expected": "2022-04-30",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "startDate",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        },
+        "endDate": {
+          "expected": "2022-05-13",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "endDate",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        },
+        "payDate": {
+          "expected": "2022-05-13",
+          "actual": "2022-05-13",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "payDate",
+            "candidates": [
+              {
+                "rawValue": "707.10 29296.59",
+                "normalizedValue": null,
+                "sourceId": "#/texts/5",
+                "page": 1,
+                "sourceText": "707.10 29296.59",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "13/05/2022",
+                "normalizedValue": "2022-05-13",
+                "sourceId": "#/local_ocr/1/47",
+                "page": 1,
+                "sourceText": "13/05/2022",
+                "labelSourceId": "#/local_ocr/1/34",
+                "labelSourceText": "Payment Date",
+                "association": "LAYOUT_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": null
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": "2022-05-13",
+            "reason": null
+          }
+        },
+        "grossEarnings": {
+          "expected": 707.1,
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "grossEarnings",
+            "candidates": [
+              {
+                "rawValue": "707.10 29296.59",
+                "normalizedValue": null,
+                "sourceId": "#/texts/5",
+                "page": 1,
+                "sourceText": "707.10 29296.59",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": {
+                  "rawText": "707.10 29296.59",
+                  "normalizedValue": null,
+                  "verification": "NOT_CHECKED",
+                  "indicators": [
+                    "SEMANTIC_VALIDATION_FAILED"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/5"
+                }
+              },
+              {
+                "rawValue": "158.10",
+                "normalizedValue": 158.1,
+                "sourceId": "#/texts/6",
+                "page": 1,
+                "sourceText": "158.10",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "PAY_COLUMN_NOT_ESTABLISHED",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "PAY_COLUMN_NOT_ESTABLISHED",
+                "ocr": {
+                  "rawText": "158.10",
+                  "normalizedValue": 158.1,
+                  "verification": "NOT_CHECKED",
+                  "indicators": [
+                    "SEMANTIC_VALIDATION_FAILED"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/6"
+                }
+              },
+              {
+                "rawValue": "10400.10",
+                "normalizedValue": 10400.1,
+                "sourceId": "#/texts/7",
+                "page": 1,
+                "sourceText": "10400.10",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "PAY_COLUMN_NOT_ESTABLISHED",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "PAY_COLUMN_NOT_ESTABLISHED",
+                "ocr": {
+                  "rawText": "10400.10",
+                  "normalizedValue": 10400.1,
+                  "verification": "NOT_CHECKED",
+                  "indicators": [
+                    "SEMANTIC_VALIDATION_FAILED"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/7"
+                }
+              },
+              {
+                "rawValue": "10400.10",
+                "normalizedValue": 10400.1,
+                "sourceId": "#/texts/7",
+                "page": 1,
+                "sourceText": "10400.10",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "PAY_COLUMN_NOT_ESTABLISHED",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "PAY_COLUMN_NOT_ESTABLISHED",
+                "ocr": {
+                  "rawText": "10400.10",
+                  "normalizedValue": 10400.1,
+                  "verification": "NOT_CHECKED",
+                  "indicators": [
+                    "SEMANTIC_VALIDATION_FAILED"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/7"
+                }
+              },
+              {
+                "rawValue": "10400.10",
+                "normalizedValue": 10400.1,
+                "sourceId": "#/texts/7",
+                "page": 1,
+                "sourceText": "10400.10",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "PAY_COLUMN_NOT_ESTABLISHED",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "PAY_COLUMN_NOT_ESTABLISHED",
+                "ocr": {
+                  "rawText": "10400.10",
+                  "normalizedValue": 10400.1,
+                  "verification": "NOT_CHECKED",
+                  "indicators": [
+                    "SEMANTIC_VALIDATION_FAILED"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/7"
+                }
+              }
+            ],
+            "status": "UNSUPPORTED",
+            "mappedValue": null,
+            "reason": "NO_SUPPORTED_CANDIDATE"
+          }
+        },
+        "netPay": {
+          "expected": 549.1,
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "netPay",
+            "candidates": [
+              {
+                "rawValue": "707.10 29296.59",
+                "normalizedValue": null,
+                "sourceId": "#/texts/5",
+                "page": 1,
+                "sourceText": "707.10 29296.59",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": {
+                  "rawText": "707.10 29296.59",
+                  "normalizedValue": null,
+                  "verification": "NOT_CHECKED",
+                  "indicators": [
+                    "SEMANTIC_VALIDATION_FAILED"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/5"
+                }
+              },
+              {
+                "rawValue": "158.10",
+                "normalizedValue": 158.1,
+                "sourceId": "#/texts/6",
+                "page": 1,
+                "sourceText": "158.10",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "PAY_COLUMN_NOT_ESTABLISHED",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "PAY_COLUMN_NOT_ESTABLISHED",
+                "ocr": {
+                  "rawText": "158.10",
+                  "normalizedValue": 158.1,
+                  "verification": "NOT_CHECKED",
+                  "indicators": [
+                    "SEMANTIC_VALIDATION_FAILED"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/6"
+                }
+              },
+              {
+                "rawValue": "10400.10",
+                "normalizedValue": 10400.1,
+                "sourceId": "#/texts/7",
+                "page": 1,
+                "sourceText": "10400.10",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "PAY_COLUMN_NOT_ESTABLISHED",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "PAY_COLUMN_NOT_ESTABLISHED",
+                "ocr": {
+                  "rawText": "10400.10",
+                  "normalizedValue": 10400.1,
+                  "verification": "NOT_CHECKED",
+                  "indicators": [
+                    "SEMANTIC_VALIDATION_FAILED"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/7"
+                }
+              },
+              {
+                "rawValue": "10400.10",
+                "normalizedValue": 10400.1,
+                "sourceId": "#/texts/7",
+                "page": 1,
+                "sourceText": "10400.10",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "PAY_COLUMN_NOT_ESTABLISHED",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "PAY_COLUMN_NOT_ESTABLISHED",
+                "ocr": {
+                  "rawText": "10400.10",
+                  "normalizedValue": 10400.1,
+                  "verification": "NOT_CHECKED",
+                  "indicators": [
+                    "SEMANTIC_VALIDATION_FAILED"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/7"
+                }
+              },
+              {
+                "rawValue": "10400.10",
+                "normalizedValue": 10400.1,
+                "sourceId": "#/texts/7",
+                "page": 1,
+                "sourceText": "10400.10",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "PAY_COLUMN_NOT_ESTABLISHED",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "PAY_COLUMN_NOT_ESTABLISHED",
+                "ocr": {
+                  "rawText": "10400.10",
+                  "normalizedValue": 10400.1,
+                  "verification": "NOT_CHECKED",
+                  "indicators": [
+                    "SEMANTIC_VALIDATION_FAILED"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/7"
+                }
+              },
+              {
+                "rawValue": "10400.10",
+                "normalizedValue": 10400.1,
+                "sourceId": "#/texts/7",
+                "page": 1,
+                "sourceText": "10400.10",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "PAY_COLUMN_NOT_ESTABLISHED",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "PAY_COLUMN_NOT_ESTABLISHED",
+                "ocr": {
+                  "rawText": "10400.10",
+                  "normalizedValue": 10400.1,
+                  "verification": "NOT_CHECKED",
+                  "indicators": [
+                    "SEMANTIC_VALIDATION_FAILED"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/7"
+                }
+              }
+            ],
+            "status": "UNSUPPORTED",
+            "mappedValue": null,
+            "reason": "NO_SUPPORTED_CANDIDATE"
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-0009",
+      "sha256": "1371d705c274ff98a34393e6b13cf62e99be7311f9851ca10c789e6d032166e6",
+      "httpStatus": 422,
+      "documentType": null,
+      "documentId": "ccf1ad5e-63cb-4640-8323-9730b7da6648",
+      "unscoredAcceptedFields": {},
+      "fields": {}
+    },
+    {
+      "id": "validation-0010",
+      "sha256": "0dce4f52c37b3cd9f88248d9ffef06099cab0a419b3c5de7158251b3428830b2",
+      "httpStatus": 422,
+      "documentType": null,
+      "documentId": "8cd36f86-262c-4c39-b92f-b9c0355cc68c",
+      "unscoredAcceptedFields": {},
+      "fields": {}
+    },
+    {
+      "id": "validation-0011",
+      "sha256": "d2d23f0e799bd5a9bc75ce6dcc353368656a6659b2f7f374b833b9bed4ae054a",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "dfb5cca1-3598-4d90-8a9d-2f19c1cdb60f",
+      "unscoredAcceptedFields": {},
+      "fields": {
+        "grossEarnings": {
+          "expected": 14597.85,
+          "actual": 14597.85,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "grossEarnings",
+            "candidates": [
+              {
+                "rawValue": "$14,597.85",
+                "normalizedValue": 14597.85,
+                "sourceId": "#/tables/0/data/table_cells/22",
+                "page": 1,
+                "sourceText": "$14,597.85",
+                "labelSourceId": "#/tables/0/data/table_cells/21",
+                "labelSourceText": "Gross Pay",
+                "association": "NUMERIC_ROW_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": {
+                  "rawText": "$14,597.85",
+                  "normalizedValue": 14597.85,
+                  "verification": "VERIFIED",
+                  "indicators": [
+                    "PDF_TEXT_LAYER"
+                  ],
+                  "referenceText": "$14,597.85",
+                  "page": 1,
+                  "sourceId": "#/tables/0/data/table_cells/22"
+                }
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": 14597.85,
+            "reason": null
+          }
+        },
+        "netPay": {
+          "expected": 10147.85,
+          "actual": 10147.85,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "netPay",
+            "candidates": [
+              {
+                "rawValue": "$10,147.85",
+                "normalizedValue": 10147.85,
+                "sourceId": "#/tables/0/data/table_cells/30",
+                "page": 1,
+                "sourceText": "$10,147.85",
+                "labelSourceId": "#/tables/0/data/table_cells/29",
+                "labelSourceText": "Net Pay",
+                "association": "NUMERIC_ROW_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": {
+                  "rawText": "$10,147.85",
+                  "normalizedValue": 10147.85,
+                  "verification": "VERIFIED",
+                  "indicators": [
+                    "PDF_TEXT_LAYER"
+                  ],
+                  "referenceText": "$10,147.85",
+                  "page": 1,
+                  "sourceId": "#/tables/0/data/table_cells/30"
+                }
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": 10147.85,
+            "reason": null
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-0012",
+      "sha256": "53dad46afacf0aa64baa55a63182008ce1fdde3aadc3cb9c624610cfd64b3b13",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "14bfc373-744f-4f2a-bead-8fef43d31299",
+      "unscoredAcceptedFields": {},
+      "fields": {
+        "grossEarnings": {
+          "expected": 14597.85,
+          "actual": 14597.85,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "grossEarnings",
+            "candidates": [
+              {
+                "rawValue": "$14,597.85",
+                "normalizedValue": 14597.85,
+                "sourceId": "#/tables/0/data/table_cells/17",
+                "page": 1,
+                "sourceText": "$14,597.85",
+                "labelSourceId": "#/tables/0/data/table_cells/16",
+                "labelSourceText": "Gross Pay",
+                "association": "NUMERIC_ROW_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": {
+                  "rawText": "$14,597.85",
+                  "normalizedValue": 14597.85,
+                  "verification": "VERIFIED",
+                  "indicators": [
+                    "PDF_TEXT_LAYER"
+                  ],
+                  "referenceText": "$14,597.85",
+                  "page": 1,
+                  "sourceId": "#/tables/0/data/table_cells/17"
+                }
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": 14597.85,
+            "reason": null
+          }
+        },
+        "netPay": {
+          "expected": 10147.85,
+          "actual": 10147.85,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "netPay",
+            "candidates": [
+              {
+                "rawValue": "$10,147.85",
+                "normalizedValue": 10147.85,
+                "sourceId": "#/tables/0/data/table_cells/25",
+                "page": 1,
+                "sourceText": "$10,147.85",
+                "labelSourceId": "#/tables/0/data/table_cells/24",
+                "labelSourceText": "Net Pay",
+                "association": "NUMERIC_ROW_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": {
+                  "rawText": "$10,147.85",
+                  "normalizedValue": 10147.85,
+                  "verification": "VERIFIED",
+                  "indicators": [
+                    "PDF_TEXT_LAYER"
+                  ],
+                  "referenceText": "$10,147.85",
+                  "page": 1,
+                  "sourceId": "#/tables/0/data/table_cells/25"
+                }
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": 10147.85,
+            "reason": null
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-0013",
+      "sha256": "ac1a47fe8a77bc3ca6e15ba39f4c73888b1b17b85ac2b6ce9a697d150c53c8a6",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "e8df441e-fffa-499c-9be3-f732017480f4",
+      "unscoredAcceptedFields": {},
+      "fields": {
+        "payDate": {
+          "expected": "2022-06-16",
+          "actual": "2022-06-16",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "payDate",
+            "candidates": [
+              {
+                "rawValue": "16/06/2022",
+                "normalizedValue": "2022-06-16",
+                "sourceId": "#/texts/3",
+                "page": 1,
+                "sourceText": "16/06/2022",
+                "labelSourceId": "#/texts/2",
+                "labelSourceText": "Pay Date:",
+                "association": "LAYOUT_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": null
+              },
+              {
+                "rawValue": "04/06/2022 to 17/06/2022",
+                "normalizedValue": null,
+                "sourceId": "#/texts/5",
+                "page": 1,
+                "sourceText": "04/06/2022 to 17/06/2022",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "8,622.23",
+                "normalizedValue": null,
+                "sourceId": "#/tables/0/data/table_cells/12",
+                "page": 1,
+                "sourceText": "'",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "03/06/2022",
+                "normalizedValue": null,
+                "sourceId": "#/tables/0/data/table_cells/15",
+                "page": 1,
+                "sourceText": "96.51",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "03/06/2022",
+                "normalizedValue": null,
+                "sourceId": "#/tables/0/data/table_cells/16",
+                "page": 1,
+                "sourceText": "331.58",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "03/06/2022",
+                "normalizedValue": null,
+                "sourceId": "#/tables/0/data/table_cells/17",
+                "page": 1,
+                "sourceText": "Recall MED SCO >3HrSun - TIM",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "03/06/2022",
+                "normalizedValue": null,
+                "sourceId": "#/tables/0/data/table_cells/18",
+                "page": 1,
+                "sourceText": "Ø",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "03/06/2022",
+                "normalizedValue": null,
+                "sourceId": "#/tables/0/data/table_cells/19",
+                "page": 1,
+                "sourceText": "3",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "03/06/2022",
+                "normalizedValue": null,
+                "sourceId": "#/tables/0/data/table_cells/20",
+                "page": 1,
+                "sourceText": "134.97",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "03/06/2022",
+                "normalizedValue": null,
+                "sourceId": "#/tables/0/data/table_cells/21",
+                "page": 1,
+                "sourceText": "785.88",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "03/06/2022",
+                "normalizedValue": null,
+                "sourceId": "#/tables/0/data/table_cells/22",
+                "page": 1,
+                "sourceText": "RemCallRosterMED9.5%Ann - ALW",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "03/06/2022",
+                "normalizedValue": null,
+                "sourceId": "#/tables/0/data/table_cells/23",
+                "page": 1,
+                "sourceText": "932.91",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": "2022-06-16",
+            "reason": null
+          }
+        },
+        "endDate": {
+          "expected": "2022-06-17",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "endDate",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        },
+        "grossEarnings": {
+          "expected": 16010.58,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "grossEarnings",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        },
+        "netPay": {
+          "expected": 8938.28,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "netPay",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-0014",
+      "sha256": "a24fbea8a80818a96b3ea25bd072223129342883053e86829f9c0447eb706fde",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "5581cf32-89dc-4925-ab39-d51731d3c35a",
+      "unscoredAcceptedFields": {},
+      "fields": {
+        "startDate": {
+          "expected": "2022-02-16",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "startDate",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        },
+        "endDate": {
+          "expected": "2022-02-28",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "endDate",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        },
+        "payDate": {
+          "expected": "2022-02-28",
+          "actual": "2022-02-28",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "payDate",
+            "candidates": [
+              {
+                "rawValue": "28/02/2022",
+                "normalizedValue": "2022-02-28",
+                "sourceId": "#/tables/0/data/table_cells/2",
+                "page": 1,
+                "sourceText": "Payment Date: 28/02/2022",
+                "labelSourceId": "#/tables/0/data/table_cells/2",
+                "labelSourceText": "Payment Date: 28/02/2022",
+                "association": "EXPLICIT_BOUNDED_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": null
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": "2022-02-28",
+            "reason": null
+          }
+        },
+        "grossEarnings": {
+          "expected": 13750.5,
+          "actual": 13750.5,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "grossEarnings",
+            "candidates": [
+              {
+                "rawValue": "$13,750.50",
+                "normalizedValue": 13750.5,
+                "sourceId": "#/tables/0/data/table_cells/15",
+                "page": 1,
+                "sourceText": "Total Earnings: $13,750.50",
+                "labelSourceId": "#/tables/0/data/table_cells/15",
+                "labelSourceText": "Total Earnings: $13,750.50",
+                "association": "EXPLICIT_BOUNDED_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": {
+                  "rawText": "$13,750.50",
+                  "normalizedValue": 13750.5,
+                  "verification": "VERIFIED",
+                  "indicators": [
+                    "PDF_TEXT_LAYER"
+                  ],
+                  "referenceText": "$13,750.50",
+                  "page": 1,
+                  "sourceId": "#/tables/0/data/table_cells/15"
+                }
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": 13750.5,
+            "reason": null
+          }
+        },
+        "netPay": {
+          "expected": 6507.5,
+          "actual": 6507.5,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "netPay",
+            "candidates": [
+              {
+                "rawValue": "$6,507.50",
+                "normalizedValue": 6507.5,
+                "sourceId": "#/tables/0/data/table_cells/36",
+                "page": 1,
+                "sourceText": "Net Pay: $6,507.50",
+                "labelSourceId": "#/tables/0/data/table_cells/36",
+                "labelSourceText": "Net Pay: $6,507.50",
+                "association": "EXPLICIT_BOUNDED_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": {
+                  "rawText": "$6,507.50",
+                  "normalizedValue": 6507.5,
+                  "verification": "VERIFIED",
+                  "indicators": [
+                    "PDF_TEXT_LAYER"
+                  ],
+                  "referenceText": "$6,507.50",
+                  "page": 1,
+                  "sourceId": "#/tables/0/data/table_cells/36"
+                }
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": 6507.5,
+            "reason": null
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-0015",
+      "sha256": "9b214993f156082c71a7239920bd18de3b2e7f53e1623eb0250549ecf8f2dd37",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "1c0aee06-53d9-4c6d-8709-8d56bb283320",
+      "unscoredAcceptedFields": {},
+      "fields": {
+        "endDate": {
+          "expected": "2022-03-15",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "endDate",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        },
+        "payDate": {
+          "expected": "2022-03-15",
+          "actual": "2022-03-15",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "payDate",
+            "candidates": [
+              {
+                "rawValue": "15/03/2022",
+                "normalizedValue": "2022-03-15",
+                "sourceId": "#/tables/0/data/table_cells/2",
+                "page": 1,
+                "sourceText": "Payment Date: 15/03/2022",
+                "labelSourceId": "#/tables/0/data/table_cells/2",
+                "labelSourceText": "Payment Date: 15/03/2022",
+                "association": "EXPLICIT_BOUNDED_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": null
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": "2022-03-15",
+            "reason": null
+          }
+        },
+        "grossEarnings": {
+          "expected": 13750.5,
+          "actual": 13750.5,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "grossEarnings",
+            "candidates": [
+              {
+                "rawValue": "$13,750.50",
+                "normalizedValue": 13750.5,
+                "sourceId": "#/tables/0/data/table_cells/24",
+                "page": 1,
+                "sourceText": "Total Earnings: $13,750.50 Net Pay:",
+                "labelSourceId": "#/tables/0/data/table_cells/24",
+                "labelSourceText": "Total Earnings: $13,750.50 Net Pay:",
+                "association": "EXPLICIT_BOUNDED_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": {
+                  "rawText": "$13,750.50",
+                  "normalizedValue": 13750.5,
+                  "verification": "VERIFIED",
+                  "indicators": [
+                    "PDF_TEXT_LAYER"
+                  ],
+                  "referenceText": "$13,750.50",
+                  "page": 1,
+                  "sourceId": "#/tables/0/data/table_cells/24"
+                }
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": 13750.5,
+            "reason": null
+          }
+        },
+        "netPay": {
+          "expected": 6507.5,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "netPay",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-0016",
+      "sha256": "4e7e906041434357172926c5825437e11abcd5f50b3ca2af40f902fd20cbf265",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "28f479ab-4a25-4de0-a038-8b484010d5ca",
+      "unscoredAcceptedFields": {},
+      "fields": {
+        "endDate": {
+          "expected": "2022-05-15",
+          "actual": "2022-05-15",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "endDate",
+            "candidates": [
+              {
+                "rawValue": "15/05/2022",
+                "normalizedValue": "2022-05-15",
+                "sourceId": "#/local_ocr/1/0",
+                "page": 1,
+                "sourceText": "Pay Period 02/05/2022 To 15/05/2022",
+                "labelSourceId": "#/local_ocr/1/0",
+                "labelSourceText": "Pay Period 02/05/2022 To 15/05/2022",
+                "association": "EXPLICIT_BOUNDED_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": null
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": "2022-05-15",
+            "reason": null
+          }
+        },
+        "payDate": {
+          "expected": "2022-05-13",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "payDate",
+            "candidates": [
+              {
+                "rawValue": "02/05/2022 To 15/05/2022",
+                "normalizedValue": null,
+                "sourceId": "#/texts/1",
+                "page": 1,
+                "sourceText": "02/05/2022 To 15/05/2022",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "29/04/2022",
+                "normalizedValue": "2022-04-29",
+                "sourceId": "#/texts/12",
+                "page": 1,
+                "sourceText": "Casual",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "2/05/2022",
+                "normalizedValue": null,
+                "sourceId": "#/texts/11",
+                "page": 1,
+                "sourceText": "Pay 02/05/2022",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "NO_EXPLICIT_LABEL",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "NO_EXPLICIT_LABEL",
+                "ocr": null
+              },
+              {
+                "rawValue": "15/05/2022",
+                "normalizedValue": "2022-05-15",
+                "sourceId": "#/texts/2",
+                "page": 1,
+                "sourceText": "13/05/2022",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "1/05/2022",
+                "normalizedValue": null,
+                "sourceId": "#/texts/3",
+                "page": 1,
+                "sourceText": "scs Ltd atf SSSTrust SSSLtd ID 666 111 333",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "18/05/2022",
+                "normalizedValue": "2022-05-18",
+                "sourceId": "#/texts/4",
+                "page": 1,
+                "sourceText": "26183021734",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "16/05/2022",
+                "normalizedValue": "2022-05-16",
+                "sourceId": "#/texts/5",
+                "page": 1,
+                "sourceText": "Payment Details",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "17/05/2022",
+                "normalizedValue": "2022-05-17",
+                "sourceId": "#/texts/6",
+                "page": 1,
+                "sourceText": "Current Values",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "19/05/2022",
+                "normalizedValue": "2022-05-19",
+                "sourceId": "#/texts/7",
+                "page": 1,
+                "sourceText": "Earnings",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "14/05/2022",
+                "normalizedValue": "2022-05-14",
+                "sourceId": "#/texts/8",
+                "page": 1,
+                "sourceText": "Description",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "13/05/2022",
+                "normalizedValue": "2022-05-13",
+                "sourceId": "#/texts/9",
+                "page": 1,
+                "sourceText": "Regular/Ordinary Pay",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "16/05/2022",
+                "normalizedValue": "2022-05-16",
+                "sourceId": "#/texts/10",
+                "page": 1,
+                "sourceText": "Casual",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              }
+            ],
+            "status": "UNSUPPORTED",
+            "mappedValue": null,
+            "reason": "NO_SUPPORTED_CANDIDATE"
+          }
+        },
+        "grossEarnings": {
+          "expected": 1407.43,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "grossEarnings",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-0017",
+      "sha256": "de6f56813a279a342545335a100d7b97311e9f2a3dd4fc5742b6d666b61659b8",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "7b160235-cdcb-4a78-9aea-93825f332fc7",
+      "unscoredAcceptedFields": {},
+      "fields": {
+        "endDate": {
+          "expected": "2022-05-15",
+          "actual": "2022-05-15",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "endDate",
+            "candidates": [
+              {
+                "rawValue": "15/05/2022",
+                "normalizedValue": "2022-05-15",
+                "sourceId": "#/local_ocr/1/0",
+                "page": 1,
+                "sourceText": "Pay Period 02/05/2022 To 15/05/2022",
+                "labelSourceId": "#/local_ocr/1/0",
+                "labelSourceText": "Pay Period 02/05/2022 To 15/05/2022",
+                "association": "EXPLICIT_BOUNDED_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": null
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": "2022-05-15",
+            "reason": null
+          }
+        },
+        "payDate": {
+          "expected": "2022-05-13",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "payDate",
+            "candidates": [
+              {
+                "rawValue": "02/05/2022",
+                "normalizedValue": null,
+                "sourceId": "#/texts/10",
+                "page": 1,
+                "sourceText": "Pay Period Payment Date Employee ID Pay Entity Company ID",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "15/05/2022",
+                "normalizedValue": "2022-05-15",
+                "sourceId": "#/texts/11",
+                "page": 1,
+                "sourceText": ":",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "13/05/2022",
+                "normalizedValue": "2022-05-13",
+                "sourceId": "#/texts/12",
+                "page": 1,
+                "sourceText": "02/05/2022",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "02/05/2022",
+                "normalizedValue": null,
+                "sourceId": "#/texts/13",
+                "page": 1,
+                "sourceText": "To 15/05/2022",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "15/05/2022",
+                "normalizedValue": "2022-05-15",
+                "sourceId": "#/texts/14",
+                "page": 1,
+                "sourceText": ":",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "13/05/2022",
+                "normalizedValue": "2022-05-13",
+                "sourceId": "#/texts/15",
+                "page": 1,
+                "sourceText": "13/05/2022",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "NO_LAYOUT_LABEL",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "NO_LAYOUT_LABEL",
+                "ocr": null
+              },
+              {
+                "rawValue": "02/05/2022",
+                "normalizedValue": null,
+                "sourceId": "#/texts/16",
+                "page": 1,
+                "sourceText": "t",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "15/05/2022",
+                "normalizedValue": "2022-05-15",
+                "sourceId": "#/texts/17",
+                "page": 1,
+                "sourceText": ":",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "13/05/2022",
+                "normalizedValue": "2022-05-13",
+                "sourceId": "#/texts/18",
+                "page": 1,
+                "sourceText": "SSSLtd atf SSSTrust SSSLtd ID 666 111 333",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "02/05/2022",
+                "normalizedValue": null,
+                "sourceId": "#/texts/19",
+                "page": 1,
+                "sourceText": ":",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "15/05/2022",
+                "normalizedValue": "2022-05-15",
+                "sourceId": "#/texts/20",
+                "page": 1,
+                "sourceText": ">:",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "13/05/2022",
+                "normalizedValue": "2022-05-13",
+                "sourceId": "#/texts/21",
+                "page": 1,
+                "sourceText": "26183021734",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              }
+            ],
+            "status": "UNSUPPORTED",
+            "mappedValue": null,
+            "reason": "NO_SUPPORTED_CANDIDATE"
+          }
+        },
+        "netPay": {
+          "expected": 965.04,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "netPay",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-0018",
+      "sha256": "abc738aff26cb647a49bde4bed66a610d44103ff0fe3164f2920618c1eab180a",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "4595335b-8dd1-4613-9ffa-4211c14898c2",
+      "unscoredAcceptedFields": {},
+      "fields": {
+        "startDate": {
+          "expected": "2022-05-16",
+          "actual": "2022-05-16",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "startDate",
+            "candidates": [
+              {
+                "rawValue": "16/05/2022",
+                "normalizedValue": "2022-05-16",
+                "sourceId": "#/local_ocr/1/0",
+                "page": 1,
+                "sourceText": "Pay Period 16/05/2022 To 29/05/2022",
+                "labelSourceId": "#/local_ocr/1/0",
+                "labelSourceText": "Pay Period 16/05/2022 To 29/05/2022",
+                "association": "EXPLICIT_BOUNDED_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": null
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": "2022-05-16",
+            "reason": null
+          }
+        },
+        "endDate": {
+          "expected": "2022-05-29",
+          "actual": "2022-05-29",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "endDate",
+            "candidates": [
+              {
+                "rawValue": "29/05/2022",
+                "normalizedValue": "2022-05-29",
+                "sourceId": "#/local_ocr/1/0",
+                "page": 1,
+                "sourceText": "Pay Period 16/05/2022 To 29/05/2022",
+                "labelSourceId": "#/local_ocr/1/0",
+                "labelSourceText": "Pay Period 16/05/2022 To 29/05/2022",
+                "association": "EXPLICIT_BOUNDED_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": null
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": "2022-05-29",
+            "reason": null
+          }
+        },
+        "payDate": {
+          "expected": "2022-05-27",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "payDate",
+            "candidates": [
+              {
+                "rawValue": "16/05/2022 27/05/2022",
+                "normalizedValue": null,
+                "sourceId": "#/texts/1",
+                "page": 1,
+                "sourceText": "16/05/2022 27/05/2022",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              }
+            ],
+            "status": "UNSUPPORTED",
+            "mappedValue": null,
+            "reason": "NO_SUPPORTED_CANDIDATE"
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-0019",
+      "sha256": "d4da88dca28fe4e0fb04bb49952748eea07ed2c31e2a16d3703fd2cf44933028",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "21a9cfa7-97cf-4f48-8c05-ec225a7be3a4",
+      "unscoredAcceptedFields": {},
+      "fields": {
+        "startDate": {
+          "expected": "2022-05-16",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "startDate",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        },
+        "endDate": {
+          "expected": "2022-05-29",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "endDate",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        },
+        "payDate": {
+          "expected": "2022-05-27",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "payDate",
+            "candidates": [
+              {
+                "rawValue": "16/05/2022 27/05/2022",
+                "normalizedValue": null,
+                "sourceId": "#/texts/12",
+                "page": 1,
+                "sourceText": ":",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "16/05/2022 27/05/2022",
+                "normalizedValue": null,
+                "sourceId": "#/texts/13",
+                "page": 1,
+                "sourceText": "16/05/2022 27/05/2022",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "16/05/2022 27/05/2022",
+                "normalizedValue": null,
+                "sourceId": "#/texts/15",
+                "page": 1,
+                "sourceText": ":",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "16/05/2022 27/05/2022",
+                "normalizedValue": null,
+                "sourceId": "#/texts/16",
+                "page": 1,
+                "sourceText": "t",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "16/05/2022 27/05/2022",
+                "normalizedValue": null,
+                "sourceId": "#/texts/17",
+                "page": 1,
+                "sourceText": ":",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "16/05/2022 27/05/2022",
+                "normalizedValue": null,
+                "sourceId": "#/texts/18",
+                "page": 1,
+                "sourceText": "SSSLtd atf SSSTrust",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "16/05/2022 27/05/2022",
+                "normalizedValue": null,
+                "sourceId": "#/texts/19",
+                "page": 1,
+                "sourceText": ":",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "16/05/2022 27/05/2022",
+                "normalizedValue": null,
+                "sourceId": "#/texts/20",
+                "page": 1,
+                "sourceText": "SSSLtd",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "16/05/2022 27/05/2022",
+                "normalizedValue": null,
+                "sourceId": "#/texts/21",
+                "page": 1,
+                "sourceText": "ID 666 111 3333",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              }
+            ],
+            "status": "UNSUPPORTED",
+            "mappedValue": null,
+            "reason": "NO_SUPPORTED_CANDIDATE"
+          }
+        },
+        "netPay": {
+          "expected": 588.48,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "netPay",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-0020",
+      "sha256": "0ddc2dfe3525bdcfe435b43dd96a799889065bfd6160cc54b7c20ed7d7c9e467",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "22027ad7-2046-403b-bea8-2ee707c4ee77",
+      "unscoredAcceptedFields": {},
+      "fields": {
+        "endDate": {
+          "expected": "2022-06-26",
+          "actual": "2022-06-26",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "endDate",
+            "candidates": [
+              {
+                "rawValue": "26/06/2022",
+                "normalizedValue": "2022-06-26",
+                "sourceId": "#/local_ocr/1/5",
+                "page": 1,
+                "sourceText": "26/06/2022",
+                "labelSourceId": "#/local_ocr/1/4",
+                "labelSourceText": "Period End",
+                "association": "LAYOUT_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": null
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": "2022-06-26",
+            "reason": null
+          }
+        },
+        "payDate": {
+          "expected": "2022-06-28",
+          "actual": "2022-06-28",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "payDate",
+            "candidates": [
+              {
+                "rawValue": "26/06/2022 26/06/2022",
+                "normalizedValue": null,
+                "sourceId": "#/tables/0/data/table_cells/0",
+                "page": 1,
+                "sourceText": "26/06/2022 26/06/2022",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "28/06/2022",
+                "normalizedValue": "2022-06-28",
+                "sourceId": "#/tables/0/data/table_cells/1",
+                "page": 1,
+                "sourceText": "28/06/2022",
+                "labelSourceId": "#/tables/0/data/table_cells/14",
+                "labelSourceText": "Pay Date",
+                "association": "LAYOUT_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": null
+              },
+              {
+                "rawValue": "Period End",
+                "normalizedValue": null,
+                "sourceId": "#/tables/0/data/table_cells/11",
+                "page": 1,
+                "sourceText": "Period End",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "26/06/2022 26/06/2022",
+                "normalizedValue": null,
+                "sourceId": "#/tables/0/data/table_cells/2",
+                "page": 1,
+                "sourceText": "1,334.7800 1,334.7800",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "26/06/2022 26/06/2022",
+                "normalizedValue": null,
+                "sourceId": "#/tables/0/data/table_cells/3",
+                "page": 1,
+                "sourceText": "$1,334.78 $1,334.78",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "26/06/2022 26/06/2022",
+                "normalizedValue": null,
+                "sourceId": "#/tables/0/data/table_cells/4",
+                "page": 1,
+                "sourceText": "$0.00",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "26/06/2022 26/06/2022",
+                "normalizedValue": null,
+                "sourceId": "#/tables/0/data/table_cells/5",
+                "page": 1,
+                "sourceText": "$285.22",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "26/06/2022 26/06/2022",
+                "normalizedValue": null,
+                "sourceId": "#/tables/0/data/table_cells/6",
+                "page": 1,
+                "sourceText": "$346.80",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "26/06/2022 26/06/2022",
+                "normalizedValue": null,
+                "sourceId": "#/tables/0/data/table_cells/7",
+                "page": 1,
+                "sourceText": "$1,520.00",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "26/06/2022 26/06/2022",
+                "normalizedValue": null,
+                "sourceId": "#/tables/0/data/table_cells/8",
+                "page": 1,
+                "sourceText": "$1,273.20",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "26/06/2022 26/06/2022",
+                "normalizedValue": null,
+                "sourceId": "#/tables/0/data/table_cells/9",
+                "page": 1,
+                "sourceText": "$14,579.40 $14,579.40",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "26/06/2022 26/06/2022",
+                "normalizedValue": null,
+                "sourceId": "#/tables/0/data/table_cells/10",
+                "page": 1,
+                "sourceText": "$0.00",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "28/06/2022",
+                "normalizedValue": "2022-06-28",
+                "sourceId": "#/local_ocr/1/6",
+                "page": 1,
+                "sourceText": "Pay Date 28/06/2022",
+                "labelSourceId": "#/local_ocr/1/6",
+                "labelSourceText": "Pay Date 28/06/2022",
+                "association": "EXPLICIT_BOUNDED_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": null
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": "2022-06-28",
+            "reason": null
+          }
+        },
+        "netPay": {
+          "expected": 1273.2,
+          "actual": 1273.2,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "netPay",
+            "candidates": [
+              {
+                "rawValue": "$1,273.20",
+                "normalizedValue": 1273.2,
+                "sourceId": "#/tables/0/data/table_cells/8",
+                "page": 1,
+                "sourceText": "$1,273.20",
+                "labelSourceId": "#/tables/0/data/table_cells/66",
+                "labelSourceText": "Net Pay",
+                "association": "NUMERIC_ROW_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": {
+                  "rawText": "$1,273.20",
+                  "normalizedValue": 1273.2,
+                  "verification": "VERIFIED",
+                  "indicators": [
+                    "LOCAL_IMAGE_OCR",
+                    "SPATIAL_CELL_CORROBORATION",
+                    "OCR_CONFIDENCE_97"
+                  ],
+                  "referenceText": "$1,273.20",
+                  "page": 1,
+                  "sourceId": "#/tables/0/data/table_cells/8"
+                }
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": 1273.2,
+            "reason": null
+          }
+        },
+        "grossEarnings": {
+          "expected": 1520.0,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "grossEarnings",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-0021",
+      "sha256": "bb281d8ce405d30ab485d233a797af2b581fa3b223e4982a5adc21e84350a71d",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "0ae4ada1-edf4-446c-922b-4afaca8d8153",
+      "unscoredAcceptedFields": {},
+      "fields": {}
+    },
+    {
+      "id": "validation-0022",
+      "sha256": "31f900ac1f396f40fc720e6919203d152993c3627025b431ee5969aba17c96ee",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "6e4d9551-6150-4783-80f3-26f2d03fee49",
+      "unscoredAcceptedFields": {},
+      "fields": {
+        "netPay": {
+          "expected": 5146.52,
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "netPay",
+            "candidates": [
+              {
+                "rawValue": "3,670.46",
+                "normalizedValue": 3670.46,
+                "sourceId": "#/texts/37",
+                "page": 1,
+                "sourceText": "3,670.46",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "PAY_COLUMN_NOT_ESTABLISHED",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "PAY_COLUMN_NOT_ESTABLISHED",
+                "ocr": {
+                  "rawText": "3,670.46",
+                  "normalizedValue": 3670.46,
+                  "verification": "NOT_CHECKED",
+                  "indicators": [
+                    "SEMANTIC_VALIDATION_FAILED"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/37"
+                }
+              },
+              {
+                "rawValue": "8,108.58",
+                "normalizedValue": 8108.58,
+                "sourceId": "#/texts/11",
+                "page": 1,
+                "sourceText": "8,108.58",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "PAY_COLUMN_NOT_ESTABLISHED",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "PAY_COLUMN_NOT_ESTABLISHED",
+                "ocr": {
+                  "rawText": "8,108.58",
+                  "normalizedValue": 8108.58,
+                  "verification": "NOT_CHECKED",
+                  "indicators": [
+                    "SEMANTIC_VALIDATION_FAILED"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/11"
+                }
+              },
+              {
+                "rawValue": "5,146.52",
+                "normalizedValue": 5146.52,
+                "sourceId": "#/texts/24",
+                "page": 1,
+                "sourceText": "|",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": {
+                  "rawText": "5,146.52",
+                  "normalizedValue": 5146.52,
+                  "verification": "NOT_CHECKED",
+                  "indicators": [
+                    "SEMANTIC_VALIDATION_FAILED"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/24"
+                }
+              },
+              {
+                "rawValue": "4,789.55",
+                "normalizedValue": 4789.55,
+                "sourceId": "#/texts/20",
+                "page": 1,
+                "sourceText": "Gross Pay ToDate",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": {
+                  "rawText": "4,789.55",
+                  "normalizedValue": 4789.55,
+                  "verification": "NOT_CHECKED",
+                  "indicators": [
+                    "SEMANTIC_VALIDATION_FAILED"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/20"
+                }
+              },
+              {
+                "rawValue": "4,612.74",
+                "normalizedValue": 4612.74,
+                "sourceId": "#/texts/24",
+                "page": 1,
+                "sourceText": "|",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": {
+                  "rawText": "4,612.74",
+                  "normalizedValue": 4612.74,
+                  "verification": "NOT_CHECKED",
+                  "indicators": [
+                    "SEMANTIC_VALIDATION_FAILED"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/24"
+                }
+              }
+            ],
+            "status": "UNSUPPORTED",
+            "mappedValue": null,
+            "reason": "NO_SUPPORTED_CANDIDATE"
+          }
+        },
+        "payDate": {
+          "expected": "2022-06-29",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "payDate",
+            "candidates": [
+              {
+                "rawValue": "2022-06-24",
+                "normalizedValue": "2022-06-24",
+                "sourceId": "#/texts/50",
+                "page": 1,
+                "sourceText": "24.00]",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              }
+            ],
+            "status": "UNSUPPORTED",
+            "mappedValue": null,
+            "reason": "NO_SUPPORTED_CANDIDATE"
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-0023",
+      "sha256": "32303ecb67805f490999e09fd93e411029d0b04166e284494b4c39b115fbfab8",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "bb552773-83ba-494c-80ab-54737b7c9d31",
+      "unscoredAcceptedFields": {},
+      "fields": {
+        "endDate": {
+          "expected": "2022-07-17",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "endDate",
+            "candidates": [
+              {
+                "rawValue": "17/07/2022",
+                "normalizedValue": "2022-07-17",
+                "sourceId": "#/tables/0/data/table_cells/3",
+                "page": 1,
+                "sourceText": "04/07/2022 - 17/07/2022 Period Days 14",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "NO_EXPLICIT_LABEL",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "NO_EXPLICIT_LABEL",
+                "ocr": null
+              },
+              {
+                "rawValue": "17/07/2022",
+                "normalizedValue": "2022-07-17",
+                "sourceId": "#/tables/1/data/table_cells/10",
+                "page": 1,
+                "sourceText": "08/07/2022",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "17/07/2022",
+                "normalizedValue": "2022-07-17",
+                "sourceId": "#/tables/1/data/table_cells/17",
+                "page": 1,
+                "sourceText": "15/07/2022",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "17/07/2022",
+                "normalizedValue": "2022-07-17",
+                "sourceId": "#/tables/2/data/table_cells/10",
+                "page": 1,
+                "sourceText": "36,650.20",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "17/07/2022",
+                "normalizedValue": "2022-07-17",
+                "sourceId": "#/tables/2/data/table_cells/17",
+                "page": 1,
+                "sourceText": "0.00",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "17/07/2022",
+                "normalizedValue": "2022-07-17",
+                "sourceId": "#/tables/3/data/table_cells/1",
+                "page": 1,
+                "sourceText": "Smart",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "17/07/2022",
+                "normalizedValue": "2022-07-17",
+                "sourceId": "#/tables/3/data/table_cells/2",
+                "page": 1,
+                "sourceText": "Annual Salary",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "17/07/2022",
+                "normalizedValue": "2022-07-17",
+                "sourceId": "#/tables/3/data/table_cells/3",
+                "page": 1,
+                "sourceText": "This Pay",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "17/07/2022",
+                "normalizedValue": "2022-07-17",
+                "sourceId": "#/tables/3/data/table_cells/4",
+                "page": 1,
+                "sourceText": "Yearto Date",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              }
+            ],
+            "status": "UNSUPPORTED",
+            "mappedValue": null,
+            "reason": "NO_SUPPORTED_CANDIDATE"
+          }
+        },
+        "payDate": {
+          "expected": "2022-07-20",
+          "actual": "2022-07-20",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "payDate",
+            "candidates": [
+              {
+                "rawValue": "20/07/2022",
+                "normalizedValue": "2022-07-20",
+                "sourceId": "#/tables/0/data/table_cells/3",
+                "page": 1,
+                "sourceText": "04/07/2022 - 17/07/2022 Period Days 14",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "20/07/2022",
+                "normalizedValue": "2022-07-20",
+                "sourceId": "#/texts/6",
+                "page": 1,
+                "sourceText": "20/07/2022",
+                "labelSourceId": "#/texts/5",
+                "labelSourceText": "Pay Date",
+                "association": "LAYOUT_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": null
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": "2022-07-20",
+            "reason": null
+          }
+        },
+        "grossEarnings": {
+          "expected": 18659.55,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "grossEarnings",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        },
+        "netPay": {
+          "expected": 11063.5,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "netPay",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-0024",
+      "sha256": "a43addcaa82afd6710e86e85ddda198360cdd07c8d43433d14c8c8a6411ce2ce",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "ed79b3d0-b8b6-486c-b90f-13e3cf626675",
+      "unscoredAcceptedFields": {},
+      "fields": {
+        "endDate": {
+          "expected": "2022-07-18",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "endDate",
+            "candidates": [
+              {
+                "rawValue": "31/07/2022",
+                "normalizedValue": "2022-07-31",
+                "sourceId": "#/tables/0/data/table_cells/3",
+                "page": 1,
+                "sourceText": "18/07/2022 - 31/07/2022 Period Days 14",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "NO_EXPLICIT_LABEL",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "NO_EXPLICIT_LABEL",
+                "ocr": null
+              },
+              {
+                "rawValue": "29/07/2022",
+                "normalizedValue": "2022-07-29",
+                "sourceId": "#/tables/1/data/table_cells/25",
+                "page": 1,
+                "sourceText": "76.00",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "28/07/2022",
+                "normalizedValue": "2022-07-28",
+                "sourceId": "#/tables/1/data/table_cells/24",
+                "page": 1,
+                "sourceText": "29/07/2022",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "25/07/2022",
+                "normalizedValue": "2022-07-25",
+                "sourceId": "#/tables/1/data/table_cells/16",
+                "page": 1,
+                "sourceText": "21/07/2022 -",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "22/07/2022",
+                "normalizedValue": "2022-07-22",
+                "sourceId": "#/tables/1/data/table_cells/17",
+                "page": 1,
+                "sourceText": "22/07/2022",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "NO_LAYOUT_LABEL",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "NO_LAYOUT_LABEL",
+                "ocr": null
+              },
+              {
+                "rawValue": "21/07/2022",
+                "normalizedValue": "2022-07-21",
+                "sourceId": "#/tables/1/data/table_cells/12",
+                "page": 1,
+                "sourceText": "15.20",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "20/07/2022",
+                "normalizedValue": "2022-07-20",
+                "sourceId": "#/tables/1/data/table_cells/11",
+                "page": 1,
+                "sourceText": "ANNUAL LEAVE",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "18/07/2022",
+                "normalizedValue": "2022-07-18",
+                "sourceId": "#/tables/1/data/table_cells/10",
+                "page": 1,
+                "sourceText": "25/07/2022",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "17/07/2022",
+                "normalizedValue": "2022-07-17",
+                "sourceId": "#/tables/1/data/table_cells/35",
+                "page": 1,
+                "sourceText": "Entitlement",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              }
+            ],
+            "status": "UNSUPPORTED",
+            "mappedValue": null,
+            "reason": "NO_SUPPORTED_CANDIDATE"
+          }
+        },
+        "netPay": {
+          "expected": 11063.5,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "netPay",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-0025",
+      "sha256": "3ad78ab4ef1f303022e5ce8f8a278b145605c0b5a54279d142469cad0c7cc100",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "faac494d-eff7-44e8-a515-d9fed2779311",
+      "unscoredAcceptedFields": {},
+      "fields": {
+        "endDate": {
+          "expected": "2022-07-31",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "endDate",
+            "candidates": [
+              {
+                "rawValue": "31/07/2022",
+                "normalizedValue": "2022-07-31",
+                "sourceId": "#/tables/0/data/table_cells/7",
+                "page": 1,
+                "sourceText": "18/07/2022 - 31/07/2022 Period Days 14",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "NO_EXPLICIT_LABEL",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "NO_EXPLICIT_LABEL",
+                "ocr": null
+              },
+              {
+                "rawValue": "18/07/2022 - 31/07/2022 Period Days 14",
+                "normalizedValue": null,
+                "sourceId": "#/tables/0/data/table_cells/6",
+                "page": 1,
+                "sourceText": "Period End",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "18/07/2022 - 31/07/2022 Period Days 14",
+                "normalizedValue": null,
+                "sourceId": "#/tables/1/data/table_cells/10",
+                "page": 1,
+                "sourceText": "Leavein Hours as at = 17/07/2022",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "18/07/2022 - 31/07/2022 Period Days 14",
+                "normalizedValue": null,
+                "sourceId": "#/tables/2/data/table_cells/11",
+                "page": 1,
+                "sourceText": "0.00",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "18/07/2022 - 31/07/2022 Period Days 14",
+                "normalizedValue": null,
+                "sourceId": "#/tables/3/data/table_cells/5",
+                "page": 1,
+                "sourceText": "1,061.53",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "18/07/2022 - 31/07/2022 Period Days 14",
+                "normalizedValue": null,
+                "sourceId": "#/tables/2/data/table_cells/12",
+                "page": 1,
+                "sourceText": "0.00",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "18/07/2022 - 31/07/2022 Period Days 14",
+                "normalizedValue": null,
+                "sourceId": "#/tables/3/data/table_cells/6",
+                "page": 1,
+                "sourceText": "2,023.06",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "18/07/2022 - 31/07/2022 Period Days 14",
+                "normalizedValue": null,
+                "sourceId": "#/tables/1/data/table_cells/11",
+                "page": 1,
+                "sourceText": "Entitlement Prorata Taken Total",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              },
+              {
+                "rawValue": "18/07/2022 - 31/07/2022 Period Days 14",
+                "normalizedValue": null,
+                "sourceId": "#/tables/2/data/table_cells/12",
+                "page": 1,
+                "sourceText": "0.00",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "INVALID_FIELD_VALUE_FORMAT",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "INVALID_FIELD_VALUE_FORMAT",
+                "ocr": null
+              }
+            ],
+            "status": "UNSUPPORTED",
+            "mappedValue": null,
+            "reason": "NO_SUPPORTED_CANDIDATE"
+          }
+        },
+        "grossEarnings": {
+          "expected": 18659.55,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "grossEarnings",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        },
+        "netPay": {
+          "expected": 11063.5,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "netPay",
+            "candidates": [],
+            "status": "MISSING",
+            "mappedValue": null,
+            "reason": "NO_CANDIDATE"
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-0026",
+      "sha256": "afea8ca8bd2a0eac1fc29b310b2530b32688d5b35883f9821c565877cad99296",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "11baff6a-3452-44d6-916c-db2a90758566",
+      "unscoredAcceptedFields": {},
+      "fields": {
+        "payDate": {
+          "expected": "2022-07-19",
+          "actual": "2022-07-19",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "payDate",
+            "candidates": [
+              {
+                "rawValue": "19/7/2022",
+                "normalizedValue": "2022-07-19",
+                "sourceId": "#/texts/5",
+                "page": 1,
+                "sourceText": "Cheque No:",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": null
+              },
+              {
+                "rawValue": "19/7/2022",
+                "normalizedValue": "2022-07-19",
+                "sourceId": "#/texts/9",
+                "page": 1,
+                "sourceText": "19/7/2022",
+                "labelSourceId": "#/texts/8",
+                "labelSourceText": "Payment Date:",
+                "association": "LAYOUT_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": null
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": "2022-07-19",
+            "reason": null
+          }
+        },
+        "endDate": {
+          "expected": "2022-07-17",
+          "actual": "2022-07-17",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "endDate",
+            "candidates": [
+              {
+                "rawValue": "17/7/2022",
+                "normalizedValue": "2022-07-17",
+                "sourceId": "#/texts/17",
+                "page": 1,
+                "sourceText": "17/7/2022",
+                "labelSourceId": "#/texts/17",
+                "labelSourceText": "17/7/2022",
+                "association": "PAY_PERIOD_COLUMN_PAIR",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": null
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": "2022-07-17",
+            "reason": null
+          }
+        },
+        "grossEarnings": {
+          "expected": 6063.45,
+          "actual": null,
+          "status": "UNREADABLE",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "grossEarnings",
+            "candidates": [
+              {
+                "rawValue": "$3,125.36",
+                "normalizedValue": 3125.36,
+                "sourceId": "#/texts/10",
+                "page": 1,
+                "sourceText": "Annual Salary:",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": {
+                  "rawText": "$3,125.36",
+                  "normalizedValue": 3125.36,
+                  "verification": "NOT_CHECKED",
+                  "indicators": [
+                    "SEMANTIC_VALIDATION_FAILED"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/10"
+                }
+              },
+              {
+                "rawValue": "$6,063.45",
+                "normalizedValue": 6063.45,
+                "sourceId": "#/texts/19",
+                "page": 1,
+                "sourceText": "$6,063.45",
+                "labelSourceId": "#/texts/18",
+                "labelSourceText": "GROSS PAY:",
+                "association": "NUMERIC_ROW_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": "OCR_UNCERTAIN",
+                "ocr": {
+                  "rawText": "$6,063.45",
+                  "normalizedValue": 6063.45,
+                  "verification": "UNCERTAIN",
+                  "indicators": [
+                    "NO_LABELED_REFERENCE",
+                    "LOCAL_IMAGE_OCR"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/19"
+                }
+              }
+            ],
+            "status": "UNREADABLE",
+            "mappedValue": null,
+            "reason": "OCR_UNCERTAIN"
+          }
+        },
+        "netPay": {
+          "expected": 4311.45,
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "netPay",
+            "candidates": [
+              {
+                "rawValue": "$4,311.45",
+                "normalizedValue": 4311.45,
+                "sourceId": "#/texts/20",
+                "page": 1,
+                "sourceText": "SmartFund: PO",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": {
+                  "rawText": "$4,311.45",
+                  "normalizedValue": 4311.45,
+                  "verification": "NOT_CHECKED",
+                  "indicators": [
+                    "SEMANTIC_VALIDATION_FAILED"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/20"
+                }
+              }
+            ],
+            "status": "UNSUPPORTED",
+            "mappedValue": null,
+            "reason": "NO_SUPPORTED_CANDIDATE"
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-0027",
+      "sha256": "95549ca977f9cb35d3e2829db731e6c2de26e1eaea96892332b082bad68bf71f",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "197e307d-c3ab-4878-a282-769e6ccac0e9",
+      "unscoredAcceptedFields": {
+        "endDate": {
+          "value": "2022-07-17",
+          "status": "EXTRACTED",
+          "origin": "NORMALIZED",
+          "evidence": {
+            "sourceId": "#/texts/16",
+            "page": 1,
+            "quote": "17/7/2022"
+          },
+          "trustScore": null,
+          "grounding": 100.0,
+          "ocrAssessment": null
+        }
+      },
+      "fields": {
+        "payDate": {
+          "expected": "2022-07-19",
+          "actual": "2022-07-19",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "payDate",
+            "candidates": [
+              {
+                "rawValue": "19/7/2022",
+                "normalizedValue": "2022-07-19",
+                "sourceId": "#/texts/8",
+                "page": 1,
+                "sourceText": "19/7/2022",
+                "labelSourceId": "#/texts/7",
+                "labelSourceText": "Payment Date:",
+                "association": "LAYOUT_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": null
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": "2022-07-19",
+            "reason": null
+          }
+        },
+        "grossEarnings": {
+          "expected": 6063.45,
+          "actual": null,
+          "status": "UNREADABLE",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "grossEarnings",
+            "candidates": [
+              {
+                "rawValue": "$3,125.36",
+                "normalizedValue": 3125.36,
+                "sourceId": "#/texts/9",
+                "page": 1,
+                "sourceText": "Annual Salary:",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": {
+                  "rawText": "$3,125.36",
+                  "normalizedValue": 3125.36,
+                  "verification": "NOT_CHECKED",
+                  "indicators": [
+                    "SEMANTIC_VALIDATION_FAILED"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/9"
+                }
+              },
+              {
+                "rawValue": "$6,063.45",
+                "normalizedValue": 6063.45,
+                "sourceId": "#/texts/18",
+                "page": 1,
+                "sourceText": "$6,063.45",
+                "labelSourceId": "#/texts/17",
+                "labelSourceText": "GROSS PAY:",
+                "association": "NUMERIC_ROW_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": "OCR_UNCERTAIN",
+                "ocr": {
+                  "rawText": "$6,063.45",
+                  "normalizedValue": 6063.45,
+                  "verification": "UNCERTAIN",
+                  "indicators": [
+                    "NO_LABELED_REFERENCE",
+                    "LOCAL_IMAGE_OCR"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/18"
+                }
+              }
+            ],
+            "status": "UNREADABLE",
+            "mappedValue": null,
+            "reason": "OCR_UNCERTAIN"
+          }
+        },
+        "netPay": {
+          "expected": 4311.45,
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "netPay",
+            "candidates": [
+              {
+                "rawValue": "$4,311.45",
+                "normalizedValue": 4311.45,
+                "sourceId": "#/texts/21",
+                "page": 1,
+                "sourceText": "$4,311.45",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "PAY_COLUMN_NOT_ESTABLISHED",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "PAY_COLUMN_NOT_ESTABLISHED",
+                "ocr": {
+                  "rawText": "$4,311.45",
+                  "normalizedValue": 4311.45,
+                  "verification": "NOT_CHECKED",
+                  "indicators": [
+                    "SEMANTIC_VALIDATION_FAILED"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/21"
+                }
+              }
+            ],
+            "status": "UNSUPPORTED",
+            "mappedValue": null,
+            "reason": "NO_SUPPORTED_CANDIDATE"
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-0028",
+      "sha256": "95549ca977f9cb35d3e2829db731e6c2de26e1eaea96892332b082bad68bf71f",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "bd9bbc70-13a1-486e-8ae0-cfb0f35ed216",
+      "unscoredAcceptedFields": {},
+      "fields": {
+        "payDate": {
+          "expected": "2022-07-19",
+          "actual": "2022-07-19",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "payDate",
+            "candidates": [
+              {
+                "rawValue": "19/7/2022",
+                "normalizedValue": "2022-07-19",
+                "sourceId": "#/texts/8",
+                "page": 1,
+                "sourceText": "19/7/2022",
+                "labelSourceId": "#/texts/7",
+                "labelSourceText": "Payment Date:",
+                "association": "LAYOUT_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": null
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": "2022-07-19",
+            "reason": null
+          }
+        },
+        "endDate": {
+          "expected": "2022-07-17",
+          "actual": "2022-07-17",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "endDate",
+            "candidates": [
+              {
+                "rawValue": "17/7/2022",
+                "normalizedValue": "2022-07-17",
+                "sourceId": "#/texts/16",
+                "page": 1,
+                "sourceText": "17/7/2022",
+                "labelSourceId": "#/texts/16",
+                "labelSourceText": "17/7/2022",
+                "association": "PAY_PERIOD_COLUMN_PAIR",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": null
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": "2022-07-17",
+            "reason": null
+          }
+        },
+        "grossEarnings": {
+          "expected": 6063.45,
+          "actual": null,
+          "status": "UNREADABLE",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "grossEarnings",
+            "candidates": [
+              {
+                "rawValue": "$3,125.36",
+                "normalizedValue": 3125.36,
+                "sourceId": "#/texts/9",
+                "page": 1,
+                "sourceText": "Annual Salary:",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": {
+                  "rawText": "$3,125.36",
+                  "normalizedValue": 3125.36,
+                  "verification": "NOT_CHECKED",
+                  "indicators": [
+                    "SEMANTIC_VALIDATION_FAILED"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/9"
+                }
+              },
+              {
+                "rawValue": "$6,063.45",
+                "normalizedValue": 6063.45,
+                "sourceId": "#/texts/18",
+                "page": 1,
+                "sourceText": "$6,063.45",
+                "labelSourceId": "#/texts/17",
+                "labelSourceText": "GROSS PAY:",
+                "association": "NUMERIC_ROW_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": "OCR_UNCERTAIN",
+                "ocr": {
+                  "rawText": "$6,063.45",
+                  "normalizedValue": 6063.45,
+                  "verification": "UNCERTAIN",
+                  "indicators": [
+                    "NO_LABELED_REFERENCE",
+                    "LOCAL_IMAGE_OCR"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/18"
+                }
+              }
+            ],
+            "status": "UNREADABLE",
+            "mappedValue": null,
+            "reason": "OCR_UNCERTAIN"
+          }
+        },
+        "netPay": {
+          "expected": 4311.45,
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "netPay",
+            "candidates": [
+              {
+                "rawValue": "$4,311.45",
+                "normalizedValue": 4311.45,
+                "sourceId": "#/texts/21",
+                "page": 1,
+                "sourceText": "$4,311.45",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "PAY_COLUMN_NOT_ESTABLISHED",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "PAY_COLUMN_NOT_ESTABLISHED",
+                "ocr": {
+                  "rawText": "$4,311.45",
+                  "normalizedValue": 4311.45,
+                  "verification": "NOT_CHECKED",
+                  "indicators": [
+                    "SEMANTIC_VALIDATION_FAILED"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/21"
+                }
+              }
+            ],
+            "status": "UNSUPPORTED",
+            "mappedValue": null,
+            "reason": "NO_SUPPORTED_CANDIDATE"
+          }
+        }
+      }
+    },
+    {
+      "id": "validation-0029",
+      "sha256": "95549ca977f9cb35d3e2829db731e6c2de26e1eaea96892332b082bad68bf71f",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "documentId": "17cc62d6-8bfa-440f-b900-9bb9b7e4d04c",
+      "unscoredAcceptedFields": {},
+      "fields": {
+        "payDate": {
+          "expected": "2022-07-19",
+          "actual": "2022-07-19",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "payDate",
+            "candidates": [
+              {
+                "rawValue": "19/7/2022",
+                "normalizedValue": "2022-07-19",
+                "sourceId": "#/texts/8",
+                "page": 1,
+                "sourceText": "19/7/2022",
+                "labelSourceId": "#/texts/7",
+                "labelSourceText": "Payment Date:",
+                "association": "LAYOUT_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": null
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": "2022-07-19",
+            "reason": null
+          }
+        },
+        "endDate": {
+          "expected": "2022-07-17",
+          "actual": "2022-07-17",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "diagnostic": {
+            "field": "endDate",
+            "candidates": [
+              {
+                "rawValue": "17/7/2022",
+                "normalizedValue": "2022-07-17",
+                "sourceId": "#/texts/16",
+                "page": 1,
+                "sourceText": "17/7/2022",
+                "labelSourceId": "#/texts/16",
+                "labelSourceText": "17/7/2022",
+                "association": "PAY_PERIOD_COLUMN_PAIR",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": null,
+                "ocr": null
+              }
+            ],
+            "status": "EXTRACTED",
+            "mappedValue": "2022-07-17",
+            "reason": null
+          }
+        },
+        "grossEarnings": {
+          "expected": 6063.45,
+          "actual": null,
+          "status": "UNREADABLE",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "grossEarnings",
+            "candidates": [
+              {
+                "rawValue": "$3,125.36",
+                "normalizedValue": 3125.36,
+                "sourceId": "#/texts/9",
+                "page": 1,
+                "sourceText": "Annual Salary:",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "VALUE_NOT_IN_SOURCE",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "VALUE_NOT_IN_SOURCE",
+                "ocr": {
+                  "rawText": "$3,125.36",
+                  "normalizedValue": 3125.36,
+                  "verification": "NOT_CHECKED",
+                  "indicators": [
+                    "SEMANTIC_VALIDATION_FAILED"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/9"
+                }
+              },
+              {
+                "rawValue": "$6,063.45",
+                "normalizedValue": 6063.45,
+                "sourceId": "#/texts/18",
+                "page": 1,
+                "sourceText": "$6,063.45",
+                "labelSourceId": "#/texts/17",
+                "labelSourceText": "GROSS PAY:",
+                "association": "NUMERIC_ROW_LABEL",
+                "semanticResult": "SUPPORTED",
+                "rejectionReason": "OCR_UNCERTAIN",
+                "ocr": {
+                  "rawText": "$6,063.45",
+                  "normalizedValue": 6063.45,
+                  "verification": "UNCERTAIN",
+                  "indicators": [
+                    "NO_LABELED_REFERENCE",
+                    "LOCAL_IMAGE_OCR"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/18"
+                }
+              }
+            ],
+            "status": "UNREADABLE",
+            "mappedValue": null,
+            "reason": "OCR_UNCERTAIN"
+          }
+        },
+        "netPay": {
+          "expected": 4311.45,
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "WITHHELD",
+          "diagnostic": {
+            "field": "netPay",
+            "candidates": [
+              {
+                "rawValue": "$4,311.45",
+                "normalizedValue": 4311.45,
+                "sourceId": "#/texts/21",
+                "page": 1,
+                "sourceText": "$4,311.45",
+                "labelSourceId": null,
+                "labelSourceText": null,
+                "association": "PAY_COLUMN_NOT_ESTABLISHED",
+                "semanticResult": "REJECTED",
+                "rejectionReason": "PAY_COLUMN_NOT_ESTABLISHED",
+                "ocr": {
+                  "rawText": "$4,311.45",
+                  "normalizedValue": 4311.45,
+                  "verification": "NOT_CHECKED",
+                  "indicators": [
+                    "SEMANTIC_VALIDATION_FAILED"
+                  ],
+                  "referenceText": null,
+                  "page": 1,
+                  "sourceId": "#/texts/21"
+                }
+              }
+            ],
+            "status": "UNSUPPORTED",
+            "mappedValue": null,
+            "reason": "NO_SUPPORTED_CANDIDATE"
+          }
+        }
+      }
+    }
+  ]
+}

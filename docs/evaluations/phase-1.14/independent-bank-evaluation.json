@@ -1,0 +1,49 @@
+{
+  "status": "BLOCKED_NOT_RUN",
+  "corpus": null,
+  "reason": "Workspace review found only synthetic development fixtures and prior synthetic bank holdouts; no independently sourced, authorized, independently labeled real-world bank corpus is available.",
+  "coverageTarget": {
+    "documents": 100,
+    "financialInstitutions": 5,
+    "bankStatements": 30,
+    "labeledTransactions": 500,
+    "formats": "multiple statement layouts, periods, and transaction types"
+  },
+  "actualCoverage": {
+    "documents": 0,
+    "financialInstitutions": 0,
+    "bankStatements": 0,
+    "labeledTransactions": 0,
+    "provenance": "none provided"
+  },
+  "methodology": "Blind evaluation not run. No eligible corpus, authorization record, or independent labels were available.",
+  "metrics": {
+    "aggregate": {
+      "transactionPrecision": null,
+      "transactionRecall": null,
+      "transactionF1": null,
+      "collectionCompleteness": null,
+      "incorrectAcceptedScalarValues": null,
+      "duplicateTransactions": null
+    },
+    "perInstitution": [],
+    "perDocument": [],
+    "falsePositives": null,
+    "falseNegatives": null,
+    "missingTransactionAnalysis": null,
+    "scalarFieldAccuracy": null
+  },
+  "thresholds": {
+    "transactionPrecision": 0.99,
+    "transactionRecall": 0.95,
+    "transactionF1": 0.97,
+    "collectionCompleteness": 0.95,
+    "incorrectAcceptedScalarValues": 0,
+    "duplicateTransactions": 0
+  },
+  "limitations": [
+    "Synthetic development fixtures and Phase 1.6 synthetic bank holdouts are excluded.",
+    "No aggregate or institution-level real-world performance estimate can be made."
+  ],
+  "gate": "BLOCKED"
+}

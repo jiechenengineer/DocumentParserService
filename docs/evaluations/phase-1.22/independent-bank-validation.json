@@ -1,0 +1,19 @@
+{
+  "status": "BLOCKED",
+  "reason": "No authorized independently labeled external bank-statement corpus was available in the supplied workspace.",
+  "documents": null,
+  "institutions": null,
+  "expectedTransactions": null,
+  "extractedTransactions": null,
+  "matched": null,
+  "missing": null,
+  "extra": null,
+  "duplicates": null,
+  "incorrect": null,
+  "precision": null,
+  "recall": null,
+  "f1": null,
+  "balanceReconciliation": null,
+  "provenance": [],
+  "limitations": "The 49 matched starter-pack rows are synthetic development references and do not satisfy this gate."
+}

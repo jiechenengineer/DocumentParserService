@@ -107,7 +107,24 @@ class Grounding {
     }
     Field<LocalDate> date(String p,List<Proposal> a,Source s) { return field(p,a,s,v -> {
         String text=v.trim();
+        // A numeric date with two different components at or below 12 has
+        // two valid interpretations. Do not silently choose a locale.
+        var slash=java.util.regex.Pattern.compile("^(\\d{1,2})/(\\d{1,2})/(?:\\d{2}|\\d{4})$").matcher(text);
+        if(slash.matches()) {
+            int first=Integer.parseInt(slash.group(1)), second=Integer.parseInt(slash.group(2));
+            if(first>=1 && first<=12 && second>=1 && second<=12 && first!=second) {
+                String order=EvidenceSupport.dateOrder(p,text,s)
+                    .orElseThrow(()->new IllegalArgumentException("Ambiguous numeric date order"));
+                return LocalDate.parse(text,java.time.format.DateTimeFormatter.ofPattern(
+                    order.equals("DMY")?"d/M/uuuu":"M/d/uuuu")
+                    .withResolverStyle(java.time.format.ResolverStyle.STRICT));
+            }
+        }
         for(var format:List.of(java.time.format.DateTimeFormatter.ISO_LOCAL_DATE,
+            new java.time.format.DateTimeFormatterBuilder().parseCaseInsensitive().appendPattern("d-MMM-uuuu")
+                .toFormatter(Locale.ENGLISH).withResolverStyle(java.time.format.ResolverStyle.STRICT),
+            new java.time.format.DateTimeFormatterBuilder().parseCaseInsensitive().appendPattern("d MMM uuuu")
+                .toFormatter(Locale.ENGLISH).withResolverStyle(java.time.format.ResolverStyle.STRICT),
             java.time.format.DateTimeFormatter.ofPattern("M/d/uuuu").withResolverStyle(java.time.format.ResolverStyle.STRICT),
             java.time.format.DateTimeFormatter.ofPattern("M/d/uu").withResolverStyle(java.time.format.ResolverStyle.STRICT),
             java.time.format.DateTimeFormatter.ofPattern("MMMM d, uuuu",Locale.US).withResolverStyle(java.time.format.ResolverStyle.STRICT),
@@ -115,6 +132,10 @@ class Grounding {
             try { return LocalDate.parse(text,format); }
             catch(java.time.format.DateTimeParseException ignored) { }
         }
+        // Day-first slash dates are unambiguous only when the first part exceeds 12.
+        if(text.matches("(?:1[3-9]|2[0-9]|3[01])/\\d{1,2}/\\d{4}"))
+            return LocalDate.parse(text,java.time.format.DateTimeFormatter.ofPattern("d/M/uuuu")
+                .withResolverStyle(java.time.format.ResolverStyle.STRICT));
         return LocalDate.parse(text);
     }); }
 }

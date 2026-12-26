@@ -1,0 +1,13 @@
+{
+  "status": "NOT STARTED",
+  "ownershipState": "UNASSIGNED",
+  "reviewer": null,
+  "reviewDate": null,
+  "findings": null,
+  "findingCount": null,
+  "remediationOwners": null,
+  "deadlines": null,
+  "retestEvidence": null,
+  "signoff": null,
+  "interpretation": "Null means the independent review has not occurred; it does not mean zero findings."
+}

@@ -1,0 +1,118 @@
+{
+  "status": "EXECUTED",
+  "documents": 4,
+  "field_level_exact_match": {
+    "correct": 20,
+    "denominator": 40,
+    "accuracy": 0.5
+  },
+  "earnings_accuracy": {
+    "scope": "gross earnings current and YTD scalar labels; no itemized earning rows exist in the verified reference labels",
+    "metric": {
+      "correct": 7,
+      "denominator": 8,
+      "accuracy": 0.875
+    }
+  },
+  "gross_pay_accuracy": {
+    "correct": 4,
+    "denominator": 4,
+    "accuracy": 1.0
+  },
+  "net_pay_accuracy": {
+    "correct": 1,
+    "denominator": 4,
+    "accuracy": 0.25
+  },
+  "deduction_accuracy": {
+    "row_exact_match": {
+      "correct": 13,
+      "denominator": 14,
+      "accuracy": 0.9285714285714286
+    },
+    "components_exact": {
+      "correct": 41,
+      "denominator": 42,
+      "accuracy": 0.9761904761904762
+    },
+    "deduction_type_match": {
+      "correct": 14,
+      "denominator": 14,
+      "accuracy": 1.0
+    },
+    "expected_rows": 14,
+    "predicted_rows": 14
+  },
+  "deduction_reconciliation": {
+    "passed_documents": 1,
+    "denominator": 4,
+    "passes": false,
+    "rule": "Per document, sum of predicted current deduction amounts equals predicted gross earnings minus predicted net pay, to the cent."
+  },
+  "per_document": [
+    {
+      "document_id": "paystub_03",
+      "scalar_fields_exact": 5,
+      "scalar_fields_total": 10,
+      "deductions_expected": 4,
+      "deductions_predicted": 4,
+      "deduction_rows_exact": 4,
+      "deduction_type_matches": 4,
+      "deduction_components_exact": 8,
+      "deduction_reconciliation_pass": false,
+      "collection_status": "UNKNOWN",
+      "classification": "PAYSTUB"
+    },
+    {
+      "document_id": "paystub_04",
+      "scalar_fields_exact": 3,
+      "scalar_fields_total": 10,
+      "deductions_expected": 4,
+      "deductions_predicted": 4,
+      "deduction_rows_exact": 3,
+      "deduction_type_matches": 4,
+      "deduction_components_exact": 7,
+      "deduction_reconciliation_pass": false,
+      "collection_status": "UNKNOWN",
+      "classification": "PAYSTUB"
+    },
+    {
+      "document_id": "paystub_05",
+      "scalar_fields_exact": 6,
+      "scalar_fields_total": 10,
+      "deductions_expected": 4,
+      "deductions_predicted": 4,
+      "deduction_rows_exact": 4,
+      "deduction_type_matches": 4,
+      "deduction_components_exact": 8,
+      "deduction_reconciliation_pass": false,
+      "collection_status": "UNKNOWN",
+      "classification": "PAYSTUB"
+    },
+    {
+      "document_id": "paystub_06",
+      "scalar_fields_exact": 6,
+      "scalar_fields_total": 10,
+      "deductions_expected": 2,
+      "deductions_predicted": 2,
+      "deduction_rows_exact": 2,
+      "deduction_type_matches": 2,
+      "deduction_components_exact": 4,
+      "deduction_reconciliation_pass": true,
+      "collection_status": "UNKNOWN",
+      "classification": "PAYSTUB"
+    }
+  ],
+  "denominators_and_matching": {
+    "scalar_fields": 40,
+    "scalar_exact_match": "Exact type/value equality for the ten labeled scalar fields on each of four paystubs; null/missing is not a match.",
+    "earnings_accuracy_denominator": "Eight scalar labels: gross earnings current and gross earnings YTD across four paystubs. Itemized earning-row ground truth is absent from these labels and is not scored.",
+    "gross_pay_denominator": 4,
+    "net_pay_denominator": 4,
+    "deduction_rows": 14,
+    "deduction_components": 42,
+    "deduction_match": "Pair rows one-to-one by normalized deduction category aliases; exact row requires category, current amount to cents, and YTD amount to cents. Component denominator counts category, current amount, and YTD amount for each labeled deduction.",
+    "deduction_reconciliation_denominator": 4,
+    "deduction_reconciliation_rule": "Predicted current gross minus predicted current net equals the sum of predicted current deduction amounts to the cent."
+  }
+}

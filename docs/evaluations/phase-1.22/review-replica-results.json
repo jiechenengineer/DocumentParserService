@@ -1,0 +1,117 @@
+{
+  "scope": "Two local instances sharing a mounted directory; client-side barrier, no server-side synchronization hook",
+  "runs": [
+    {
+      "writeStatuses": [
+        201,
+        409
+      ],
+      "readStatuses": [
+        200,
+        200
+      ],
+      "bothAccepted": false
+    },
+    {
+      "writeStatuses": [
+        201,
+        409
+      ],
+      "readStatuses": [
+        200,
+        200
+      ],
+      "bothAccepted": false
+    },
+    {
+      "writeStatuses": [
+        201,
+        409
+      ],
+      "readStatuses": [
+        200,
+        200
+      ],
+      "bothAccepted": false
+    },
+    {
+      "writeStatuses": [
+        201,
+        201
+      ],
+      "readStatuses": [
+        409,
+        409
+      ],
+      "bothAccepted": true
+    },
+    {
+      "writeStatuses": [
+        201,
+        409
+      ],
+      "readStatuses": [
+        200,
+        200
+      ],
+      "bothAccepted": false
+    },
+    {
+      "writeStatuses": [
+        409,
+        201
+      ],
+      "readStatuses": [
+        200,
+        200
+      ],
+      "bothAccepted": false
+    },
+    {
+      "writeStatuses": [
+        201,
+        201
+      ],
+      "readStatuses": [
+        409,
+        409
+      ],
+      "bothAccepted": true
+    },
+    {
+      "writeStatuses": [
+        201,
+        201
+      ],
+      "readStatuses": [
+        409,
+        409
+      ],
+      "bothAccepted": true
+    },
+    {
+      "writeStatuses": [
+        201,
+        409
+      ],
+      "readStatuses": [
+        200,
+        200
+      ],
+      "bothAccepted": false
+    },
+    {
+      "writeStatuses": [
+        201,
+        201
+      ],
+      "readStatuses": [
+        409,
+        409
+      ],
+      "bothAccepted": true
+    }
+  ],
+  "doubleAcceptances": 4,
+  "status": "FAIL"
+}

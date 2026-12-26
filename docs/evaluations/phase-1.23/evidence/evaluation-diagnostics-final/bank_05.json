@@ -1,0 +1,7200 @@
+{
+  "documentId" : "7aa791d7-1b30-40ef-9e82-b7e6d60b3832",
+  "schemaVersion" : "phase-1.3",
+  "executionStartedAt" : "2026-12-26T03:07:21.772997144Z",
+  "model" : "qwen2.5:1.5b",
+  "requestedType" : null,
+  "fields" : {
+    "currencyCode" : {
+      "field" : "currencyCode",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "startDate" : {
+      "field" : "startDate",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "accountType" : {
+      "field" : "accountType",
+      "candidates" : [ {
+        "rawValue" : "Checking (USD)",
+        "normalizedValue" : "checking (usd)",
+        "sourceId" : "#/texts/14",
+        "page" : 1,
+        "sourceText" : "Account Type: Checking (USD)",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking (USD)",
+        "normalizedValue" : "checking (usd)",
+        "sourceId" : "#/texts/15",
+        "page" : 1,
+        "sourceText" : "++++",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking (USD)",
+        "normalizedValue" : "checking (usd)",
+        "sourceId" : "#/texts/16",
+        "page" : 1,
+        "sourceText" : "Account Number:",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking (USD)",
+        "normalizedValue" : "checking (usd)",
+        "sourceId" : "#/texts/17",
+        "page" : 1,
+        "sourceText" : "7422",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking (USD)",
+        "normalizedValue" : "checking (usd)",
+        "sourceId" : "#/texts/18",
+        "page" : 1,
+        "sourceText" : "Total days in statement period: 91",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking (USD)",
+        "normalizedValue" : "checking (usd)",
+        "sourceId" : "#/texts/19",
+        "page" : 1,
+        "sourceText" : "Account Type: Checking (USD)",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking (USD)",
+        "normalizedValue" : "checking (usd)",
+        "sourceId" : "#/texts/20",
+        "page" : 1,
+        "sourceText" : "++++",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking (USD)",
+        "normalizedValue" : "checking (usd)",
+        "sourceId" : "#/texts/21",
+        "page" : 1,
+        "sourceText" : "Account Number:",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking (USD)",
+        "normalizedValue" : "checking (usd)",
+        "sourceId" : "#/texts/22",
+        "page" : 1,
+        "sourceText" : "7422",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking (USD)",
+        "normalizedValue" : "checking (usd)",
+        "sourceId" : "#/texts/23",
+        "page" : 1,
+        "sourceText" : "1 of 1 Page",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking",
+        "normalizedValue" : "checking",
+        "sourceId" : "#/texts/14",
+        "page" : 1,
+        "sourceText" : "Account Type: Checking (USD)",
+        "labelSourceId" : "#/texts/14",
+        "labelSourceText" : "Account Type: Checking (USD)",
+        "association" : "EXPLICIT_BOUNDED_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking",
+        "normalizedValue" : "checking",
+        "sourceId" : "#/texts/19",
+        "page" : 1,
+        "sourceText" : "Account Type: Checking (USD)",
+        "labelSourceId" : "#/texts/19",
+        "labelSourceText" : "Account Type: Checking (USD)",
+        "association" : "EXPLICIT_BOUNDED_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : null
+      } ],
+      "status" : "EXTRACTED",
+      "mappedValue" : "checking",
+      "reason" : null
+    },
+    "accountHolderName" : {
+      "field" : "accountHolderName",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "institutionName" : {
+      "field" : "institutionName",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "endingBalance" : {
+      "field" : "endingBalance",
+      "candidates" : [ {
+        "rawValue" : "$2,090.63",
+        "normalizedValue" : 2090.63,
+        "sourceId" : "#/tables/0/data/table_cells/8",
+        "page" : 1,
+        "sourceText" : "$2,090.63",
+        "labelSourceId" : "#/tables/0/data/table_cells/7",
+        "labelSourceText" : "Closing Balance",
+        "association" : "NUMERIC_ROW_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : {
+          "rawText" : "$2,090.63",
+          "normalizedValue" : 2090.63,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR" ],
+          "referenceText" : "$2,090.63",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/8"
+        }
+      } ],
+      "status" : "EXTRACTED",
+      "mappedValue" : 2090.63,
+      "reason" : null
+    },
+    "endDate" : {
+      "field" : "endDate",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "totalDebits" : {
+      "field" : "totalDebits",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "beginningBalance" : {
+      "field" : "beginningBalance",
+      "candidates" : [ {
+        "rawValue" : "$3,570.73",
+        "normalizedValue" : 3570.73,
+        "sourceId" : "#/tables/0/data/table_cells/2",
+        "page" : 1,
+        "sourceText" : "$3,570.73",
+        "labelSourceId" : "#/tables/0/data/table_cells/1",
+        "labelSourceText" : "Opening Balance",
+        "association" : "NUMERIC_ROW_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : {
+          "rawText" : "$3,570.73",
+          "normalizedValue" : 3570.73,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR" ],
+          "referenceText" : "$3,570.73",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/2"
+        }
+      } ],
+      "status" : "EXTRACTED",
+      "mappedValue" : 3570.73,
+      "reason" : null
+    },
+    "totalCredits" : {
+      "field" : "totalCredits",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    }
+  },
+  "stageAttempts" : [ {
+    "attempt" : 1,
+    "elapsedMs" : 20044,
+    "outcome" : "SUCCESS",
+    "stage" : "DOCLING"
+  }, {
+    "attempt" : 1,
+    "elapsedMs" : 8172,
+    "outcome" : "SUCCESS",
+    "stage" : "MODEL"
+  }, {
+    "attempt" : 1,
+    "elapsedMs" : 628,
+    "outcome" : "SUCCESS",
+    "stage" : "OCR_PAGE_1"
+  } ],
+  "doclingSourceElements" : [ {
+    "id" : "#/texts/0",
+    "page" : 1,
+    "text" : "Account Statement",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 483.6666666666667,
+      "top" : 742.6666666666666,
+      "right" : 559.0,
+      "bottom" : 730.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/1",
+    "page" : 1,
+    "text" : "Atlantic Coast Savings",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 54.333333333333336,
+      "top" : 744.3333333333334,
+      "right" : 220.33333333333334,
+      "bottom" : 724.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/2",
+    "page" : 1,
+    "text" : "Patricia Williams 875 Ocean St Augusta, ME 04330",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.0,
+      "top" : 710.0,
+      "right" : 116.0,
+      "bottom" : 680.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/3",
+    "page" : 1,
+    "text" : "Deposits and Other Credits",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.0,
+      "top" : 538.6666666666666,
+      "right" : 173.66666666666666,
+      "bottom" : 525.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/4",
+    "page" : 1,
+    "text" : "Total deposits and other credits",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 453.0,
+      "right" : 171.33333333333334,
+      "bottom" : 442.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/5",
+    "page" : 1,
+    "text" : "3,540.84",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 452.6666666666667,
+      "right" : 564.0,
+      "bottom" : 443.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/6",
+    "page" : 1,
+    "text" : "Summary by Check Number",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 47.333333333333336,
+      "top" : 427.6666666666667,
+      "right" : 177.66666666666666,
+      "bottom" : 414.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/7",
+    "page" : 1,
+    "text" : "Total checks: 1,181.68",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 361.3333333333333,
+      "right" : 126.0,
+      "bottom" : 352.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/8",
+    "page" : 1,
+    "text" : "Asterisk next to number indicates skip in sequence",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 53.333333333333336,
+      "top" : 352.0,
+      "right" : 223.0,
+      "bottom" : 342.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/9",
+    "page" : 1,
+    "text" : "Other Debits",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 331.3333333333333,
+      "right" : 108.0,
+      "bottom" : 320.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/10",
+    "page" : 1,
+    "text" : "Questions about this statement? Call 1-800-555-0199 or visit a local branch. Atlantic Coast Savings is a Member FDIC institution. Equal Housing Lender.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 185.33333333333337,
+      "right" : 523.3333333333334,
+      "bottom" : 174.33333333333337
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/11",
+    "page" : 1,
+    "text" : "Last statement: 03/16/2004",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 470.6666666666667,
+      "top" : 709.3333333333334,
+      "right" : 564.0,
+      "bottom" : 700.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/12",
+    "page" : 1,
+    "text" : "This statement: 06/15/2004",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 471.3333333333333,
+      "top" : 700.0,
+      "right" : 563.3333333333334,
+      "bottom" : 691.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/13",
+    "page" : 1,
+    "text" : "Total days in statement period: 91",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 448.3333333333333,
+      "top" : 691.6666666666666,
+      "right" : 562.6666666666666,
+      "bottom" : 681.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/14",
+    "page" : 1,
+    "text" : "Account Type: Checking (USD)",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 457.6666666666667,
+      "top" : 683.6666666666666,
+      "right" : 564.3333333333334,
+      "bottom" : 671.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/15",
+    "page" : 1,
+    "text" : "++++",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 505.0,
+      "top" : 672.3333333333334,
+      "right" : 517.0,
+      "bottom" : 668.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/16",
+    "page" : 1,
+    "text" : "Account Number:",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 444.0,
+      "top" : 672.6666666666666,
+      "right" : 504.0,
+      "bottom" : 664.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/17",
+    "page" : 1,
+    "text" : "7422",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 545.3333333333334,
+      "top" : 673.3333333333334,
+      "right" : 564.0,
+      "bottom" : 664.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/18",
+    "page" : 1,
+    "text" : "Total days in statement period: 91",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 448.3333333333333,
+      "top" : 691.6666666666666,
+      "right" : 562.6666666666666,
+      "bottom" : 681.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/19",
+    "page" : 1,
+    "text" : "Account Type: Checking (USD)",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 457.6666666666667,
+      "top" : 683.6666666666666,
+      "right" : 564.3333333333334,
+      "bottom" : 671.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/20",
+    "page" : 1,
+    "text" : "++++",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 505.0,
+      "top" : 672.3333333333334,
+      "right" : 517.0,
+      "bottom" : 668.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/21",
+    "page" : 1,
+    "text" : "Account Number:",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 444.0,
+      "top" : 672.6666666666666,
+      "right" : 504.0,
+      "bottom" : 664.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/22",
+    "page" : 1,
+    "text" : "7422",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 545.3333333333334,
+      "top" : 673.3333333333334,
+      "right" : 564.0,
+      "bottom" : 664.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/23",
+    "page" : 1,
+    "text" : "1 of 1 Page",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 523.6837722339832,
+      "top" : 664.9486832980505,
+      "right" : 562.6666666666666,
+      "bottom" : 653.0513167019495
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/0",
+    "page" : 1,
+    "text" : "Account Summary",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 54.666666666666664,
+      "top" : 151.66666666666666,
+      "right" : 131.33333333333334,
+      "bottom" : 162.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/1",
+    "page" : 1,
+    "text" : "Opening Balance",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 54.333333333333336,
+      "top" : 169.66666666666666,
+      "right" : 121.66666666666667,
+      "bottom" : 181.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/2",
+    "page" : 1,
+    "text" : "$3,570.73",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 364.0,
+      "top" : 170.0,
+      "right" : 404.0,
+      "bottom" : 180.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/3",
+    "page" : 1,
+    "text" : "3 Deposits and Other Credits",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 54.333333333333336,
+      "top" : 187.33333333333334,
+      "right" : 167.0,
+      "bottom" : 200.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/4",
+    "page" : 1,
+    "text" : "+3,540.84",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 363.6666666666667,
+      "top" : 187.33333333333334,
+      "right" : 404.0,
+      "bottom" : 198.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/5",
+    "page" : 1,
+    "text" : "9 Withdrawals and Other Debits",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 54.666666666666664,
+      "top" : 206.0,
+      "right" : 176.66666666666666,
+      "bottom" : 216.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/6",
+    "page" : 1,
+    "text" : "-5,020.94",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 365.6666666666667,
+      "top" : 205.33333333333334,
+      "right" : 404.6666666666667,
+      "bottom" : 216.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/7",
+    "page" : 1,
+    "text" : "Closing Balance",
+    "row" : 4,
+    "column" : 0,
+    "box" : {
+      "left" : 53.666666666666664,
+      "top" : 222.33333333333334,
+      "right" : 123.0,
+      "bottom" : 235.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/8",
+    "page" : 1,
+    "text" : "$2,090.63",
+    "row" : 4,
+    "column" : 1,
+    "box" : {
+      "left" : 364.0,
+      "top" : 224.0,
+      "right" : 404.6666666666667,
+      "bottom" : 234.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/0",
+    "page" : 1,
+    "text" : "Date",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 271.3333333333333,
+      "right" : 67.33333333333333,
+      "bottom" : 280.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/1",
+    "page" : 1,
+    "text" : "Description",
+    "row" : 0,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 271.3333333333333,
+      "right" : 166.0,
+      "bottom" : 281.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/2",
+    "page" : 1,
+    "text" : "Amount",
+    "row" : 0,
+    "column" : 2,
+    "box" : {
+      "left" : 532.6666666666666,
+      "top" : 271.3333333333333,
+      "right" : 564.0,
+      "bottom" : 280.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/3",
+    "page" : 1,
+    "text" : "2004-03-17",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 288.0,
+      "right" : 90.66666666666667,
+      "bottom" : 296.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/4",
+    "page" : 1,
+    "text" : "SSA Treas 310 Xxsoc Sec",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 120.0,
+      "top" : 287.6666666666667,
+      "right" : 216.66666666666666,
+      "bottom" : 298.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/5",
+    "page" : 1,
+    "text" : "1,696.67",
+    "row" : 1,
+    "column" : 2,
+    "box" : {
+      "left" : 531.3333333333334,
+      "top" : 288.0,
+      "right" : 564.0,
+      "bottom" : 298.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/6",
+    "page" : 1,
+    "text" : "2004-06-05",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 47.666666666666664,
+      "top" : 305.3333333333333,
+      "right" : 91.0,
+      "bottom" : 314.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/7",
+    "page" : 1,
+    "text" : "Mobile Check Deposit",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 305.3333333333333,
+      "right" : 200.66666666666666,
+      "bottom" : 315.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/8",
+    "page" : 1,
+    "text" : "1,561.43",
+    "row" : 2,
+    "column" : 2,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 305.3333333333333,
+      "right" : 564.6666666666666,
+      "bottom" : 314.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/9",
+    "page" : 1,
+    "text" : "2004-06-06",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 47.666666666666664,
+      "top" : 322.0,
+      "right" : 91.0,
+      "bottom" : 330.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/10",
+    "page" : 1,
+    "text" : "Mobile Check Deposit",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 321.6666666666667,
+      "right" : 200.66666666666666,
+      "bottom" : 332.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/11",
+    "page" : 1,
+    "text" : "282.74",
+    "row" : 3,
+    "column" : 2,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 322.0,
+      "right" : 564.0,
+      "bottom" : 330.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/0",
+    "page" : 1,
+    "text" : "Number",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 70.0,
+      "top" : 382.6666666666667,
+      "right" : 102.0,
+      "bottom" : 391.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/1",
+    "page" : 1,
+    "text" : "Date",
+    "row" : 0,
+    "column" : 1,
+    "box" : {
+      "left" : 138.66666666666666,
+      "top" : 382.6666666666667,
+      "right" : 157.33333333333334,
+      "bottom" : 391.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/2",
+    "page" : 1,
+    "text" : "Amount",
+    "row" : 0,
+    "column" : 2,
+    "box" : {
+      "left" : 269.3333333333333,
+      "top" : 382.6666666666667,
+      "right" : 301.3333333333333,
+      "bottom" : 391.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/3",
+    "page" : 1,
+    "text" : "Number",
+    "row" : 0,
+    "column" : 3,
+    "box" : {
+      "left" : 311.3333333333333,
+      "top" : 382.6666666666667,
+      "right" : 343.3333333333333,
+      "bottom" : 391.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/4",
+    "page" : 1,
+    "text" : "Date",
+    "row" : 0,
+    "column" : 4,
+    "box" : {
+      "left" : 380.0,
+      "top" : 382.6666666666667,
+      "right" : 398.6666666666667,
+      "bottom" : 391.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/5",
+    "page" : 1,
+    "text" : "Amount",
+    "row" : 0,
+    "column" : 5,
+    "box" : {
+      "left" : 510.6666666666667,
+      "top" : 382.6666666666667,
+      "right" : 542.6666666666666,
+      "bottom" : 391.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/6",
+    "page" : 1,
+    "text" : "7479",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 70.0,
+      "top" : 399.3333333333333,
+      "right" : 89.33333333333333,
+      "bottom" : 408.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/7",
+    "page" : 1,
+    "text" : "2004-04-29",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 138.0,
+      "top" : 399.3333333333333,
+      "right" : 181.33333333333334,
+      "bottom" : 408.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/8",
+    "page" : 1,
+    "text" : "592.83",
+    "row" : 1,
+    "column" : 2,
+    "box" : {
+      "left" : 274.6666666666667,
+      "top" : 399.3333333333333,
+      "right" : 301.3333333333333,
+      "bottom" : 408.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/9",
+    "page" : 1,
+    "text" : "7482*",
+    "row" : 1,
+    "column" : 3,
+    "box" : {
+      "left" : 311.3333333333333,
+      "top" : 399.3333333333333,
+      "right" : 334.0,
+      "bottom" : 408.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/10",
+    "page" : 1,
+    "text" : "2004-05-29",
+    "row" : 1,
+    "column" : 4,
+    "box" : {
+      "left" : 379.3333333333333,
+      "top" : 399.3333333333333,
+      "right" : 422.6666666666667,
+      "bottom" : 408.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/11",
+    "page" : 1,
+    "text" : "68.51",
+    "row" : 1,
+    "column" : 5,
+    "box" : {
+      "left" : 520.0,
+      "top" : 399.3333333333333,
+      "right" : 541.3333333333334,
+      "bottom" : 408.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/12",
+    "page" : 1,
+    "text" : "7480",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 70.0,
+      "top" : 416.6666666666667,
+      "right" : 89.33333333333333,
+      "bottom" : 425.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/13",
+    "page" : 1,
+    "text" : "2004-05-10",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 138.0,
+      "top" : 416.0,
+      "right" : 180.66666666666666,
+      "bottom" : 425.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/14",
+    "page" : 1,
+    "text" : "115.24",
+    "row" : 2,
+    "column" : 2,
+    "box" : {
+      "left" : 274.6666666666667,
+      "top" : 416.0,
+      "right" : 300.6666666666667,
+      "bottom" : 425.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/15",
+    "page" : 1,
+    "text" : "7485*",
+    "row" : 2,
+    "column" : 3,
+    "box" : {
+      "left" : 311.3333333333333,
+      "top" : 416.0,
+      "right" : 334.0,
+      "bottom" : 425.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/16",
+    "page" : 1,
+    "text" : "2004-04-15",
+    "row" : 2,
+    "column" : 4,
+    "box" : {
+      "left" : 379.3333333333333,
+      "top" : 416.0,
+      "right" : 422.6666666666667,
+      "bottom" : 425.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/17",
+    "page" : 1,
+    "text" : "405.10",
+    "row" : 2,
+    "column" : 5,
+    "box" : {
+      "left" : 516.0,
+      "top" : 416.0,
+      "right" : 542.6666666666666,
+      "bottom" : 426.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/0",
+    "page" : 1,
+    "text" : "Date",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 477.3333333333333,
+      "right" : 67.33333333333333,
+      "bottom" : 486.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/1",
+    "page" : 1,
+    "text" : "Description",
+    "row" : 0,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 477.3333333333333,
+      "right" : 166.0,
+      "bottom" : 487.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/2",
+    "page" : 1,
+    "text" : "Amount",
+    "row" : 0,
+    "column" : 2,
+    "box" : {
+      "left" : 532.0,
+      "top" : 477.3333333333333,
+      "right" : 564.0,
+      "bottom" : 486.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/3",
+    "page" : 1,
+    "text" : "2004-03-19",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 494.6666666666667,
+      "right" : 90.66666666666667,
+      "bottom" : 503.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/4",
+    "page" : 1,
+    "text" : "Debit Card Purchase Gas Station",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 494.6666666666667,
+      "right" : 240.66666666666666,
+      "bottom" : 504.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/5",
+    "page" : 1,
+    "text" : "666.06",
+    "row" : 1,
+    "column" : 2,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 494.6666666666667,
+      "right" : 564.6666666666666,
+      "bottom" : 504.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/6",
+    "page" : 1,
+    "text" : "2004-04-03",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 47.666666666666664,
+      "top" : 511.0,
+      "right" : 91.0,
+      "bottom" : 519.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/7",
+    "page" : 1,
+    "text" : "ATM Withdrawal",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 510.6666666666667,
+      "right" : 180.66666666666666,
+      "bottom" : 521.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/8",
+    "page" : 1,
+    "text" : "275.42",
+    "row" : 2,
+    "column" : 2,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 511.3333333333333,
+      "right" : 564.0,
+      "bottom" : 520.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/9",
+    "page" : 1,
+    "text" : "2004-04-09",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 528.6666666666666,
+      "right" : 90.66666666666667,
+      "bottom" : 537.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/10",
+    "page" : 1,
+    "text" : "Debit Card Purchase Gas Station",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 528.6666666666666,
+      "right" : 240.0,
+      "bottom" : 538.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/11",
+    "page" : 1,
+    "text" : "1,033.54",
+    "row" : 3,
+    "column" : 2,
+    "box" : {
+      "left" : 531.3333333333334,
+      "top" : 528.6666666666666,
+      "right" : 564.0,
+      "bottom" : 538.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/12",
+    "page" : 1,
+    "text" : "2004-04-21",
+    "row" : 4,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 545.3333333333334,
+      "right" : 90.0,
+      "bottom" : 554.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/13",
+    "page" : 1,
+    "text" : "Recurring Payment Insurance Co",
+    "row" : 4,
+    "column" : 1,
+    "box" : {
+      "left" : 119.66666666666667,
+      "top" : 544.0,
+      "right" : 241.0,
+      "bottom" : 556.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/14",
+    "page" : 1,
+    "text" : "925.11",
+    "row" : 4,
+    "column" : 2,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 545.3333333333334,
+      "right" : 562.6666666666666,
+      "bottom" : 554.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/15",
+    "page" : 1,
+    "text" : "2004-06-11",
+    "row" : 5,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 562.0,
+      "right" : 90.0,
+      "bottom" : 571.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/16",
+    "page" : 1,
+    "text" : "Transfer to Savings",
+    "row" : 5,
+    "column" : 1,
+    "box" : {
+      "left" : 120.0,
+      "top" : 561.3333333333334,
+      "right" : 192.66666666666666,
+      "bottom" : 574.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/17",
+    "page" : 1,
+    "text" : "939.13",
+    "row" : 5,
+    "column" : 2,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 562.6666666666666,
+      "right" : 564.6666666666666,
+      "bottom" : 572.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/18",
+    "page" : 1,
+    "text" : "Total other debits",
+    "row" : 6,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 579.3333333333334,
+      "right" : 117.33333333333333,
+      "bottom" : 588.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/19",
+    "page" : 1,
+    "text" : "3,839.26",
+    "row" : 6,
+    "column" : 2,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 579.3333333333334,
+      "right" : 564.6666666666666,
+      "bottom" : 590.0
+    },
+    "confidence" : null
+  } ],
+  "sourceElements" : [ {
+    "id" : "#/texts/0",
+    "page" : 1,
+    "text" : "Account Statement",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 483.6666666666667,
+      "top" : 742.6666666666666,
+      "right" : 559.0,
+      "bottom" : 730.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/1",
+    "page" : 1,
+    "text" : "Atlantic Coast Savings",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 54.333333333333336,
+      "top" : 744.3333333333334,
+      "right" : 220.33333333333334,
+      "bottom" : 724.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/2",
+    "page" : 1,
+    "text" : "Patricia Williams 875 Ocean St Augusta, ME 04330",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.0,
+      "top" : 710.0,
+      "right" : 116.0,
+      "bottom" : 680.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/3",
+    "page" : 1,
+    "text" : "Deposits and Other Credits",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.0,
+      "top" : 538.6666666666666,
+      "right" : 173.66666666666666,
+      "bottom" : 525.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/4",
+    "page" : 1,
+    "text" : "Total deposits and other credits",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 453.0,
+      "right" : 171.33333333333334,
+      "bottom" : 442.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/5",
+    "page" : 1,
+    "text" : "3,540.84",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 452.6666666666667,
+      "right" : 564.0,
+      "bottom" : 443.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/6",
+    "page" : 1,
+    "text" : "Summary by Check Number",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 47.333333333333336,
+      "top" : 427.6666666666667,
+      "right" : 177.66666666666666,
+      "bottom" : 414.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/7",
+    "page" : 1,
+    "text" : "Total checks: 1,181.68",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 361.3333333333333,
+      "right" : 126.0,
+      "bottom" : 352.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/8",
+    "page" : 1,
+    "text" : "Asterisk next to number indicates skip in sequence",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 53.333333333333336,
+      "top" : 352.0,
+      "right" : 223.0,
+      "bottom" : 342.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/9",
+    "page" : 1,
+    "text" : "Other Debits",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 331.3333333333333,
+      "right" : 108.0,
+      "bottom" : 320.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/10",
+    "page" : 1,
+    "text" : "Questions about this statement? Call 1-800-555-0199 or visit a local branch. Atlantic Coast Savings is a Member FDIC institution. Equal Housing Lender.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 185.33333333333337,
+      "right" : 523.3333333333334,
+      "bottom" : 174.33333333333337
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/11",
+    "page" : 1,
+    "text" : "Last statement: 03/16/2004",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 470.6666666666667,
+      "top" : 709.3333333333334,
+      "right" : 564.0,
+      "bottom" : 700.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/12",
+    "page" : 1,
+    "text" : "This statement: 06/15/2004",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 471.3333333333333,
+      "top" : 700.0,
+      "right" : 563.3333333333334,
+      "bottom" : 691.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/13",
+    "page" : 1,
+    "text" : "Total days in statement period: 91",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 448.3333333333333,
+      "top" : 691.6666666666666,
+      "right" : 562.6666666666666,
+      "bottom" : 681.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/14",
+    "page" : 1,
+    "text" : "Account Type: Checking (USD)",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 457.6666666666667,
+      "top" : 683.6666666666666,
+      "right" : 564.3333333333334,
+      "bottom" : 671.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/15",
+    "page" : 1,
+    "text" : "++++",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 505.0,
+      "top" : 672.3333333333334,
+      "right" : 517.0,
+      "bottom" : 668.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/16",
+    "page" : 1,
+    "text" : "Account Number:",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 444.0,
+      "top" : 672.6666666666666,
+      "right" : 504.0,
+      "bottom" : 664.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/17",
+    "page" : 1,
+    "text" : "7422",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 545.3333333333334,
+      "top" : 673.3333333333334,
+      "right" : 564.0,
+      "bottom" : 664.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/18",
+    "page" : 1,
+    "text" : "Total days in statement period: 91",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 448.3333333333333,
+      "top" : 691.6666666666666,
+      "right" : 562.6666666666666,
+      "bottom" : 681.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/19",
+    "page" : 1,
+    "text" : "Account Type: Checking (USD)",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 457.6666666666667,
+      "top" : 683.6666666666666,
+      "right" : 564.3333333333334,
+      "bottom" : 671.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/20",
+    "page" : 1,
+    "text" : "++++",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 505.0,
+      "top" : 672.3333333333334,
+      "right" : 517.0,
+      "bottom" : 668.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/21",
+    "page" : 1,
+    "text" : "Account Number:",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 444.0,
+      "top" : 672.6666666666666,
+      "right" : 504.0,
+      "bottom" : 664.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/22",
+    "page" : 1,
+    "text" : "7422",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 545.3333333333334,
+      "top" : 673.3333333333334,
+      "right" : 564.0,
+      "bottom" : 664.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/23",
+    "page" : 1,
+    "text" : "1 of 1 Page",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 523.6837722339832,
+      "top" : 664.9486832980505,
+      "right" : 562.6666666666666,
+      "bottom" : 653.0513167019495
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/0",
+    "page" : 1,
+    "text" : "Account Summary",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 54.666666666666664,
+      "top" : 151.66666666666666,
+      "right" : 131.33333333333334,
+      "bottom" : 162.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/1",
+    "page" : 1,
+    "text" : "Opening Balance",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 54.333333333333336,
+      "top" : 169.66666666666666,
+      "right" : 121.66666666666667,
+      "bottom" : 181.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/2",
+    "page" : 1,
+    "text" : "$3,570.73",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 364.0,
+      "top" : 170.0,
+      "right" : 404.0,
+      "bottom" : 180.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/3",
+    "page" : 1,
+    "text" : "3 Deposits and Other Credits",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 54.333333333333336,
+      "top" : 187.33333333333334,
+      "right" : 167.0,
+      "bottom" : 200.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/4",
+    "page" : 1,
+    "text" : "+3,540.84",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 363.6666666666667,
+      "top" : 187.33333333333334,
+      "right" : 404.0,
+      "bottom" : 198.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/5",
+    "page" : 1,
+    "text" : "9 Withdrawals and Other Debits",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 54.666666666666664,
+      "top" : 206.0,
+      "right" : 176.66666666666666,
+      "bottom" : 216.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/6",
+    "page" : 1,
+    "text" : "-5,020.94",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 365.6666666666667,
+      "top" : 205.33333333333334,
+      "right" : 404.6666666666667,
+      "bottom" : 216.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/7",
+    "page" : 1,
+    "text" : "Closing Balance",
+    "row" : 4,
+    "column" : 0,
+    "box" : {
+      "left" : 53.666666666666664,
+      "top" : 222.33333333333334,
+      "right" : 123.0,
+      "bottom" : 235.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/8",
+    "page" : 1,
+    "text" : "$2,090.63",
+    "row" : 4,
+    "column" : 1,
+    "box" : {
+      "left" : 364.0,
+      "top" : 224.0,
+      "right" : 404.6666666666667,
+      "bottom" : 234.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/0",
+    "page" : 1,
+    "text" : "Date",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 271.3333333333333,
+      "right" : 67.33333333333333,
+      "bottom" : 280.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/1",
+    "page" : 1,
+    "text" : "Description",
+    "row" : 0,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 271.3333333333333,
+      "right" : 166.0,
+      "bottom" : 281.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/2",
+    "page" : 1,
+    "text" : "Amount",
+    "row" : 0,
+    "column" : 2,
+    "box" : {
+      "left" : 532.6666666666666,
+      "top" : 271.3333333333333,
+      "right" : 564.0,
+      "bottom" : 280.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/3",
+    "page" : 1,
+    "text" : "2004-03-17",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 288.0,
+      "right" : 90.66666666666667,
+      "bottom" : 296.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/4",
+    "page" : 1,
+    "text" : "SSA Treas 310 Xxsoc Sec",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 120.0,
+      "top" : 287.6666666666667,
+      "right" : 216.66666666666666,
+      "bottom" : 298.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/5",
+    "page" : 1,
+    "text" : "1,696.67",
+    "row" : 1,
+    "column" : 2,
+    "box" : {
+      "left" : 531.3333333333334,
+      "top" : 288.0,
+      "right" : 564.0,
+      "bottom" : 298.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/6",
+    "page" : 1,
+    "text" : "2004-06-05",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 47.666666666666664,
+      "top" : 305.3333333333333,
+      "right" : 91.0,
+      "bottom" : 314.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/7",
+    "page" : 1,
+    "text" : "Mobile Check Deposit",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 305.3333333333333,
+      "right" : 200.66666666666666,
+      "bottom" : 315.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/8",
+    "page" : 1,
+    "text" : "1,561.43",
+    "row" : 2,
+    "column" : 2,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 305.3333333333333,
+      "right" : 564.6666666666666,
+      "bottom" : 314.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/9",
+    "page" : 1,
+    "text" : "2004-06-06",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 47.666666666666664,
+      "top" : 322.0,
+      "right" : 91.0,
+      "bottom" : 330.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/10",
+    "page" : 1,
+    "text" : "Mobile Check Deposit",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 321.6666666666667,
+      "right" : 200.66666666666666,
+      "bottom" : 332.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/11",
+    "page" : 1,
+    "text" : "282.74",
+    "row" : 3,
+    "column" : 2,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 322.0,
+      "right" : 564.0,
+      "bottom" : 330.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/0",
+    "page" : 1,
+    "text" : "Number",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 70.0,
+      "top" : 382.6666666666667,
+      "right" : 102.0,
+      "bottom" : 391.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/1",
+    "page" : 1,
+    "text" : "Date",
+    "row" : 0,
+    "column" : 1,
+    "box" : {
+      "left" : 138.66666666666666,
+      "top" : 382.6666666666667,
+      "right" : 157.33333333333334,
+      "bottom" : 391.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/2",
+    "page" : 1,
+    "text" : "Amount",
+    "row" : 0,
+    "column" : 2,
+    "box" : {
+      "left" : 269.3333333333333,
+      "top" : 382.6666666666667,
+      "right" : 301.3333333333333,
+      "bottom" : 391.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/3",
+    "page" : 1,
+    "text" : "Number",
+    "row" : 0,
+    "column" : 3,
+    "box" : {
+      "left" : 311.3333333333333,
+      "top" : 382.6666666666667,
+      "right" : 343.3333333333333,
+      "bottom" : 391.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/4",
+    "page" : 1,
+    "text" : "Date",
+    "row" : 0,
+    "column" : 4,
+    "box" : {
+      "left" : 380.0,
+      "top" : 382.6666666666667,
+      "right" : 398.6666666666667,
+      "bottom" : 391.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/5",
+    "page" : 1,
+    "text" : "Amount",
+    "row" : 0,
+    "column" : 5,
+    "box" : {
+      "left" : 510.6666666666667,
+      "top" : 382.6666666666667,
+      "right" : 542.6666666666666,
+      "bottom" : 391.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/6",
+    "page" : 1,
+    "text" : "7479",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 70.0,
+      "top" : 399.3333333333333,
+      "right" : 89.33333333333333,
+      "bottom" : 408.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/7",
+    "page" : 1,
+    "text" : "2004-04-29",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 138.0,
+      "top" : 399.3333333333333,
+      "right" : 181.33333333333334,
+      "bottom" : 408.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/8",
+    "page" : 1,
+    "text" : "592.83",
+    "row" : 1,
+    "column" : 2,
+    "box" : {
+      "left" : 274.6666666666667,
+      "top" : 399.3333333333333,
+      "right" : 301.3333333333333,
+      "bottom" : 408.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/9",
+    "page" : 1,
+    "text" : "7482*",
+    "row" : 1,
+    "column" : 3,
+    "box" : {
+      "left" : 311.3333333333333,
+      "top" : 399.3333333333333,
+      "right" : 334.0,
+      "bottom" : 408.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/10",
+    "page" : 1,
+    "text" : "2004-05-29",
+    "row" : 1,
+    "column" : 4,
+    "box" : {
+      "left" : 379.3333333333333,
+      "top" : 399.3333333333333,
+      "right" : 422.6666666666667,
+      "bottom" : 408.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/11",
+    "page" : 1,
+    "text" : "68.51",
+    "row" : 1,
+    "column" : 5,
+    "box" : {
+      "left" : 520.0,
+      "top" : 399.3333333333333,
+      "right" : 541.3333333333334,
+      "bottom" : 408.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/12",
+    "page" : 1,
+    "text" : "7480",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 70.0,
+      "top" : 416.6666666666667,
+      "right" : 89.33333333333333,
+      "bottom" : 425.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/13",
+    "page" : 1,
+    "text" : "2004-05-10",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 138.0,
+      "top" : 416.0,
+      "right" : 180.66666666666666,
+      "bottom" : 425.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/14",
+    "page" : 1,
+    "text" : "115.24",
+    "row" : 2,
+    "column" : 2,
+    "box" : {
+      "left" : 274.6666666666667,
+      "top" : 416.0,
+      "right" : 300.6666666666667,
+      "bottom" : 425.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/15",
+    "page" : 1,
+    "text" : "7485*",
+    "row" : 2,
+    "column" : 3,
+    "box" : {
+      "left" : 311.3333333333333,
+      "top" : 416.0,
+      "right" : 334.0,
+      "bottom" : 425.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/16",
+    "page" : 1,
+    "text" : "2004-04-15",
+    "row" : 2,
+    "column" : 4,
+    "box" : {
+      "left" : 379.3333333333333,
+      "top" : 416.0,
+      "right" : 422.6666666666667,
+      "bottom" : 425.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/17",
+    "page" : 1,
+    "text" : "405.10",
+    "row" : 2,
+    "column" : 5,
+    "box" : {
+      "left" : 516.0,
+      "top" : 416.0,
+      "right" : 542.6666666666666,
+      "bottom" : 426.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/0",
+    "page" : 1,
+    "text" : "Date",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 477.3333333333333,
+      "right" : 67.33333333333333,
+      "bottom" : 486.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/1",
+    "page" : 1,
+    "text" : "Description",
+    "row" : 0,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 477.3333333333333,
+      "right" : 166.0,
+      "bottom" : 487.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/2",
+    "page" : 1,
+    "text" : "Amount",
+    "row" : 0,
+    "column" : 2,
+    "box" : {
+      "left" : 532.0,
+      "top" : 477.3333333333333,
+      "right" : 564.0,
+      "bottom" : 486.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/3",
+    "page" : 1,
+    "text" : "2004-03-19",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 494.6666666666667,
+      "right" : 90.66666666666667,
+      "bottom" : 503.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/4",
+    "page" : 1,
+    "text" : "Debit Card Purchase Gas Station",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 494.6666666666667,
+      "right" : 240.66666666666666,
+      "bottom" : 504.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/5",
+    "page" : 1,
+    "text" : "666.06",
+    "row" : 1,
+    "column" : 2,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 494.6666666666667,
+      "right" : 564.6666666666666,
+      "bottom" : 504.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/6",
+    "page" : 1,
+    "text" : "2004-04-03",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 47.666666666666664,
+      "top" : 511.0,
+      "right" : 91.0,
+      "bottom" : 519.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/7",
+    "page" : 1,
+    "text" : "ATM Withdrawal",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 510.6666666666667,
+      "right" : 180.66666666666666,
+      "bottom" : 521.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/8",
+    "page" : 1,
+    "text" : "275.42",
+    "row" : 2,
+    "column" : 2,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 511.3333333333333,
+      "right" : 564.0,
+      "bottom" : 520.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/9",
+    "page" : 1,
+    "text" : "2004-04-09",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 528.6666666666666,
+      "right" : 90.66666666666667,
+      "bottom" : 537.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/10",
+    "page" : 1,
+    "text" : "Debit Card Purchase Gas Station",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 528.6666666666666,
+      "right" : 240.0,
+      "bottom" : 538.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/11",
+    "page" : 1,
+    "text" : "1,033.54",
+    "row" : 3,
+    "column" : 2,
+    "box" : {
+      "left" : 531.3333333333334,
+      "top" : 528.6666666666666,
+      "right" : 564.0,
+      "bottom" : 538.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/12",
+    "page" : 1,
+    "text" : "2004-04-21",
+    "row" : 4,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 545.3333333333334,
+      "right" : 90.0,
+      "bottom" : 554.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/13",
+    "page" : 1,
+    "text" : "Recurring Payment Insurance Co",
+    "row" : 4,
+    "column" : 1,
+    "box" : {
+      "left" : 119.66666666666667,
+      "top" : 544.0,
+      "right" : 241.0,
+      "bottom" : 556.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/14",
+    "page" : 1,
+    "text" : "925.11",
+    "row" : 4,
+    "column" : 2,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 545.3333333333334,
+      "right" : 562.6666666666666,
+      "bottom" : 554.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/15",
+    "page" : 1,
+    "text" : "2004-06-11",
+    "row" : 5,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 562.0,
+      "right" : 90.0,
+      "bottom" : 571.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/16",
+    "page" : 1,
+    "text" : "Transfer to Savings",
+    "row" : 5,
+    "column" : 1,
+    "box" : {
+      "left" : 120.0,
+      "top" : 561.3333333333334,
+      "right" : 192.66666666666666,
+      "bottom" : 574.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/17",
+    "page" : 1,
+    "text" : "939.13",
+    "row" : 5,
+    "column" : 2,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 562.6666666666666,
+      "right" : 564.6666666666666,
+      "bottom" : 572.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/18",
+    "page" : 1,
+    "text" : "Total other debits",
+    "row" : 6,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 579.3333333333334,
+      "right" : 117.33333333333333,
+      "bottom" : 588.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/19",
+    "page" : 1,
+    "text" : "3,839.26",
+    "row" : 6,
+    "column" : 2,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 579.3333333333334,
+      "right" : 564.6666666666666,
+      "bottom" : 590.0
+    },
+    "confidence" : null
+  } ],
+  "imageClassifications" : [ ],
+  "ocrPages" : [ {
+    "page" : 1,
+    "width" : 612.0,
+    "height" : 792.0,
+    "rawTsv" : "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t1699\t2200\t-1\t\n2\t1\t1\t0\t0\t0\t155\t140\t1391\t40\t-1\t\n3\t1\t1\t1\t0\t0\t155\t140\t1391\t40\t-1\t\n4\t1\t1\t1\t1\t0\t155\t140\t1391\t40\t-1\t\n5\t1\t1\t1\t1\t1\t155\t141\t150\t31\t96.199379\tAtlantic\n5\t1\t1\t1\t1\t2\t319\t140\t113\t32\t96.679977\tCoast\n5\t1\t1\t1\t1\t3\t446\t140\t157\t40\t96.570435\tSavings\n5\t1\t1\t1\t1\t4\t1348\t144\t84\t18\t91.290306\tAccount\n5\t1\t1\t1\t1\t5\t1440\t144\t106\t18\t96.543900\tStatement\n2\t1\t2\t0\t0\t0\t116\t103\t1468\t102\t-1\t\n3\t1\t2\t1\t0\t0\t116\t103\t1468\t102\t-1\t\n4\t1\t2\t1\t1\t0\t116\t103\t1468\t102\t-1\t\n5\t1\t2\t1\t1\t1\t116\t103\t1468\t102\t95.000000\t \n2\t1\t3\t0\t0\t0\t137\t235\t1426\t70\t-1\t\n3\t1\t3\t1\t0\t0\t137\t235\t1426\t70\t-1\t\n4\t1\t3\t1\t1\t0\t138\t235\t1425\t16\t-1\t\n5\t1\t3\t1\t1\t1\t138\t235\t73\t16\t96.491058\tPatricia\n5\t1\t3\t1\t1\t2\t218\t235\t84\t16\t96.241936\tWilliams\n5\t1\t3\t1\t1\t3\t1312\t235\t38\t16\t96.557190\tLast\n5\t1\t3\t1\t1\t4\t1357\t236\t95\t15\t96.052620\tstatement:\n5\t1\t3\t1\t1\t5\t1460\t235\t103\t16\t96.052620\t03/16/2004\n4\t1\t3\t1\t2\t0\t137\t259\t1426\t17\t-1\t\n5\t1\t3\t1\t2\t1\t137\t260\t34\t16\t95.903198\t875\n5\t1\t3\t1\t2\t2\t178\t259\t59\t17\t95.903198\tOcean\n5\t1\t3\t1\t2\t3\t245\t259\t19\t17\t96.689392\tSt\n5\t1\t3\t1\t2\t4\t1311\t260\t38\t16\t96.937073\tThis\n5\t1\t3\t1\t2\t5\t1357\t261\t95\t15\t96.961395\tstatement:\n5\t1\t3\t1\t2\t6\t1460\t260\t103\t16\t96.502907\t06/15/2004\n4\t1\t3\t1\t3\t0\t137\t285\t1422\t20\t-1\t\n5\t1\t3\t1\t3\t1\t137\t285\t80\t20\t96.407585\tAugusta,\n5\t1\t3\t1\t3\t2\t226\t285\t29\t15\t96.390594\tME\n5\t1\t3\t1\t3\t3\t263\t285\t56\t16\t96.898048\t04330\n5\t1\t3\t1\t3\t4\t1250\t285\t45\t16\t96.881126\tTotal\n5\t1\t3\t1\t3\t5\t1302\t285\t43\t20\t96.792183\tdays\n5\t1\t3\t1\t3\t6\t1353\t285\t13\t15\t96.540512\tin\n5\t1\t3\t1\t3\t7\t1374\t286\t90\t15\t96.885078\tstatement\n5\t1\t3\t1\t3\t8\t1472\t285\t61\t20\t96.149582\tperiod:\n5\t1\t3\t1\t3\t9\t1541\t285\t18\t16\t96.149582\t91\n2\t1\t4\t0\t0\t0\t1236\t309\t326\t42\t-1\t\n3\t1\t4\t1\t0\t0\t1236\t309\t326\t42\t-1\t\n4\t1\t4\t1\t1\t0\t1274\t309\t288\t21\t-1\t\n5\t1\t4\t1\t1\t1\t1274\t310\t75\t16\t96.919434\tAccount\n5\t1\t4\t1\t1\t2\t1355\t310\t51\t20\t96.593605\tType:\n5\t1\t4\t1\t1\t3\t1414\t309\t84\t21\t96.542374\tChecking\n5\t1\t4\t1\t1\t4\t1507\t309\t55\t20\t96.093155\t(USD)\n4\t1\t4\t1\t2\t0\t1236\t335\t326\t16\t-1\t\n5\t1\t4\t1\t2\t1\t1236\t335\t75\t16\t96.615417\tAccount\n5\t1\t4\t1\t2\t2\t1318\t335\t77\t16\t93.224159\tNumber:\n5\t1\t4\t1\t2\t3\t1403\t335\t31\t6\t92.339279\t****\n5\t1\t4\t1\t2\t4\t1441\t335\t31\t6\t84.446083\t****\n5\t1\t4\t1\t2\t5\t1480\t335\t30\t6\t84.446083\t****\n5\t1\t4\t1\t2\t6\t1518\t335\t44\t15\t94.097054\t7422\n2\t1\t5\t0\t0\t0\t136\t609\t1001\t6\t-1\t\n3\t1\t5\t1\t0\t0\t136\t609\t1001\t6\t-1\t\n4\t1\t5\t1\t1\t0\t136\t609\t1001\t6\t-1\t\n5\t1\t5\t1\t1\t1\t136\t609\t1001\t6\t95.000000\t \n2\t1\t6\t0\t0\t0\t119\t788\t1462\t8\t-1\t\n3\t1\t6\t1\t0\t0\t119\t788\t1462\t8\t-1\t\n4\t1\t6\t1\t1\t0\t119\t788\t1462\t8\t-1\t\n5\t1\t6\t1\t1\t1\t119\t788\t1462\t8\t95.000000\t \n2\t1\t7\t0\t0\t0\t120\t930\t1460\t7\t-1\t\n3\t1\t7\t1\t0\t0\t120\t930\t1460\t7\t-1\t\n4\t1\t7\t1\t1\t0\t120\t930\t1460\t7\t-1\t\n5\t1\t7\t1\t1\t1\t120\t930\t1460\t7\t95.000000\t \n2\t1\t8\t0\t0\t0\t179\t1097\t1342\t8\t-1\t\n3\t1\t8\t1\t0\t0\t179\t1097\t1342\t8\t-1\t\n4\t1\t8\t1\t1\t0\t179\t1097\t1342\t8\t-1\t\n5\t1\t8\t1\t1\t1\t179\t1097\t1342\t8\t95.000000\t \n2\t1\t9\t0\t0\t0\t119\t1361\t1462\t8\t-1\t\n3\t1\t9\t1\t0\t0\t119\t1361\t1462\t8\t-1\t\n4\t1\t9\t1\t1\t0\t119\t1361\t1462\t8\t-1\t\n5\t1\t9\t1\t1\t1\t119\t1361\t1462\t8\t95.000000\t \n2\t1\t10\t0\t0\t0\t120\t1597\t1460\t8\t-1\t\n3\t1\t10\t1\t0\t0\t120\t1597\t1460\t8\t-1\t\n4\t1\t10\t1\t1\t0\t120\t1597\t1460\t8\t-1\t\n5\t1\t10\t1\t1\t1\t120\t1597\t1460\t8\t95.000000\t \n2\t1\t11\t0\t0\t0\t137\t360\t1426\t1274\t-1\t\n3\t1\t11\t1\t0\t0\t137\t360\t1426\t1274\t-1\t\n4\t1\t11\t1\t1\t0\t1458\t360\t101\t20\t-1\t\n5\t1\t11\t1\t1\t1\t1458\t360\t47\t20\t96.446663\tPage\n5\t1\t11\t1\t1\t2\t1513\t360\t6\t15\t92.382988\t1\n5\t1\t11\t1\t1\t3\t1529\t360\t17\t16\t92.382988\tof\n5\t1\t11\t1\t1\t4\t1554\t360\t5\t15\t96.457672\t1\n4\t1\t11\t1\t2\t0\t154\t476\t965\t23\t-1\t\n5\t1\t11\t1\t2\t1\t154\t476\t87\t23\t96.515564\tOpening\n5\t1\t11\t1\t2\t2\t251\t477\t82\t18\t96.389763\tBalance\n5\t1\t11\t1\t2\t3\t1016\t476\t103\t21\t93.440086\t$3,570.73\n4\t1\t11\t1\t3\t0\t154\t526\t965\t23\t-1\t\n5\t1\t11\t1\t3\t1\t154\t527\t11\t18\t96.777901\t3\n5\t1\t11\t1\t3\t2\t175\t527\t89\t22\t96.777901\tDeposits\n5\t1\t11\t1\t3\t3\t272\t527\t38\t18\t96.438019\tand\n5\t1\t11\t1\t3\t4\t318\t526\t58\t19\t96.240967\tOther\n5\t1\t11\t1\t3\t5\t384\t526\t73\t19\t94.995819\tCredits\n5\t1\t11\t1\t3\t6\t1015\t527\t104\t20\t91.690788\t+3,540.84\n4\t1\t11\t1\t4\t0\t154\t576\t965\t21\t-1\t\n5\t1\t11\t1\t4\t1\t154\t577\t11\t18\t96.214310\t9\n5\t1\t11\t1\t4\t2\t174\t577\t127\t18\t96.649857\tWithdrawals\n5\t1\t11\t1\t4\t3\t309\t577\t37\t18\t97.006462\tand\n5\t1\t11\t1\t4\t4\t355\t576\t58\t19\t96.986977\tOther\n5\t1\t11\t1\t4\t5\t422\t577\t64\t18\t96.897575\tDebits\n5\t1\t11\t1\t4\t6\t1021\t577\t98\t20\t92.312843\t-5,020.94\n4\t1\t11\t1\t5\t0\t154\t626\t965\t23\t-1\t\n5\t1\t11\t1\t5\t1\t154\t626\t84\t23\t96.582001\tClosing\n5\t1\t11\t1\t5\t2\t248\t627\t88\t18\t95.990700\tBalance\n5\t1\t11\t1\t5\t3\t1015\t626\t104\t22\t95.304077\t$2,090.63\n4\t1\t11\t1\t6\t0\t138\t709\t339\t26\t-1\t\n5\t1\t11\t1\t6\t1\t138\t710\t109\t25\t96.650764\tDeposits\n5\t1\t11\t1\t6\t2\t256\t710\t45\t20\t96.716660\tand\n5\t1\t11\t1\t6\t3\t310\t709\t70\t21\t96.775459\tOther\n5\t1\t11\t1\t6\t4\t389\t709\t88\t21\t96.627327\tCredits\n4\t1\t11\t1\t7\t0\t138\t754\t1425\t29\t-1\t\n5\t1\t11\t1\t7\t1\t138\t758\t46\t17\t96.722015\tDate\n5\t1\t11\t1\t7\t2\t338\t754\t120\t29\t96.880737\tDescription\n5\t1\t11\t1\t7\t3\t1480\t758\t83\t17\t96.589256\tAmount\n4\t1\t11\t1\t8\t0\t137\t804\t1426\t20\t-1\t\n5\t1\t11\t1\t8\t1\t137\t805\t113\t17\t95.535828\t2004-03-17\n5\t1\t11\t1\t8\t2\t338\t804\t43\t18\t96.876228\tSSA\n5\t1\t11\t1\t8\t3\t388\t805\t55\t17\t96.817566\tTreas\n5\t1\t11\t1\t8\t4\t451\t805\t35\t17\t93.077324\t310\n5\t1\t11\t1\t8\t5\t494\t805\t60\t17\t91.174789\tXxsoc\n5\t1\t11\t1\t8\t6\t561\t804\t37\t18\t96.967766\tSec\n5\t1\t11\t1\t8\t7\t1479\t805\t84\t19\t96.196075\t1,696.67\n4\t1\t11\t1\t9\t0\t137\t851\t1425\t22\t-1\t\n5\t1\t11\t1\t9\t1\t137\t852\t112\t17\t95.892799\t2004-06-05\n5\t1\t11\t1\t9\t2\t338\t852\t63\t17\t96.814453\tMobile\n5\t1\t11\t1\t9\t3\t409\t851\t62\t18\t96.913818\tCheck\n5\t1\t11\t1\t9\t4\t479\t852\t73\t21\t96.644440\tDeposit\n5\t1\t11\t1\t9\t5\t1479\t852\t83\t19\t95.820129\t1,561.43\n4\t1\t11\t1\t10\t0\t137\t898\t1426\t22\t-1\t\n5\t1\t11\t1\t10\t1\t137\t899\t112\t17\t95.306404\t2004-06-06\n5\t1\t11\t1\t10\t2\t338\t899\t63\t17\t96.814453\tMobile\n5\t1\t11\t1\t10\t3\t409\t898\t62\t18\t96.913818\tCheck\n5\t1\t11\t1\t10\t4\t479\t899\t73\t21\t96.644440\tDeposit\n5\t1\t11\t1\t10\t5\t1496\t899\t67\t17\t96.511795\t282.74\n4\t1\t11\t1\t11\t0\t137\t947\t1426\t21\t-1\t\n5\t1\t11\t1\t11\t1\t137\t947\t51\t17\t96.419724\tTotal\n5\t1\t11\t1\t11\t2\t197\t947\t90\t21\t96.576950\tdeposits\n5\t1\t11\t1\t11\t3\t294\t947\t38\t17\t96.623299\tand\n5\t1\t11\t1\t11\t4\t340\t947\t54\t17\t96.969200\tother\n5\t1\t11\t1\t11\t5\t402\t947\t71\t17\t96.865753\tcredits\n5\t1\t11\t1\t11\t6\t1477\t947\t86\t20\t95.437859\t3,540.84\n4\t1\t11\t1\t12\t0\t137\t1018\t351\t26\t-1\t\n5\t1\t11\t1\t12\t1\t137\t1018\t119\t26\t95.052475\tSummary\n5\t1\t11\t1\t12\t2\t266\t1019\t29\t25\t96.184013\tby\n5\t1\t11\t1\t12\t3\t304\t1018\t77\t21\t96.486923\tCheck\n5\t1\t11\t1\t12\t4\t391\t1019\t97\t20\t95.946846\tNumber\n4\t1\t11\t1\t13\t0\t198\t1067\t1305\t17\t-1\t\n5\t1\t11\t1\t13\t1\t198\t1067\t82\t17\t96.380066\tNumber\n5\t1\t11\t1\t13\t2\t388\t1067\t46\t17\t96.995461\tDate\n5\t1\t11\t1\t13\t3\t750\t1067\t83\t17\t87.680450\tAmount\n5\t1\t11\t1\t13\t4\t868\t1067\t82\t17\t91.118988\tNumber\n5\t1\t11\t1\t13\t5\t1058\t1067\t46\t17\t96.995461\tDate\n5\t1\t11\t1\t13\t6\t1420\t1067\t83\t17\t96.527618\tAmount\n4\t1\t11\t1\t14\t0\t198\t1114\t1301\t17\t-1\t\n5\t1\t11\t1\t14\t1\t198\t1114\t47\t17\t96.190147\t7479\n5\t1\t11\t1\t14\t2\t387\t1114\t112\t17\t96.572701\t2004-04-29\n5\t1\t11\t1\t14\t3\t766\t1114\t66\t17\t62.167885\t592.83\n5\t1\t11\t1\t14\t4\t868\t1114\t56\t17\t49.523003\t7482*\n5\t1\t11\t1\t14\t5\t1057\t1114\t112\t17\t95.688416\t2004-05-29\n5\t1\t11\t1\t14\t6\t1449\t1114\t50\t17\t95.620331\t68.51\n4\t1\t11\t1\t15\t0\t198\t1161\t1304\t17\t-1\t\n5\t1\t11\t1\t15\t1\t198\t1161\t47\t17\t96.309044\t7480\n5\t1\t11\t1\t15\t2\t387\t1161\t112\t17\t95.419746\t2004-05-10\n5\t1\t11\t1\t15\t3\t768\t1161\t65\t17\t66.213226\t115.24\n5\t1\t11\t1\t15\t4\t868\t1161\t56\t17\t0.000000\t7485\"\n5\t1\t11\t1\t15\t5\t1057\t1161\t112\t17\t87.373474\t2004-04-15\n5\t1\t11\t1\t15\t6\t1436\t1161\t66\t17\t96.902725\t405.10\n4\t1\t11\t1\t16\t0\t137\t1201\t209\t18\t-1\t\n5\t1\t11\t1\t16\t1\t137\t1201\t45\t16\t95.807632\tTotal\n5\t1\t11\t1\t16\t2\t189\t1201\t69\t16\t95.807632\tchecks:\n5\t1\t11\t1\t16\t3\t267\t1201\t79\t18\t96.899170\t1,181.68\n4\t1\t11\t1\t17\t0\t138\t1226\t480\t20\t-1\t\n5\t1\t11\t1\t17\t1\t138\t1226\t6\t6\t93.233215\t*\n5\t1\t11\t1\t17\t2\t151\t1226\t74\t16\t96.945335\tAsterisk\n5\t1\t11\t1\t17\t3\t232\t1227\t37\t15\t97.000755\tnext\n5\t1\t11\t1\t17\t4\t276\t1227\t16\t15\t96.995979\tto\n5\t1\t11\t1\t17\t5\t300\t1226\t69\t16\t96.786606\tnumber\n5\t1\t11\t1\t17\t6\t376\t1226\t81\t16\t96.690361\tindicates\n5\t1\t11\t1\t17\t7\t464\t1226\t36\t20\t96.875565\tskip\n5\t1\t11\t1\t17\t8\t507\t1226\t14\t15\t96.873390\tin\n5\t1\t11\t1\t17\t9\t529\t1230\t89\t16\t96.562935\tsequence\n4\t1\t11\t1\t18\t0\t137\t1283\t157\t21\t-1\t\n5\t1\t11\t1\t18\t1\t137\t1283\t70\t21\t96.071449\tOther\n5\t1\t11\t1\t18\t2\t216\t1284\t78\t20\t96.926506\tDebits\n4\t1\t11\t1\t19\t0\t138\t1327\t1425\t29\t-1\t\n5\t1\t11\t1\t19\t1\t138\t1331\t46\t17\t96.722015\tDate\n5\t1\t11\t1\t19\t2\t338\t1327\t120\t29\t96.880737\tDescription\n5\t1\t11\t1\t19\t3\t1480\t1331\t83\t17\t96.589256\tAmount\n4\t1\t11\t1\t20\t0\t137\t1377\t1425\t18\t-1\t\n5\t1\t11\t1\t20\t1\t137\t1378\t112\t17\t96.447800\t2004-03-19\n5\t1\t11\t1\t20\t2\t339\t1378\t49\t17\t96.570084\tDebit\n5\t1\t11\t1\t20\t3\t396\t1377\t46\t18\t96.582397\tCard\n5\t1\t11\t1\t20\t4\t451\t1378\t91\t17\t96.931496\tPurchase\n5\t1\t11\t1\t20\t5\t550\t1377\t39\t18\t96.861084\tGas\n5\t1\t11\t1\t20\t6\t597\t1377\t67\t18\t96.986053\tStation\n5\t1\t11\t1\t20\t7\t1496\t1378\t66\t17\t96.905006\t666.06\n4\t1\t11\t1\t21\t0\t137\t1425\t1425\t17\t-1\t\n5\t1\t11\t1\t21\t1\t137\t1425\t112\t17\t86.844849\t2004-04-03\n5\t1\t11\t1\t21\t2\t337\t1425\t45\t16\t96.844650\tATM\n5\t1\t11\t1\t21\t3\t390\t1425\t108\t17\t96.625145\tWithdrawal\n5\t1\t11\t1\t21\t4\t1496\t1425\t66\t17\t95.846924\t275.42\n4\t1\t11\t1\t22\t0\t137\t1472\t1426\t20\t-1\t\n5\t1\t11\t1\t22\t1\t137\t1473\t112\t17\t96.292999\t2004-04-09\n5\t1\t11\t1\t22\t2\t339\t1473\t49\t17\t96.930305\tDebit\n5\t1\t11\t1\t22\t3\t396\t1472\t46\t18\t96.747002\tCard\n5\t1\t11\t1\t22\t4\t451\t1473\t91\t17\t96.721069\tPurchase\n5\t1\t11\t1\t22\t5\t550\t1472\t39\t18\t96.840408\tGas\n5\t1\t11\t1\t22\t6\t597\t1472\t67\t18\t96.405762\tStation\n5\t1\t11\t1\t22\t7\t1479\t1473\t84\t19\t96.321884\t1,033.54\n4\t1\t11\t1\t23\t0\t137\t1519\t1422\t22\t-1\t\n5\t1\t11\t1\t23\t1\t137\t1520\t109\t17\t96.264275\t2004-04-21\n5\t1\t11\t1\t23\t2\t339\t1520\t92\t21\t96.265228\tRecurring\n5\t1\t11\t1\t23\t3\t441\t1520\t86\t21\t96.618584\tPayment\n5\t1\t11\t1\t23\t4\t535\t1520\t95\t17\t96.753250\tInsurance\n5\t1\t11\t1\t23\t5\t638\t1519\t26\t18\t96.870499\tCo\n5\t1\t11\t1\t23\t6\t1496\t1520\t63\t17\t95.154648\t925.11\n4\t1\t11\t1\t24\t0\t137\t1566\t1425\t22\t-1\t\n5\t1\t11\t1\t24\t1\t137\t1567\t109\t17\t96.218048\t2004-06-11\n5\t1\t11\t1\t24\t2\t337\t1567\t82\t17\t96.204819\tTransfer\n5\t1\t11\t1\t24\t3\t426\t1568\t17\t16\t96.554070\tto\n5\t1\t11\t1\t24\t4\t451\t1566\t78\t22\t96.925705\tSavings\n5\t1\t11\t1\t24\t5\t1496\t1567\t66\t17\t96.519775\t939.13\n4\t1\t11\t1\t25\t0\t137\t1614\t1426\t20\t-1\t\n5\t1\t11\t1\t25\t1\t137\t1614\t51\t17\t96.051201\tTotal\n5\t1\t11\t1\t25\t2\t197\t1614\t54\t17\t96.957535\tother\n5\t1\t11\t1\t25\t3\t258\t1614\t64\t17\t96.785858\tdebits\n5\t1\t11\t1\t25\t4\t1477\t1614\t86\t20\t95.833458\t3,839.26\n2\t1\t12\t0\t0\t0\t139\t1693\t1310\t18\t-1\t\n3\t1\t12\t1\t0\t0\t139\t1693\t1310\t18\t-1\t\n4\t1\t12\t1\t1\t0\t139\t1693\t1310\t18\t-1\t\n5\t1\t12\t1\t1\t1\t139\t1693\t85\t15\t96.331749\tQuestions\n5\t1\t12\t1\t1\t2\t231\t1693\t49\t14\t96.876472\tabout\n5\t1\t12\t1\t1\t3\t286\t1693\t28\t14\t96.947701\tthis\n5\t1\t12\t1\t1\t4\t321\t1693\t96\t14\t96.650032\tstatement?\n5\t1\t12\t1\t1\t5\t423\t1693\t33\t14\t96.368805\tCall\n5\t1\t12\t1\t1\t6\t464\t1693\t135\t14\t96.343765\t1-800-555-0199\n5\t1\t12\t1\t1\t7\t605\t1697\t18\t10\t96.819199\tor\n5\t1\t12\t1\t1\t8\t629\t1693\t32\t14\t95.836456\tvisit\n5\t1\t12\t1\t1\t9\t667\t1697\t9\t10\t95.836456\ta\n5\t1\t12\t1\t1\t10\t683\t1693\t40\t14\t96.725616\tlocal\n5\t1\t12\t1\t1\t11\t728\t1693\t62\t14\t96.742424\tbranch.\n5\t1\t12\t1\t1\t12\t798\t1693\t64\t14\t96.184959\tAtlantic\n5\t1\t12\t1\t1\t13\t869\t1693\t49\t14\t96.593941\tCoast\n5\t1\t12\t1\t1\t14\t924\t1693\t68\t18\t96.929031\tSavings\n5\t1\t12\t1\t1\t15\t999\t1693\t12\t14\t96.672203\tis\n5\t1\t12\t1\t1\t16\t1023\t1697\t4\t10\t96.672203\ta\n5\t1\t12\t1\t1\t17\t1034\t1693\t72\t14\t96.587990\tMember\n5\t1\t12\t1\t1\t18\t1111\t1693\t44\t14\t96.428505\tFDIC\n5\t1\t12\t1\t1\t19\t1162\t1693\t84\t14\t96.366547\tinstitution.\n5\t1\t12\t1\t1\t20\t1255\t1693\t49\t18\t96.942184\tEqual\n5\t1\t12\t1\t1\t21\t1310\t1693\t70\t18\t96.982948\tHousing\n5\t1\t12\t1\t1\t22\t1387\t1693\t62\t14\t96.181671\tLender.\n",
+    "elements" : [ {
+      "id" : "#/local_ocr/1/0",
+      "page" : 1,
+      "text" : "Atlantic Coast Savings Account Statement",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 55.83284284873455,
+        "top" : 50.4,
+        "right" : 556.8875809299587,
+        "bottom" : 64.8
+      },
+      "confidence" : 91.290306
+    }, {
+      "id" : "#/local_ocr/1/1",
+      "page" : 1,
+      "text" : "Patricia Williams Last statement: 03/16/2004",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 84.6,
+        "right" : 563.0111830488522,
+        "bottom" : 90.36
+      },
+      "confidence" : 96.05262
+    }, {
+      "id" : "#/local_ocr/1/2",
+      "page" : 1,
+      "text" : "875 Ocean St This statement: 06/15/2004",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 93.24,
+        "right" : 563.0111830488522,
+        "bottom" : 99.36
+      },
+      "confidence" : 95.903198
+    }, {
+      "id" : "#/local_ocr/1/3",
+      "page" : 1,
+      "text" : "Augusta, ME 04330 Total days in statement period: 91",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 102.6,
+        "right" : 561.5703354914656,
+        "bottom" : 109.8
+      },
+      "confidence" : 96.149582
+    }, {
+      "id" : "#/local_ocr/1/4",
+      "page" : 1,
+      "text" : "Account Type: Checking (USD)",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 458.90994702766335,
+        "top" : 111.24,
+        "right" : 562.6509711595056,
+        "bottom" : 118.8
+      },
+      "confidence" : 96.093155
+    }, {
+      "id" : "#/local_ocr/1/5",
+      "page" : 1,
+      "text" : "Account Number: **** **** **** 7422",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 445.2218952324897,
+        "top" : 120.6,
+        "right" : 562.6509711595056,
+        "bottom" : 126.36
+      },
+      "confidence" : 84.446083
+    }, {
+      "id" : "#/local_ocr/1/6",
+      "page" : 1,
+      "text" : "Page 1 of 1",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 525.1889346674515,
+        "top" : 129.6,
+        "right" : 561.5703354914656,
+        "bottom" : 136.8
+      },
+      "confidence" : 92.382988
+    }, {
+      "id" : "#/local_ocr/1/7",
+      "page" : 1,
+      "text" : "Opening Balance $3,570.73",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 55.47263095938788,
+        "top" : 171.36,
+        "right" : 403.0771041789288,
+        "bottom" : 179.64
+      },
+      "confidence" : 93.440086
+    }, {
+      "id" : "#/local_ocr/1/8",
+      "page" : 1,
+      "text" : "3 Deposits and Other Credits +3,540.84",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 55.47263095938788,
+        "top" : 189.36,
+        "right" : 403.0771041789288,
+        "bottom" : 197.64
+      },
+      "confidence" : 91.690788
+    }, {
+      "id" : "#/local_ocr/1/9",
+      "page" : 1,
+      "text" : "9 Withdrawals and Other Debits -5,020.94",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 55.47263095938788,
+        "top" : 207.36,
+        "right" : 403.0771041789288,
+        "bottom" : 214.92
+      },
+      "confidence" : 92.312843
+    }, {
+      "id" : "#/local_ocr/1/10",
+      "page" : 1,
+      "text" : "Closing Balance $2,090.63",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 55.47263095938788,
+        "top" : 225.36,
+        "right" : 403.0771041789288,
+        "bottom" : 233.64
+      },
+      "confidence" : 95.304077
+    }, {
+      "id" : "#/local_ocr/1/11",
+      "page" : 1,
+      "text" : "Deposits and Other Credits",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 255.24,
+        "right" : 171.82107121836376,
+        "bottom" : 264.6
+      },
+      "confidence" : 96.627327
+    }, {
+      "id" : "#/local_ocr/1/12",
+      "page" : 1,
+      "text" : "Date Description Amount",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 271.44,
+        "right" : 563.0111830488522,
+        "bottom" : 281.88
+      },
+      "confidence" : 96.589256
+    }, {
+      "id" : "#/local_ocr/1/13",
+      "page" : 1,
+      "text" : "2004-03-17 SSA Treas 310 Xxsoc Sec 1,696.67",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 289.44,
+        "right" : 563.0111830488522,
+        "bottom" : 296.64
+      },
+      "confidence" : 96.196075
+    }, {
+      "id" : "#/local_ocr/1/14",
+      "page" : 1,
+      "text" : "2004-06-05 Mobile Check Deposit 1,561.43",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 306.36,
+        "right" : 562.6509711595056,
+        "bottom" : 314.28
+      },
+      "confidence" : 95.820129
+    }, {
+      "id" : "#/local_ocr/1/15",
+      "page" : 1,
+      "text" : "2004-06-06 Mobile Check Deposit 282.74",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 323.28,
+        "right" : 563.0111830488522,
+        "bottom" : 331.2
+      },
+      "confidence" : 96.511795
+    }, {
+      "id" : "#/local_ocr/1/16",
+      "page" : 1,
+      "text" : "Total deposits and other credits 3,540.84",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 340.92,
+        "right" : 563.0111830488522,
+        "bottom" : 348.48
+      },
+      "confidence" : 95.437859
+    }, {
+      "id" : "#/local_ocr/1/17",
+      "page" : 1,
+      "text" : "Summary by Check Number",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 366.48,
+        "right" : 175.78340200117717,
+        "bottom" : 375.84
+      },
+      "confidence" : 95.052475
+    }, {
+      "id" : "#/local_ocr/1/18",
+      "page" : 1,
+      "text" : "Number Date Amount Number Date Amount",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 71.32195409064155,
+        "top" : 384.12,
+        "right" : 541.3984696880518,
+        "bottom" : 390.24
+      },
+      "confidence" : 87.68045
+    }, {
+      "id" : "#/local_ocr/1/19",
+      "page" : 1,
+      "text" : "7479 2004-04-29 592.83 7482* 2004-05-29 68.51",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 71.32195409064155,
+        "top" : 401.04,
+        "right" : 539.9576221306651,
+        "bottom" : 407.16
+      },
+      "confidence" : 62.167885
+    }, {
+      "id" : "#/local_ocr/1/20",
+      "page" : 1,
+      "text" : "7480 2004-05-10 115.24 7485\" 2004-04-15 405.10",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 71.32195409064155,
+        "top" : 417.96,
+        "right" : 541.0382577987051,
+        "bottom" : 424.08
+      },
+      "confidence" : 66.213226
+    }, {
+      "id" : "#/local_ocr/1/21",
+      "page" : 1,
+      "text" : "Total checks: 1,181.68",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 432.36,
+        "right" : 124.63331371394938,
+        "bottom" : 438.84
+      },
+      "confidence" : 96.89917
+    }, {
+      "id" : "#/local_ocr/1/22",
+      "page" : 1,
+      "text" : "* Asterisk next to number indicates skip in sequence",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 441.36,
+        "right" : 222.61094761624486,
+        "bottom" : 448.56
+      },
+      "confidence" : 93.233215
+    }, {
+      "id" : "#/local_ocr/1/23",
+      "page" : 1,
+      "text" : "Other Debits",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 461.88,
+        "right" : 105.9022954679223,
+        "bottom" : 469.44
+      },
+      "confidence" : 96.071449
+    }, {
+      "id" : "#/local_ocr/1/24",
+      "page" : 1,
+      "text" : "Date Description Amount",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 477.72,
+        "right" : 563.0111830488522,
+        "bottom" : 488.16
+      },
+      "confidence" : 96.589256
+    }, {
+      "id" : "#/local_ocr/1/25",
+      "page" : 1,
+      "text" : "2004-03-19 Debit Card Purchase Gas Station 666.06",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 495.72,
+        "right" : 562.6509711595056,
+        "bottom" : 502.2
+      },
+      "confidence" : 96.905006
+    }, {
+      "id" : "#/local_ocr/1/26",
+      "page" : 1,
+      "text" : "2004-04-03 ATM Withdrawal 275.42",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 513.0,
+        "right" : 562.6509711595056,
+        "bottom" : 519.12
+      },
+      "confidence" : 95.846924
+    }, {
+      "id" : "#/local_ocr/1/27",
+      "page" : 1,
+      "text" : "2004-04-09 Debit Card Purchase Gas Station 1,033.54",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 529.92,
+        "right" : 563.0111830488522,
+        "bottom" : 537.12
+      },
+      "confidence" : 96.321884
+    }, {
+      "id" : "#/local_ocr/1/28",
+      "page" : 1,
+      "text" : "2004-04-21 Recurring Payment Insurance Co 925.11",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 546.84,
+        "right" : 561.5703354914656,
+        "bottom" : 554.76
+      },
+      "confidence" : 95.154648
+    }, {
+      "id" : "#/local_ocr/1/29",
+      "page" : 1,
+      "text" : "2004-06-11 Transfer to Savings 939.13",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 563.76,
+        "right" : 562.6509711595056,
+        "bottom" : 571.68
+      },
+      "confidence" : 96.519775
+    }, {
+      "id" : "#/local_ocr/1/30",
+      "page" : 1,
+      "text" : "Total other debits 3,839.26",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 581.04,
+        "right" : 563.0111830488522,
+        "bottom" : 588.24
+      },
+      "confidence" : 95.833458
+    }, {
+      "id" : "#/local_ocr/1/31",
+      "page" : 1,
+      "text" : "Questions about this statement? Call 1-800-555-0199 or visit a local branch. Atlantic Coast Savings is a Member FDIC institution. Equal Housing Lender.",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 50.06945261918776,
+        "top" : 609.48,
+        "right" : 521.9470276633314,
+        "bottom" : 615.96
+      },
+      "confidence" : 95.836456
+    } ],
+    "outcome" : "READ",
+    "clockwiseRotation" : 0,
+    "originalPageBoxes" : { },
+    "words" : [ {
+      "text" : "Atlantic",
+      "confidence" : 96.199379,
+      "box" : {
+        "left" : 55.83284284873455,
+        "top" : 50.76,
+        "right" : 109.86462625073572,
+        "bottom" : 61.92
+      }
+    }, {
+      "text" : "Coast",
+      "confidence" : 96.679977,
+      "box" : {
+        "left" : 114.90759270158917,
+        "top" : 50.4,
+        "right" : 155.6115361977634,
+        "bottom" : 61.92
+      }
+    }, {
+      "text" : "Savings",
+      "confidence" : 96.570435,
+      "box" : {
+        "left" : 160.65450264861684,
+        "top" : 50.4,
+        "right" : 217.20776927604473,
+        "bottom" : 64.8
+      }
+    }, {
+      "text" : "Account",
+      "confidence" : 91.290306,
+      "box" : {
+        "left" : 485.56562683931725,
+        "top" : 51.84,
+        "right" : 515.8234255444379,
+        "bottom" : 58.32
+      }
+    }, {
+      "text" : "Statement",
+      "confidence" : 96.5439,
+      "box" : {
+        "left" : 518.7051206592113,
+        "top" : 51.84,
+        "right" : 556.8875809299587,
+        "bottom" : 58.32
+      }
+    }, {
+      "text" : "Patricia",
+      "confidence" : 96.491058,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 84.6,
+        "right" : 76.00470865214832,
+        "bottom" : 90.36
+      }
+    }, {
+      "text" : "Williams",
+      "confidence" : 96.241936,
+      "box" : {
+        "left" : 78.52619187757504,
+        "top" : 84.6,
+        "right" : 108.78399058269571,
+        "bottom" : 90.36
+      }
+    }, {
+      "text" : "Last",
+      "confidence" : 96.55719,
+      "box" : {
+        "left" : 472.597998822837,
+        "top" : 84.6,
+        "right" : 486.2860506180106,
+        "bottom" : 90.36
+      }
+    }, {
+      "text" : "statement:",
+      "confidence" : 96.05262,
+      "box" : {
+        "left" : 488.80753384343734,
+        "top" : 84.96,
+        "right" : 523.0276633313714,
+        "bottom" : 90.36
+      }
+    }, {
+      "text" : "03/16/2004",
+      "confidence" : 96.05262,
+      "box" : {
+        "left" : 525.9093584461448,
+        "top" : 84.6,
+        "right" : 563.0111830488522,
+        "bottom" : 90.36
+      }
+    }, {
+      "text" : "875",
+      "confidence" : 95.903198,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 93.6,
+        "right" : 61.596233078281344,
+        "bottom" : 99.36
+      }
+    }, {
+      "text" : "Ocean",
+      "confidence" : 95.903198,
+      "box" : {
+        "left" : 64.11771630370806,
+        "top" : 93.24,
+        "right" : 85.37021777516186,
+        "bottom" : 99.36
+      }
+    }, {
+      "text" : "St",
+      "confidence" : 96.689392,
+      "box" : {
+        "left" : 88.25191288993526,
+        "top" : 93.24,
+        "right" : 95.09593878752207,
+        "bottom" : 99.36
+      }
+    }, {
+      "text" : "This",
+      "confidence" : 96.937073,
+      "box" : {
+        "left" : 472.23778693349027,
+        "top" : 93.6,
+        "right" : 485.9258387286639,
+        "bottom" : 99.36
+      }
+    }, {
+      "text" : "statement:",
+      "confidence" : 96.961395,
+      "box" : {
+        "left" : 488.80753384343734,
+        "top" : 93.96,
+        "right" : 523.0276633313714,
+        "bottom" : 99.36
+      }
+    }, {
+      "text" : "06/15/2004",
+      "confidence" : 96.502907,
+      "box" : {
+        "left" : 525.9093584461448,
+        "top" : 93.6,
+        "right" : 563.0111830488522,
+        "bottom" : 99.36
+      }
+    }, {
+      "text" : "Augusta,",
+      "confidence" : 96.407585,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 102.6,
+        "right" : 78.16597998822837,
+        "bottom" : 109.8
+      }
+    }, {
+      "text" : "ME",
+      "confidence" : 96.390594,
+      "box" : {
+        "left" : 81.40788699234844,
+        "top" : 102.6,
+        "right" : 91.85403178340201,
+        "bottom" : 108.0
+      }
+    }, {
+      "text" : "04330",
+      "confidence" : 96.898048,
+      "box" : {
+        "left" : 94.7357268981754,
+        "top" : 102.6,
+        "right" : 114.90759270158917,
+        "bottom" : 108.36
+      }
+    }, {
+      "text" : "Total",
+      "confidence" : 96.881126,
+      "box" : {
+        "left" : 450.26486168334316,
+        "top" : 102.6,
+        "right" : 466.4743967039435,
+        "bottom" : 108.36
+      }
+    }, {
+      "text" : "days",
+      "confidence" : 96.792183,
+      "box" : {
+        "left" : 468.99587992937023,
+        "top" : 102.6,
+        "right" : 484.4849911712772,
+        "bottom" : 109.8
+      }
+    }, {
+      "text" : "in",
+      "confidence" : 96.540512,
+      "box" : {
+        "left" : 487.3666862860506,
+        "top" : 102.6,
+        "right" : 492.0494408475574,
+        "bottom" : 108.0
+      }
+    }, {
+      "text" : "statement",
+      "confidence" : 96.885078,
+      "box" : {
+        "left" : 494.93113596233076,
+        "top" : 102.96,
+        "right" : 527.3502060035315,
+        "bottom" : 108.36
+      }
+    }, {
+      "text" : "period:",
+      "confidence" : 96.149582,
+      "box" : {
+        "left" : 530.2319011183049,
+        "top" : 102.6,
+        "right" : 552.204826368452,
+        "bottom" : 109.8
+      }
+    }, {
+      "text" : "91",
+      "confidence" : 96.149582,
+      "box" : {
+        "left" : 555.0865214832254,
+        "top" : 102.6,
+        "right" : 561.5703354914656,
+        "bottom" : 108.36
+      }
+    }, {
+      "text" : "Account",
+      "confidence" : 96.919434,
+      "box" : {
+        "left" : 458.90994702766335,
+        "top" : 111.6,
+        "right" : 485.9258387286639,
+        "bottom" : 117.36
+      }
+    }, {
+      "text" : "Type:",
+      "confidence" : 96.593605,
+      "box" : {
+        "left" : 488.08711006474397,
+        "top" : 111.6,
+        "right" : 506.4579164214244,
+        "bottom" : 118.8
+      }
+    }, {
+      "text" : "Checking",
+      "confidence" : 96.542374,
+      "box" : {
+        "left" : 509.33961153619776,
+        "top" : 111.24,
+        "right" : 539.5974102413185,
+        "bottom" : 118.8
+      }
+    }, {
+      "text" : "(USD)",
+      "confidence" : 96.093155,
+      "box" : {
+        "left" : 542.8393172454385,
+        "top" : 111.24,
+        "right" : 562.6509711595056,
+        "bottom" : 118.44
+      }
+    }, {
+      "text" : "Account",
+      "confidence" : 96.615417,
+      "box" : {
+        "left" : 445.2218952324897,
+        "top" : 120.6,
+        "right" : 472.23778693349027,
+        "bottom" : 126.36
+      }
+    }, {
+      "text" : "Number:",
+      "confidence" : 93.224159,
+      "box" : {
+        "left" : 474.759270158917,
+        "top" : 120.6,
+        "right" : 502.495585638611,
+        "bottom" : 126.36
+      }
+    }, {
+      "text" : "****",
+      "confidence" : 92.339279,
+      "box" : {
+        "left" : 505.37728075338435,
+        "top" : 120.6,
+        "right" : 516.5438493231312,
+        "bottom" : 122.76
+      }
+    }, {
+      "text" : "****",
+      "confidence" : 84.446083,
+      "box" : {
+        "left" : 519.065332548558,
+        "top" : 120.6,
+        "right" : 530.2319011183049,
+        "bottom" : 122.76
+      }
+    }, {
+      "text" : "****",
+      "confidence" : 84.446083,
+      "box" : {
+        "left" : 533.1135962330783,
+        "top" : 120.6,
+        "right" : 543.9199529134785,
+        "bottom" : 122.76
+      }
+    }, {
+      "text" : "7422",
+      "confidence" : 94.097054,
+      "box" : {
+        "left" : 546.8016480282519,
+        "top" : 120.6,
+        "right" : 562.6509711595056,
+        "bottom" : 126.0
+      }
+    }, {
+      "text" : "Page",
+      "confidence" : 96.446663,
+      "box" : {
+        "left" : 525.1889346674515,
+        "top" : 129.6,
+        "right" : 542.1188934667451,
+        "bottom" : 136.8
+      }
+    }, {
+      "text" : "1",
+      "confidence" : 92.382988,
+      "box" : {
+        "left" : 545.0005885815185,
+        "top" : 129.6,
+        "right" : 547.1618599175986,
+        "bottom" : 135.0
+      }
+    }, {
+      "text" : "of",
+      "confidence" : 92.382988,
+      "box" : {
+        "left" : 550.7639788110654,
+        "top" : 129.6,
+        "right" : 556.8875809299587,
+        "bottom" : 135.36
+      }
+    }, {
+      "text" : "1",
+      "confidence" : 96.457672,
+      "box" : {
+        "left" : 559.7692760447322,
+        "top" : 129.6,
+        "right" : 561.5703354914656,
+        "bottom" : 135.0
+      }
+    }, {
+      "text" : "Opening",
+      "confidence" : 96.515564,
+      "box" : {
+        "left" : 55.47263095938788,
+        "top" : 171.36,
+        "right" : 86.81106533254855,
+        "bottom" : 179.64
+      }
+    }, {
+      "text" : "Balance",
+      "confidence" : 96.389763,
+      "box" : {
+        "left" : 90.4131842260153,
+        "top" : 171.72,
+        "right" : 119.95055915244261,
+        "bottom" : 178.2
+      }
+    }, {
+      "text" : "$3,570.73",
+      "confidence" : 93.440086,
+      "box" : {
+        "left" : 365.9752795762213,
+        "top" : 171.36,
+        "right" : 403.0771041789288,
+        "bottom" : 178.92
+      }
+    }, {
+      "text" : "3",
+      "confidence" : 96.777901,
+      "box" : {
+        "left" : 55.47263095938788,
+        "top" : 189.72,
+        "right" : 59.434961742201295,
+        "bottom" : 196.2
+      }
+    }, {
+      "text" : "Deposits",
+      "confidence" : 96.777901,
+      "box" : {
+        "left" : 63.03708063566804,
+        "top" : 189.72,
+        "right" : 95.09593878752207,
+        "bottom" : 197.64
+      }
+    }, {
+      "text" : "and",
+      "confidence" : 96.438019,
+      "box" : {
+        "left" : 97.97763390229547,
+        "top" : 189.72,
+        "right" : 111.6656856974691,
+        "bottom" : 196.2
+      }
+    }, {
+      "text" : "Other",
+      "confidence" : 96.240967,
+      "box" : {
+        "left" : 114.5473808122425,
+        "top" : 189.36,
+        "right" : 135.4396703943496,
+        "bottom" : 196.2
+      }
+    }, {
+      "text" : "Credits",
+      "confidence" : 94.995819,
+      "box" : {
+        "left" : 138.321365509123,
+        "top" : 189.36,
+        "right" : 164.61683343143025,
+        "bottom" : 196.2
+      }
+    }, {
+      "text" : "+3,540.84",
+      "confidence" : 91.690788,
+      "box" : {
+        "left" : 365.6150676868746,
+        "top" : 189.72,
+        "right" : 403.0771041789288,
+        "bottom" : 196.92
+      }
+    }, {
+      "text" : "9",
+      "confidence" : 96.21431,
+      "box" : {
+        "left" : 55.47263095938788,
+        "top" : 207.72,
+        "right" : 59.434961742201295,
+        "bottom" : 214.2
+      }
+    }, {
+      "text" : "Withdrawals",
+      "confidence" : 96.649857,
+      "box" : {
+        "left" : 62.67686874632137,
+        "top" : 207.72,
+        "right" : 108.42377869334904,
+        "bottom" : 214.2
+      }
+    }, {
+      "text" : "and",
+      "confidence" : 97.006462,
+      "box" : {
+        "left" : 111.30547380812243,
+        "top" : 207.72,
+        "right" : 124.63331371394938,
+        "bottom" : 214.2
+      }
+    }, {
+      "text" : "Other",
+      "confidence" : 96.986977,
+      "box" : {
+        "left" : 127.87522071806946,
+        "top" : 207.36,
+        "right" : 148.76751030017658,
+        "bottom" : 214.2
+      }
+    }, {
+      "text" : "Debits",
+      "confidence" : 96.897575,
+      "box" : {
+        "left" : 152.00941730429665,
+        "top" : 207.72,
+        "right" : 175.06297822248382,
+        "bottom" : 214.2
+      }
+    }, {
+      "text" : "-5,020.94",
+      "confidence" : 92.312843,
+      "box" : {
+        "left" : 367.7763390229547,
+        "top" : 207.72,
+        "right" : 403.0771041789288,
+        "bottom" : 214.92
+      }
+    }, {
+      "text" : "Closing",
+      "confidence" : 96.582001,
+      "box" : {
+        "left" : 55.47263095938788,
+        "top" : 225.36,
+        "right" : 85.73042966450853,
+        "bottom" : 233.64
+      }
+    }, {
+      "text" : "Balance",
+      "confidence" : 95.9907,
+      "box" : {
+        "left" : 89.33254855797529,
+        "top" : 225.72,
+        "right" : 121.03119482048264,
+        "bottom" : 232.2
+      }
+    }, {
+      "text" : "$2,090.63",
+      "confidence" : 95.304077,
+      "box" : {
+        "left" : 365.6150676868746,
+        "top" : 225.36,
+        "right" : 403.0771041789288,
+        "bottom" : 233.28
+      }
+    }, {
+      "text" : "Deposits",
+      "confidence" : 96.650764,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 255.6,
+        "right" : 88.9723366686286,
+        "bottom" : 264.6
+      }
+    }, {
+      "text" : "and",
+      "confidence" : 96.71666,
+      "box" : {
+        "left" : 92.21424367274868,
+        "top" : 255.6,
+        "right" : 108.42377869334904,
+        "bottom" : 262.8
+      }
+    }, {
+      "text" : "Other",
+      "confidence" : 96.775459,
+      "box" : {
+        "left" : 111.6656856974691,
+        "top" : 255.24,
+        "right" : 136.88051795173632,
+        "bottom" : 262.8
+      }
+    }, {
+      "text" : "Credits",
+      "confidence" : 96.627327,
+      "box" : {
+        "left" : 140.1224249558564,
+        "top" : 255.24,
+        "right" : 171.82107121836376,
+        "bottom" : 262.8
+      }
+    }, {
+      "text" : "Date",
+      "confidence" : 96.722015,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 272.88,
+        "right" : 66.27898763978811,
+        "bottom" : 279.0
+      }
+    }, {
+      "text" : "Description",
+      "confidence" : 96.880737,
+      "box" : {
+        "left" : 121.75161859917598,
+        "top" : 271.44,
+        "right" : 164.97704532077694,
+        "bottom" : 281.88
+      }
+    }, {
+      "text" : "Amount",
+      "confidence" : 96.589256,
+      "box" : {
+        "left" : 533.1135962330783,
+        "top" : 272.88,
+        "right" : 563.0111830488522,
+        "bottom" : 279.0
+      }
+    }, {
+      "text" : "2004-03-17",
+      "confidence" : 95.535828,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 289.8,
+        "right" : 90.05297233666863,
+        "bottom" : 295.92
+      }
+    }, {
+      "text" : "SSA",
+      "confidence" : 96.876228,
+      "box" : {
+        "left" : 121.75161859917598,
+        "top" : 289.44,
+        "right" : 137.24072984108298,
+        "bottom" : 295.92
+      }
+    }, {
+      "text" : "Treas",
+      "confidence" : 96.817566,
+      "box" : {
+        "left" : 139.7622130665097,
+        "top" : 289.8,
+        "right" : 159.5738669805768,
+        "bottom" : 295.92
+      }
+    }, {
+      "text" : "310",
+      "confidence" : 93.077324,
+      "box" : {
+        "left" : 162.45556209535022,
+        "top" : 289.8,
+        "right" : 175.06297822248382,
+        "bottom" : 295.92
+      }
+    }, {
+      "text" : "Xxsoc",
+      "confidence" : 91.174789,
+      "box" : {
+        "left" : 177.9446733372572,
+        "top" : 289.8,
+        "right" : 199.55738669805768,
+        "bottom" : 295.92
+      }
+    }, {
+      "text" : "Sec",
+      "confidence" : 96.967766,
+      "box" : {
+        "left" : 202.0788699234844,
+        "top" : 289.44,
+        "right" : 215.40670982931135,
+        "bottom" : 295.92
+      }
+    }, {
+      "text" : "1,696.67",
+      "confidence" : 96.196075,
+      "box" : {
+        "left" : 532.7533843437316,
+        "top" : 289.8,
+        "right" : 563.0111830488522,
+        "bottom" : 296.64
+      }
+    }, {
+      "text" : "2004-06-05",
+      "confidence" : 95.892799,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 306.72,
+        "right" : 89.69276044732196,
+        "bottom" : 312.84
+      }
+    }, {
+      "text" : "Mobile",
+      "confidence" : 96.814453,
+      "box" : {
+        "left" : 121.75161859917598,
+        "top" : 306.72,
+        "right" : 144.44496762801649,
+        "bottom" : 312.84
+      }
+    }, {
+      "text" : "Check",
+      "confidence" : 96.913818,
+      "box" : {
+        "left" : 147.32666274278986,
+        "top" : 306.36,
+        "right" : 169.6597998822837,
+        "bottom" : 312.84
+      }
+    }, {
+      "text" : "Deposit",
+      "confidence" : 96.64444,
+      "box" : {
+        "left" : 172.5414949970571,
+        "top" : 306.72,
+        "right" : 198.83696291936434,
+        "bottom" : 314.28
+      }
+    }, {
+      "text" : "1,561.43",
+      "confidence" : 95.820129,
+      "box" : {
+        "left" : 532.7533843437316,
+        "top" : 306.72,
+        "right" : 562.6509711595056,
+        "bottom" : 313.56
+      }
+    }, {
+      "text" : "2004-06-06",
+      "confidence" : 95.306404,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 323.64,
+        "right" : 89.69276044732196,
+        "bottom" : 329.76
+      }
+    }, {
+      "text" : "Mobile",
+      "confidence" : 96.814453,
+      "box" : {
+        "left" : 121.75161859917598,
+        "top" : 323.64,
+        "right" : 144.44496762801649,
+        "bottom" : 329.76
+      }
+    }, {
+      "text" : "Check",
+      "confidence" : 96.913818,
+      "box" : {
+        "left" : 147.32666274278986,
+        "top" : 323.28,
+        "right" : 169.6597998822837,
+        "bottom" : 329.76
+      }
+    }, {
+      "text" : "Deposit",
+      "confidence" : 96.64444,
+      "box" : {
+        "left" : 172.5414949970571,
+        "top" : 323.64,
+        "right" : 198.83696291936434,
+        "bottom" : 331.2
+      }
+    }, {
+      "text" : "282.74",
+      "confidence" : 96.511795,
+      "box" : {
+        "left" : 538.876986462625,
+        "top" : 323.64,
+        "right" : 563.0111830488522,
+        "bottom" : 329.76
+      }
+    }, {
+      "text" : "Total",
+      "confidence" : 96.419724,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 340.92,
+        "right" : 67.7198351971748,
+        "bottom" : 347.04
+      }
+    }, {
+      "text" : "deposits",
+      "confidence" : 96.57695,
+      "box" : {
+        "left" : 70.96174220129488,
+        "top" : 340.92,
+        "right" : 103.38081224249558,
+        "bottom" : 348.48
+      }
+    }, {
+      "text" : "and",
+      "confidence" : 96.623299,
+      "box" : {
+        "left" : 105.9022954679223,
+        "top" : 340.92,
+        "right" : 119.59034726309594,
+        "bottom" : 347.04
+      }
+    }, {
+      "text" : "other",
+      "confidence" : 96.9692,
+      "box" : {
+        "left" : 122.47204237786933,
+        "top" : 340.92,
+        "right" : 141.92348440258976,
+        "bottom" : 347.04
+      }
+    }, {
+      "text" : "credits",
+      "confidence" : 96.865753,
+      "box" : {
+        "left" : 144.80517951736314,
+        "top" : 340.92,
+        "right" : 170.38022366097704,
+        "bottom" : 347.04
+      }
+    }, {
+      "text" : "3,540.84",
+      "confidence" : 95.437859,
+      "box" : {
+        "left" : 532.0329605650383,
+        "top" : 340.92,
+        "right" : 563.0111830488522,
+        "bottom" : 348.12
+      }
+    }, {
+      "text" : "Summary",
+      "confidence" : 95.052475,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 366.48,
+        "right" : 92.21424367274868,
+        "bottom" : 375.84
+      }
+    }, {
+      "text" : "by",
+      "confidence" : 96.184013,
+      "box" : {
+        "left" : 95.81636256621542,
+        "top" : 366.84,
+        "right" : 106.26250735726899,
+        "bottom" : 375.84
+      }
+    }, {
+      "text" : "Check",
+      "confidence" : 96.486923,
+      "box" : {
+        "left" : 109.50441436138905,
+        "top" : 366.48,
+        "right" : 137.24072984108298,
+        "bottom" : 374.04
+      }
+    }, {
+      "text" : "Number",
+      "confidence" : 95.946846,
+      "box" : {
+        "left" : 140.84284873454973,
+        "top" : 366.84,
+        "right" : 175.78340200117717,
+        "bottom" : 374.04
+      }
+    }, {
+      "text" : "Number",
+      "confidence" : 96.380066,
+      "box" : {
+        "left" : 71.32195409064155,
+        "top" : 384.12,
+        "right" : 100.85932901706886,
+        "bottom" : 390.24
+      }
+    }, {
+      "text" : "Date",
+      "confidence" : 96.995461,
+      "box" : {
+        "left" : 139.7622130665097,
+        "top" : 384.12,
+        "right" : 156.33195997645674,
+        "bottom" : 390.24
+      }
+    }, {
+      "text" : "Amount",
+      "confidence" : 87.68045,
+      "box" : {
+        "left" : 270.1589170100059,
+        "top" : 384.12,
+        "right" : 300.0565038257799,
+        "bottom" : 390.24
+      }
+    }, {
+      "text" : "Number",
+      "confidence" : 91.118988,
+      "box" : {
+        "left" : 312.6639199529135,
+        "top" : 384.12,
+        "right" : 342.20129487934076,
+        "bottom" : 390.24
+      }
+    }, {
+      "text" : "Date",
+      "confidence" : 96.995461,
+      "box" : {
+        "left" : 381.10417892878166,
+        "top" : 384.12,
+        "right" : 397.6739258387287,
+        "bottom" : 390.24
+      }
+    }, {
+      "text" : "Amount",
+      "confidence" : 96.527618,
+      "box" : {
+        "left" : 511.5008828722778,
+        "top" : 384.12,
+        "right" : 541.3984696880518,
+        "bottom" : 390.24
+      }
+    }, {
+      "text" : "7479",
+      "confidence" : 96.190147,
+      "box" : {
+        "left" : 71.32195409064155,
+        "top" : 401.04,
+        "right" : 88.25191288993526,
+        "bottom" : 407.16
+      }
+    }, {
+      "text" : "2004-04-29",
+      "confidence" : 96.572701,
+      "box" : {
+        "left" : 139.40200117716304,
+        "top" : 401.04,
+        "right" : 179.74573278399058,
+        "bottom" : 407.16
+      }
+    }, {
+      "text" : "592.83",
+      "confidence" : 62.167885,
+      "box" : {
+        "left" : 275.92230723955265,
+        "top" : 401.04,
+        "right" : 299.69629193643317,
+        "bottom" : 407.16
+      }
+    }, {
+      "text" : "7482*",
+      "confidence" : 49.523003,
+      "box" : {
+        "left" : 312.6639199529135,
+        "top" : 401.04,
+        "right" : 332.83578575632725,
+        "bottom" : 407.16
+      }
+    }, {
+      "text" : "2004-05-29",
+      "confidence" : 95.688416,
+      "box" : {
+        "left" : 380.74396703943495,
+        "top" : 401.04,
+        "right" : 421.0876986462625,
+        "bottom" : 407.16
+      }
+    }, {
+      "text" : "68.51",
+      "confidence" : 95.620331,
+      "box" : {
+        "left" : 521.9470276633314,
+        "top" : 401.04,
+        "right" : 539.9576221306651,
+        "bottom" : 407.16
+      }
+    }, {
+      "text" : "7480",
+      "confidence" : 96.309044,
+      "box" : {
+        "left" : 71.32195409064155,
+        "top" : 417.96,
+        "right" : 88.25191288993526,
+        "bottom" : 424.08
+      }
+    }, {
+      "text" : "2004-05-10",
+      "confidence" : 95.419746,
+      "box" : {
+        "left" : 139.40200117716304,
+        "top" : 417.96,
+        "right" : 179.74573278399058,
+        "bottom" : 424.08
+      }
+    }, {
+      "text" : "115.24",
+      "confidence" : 66.213226,
+      "box" : {
+        "left" : 276.642731018246,
+        "top" : 417.96,
+        "right" : 300.0565038257799,
+        "bottom" : 424.08
+      }
+    }, {
+      "text" : "7485\"",
+      "confidence" : 0.0,
+      "box" : {
+        "left" : 312.6639199529135,
+        "top" : 417.96,
+        "right" : 332.83578575632725,
+        "bottom" : 424.08
+      }
+    }, {
+      "text" : "2004-04-15",
+      "confidence" : 87.373474,
+      "box" : {
+        "left" : 380.74396703943495,
+        "top" : 417.96,
+        "right" : 421.0876986462625,
+        "bottom" : 424.08
+      }
+    }, {
+      "text" : "405.10",
+      "confidence" : 96.902725,
+      "box" : {
+        "left" : 517.2642731018246,
+        "top" : 417.96,
+        "right" : 541.0382577987051,
+        "bottom" : 424.08
+      }
+    }, {
+      "text" : "Total",
+      "confidence" : 95.807632,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 432.36,
+        "right" : 65.55856386109477,
+        "bottom" : 438.12
+      }
+    }, {
+      "text" : "checks:",
+      "confidence" : 95.807632,
+      "box" : {
+        "left" : 68.08004708652149,
+        "top" : 432.36,
+        "right" : 92.93466745144202,
+        "bottom" : 438.12
+      }
+    }, {
+      "text" : "1,181.68",
+      "confidence" : 96.89917,
+      "box" : {
+        "left" : 96.17657445556209,
+        "top" : 432.36,
+        "right" : 124.63331371394938,
+        "bottom" : 438.84
+      }
+    }, {
+      "text" : "*",
+      "confidence" : 93.233215,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 441.36,
+        "right" : 51.87051206592113,
+        "bottom" : 443.52
+      }
+    }, {
+      "text" : "Asterisk",
+      "confidence" : 96.945335,
+      "box" : {
+        "left" : 54.391995291347854,
+        "top" : 441.36,
+        "right" : 81.04767510300177,
+        "bottom" : 447.12
+      }
+    }, {
+      "text" : "next",
+      "confidence" : 97.000755,
+      "box" : {
+        "left" : 83.56915832842849,
+        "top" : 441.72,
+        "right" : 96.89699823425545,
+        "bottom" : 447.12
+      }
+    }, {
+      "text" : "to",
+      "confidence" : 96.995979,
+      "box" : {
+        "left" : 99.41848145968217,
+        "top" : 441.72,
+        "right" : 105.18187168922896,
+        "bottom" : 447.12
+      }
+    }, {
+      "text" : "number",
+      "confidence" : 96.786606,
+      "box" : {
+        "left" : 108.06356680400235,
+        "top" : 441.36,
+        "right" : 132.91818716892288,
+        "bottom" : 447.12
+      }
+    }, {
+      "text" : "indicates",
+      "confidence" : 96.690361,
+      "box" : {
+        "left" : 135.4396703943496,
+        "top" : 441.36,
+        "right" : 164.61683343143025,
+        "bottom" : 447.12
+      }
+    }, {
+      "text" : "skip",
+      "confidence" : 96.875565,
+      "box" : {
+        "left" : 167.13831665685697,
+        "top" : 441.36,
+        "right" : 180.10594467333726,
+        "bottom" : 448.56
+      }
+    }, {
+      "text" : "in",
+      "confidence" : 96.87339,
+      "box" : {
+        "left" : 182.62742789876398,
+        "top" : 441.36,
+        "right" : 187.67039434961742,
+        "bottom" : 446.76
+      }
+    }, {
+      "text" : "sequence",
+      "confidence" : 96.562935,
+      "box" : {
+        "left" : 190.55208946439083,
+        "top" : 442.8,
+        "right" : 222.61094761624486,
+        "bottom" : 448.56
+      }
+    }, {
+      "text" : "Other",
+      "confidence" : 96.071449,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 461.88,
+        "right" : 74.56386109476162,
+        "bottom" : 469.44
+      }
+    }, {
+      "text" : "Debits",
+      "confidence" : 96.926506,
+      "box" : {
+        "left" : 77.8057680988817,
+        "top" : 462.24,
+        "right" : 105.9022954679223,
+        "bottom" : 469.44
+      }
+    }, {
+      "text" : "Date",
+      "confidence" : 96.722015,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 479.16,
+        "right" : 66.27898763978811,
+        "bottom" : 485.28
+      }
+    }, {
+      "text" : "Description",
+      "confidence" : 96.880737,
+      "box" : {
+        "left" : 121.75161859917598,
+        "top" : 477.72,
+        "right" : 164.97704532077694,
+        "bottom" : 488.16
+      }
+    }, {
+      "text" : "Amount",
+      "confidence" : 96.589256,
+      "box" : {
+        "left" : 533.1135962330783,
+        "top" : 479.16,
+        "right" : 563.0111830488522,
+        "bottom" : 485.28
+      }
+    }, {
+      "text" : "2004-03-19",
+      "confidence" : 96.4478,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 496.08,
+        "right" : 89.69276044732196,
+        "bottom" : 502.2
+      }
+    }, {
+      "text" : "Debit",
+      "confidence" : 96.570084,
+      "box" : {
+        "left" : 122.11183048852266,
+        "top" : 496.08,
+        "right" : 139.7622130665097,
+        "bottom" : 502.2
+      }
+    }, {
+      "text" : "Card",
+      "confidence" : 96.582397,
+      "box" : {
+        "left" : 142.6439081812831,
+        "top" : 495.72,
+        "right" : 159.21365509123012,
+        "bottom" : 502.2
+      }
+    }, {
+      "text" : "Purchase",
+      "confidence" : 96.931496,
+      "box" : {
+        "left" : 162.45556209535022,
+        "top" : 496.08,
+        "right" : 195.2348440258976,
+        "bottom" : 502.2
+      }
+    }, {
+      "text" : "Gas",
+      "confidence" : 96.861084,
+      "box" : {
+        "left" : 198.116539140671,
+        "top" : 495.72,
+        "right" : 212.1648028251913,
+        "bottom" : 502.2
+      }
+    }, {
+      "text" : "Station",
+      "confidence" : 96.986053,
+      "box" : {
+        "left" : 215.0464979399647,
+        "top" : 495.72,
+        "right" : 239.18069452619187,
+        "bottom" : 502.2
+      }
+    }, {
+      "text" : "666.06",
+      "confidence" : 96.905006,
+      "box" : {
+        "left" : 538.876986462625,
+        "top" : 496.08,
+        "right" : 562.6509711595056,
+        "bottom" : 502.2
+      }
+    }, {
+      "text" : "2004-04-03",
+      "confidence" : 86.844849,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 513.0,
+        "right" : 89.69276044732196,
+        "bottom" : 519.12
+      }
+    }, {
+      "text" : "ATM",
+      "confidence" : 96.84465,
+      "box" : {
+        "left" : 121.39140670982931,
+        "top" : 513.0,
+        "right" : 137.60094173042967,
+        "bottom" : 518.76
+      }
+    }, {
+      "text" : "Withdrawal",
+      "confidence" : 96.625145,
+      "box" : {
+        "left" : 140.48263684520305,
+        "top" : 513.0,
+        "right" : 179.38552089464392,
+        "bottom" : 519.12
+      }
+    }, {
+      "text" : "275.42",
+      "confidence" : 95.846924,
+      "box" : {
+        "left" : 538.876986462625,
+        "top" : 513.0,
+        "right" : 562.6509711595056,
+        "bottom" : 519.12
+      }
+    }, {
+      "text" : "2004-04-09",
+      "confidence" : 96.292999,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 530.28,
+        "right" : 89.69276044732196,
+        "bottom" : 536.4
+      }
+    }, {
+      "text" : "Debit",
+      "confidence" : 96.930305,
+      "box" : {
+        "left" : 122.11183048852266,
+        "top" : 530.28,
+        "right" : 139.7622130665097,
+        "bottom" : 536.4
+      }
+    }, {
+      "text" : "Card",
+      "confidence" : 96.747002,
+      "box" : {
+        "left" : 142.6439081812831,
+        "top" : 529.92,
+        "right" : 159.21365509123012,
+        "bottom" : 536.4
+      }
+    }, {
+      "text" : "Purchase",
+      "confidence" : 96.721069,
+      "box" : {
+        "left" : 162.45556209535022,
+        "top" : 530.28,
+        "right" : 195.2348440258976,
+        "bottom" : 536.4
+      }
+    }, {
+      "text" : "Gas",
+      "confidence" : 96.840408,
+      "box" : {
+        "left" : 198.116539140671,
+        "top" : 529.92,
+        "right" : 212.1648028251913,
+        "bottom" : 536.4
+      }
+    }, {
+      "text" : "Station",
+      "confidence" : 96.405762,
+      "box" : {
+        "left" : 215.0464979399647,
+        "top" : 529.92,
+        "right" : 239.18069452619187,
+        "bottom" : 536.4
+      }
+    }, {
+      "text" : "1,033.54",
+      "confidence" : 96.321884,
+      "box" : {
+        "left" : 532.7533843437316,
+        "top" : 530.28,
+        "right" : 563.0111830488522,
+        "bottom" : 537.12
+      }
+    }, {
+      "text" : "2004-04-21",
+      "confidence" : 96.264275,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 547.2,
+        "right" : 88.61212477928193,
+        "bottom" : 553.32
+      }
+    }, {
+      "text" : "Recurring",
+      "confidence" : 96.265228,
+      "box" : {
+        "left" : 122.11183048852266,
+        "top" : 547.2,
+        "right" : 155.2513243084167,
+        "bottom" : 554.76
+      }
+    }, {
+      "text" : "Payment",
+      "confidence" : 96.618584,
+      "box" : {
+        "left" : 158.85344320188347,
+        "top" : 547.2,
+        "right" : 189.83166568569746,
+        "bottom" : 554.76
+      }
+    }, {
+      "text" : "Insurance",
+      "confidence" : 96.75325,
+      "box" : {
+        "left" : 192.71336080047087,
+        "top" : 547.2,
+        "right" : 226.93349028840495,
+        "bottom" : 553.32
+      }
+    }, {
+      "text" : "Co",
+      "confidence" : 96.870499,
+      "box" : {
+        "left" : 229.81518540317833,
+        "top" : 546.84,
+        "right" : 239.18069452619187,
+        "bottom" : 553.32
+      }
+    }, {
+      "text" : "925.11",
+      "confidence" : 95.154648,
+      "box" : {
+        "left" : 538.876986462625,
+        "top" : 547.2,
+        "right" : 561.5703354914656,
+        "bottom" : 553.32
+      }
+    }, {
+      "text" : "2004-06-11",
+      "confidence" : 96.218048,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 564.12,
+        "right" : 88.61212477928193,
+        "bottom" : 570.24
+      }
+    }, {
+      "text" : "Transfer",
+      "confidence" : 96.204819,
+      "box" : {
+        "left" : 121.39140670982931,
+        "top" : 564.12,
+        "right" : 150.92878163625662,
+        "bottom" : 570.24
+      }
+    }, {
+      "text" : "to",
+      "confidence" : 96.55407,
+      "box" : {
+        "left" : 153.45026486168334,
+        "top" : 564.48,
+        "right" : 159.5738669805768,
+        "bottom" : 570.24
+      }
+    }, {
+      "text" : "Savings",
+      "confidence" : 96.925705,
+      "box" : {
+        "left" : 162.45556209535022,
+        "top" : 563.76,
+        "right" : 190.55208946439083,
+        "bottom" : 571.68
+      }
+    }, {
+      "text" : "939.13",
+      "confidence" : 96.519775,
+      "box" : {
+        "left" : 538.876986462625,
+        "top" : 564.12,
+        "right" : 562.6509711595056,
+        "bottom" : 570.24
+      }
+    }, {
+      "text" : "Total",
+      "confidence" : 96.051201,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 581.04,
+        "right" : 67.7198351971748,
+        "bottom" : 587.16
+      }
+    }, {
+      "text" : "other",
+      "confidence" : 96.957535,
+      "box" : {
+        "left" : 70.96174220129488,
+        "top" : 581.04,
+        "right" : 90.4131842260153,
+        "bottom" : 587.16
+      }
+    }, {
+      "text" : "debits",
+      "confidence" : 96.785858,
+      "box" : {
+        "left" : 92.93466745144202,
+        "top" : 581.04,
+        "right" : 115.9882283696292,
+        "bottom" : 587.16
+      }
+    }, {
+      "text" : "3,839.26",
+      "confidence" : 95.833458,
+      "box" : {
+        "left" : 532.0329605650383,
+        "top" : 581.04,
+        "right" : 563.0111830488522,
+        "bottom" : 588.24
+      }
+    }, {
+      "text" : "Questions",
+      "confidence" : 96.331749,
+      "box" : {
+        "left" : 50.06945261918776,
+        "top" : 609.48,
+        "right" : 80.68746321365509,
+        "bottom" : 614.88
+      }
+    }, {
+      "text" : "about",
+      "confidence" : 96.876472,
+      "box" : {
+        "left" : 83.20894643908181,
+        "top" : 609.48,
+        "right" : 100.85932901706886,
+        "bottom" : 614.52
+      }
+    }, {
+      "text" : "this",
+      "confidence" : 96.947701,
+      "box" : {
+        "left" : 103.02060035314891,
+        "top" : 609.48,
+        "right" : 113.10653325485579,
+        "bottom" : 614.52
+      }
+    }, {
+      "text" : "statement?",
+      "confidence" : 96.650032,
+      "box" : {
+        "left" : 115.62801648028253,
+        "top" : 609.48,
+        "right" : 150.20835785756327,
+        "bottom" : 614.52
+      }
+    }, {
+      "text" : "Call",
+      "confidence" : 96.368805,
+      "box" : {
+        "left" : 152.3696291936433,
+        "top" : 609.48,
+        "right" : 164.25662154208356,
+        "bottom" : 614.52
+      }
+    }, {
+      "text" : "1-800-555-0199",
+      "confidence" : 96.343765,
+      "box" : {
+        "left" : 167.13831665685697,
+        "top" : 609.48,
+        "right" : 215.76692171865804,
+        "bottom" : 614.52
+      }
+    }, {
+      "text" : "or",
+      "confidence" : 96.819199,
+      "box" : {
+        "left" : 217.92819305473807,
+        "top" : 610.92,
+        "right" : 224.41200706297823,
+        "bottom" : 614.52
+      }
+    }, {
+      "text" : "visit",
+      "confidence" : 95.836456,
+      "box" : {
+        "left" : 226.57327839905827,
+        "top" : 609.48,
+        "right" : 238.10005885815184,
+        "bottom" : 614.52
+      }
+    }, {
+      "text" : "a",
+      "confidence" : 95.836456,
+      "box" : {
+        "left" : 240.2613301942319,
+        "top" : 610.92,
+        "right" : 243.50323719835197,
+        "bottom" : 614.52
+      }
+    }, {
+      "text" : "local",
+      "confidence" : 96.725616,
+      "box" : {
+        "left" : 246.0247204237787,
+        "top" : 609.48,
+        "right" : 260.43319599764567,
+        "bottom" : 614.52
+      }
+    }, {
+      "text" : "branch.",
+      "confidence" : 96.742424,
+      "box" : {
+        "left" : 262.2342554443791,
+        "top" : 609.48,
+        "right" : 284.56739258387285,
+        "bottom" : 614.52
+      }
+    }, {
+      "text" : "Atlantic",
+      "confidence" : 96.184959,
+      "box" : {
+        "left" : 287.4490876986463,
+        "top" : 609.48,
+        "right" : 310.5026486168334,
+        "bottom" : 614.52
+      }
+    }, {
+      "text" : "Coast",
+      "confidence" : 96.593941,
+      "box" : {
+        "left" : 313.02413184226015,
+        "top" : 609.48,
+        "right" : 330.6745144202472,
+        "bottom" : 614.52
+      }
+    }, {
+      "text" : "Savings",
+      "confidence" : 96.929031,
+      "box" : {
+        "left" : 332.83578575632725,
+        "top" : 609.48,
+        "right" : 357.33019423190115,
+        "bottom" : 615.96
+      }
+    }, {
+      "text" : "is",
+      "confidence" : 96.672203,
+      "box" : {
+        "left" : 359.85167745732787,
+        "top" : 609.48,
+        "right" : 364.17422012948794,
+        "bottom" : 614.52
+      }
+    }, {
+      "text" : "a",
+      "confidence" : 96.672203,
+      "box" : {
+        "left" : 368.496762801648,
+        "top" : 610.92,
+        "right" : 369.93761035903475,
+        "bottom" : 614.52
+      }
+    }, {
+      "text" : "Member",
+      "confidence" : 96.58799,
+      "box" : {
+        "left" : 372.45909358446147,
+        "top" : 609.48,
+        "right" : 398.394349617422,
+        "bottom" : 614.52
+      }
+    }, {
+      "text" : "FDIC",
+      "confidence" : 96.428505,
+      "box" : {
+        "left" : 400.1954090641554,
+        "top" : 609.48,
+        "right" : 416.04473219540904,
+        "bottom" : 614.52
+      }
+    }, {
+      "text" : "institution.",
+      "confidence" : 96.366547,
+      "box" : {
+        "left" : 418.56621542083576,
+        "top" : 609.48,
+        "right" : 448.82401412595647,
+        "bottom" : 614.52
+      }
+    }, {
+      "text" : "Equal",
+      "confidence" : 96.942184,
+      "box" : {
+        "left" : 452.0659211300765,
+        "top" : 609.48,
+        "right" : 469.71630370806355,
+        "bottom" : 615.96
+      }
+    }, {
+      "text" : "Housing",
+      "confidence" : 96.982948,
+      "box" : {
+        "left" : 471.8775750441436,
+        "top" : 609.48,
+        "right" : 497.0924072984108,
+        "bottom" : 615.96
+      }
+    }, {
+      "text" : "Lender.",
+      "confidence" : 96.181671,
+      "box" : {
+        "left" : 499.61389052383754,
+        "top" : 609.48,
+        "right" : 521.9470276633314,
+        "bottom" : 614.52
+      }
+    } ]
+  } ],
+  "classification" : {
+    "outcome" : "SUPPORTED",
+    "type" : "BANK_STATEMENT",
+    "indicators" : [ "BANK_TITLE", "BANK_DETAILS" ]
+  },
+  "modelReply" : {
+    "documentType" : "BANK_STATEMENT",
+    "proposals" : [ {
+      "path" : "accountType",
+      "value" : "Checking (USD)",
+      "sourceId" : "#/texts/14"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking (USD)",
+      "sourceId" : "#/texts/15"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking (USD)",
+      "sourceId" : "#/texts/16"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking (USD)",
+      "sourceId" : "#/texts/17"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking (USD)",
+      "sourceId" : "#/texts/18"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking (USD)",
+      "sourceId" : "#/texts/19"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking (USD)",
+      "sourceId" : "#/texts/20"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking (USD)",
+      "sourceId" : "#/texts/21"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking (USD)",
+      "sourceId" : "#/texts/22"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking (USD)",
+      "sourceId" : "#/texts/23"
+    } ]
+  },
+  "collectionSourceElements" : [ {
+    "id" : "#/texts/0",
+    "page" : 1,
+    "text" : "Account Statement",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 483.6666666666667,
+      "top" : 742.6666666666666,
+      "right" : 559.0,
+      "bottom" : 730.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/1",
+    "page" : 1,
+    "text" : "Atlantic Coast Savings",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 54.333333333333336,
+      "top" : 744.3333333333334,
+      "right" : 220.33333333333334,
+      "bottom" : 724.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/2",
+    "page" : 1,
+    "text" : "Patricia Williams 875 Ocean St Augusta, ME 04330",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.0,
+      "top" : 710.0,
+      "right" : 116.0,
+      "bottom" : 680.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/3",
+    "page" : 1,
+    "text" : "Deposits and Other Credits",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.0,
+      "top" : 538.6666666666666,
+      "right" : 173.66666666666666,
+      "bottom" : 525.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/4",
+    "page" : 1,
+    "text" : "Total deposits and other credits",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 453.0,
+      "right" : 171.33333333333334,
+      "bottom" : 442.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/5",
+    "page" : 1,
+    "text" : "3,540.84",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 452.6666666666667,
+      "right" : 564.0,
+      "bottom" : 443.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/6",
+    "page" : 1,
+    "text" : "Summary by Check Number",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 47.333333333333336,
+      "top" : 427.6666666666667,
+      "right" : 177.66666666666666,
+      "bottom" : 414.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/7",
+    "page" : 1,
+    "text" : "Total checks: 1,181.68",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 361.3333333333333,
+      "right" : 126.0,
+      "bottom" : 352.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/8",
+    "page" : 1,
+    "text" : "Asterisk next to number indicates skip in sequence",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 53.333333333333336,
+      "top" : 352.0,
+      "right" : 223.0,
+      "bottom" : 342.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/9",
+    "page" : 1,
+    "text" : "Other Debits",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 331.3333333333333,
+      "right" : 108.0,
+      "bottom" : 320.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/10",
+    "page" : 1,
+    "text" : "Questions about this statement? Call 1-800-555-0199 or visit a local branch. Atlantic Coast Savings is a Member FDIC institution. Equal Housing Lender.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 185.33333333333337,
+      "right" : 523.3333333333334,
+      "bottom" : 174.33333333333337
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/11",
+    "page" : 1,
+    "text" : "Last statement: 03/16/2004",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 470.6666666666667,
+      "top" : 709.3333333333334,
+      "right" : 564.0,
+      "bottom" : 700.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/12",
+    "page" : 1,
+    "text" : "This statement: 06/15/2004",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 471.3333333333333,
+      "top" : 700.0,
+      "right" : 563.3333333333334,
+      "bottom" : 691.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/13",
+    "page" : 1,
+    "text" : "Total days in statement period: 91",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 448.3333333333333,
+      "top" : 691.6666666666666,
+      "right" : 562.6666666666666,
+      "bottom" : 681.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/14",
+    "page" : 1,
+    "text" : "Account Type: Checking (USD)",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 457.6666666666667,
+      "top" : 683.6666666666666,
+      "right" : 564.3333333333334,
+      "bottom" : 671.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/15",
+    "page" : 1,
+    "text" : "++++",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 505.0,
+      "top" : 672.3333333333334,
+      "right" : 517.0,
+      "bottom" : 668.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/16",
+    "page" : 1,
+    "text" : "Account Number:",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 444.0,
+      "top" : 672.6666666666666,
+      "right" : 504.0,
+      "bottom" : 664.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/17",
+    "page" : 1,
+    "text" : "7422",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 545.3333333333334,
+      "top" : 673.3333333333334,
+      "right" : 564.0,
+      "bottom" : 664.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/18",
+    "page" : 1,
+    "text" : "Total days in statement period: 91",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 448.3333333333333,
+      "top" : 691.6666666666666,
+      "right" : 562.6666666666666,
+      "bottom" : 681.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/19",
+    "page" : 1,
+    "text" : "Account Type: Checking (USD)",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 457.6666666666667,
+      "top" : 683.6666666666666,
+      "right" : 564.3333333333334,
+      "bottom" : 671.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/20",
+    "page" : 1,
+    "text" : "++++",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 505.0,
+      "top" : 672.3333333333334,
+      "right" : 517.0,
+      "bottom" : 668.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/21",
+    "page" : 1,
+    "text" : "Account Number:",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 444.0,
+      "top" : 672.6666666666666,
+      "right" : 504.0,
+      "bottom" : 664.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/22",
+    "page" : 1,
+    "text" : "7422",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 545.3333333333334,
+      "top" : 673.3333333333334,
+      "right" : 564.0,
+      "bottom" : 664.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/23",
+    "page" : 1,
+    "text" : "1 of 1 Page",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 523.6837722339832,
+      "top" : 664.9486832980505,
+      "right" : 562.6666666666666,
+      "bottom" : 653.0513167019495
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/0",
+    "page" : 1,
+    "text" : "Account Summary",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 54.666666666666664,
+      "top" : 151.66666666666666,
+      "right" : 131.33333333333334,
+      "bottom" : 162.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/1",
+    "page" : 1,
+    "text" : "Opening Balance",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 54.333333333333336,
+      "top" : 169.66666666666666,
+      "right" : 121.66666666666667,
+      "bottom" : 181.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/2",
+    "page" : 1,
+    "text" : "$3,570.73",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 364.0,
+      "top" : 170.0,
+      "right" : 404.0,
+      "bottom" : 180.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/3",
+    "page" : 1,
+    "text" : "3 Deposits and Other Credits",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 54.333333333333336,
+      "top" : 187.33333333333334,
+      "right" : 167.0,
+      "bottom" : 200.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/4",
+    "page" : 1,
+    "text" : "+3,540.84",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 363.6666666666667,
+      "top" : 187.33333333333334,
+      "right" : 404.0,
+      "bottom" : 198.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/5",
+    "page" : 1,
+    "text" : "9 Withdrawals and Other Debits",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 54.666666666666664,
+      "top" : 206.0,
+      "right" : 176.66666666666666,
+      "bottom" : 216.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/6",
+    "page" : 1,
+    "text" : "-5,020.94",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 365.6666666666667,
+      "top" : 205.33333333333334,
+      "right" : 404.6666666666667,
+      "bottom" : 216.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/7",
+    "page" : 1,
+    "text" : "Closing Balance",
+    "row" : 4,
+    "column" : 0,
+    "box" : {
+      "left" : 53.666666666666664,
+      "top" : 222.33333333333334,
+      "right" : 123.0,
+      "bottom" : 235.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/8",
+    "page" : 1,
+    "text" : "$2,090.63",
+    "row" : 4,
+    "column" : 1,
+    "box" : {
+      "left" : 364.0,
+      "top" : 224.0,
+      "right" : 404.6666666666667,
+      "bottom" : 234.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/0",
+    "page" : 1,
+    "text" : "Date",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 271.3333333333333,
+      "right" : 67.33333333333333,
+      "bottom" : 280.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/1",
+    "page" : 1,
+    "text" : "Description",
+    "row" : 0,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 271.3333333333333,
+      "right" : 166.0,
+      "bottom" : 281.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/2",
+    "page" : 1,
+    "text" : "Amount",
+    "row" : 0,
+    "column" : 2,
+    "box" : {
+      "left" : 532.6666666666666,
+      "top" : 271.3333333333333,
+      "right" : 564.0,
+      "bottom" : 280.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/3",
+    "page" : 1,
+    "text" : "2004-03-17",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 288.0,
+      "right" : 90.66666666666667,
+      "bottom" : 296.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/4",
+    "page" : 1,
+    "text" : "SSA Treas 310 Xxsoc Sec",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 120.0,
+      "top" : 287.6666666666667,
+      "right" : 216.66666666666666,
+      "bottom" : 298.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/5",
+    "page" : 1,
+    "text" : "1,696.67",
+    "row" : 1,
+    "column" : 2,
+    "box" : {
+      "left" : 531.3333333333334,
+      "top" : 288.0,
+      "right" : 564.0,
+      "bottom" : 298.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/6",
+    "page" : 1,
+    "text" : "2004-06-05",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 47.666666666666664,
+      "top" : 305.3333333333333,
+      "right" : 91.0,
+      "bottom" : 314.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/7",
+    "page" : 1,
+    "text" : "Mobile Check Deposit",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 305.3333333333333,
+      "right" : 200.66666666666666,
+      "bottom" : 315.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/8",
+    "page" : 1,
+    "text" : "1,561.43",
+    "row" : 2,
+    "column" : 2,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 305.3333333333333,
+      "right" : 564.6666666666666,
+      "bottom" : 314.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/9",
+    "page" : 1,
+    "text" : "2004-06-06",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 47.666666666666664,
+      "top" : 322.0,
+      "right" : 91.0,
+      "bottom" : 330.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/10",
+    "page" : 1,
+    "text" : "Mobile Check Deposit",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 321.6666666666667,
+      "right" : 200.66666666666666,
+      "bottom" : 332.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/11",
+    "page" : 1,
+    "text" : "282.74",
+    "row" : 3,
+    "column" : 2,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 322.0,
+      "right" : 564.0,
+      "bottom" : 330.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/0",
+    "page" : 1,
+    "text" : "Number",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 70.0,
+      "top" : 382.6666666666667,
+      "right" : 102.0,
+      "bottom" : 391.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/1",
+    "page" : 1,
+    "text" : "Date",
+    "row" : 0,
+    "column" : 1,
+    "box" : {
+      "left" : 138.66666666666666,
+      "top" : 382.6666666666667,
+      "right" : 157.33333333333334,
+      "bottom" : 391.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/2",
+    "page" : 1,
+    "text" : "Amount",
+    "row" : 0,
+    "column" : 2,
+    "box" : {
+      "left" : 269.3333333333333,
+      "top" : 382.6666666666667,
+      "right" : 301.3333333333333,
+      "bottom" : 391.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/3",
+    "page" : 1,
+    "text" : "Number",
+    "row" : 0,
+    "column" : 3,
+    "box" : {
+      "left" : 311.3333333333333,
+      "top" : 382.6666666666667,
+      "right" : 343.3333333333333,
+      "bottom" : 391.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/4",
+    "page" : 1,
+    "text" : "Date",
+    "row" : 0,
+    "column" : 4,
+    "box" : {
+      "left" : 380.0,
+      "top" : 382.6666666666667,
+      "right" : 398.6666666666667,
+      "bottom" : 391.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/5",
+    "page" : 1,
+    "text" : "Amount",
+    "row" : 0,
+    "column" : 5,
+    "box" : {
+      "left" : 510.6666666666667,
+      "top" : 382.6666666666667,
+      "right" : 542.6666666666666,
+      "bottom" : 391.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/6",
+    "page" : 1,
+    "text" : "7479",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 70.0,
+      "top" : 399.3333333333333,
+      "right" : 89.33333333333333,
+      "bottom" : 408.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/7",
+    "page" : 1,
+    "text" : "2004-04-29",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 138.0,
+      "top" : 399.3333333333333,
+      "right" : 181.33333333333334,
+      "bottom" : 408.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/8",
+    "page" : 1,
+    "text" : "592.83",
+    "row" : 1,
+    "column" : 2,
+    "box" : {
+      "left" : 274.6666666666667,
+      "top" : 399.3333333333333,
+      "right" : 301.3333333333333,
+      "bottom" : 408.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/9",
+    "page" : 1,
+    "text" : "7482*",
+    "row" : 1,
+    "column" : 3,
+    "box" : {
+      "left" : 311.3333333333333,
+      "top" : 399.3333333333333,
+      "right" : 334.0,
+      "bottom" : 408.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/10",
+    "page" : 1,
+    "text" : "2004-05-29",
+    "row" : 1,
+    "column" : 4,
+    "box" : {
+      "left" : 379.3333333333333,
+      "top" : 399.3333333333333,
+      "right" : 422.6666666666667,
+      "bottom" : 408.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/11",
+    "page" : 1,
+    "text" : "68.51",
+    "row" : 1,
+    "column" : 5,
+    "box" : {
+      "left" : 520.0,
+      "top" : 399.3333333333333,
+      "right" : 541.3333333333334,
+      "bottom" : 408.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/12",
+    "page" : 1,
+    "text" : "7480",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 70.0,
+      "top" : 416.6666666666667,
+      "right" : 89.33333333333333,
+      "bottom" : 425.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/13",
+    "page" : 1,
+    "text" : "2004-05-10",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 138.0,
+      "top" : 416.0,
+      "right" : 180.66666666666666,
+      "bottom" : 425.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/14",
+    "page" : 1,
+    "text" : "115.24",
+    "row" : 2,
+    "column" : 2,
+    "box" : {
+      "left" : 274.6666666666667,
+      "top" : 416.0,
+      "right" : 300.6666666666667,
+      "bottom" : 425.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/15",
+    "page" : 1,
+    "text" : "7485*",
+    "row" : 2,
+    "column" : 3,
+    "box" : {
+      "left" : 311.3333333333333,
+      "top" : 416.0,
+      "right" : 334.0,
+      "bottom" : 425.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/16",
+    "page" : 1,
+    "text" : "2004-04-15",
+    "row" : 2,
+    "column" : 4,
+    "box" : {
+      "left" : 379.3333333333333,
+      "top" : 416.0,
+      "right" : 422.6666666666667,
+      "bottom" : 425.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/17",
+    "page" : 1,
+    "text" : "405.10",
+    "row" : 2,
+    "column" : 5,
+    "box" : {
+      "left" : 516.0,
+      "top" : 416.0,
+      "right" : 542.6666666666666,
+      "bottom" : 426.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/0",
+    "page" : 1,
+    "text" : "Date",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 477.3333333333333,
+      "right" : 67.33333333333333,
+      "bottom" : 486.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/1",
+    "page" : 1,
+    "text" : "Description",
+    "row" : 0,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 477.3333333333333,
+      "right" : 166.0,
+      "bottom" : 487.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/2",
+    "page" : 1,
+    "text" : "Amount",
+    "row" : 0,
+    "column" : 2,
+    "box" : {
+      "left" : 532.0,
+      "top" : 477.3333333333333,
+      "right" : 564.0,
+      "bottom" : 486.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/3",
+    "page" : 1,
+    "text" : "2004-03-19",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 494.6666666666667,
+      "right" : 90.66666666666667,
+      "bottom" : 503.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/4",
+    "page" : 1,
+    "text" : "Debit Card Purchase Gas Station",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 494.6666666666667,
+      "right" : 240.66666666666666,
+      "bottom" : 504.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/5",
+    "page" : 1,
+    "text" : "666.06",
+    "row" : 1,
+    "column" : 2,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 494.6666666666667,
+      "right" : 564.6666666666666,
+      "bottom" : 504.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/6",
+    "page" : 1,
+    "text" : "2004-04-03",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 47.666666666666664,
+      "top" : 511.0,
+      "right" : 91.0,
+      "bottom" : 519.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/7",
+    "page" : 1,
+    "text" : "ATM Withdrawal",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 510.6666666666667,
+      "right" : 180.66666666666666,
+      "bottom" : 521.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/8",
+    "page" : 1,
+    "text" : "275.42",
+    "row" : 2,
+    "column" : 2,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 511.3333333333333,
+      "right" : 564.0,
+      "bottom" : 520.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/9",
+    "page" : 1,
+    "text" : "2004-04-09",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 528.6666666666666,
+      "right" : 90.66666666666667,
+      "bottom" : 537.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/10",
+    "page" : 1,
+    "text" : "Debit Card Purchase Gas Station",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 528.6666666666666,
+      "right" : 240.0,
+      "bottom" : 538.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/11",
+    "page" : 1,
+    "text" : "1,033.54",
+    "row" : 3,
+    "column" : 2,
+    "box" : {
+      "left" : 531.3333333333334,
+      "top" : 528.6666666666666,
+      "right" : 564.0,
+      "bottom" : 538.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/12",
+    "page" : 1,
+    "text" : "2004-04-21",
+    "row" : 4,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 545.3333333333334,
+      "right" : 90.0,
+      "bottom" : 554.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/13",
+    "page" : 1,
+    "text" : "Recurring Payment Insurance Co",
+    "row" : 4,
+    "column" : 1,
+    "box" : {
+      "left" : 119.66666666666667,
+      "top" : 544.0,
+      "right" : 241.0,
+      "bottom" : 556.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/14",
+    "page" : 1,
+    "text" : "925.11",
+    "row" : 4,
+    "column" : 2,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 545.3333333333334,
+      "right" : 562.6666666666666,
+      "bottom" : 554.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/15",
+    "page" : 1,
+    "text" : "2004-06-11",
+    "row" : 5,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 562.0,
+      "right" : 90.0,
+      "bottom" : 571.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/16",
+    "page" : 1,
+    "text" : "Transfer to Savings",
+    "row" : 5,
+    "column" : 1,
+    "box" : {
+      "left" : 120.0,
+      "top" : 561.3333333333334,
+      "right" : 192.66666666666666,
+      "bottom" : 574.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/17",
+    "page" : 1,
+    "text" : "939.13",
+    "row" : 5,
+    "column" : 2,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 562.6666666666666,
+      "right" : 564.6666666666666,
+      "bottom" : 572.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/18",
+    "page" : 1,
+    "text" : "Total other debits",
+    "row" : 6,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 579.3333333333334,
+      "right" : 117.33333333333333,
+      "bottom" : 588.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/3/data/table_cells/19",
+    "page" : 1,
+    "text" : "3,839.26",
+    "row" : 6,
+    "column" : 2,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 579.3333333333334,
+      "right" : 564.6666666666666,
+      "bottom" : 590.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/local_ocr/1/0",
+    "page" : 1,
+    "text" : "Atlantic Coast Savings Account Statement",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 55.83284284873455,
+      "top" : 50.4,
+      "right" : 556.8875809299587,
+      "bottom" : 64.8
+    },
+    "confidence" : 91.290306
+  }, {
+    "id" : "#/local_ocr/1/1",
+    "page" : 1,
+    "text" : "Patricia Williams Last statement: 03/16/2004",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 84.6,
+      "right" : 563.0111830488522,
+      "bottom" : 90.36
+    },
+    "confidence" : 96.05262
+  }, {
+    "id" : "#/local_ocr/1/2",
+    "page" : 1,
+    "text" : "875 Ocean St This statement: 06/15/2004",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 93.24,
+      "right" : 563.0111830488522,
+      "bottom" : 99.36
+    },
+    "confidence" : 95.903198
+  }, {
+    "id" : "#/local_ocr/1/3",
+    "page" : 1,
+    "text" : "Augusta, ME 04330 Total days in statement period: 91",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 102.6,
+      "right" : 561.5703354914656,
+      "bottom" : 109.8
+    },
+    "confidence" : 96.149582
+  }, {
+    "id" : "#/local_ocr/1/4",
+    "page" : 1,
+    "text" : "Account Type: Checking (USD)",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 458.90994702766335,
+      "top" : 111.24,
+      "right" : 562.6509711595056,
+      "bottom" : 118.8
+    },
+    "confidence" : 96.093155
+  }, {
+    "id" : "#/local_ocr/1/5",
+    "page" : 1,
+    "text" : "Account Number: **** **** **** 7422",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 445.2218952324897,
+      "top" : 120.6,
+      "right" : 562.6509711595056,
+      "bottom" : 126.36
+    },
+    "confidence" : 84.446083
+  }, {
+    "id" : "#/local_ocr/1/6",
+    "page" : 1,
+    "text" : "Page 1 of 1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 525.1889346674515,
+      "top" : 129.6,
+      "right" : 561.5703354914656,
+      "bottom" : 136.8
+    },
+    "confidence" : 92.382988
+  }, {
+    "id" : "#/local_ocr/1/7",
+    "page" : 1,
+    "text" : "Opening Balance $3,570.73",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 55.47263095938788,
+      "top" : 171.36,
+      "right" : 403.0771041789288,
+      "bottom" : 179.64
+    },
+    "confidence" : 93.440086
+  }, {
+    "id" : "#/local_ocr/1/8",
+    "page" : 1,
+    "text" : "3 Deposits and Other Credits +3,540.84",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 55.47263095938788,
+      "top" : 189.36,
+      "right" : 403.0771041789288,
+      "bottom" : 197.64
+    },
+    "confidence" : 91.690788
+  }, {
+    "id" : "#/local_ocr/1/9",
+    "page" : 1,
+    "text" : "9 Withdrawals and Other Debits -5,020.94",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 55.47263095938788,
+      "top" : 207.36,
+      "right" : 403.0771041789288,
+      "bottom" : 214.92
+    },
+    "confidence" : 92.312843
+  }, {
+    "id" : "#/local_ocr/1/10",
+    "page" : 1,
+    "text" : "Closing Balance $2,090.63",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 55.47263095938788,
+      "top" : 225.36,
+      "right" : 403.0771041789288,
+      "bottom" : 233.64
+    },
+    "confidence" : 95.304077
+  }, {
+    "id" : "#/local_ocr/1/11",
+    "page" : 1,
+    "text" : "Deposits and Other Credits",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 255.24,
+      "right" : 171.82107121836376,
+      "bottom" : 264.6
+    },
+    "confidence" : 96.627327
+  }, {
+    "id" : "#/local_ocr/1/12",
+    "page" : 1,
+    "text" : "Date Description Amount",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 271.44,
+      "right" : 563.0111830488522,
+      "bottom" : 281.88
+    },
+    "confidence" : 96.589256
+  }, {
+    "id" : "#/local_ocr/1/13",
+    "page" : 1,
+    "text" : "2004-03-17 SSA Treas 310 Xxsoc Sec 1,696.67",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 289.44,
+      "right" : 563.0111830488522,
+      "bottom" : 296.64
+    },
+    "confidence" : 96.196075
+  }, {
+    "id" : "#/local_ocr/1/14",
+    "page" : 1,
+    "text" : "2004-06-05 Mobile Check Deposit 1,561.43",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 306.36,
+      "right" : 562.6509711595056,
+      "bottom" : 314.28
+    },
+    "confidence" : 95.820129
+  }, {
+    "id" : "#/local_ocr/1/15",
+    "page" : 1,
+    "text" : "2004-06-06 Mobile Check Deposit 282.74",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 323.28,
+      "right" : 563.0111830488522,
+      "bottom" : 331.2
+    },
+    "confidence" : 96.511795
+  }, {
+    "id" : "#/local_ocr/1/16",
+    "page" : 1,
+    "text" : "Total deposits and other credits 3,540.84",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 340.92,
+      "right" : 563.0111830488522,
+      "bottom" : 348.48
+    },
+    "confidence" : 95.437859
+  }, {
+    "id" : "#/local_ocr/1/17",
+    "page" : 1,
+    "text" : "Summary by Check Number",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 366.48,
+      "right" : 175.78340200117717,
+      "bottom" : 375.84
+    },
+    "confidence" : 95.052475
+  }, {
+    "id" : "#/local_ocr/1/18",
+    "page" : 1,
+    "text" : "Number Date Amount Number Date Amount",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 71.32195409064155,
+      "top" : 384.12,
+      "right" : 541.3984696880518,
+      "bottom" : 390.24
+    },
+    "confidence" : 87.68045
+  }, {
+    "id" : "#/local_ocr/1/19",
+    "page" : 1,
+    "text" : "7479 2004-04-29 592.83 7482* 2004-05-29 68.51",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 71.32195409064155,
+      "top" : 401.04,
+      "right" : 539.9576221306651,
+      "bottom" : 407.16
+    },
+    "confidence" : 62.167885
+  }, {
+    "id" : "#/local_ocr/1/20",
+    "page" : 1,
+    "text" : "7480 2004-05-10 115.24 7485\" 2004-04-15 405.10",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 71.32195409064155,
+      "top" : 417.96,
+      "right" : 541.0382577987051,
+      "bottom" : 424.08
+    },
+    "confidence" : 66.213226
+  }, {
+    "id" : "#/local_ocr/1/21",
+    "page" : 1,
+    "text" : "Total checks: 1,181.68",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 432.36,
+      "right" : 124.63331371394938,
+      "bottom" : 438.84
+    },
+    "confidence" : 96.89917
+  }, {
+    "id" : "#/local_ocr/1/22",
+    "page" : 1,
+    "text" : "* Asterisk next to number indicates skip in sequence",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 441.36,
+      "right" : 222.61094761624486,
+      "bottom" : 448.56
+    },
+    "confidence" : 93.233215
+  }, {
+    "id" : "#/local_ocr/1/23",
+    "page" : 1,
+    "text" : "Other Debits",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 461.88,
+      "right" : 105.9022954679223,
+      "bottom" : 469.44
+    },
+    "confidence" : 96.071449
+  }, {
+    "id" : "#/local_ocr/1/24",
+    "page" : 1,
+    "text" : "Date Description Amount",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 477.72,
+      "right" : 563.0111830488522,
+      "bottom" : 488.16
+    },
+    "confidence" : 96.589256
+  }, {
+    "id" : "#/local_ocr/1/25",
+    "page" : 1,
+    "text" : "2004-03-19 Debit Card Purchase Gas Station 666.06",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 495.72,
+      "right" : 562.6509711595056,
+      "bottom" : 502.2
+    },
+    "confidence" : 96.905006
+  }, {
+    "id" : "#/local_ocr/1/26",
+    "page" : 1,
+    "text" : "2004-04-03 ATM Withdrawal 275.42",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 513.0,
+      "right" : 562.6509711595056,
+      "bottom" : 519.12
+    },
+    "confidence" : 95.846924
+  }, {
+    "id" : "#/local_ocr/1/27",
+    "page" : 1,
+    "text" : "2004-04-09 Debit Card Purchase Gas Station 1,033.54",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 529.92,
+      "right" : 563.0111830488522,
+      "bottom" : 537.12
+    },
+    "confidence" : 96.321884
+  }, {
+    "id" : "#/local_ocr/1/28",
+    "page" : 1,
+    "text" : "2004-04-21 Recurring Payment Insurance Co 925.11",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 546.84,
+      "right" : 561.5703354914656,
+      "bottom" : 554.76
+    },
+    "confidence" : 95.154648
+  }, {
+    "id" : "#/local_ocr/1/29",
+    "page" : 1,
+    "text" : "2004-06-11 Transfer to Savings 939.13",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 563.76,
+      "right" : 562.6509711595056,
+      "bottom" : 571.68
+    },
+    "confidence" : 96.519775
+  }, {
+    "id" : "#/local_ocr/1/30",
+    "page" : 1,
+    "text" : "Total other debits 3,839.26",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 581.04,
+      "right" : 563.0111830488522,
+      "bottom" : 588.24
+    },
+    "confidence" : 95.833458
+  }, {
+    "id" : "#/local_ocr/1/31",
+    "page" : 1,
+    "text" : "Questions about this statement? Call 1-800-555-0199 or visit a local branch. Atlantic Coast Savings is a Member FDIC institution. Equal Housing Lender.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 50.06945261918776,
+      "top" : 609.48,
+      "right" : 521.9470276633314,
+      "bottom" : 615.96
+    },
+    "confidence" : 95.836456
+  } ],
+  "collectionAssessment" : {
+    "status" : "COMPLETE",
+    "recognizedTables" : 2,
+    "extractionStatus" : "ROWS_EXTRACTED",
+    "malformedAmounts" : 0,
+    "unresolvedRows" : 0,
+    "ocrUncertainRows" : 0,
+    "transactionCount" : 12,
+    "otherEarningsCount" : 0,
+    "deductionCount" : 0,
+    "employerContributionCount" : 0,
+    "tables" : [ {
+      "kind" : "TRANSACTIONS",
+      "status" : "ASSESSED",
+      "tableId" : "#/tables/1",
+      "rowsExtracted" : 3
+    }, {
+      "kind" : "TRANSACTIONS",
+      "status" : "ASSESSED",
+      "tableId" : "#/tables/3",
+      "rowsExtracted" : 5
+    }, {
+      "kind" : "CHECK_SUMMARY",
+      "rowsExtracted" : 4,
+      "status" : "ASSESSED"
+    } ],
+    "completenessVerified" : true,
+    "runningBalanceChecks" : [ ],
+    "supplementalEvidence" : [ ],
+    "runningBalanceConflicts" : 0,
+    "runningBalanceDiscrepancies" : [ ],
+    "coverage" : {
+      "status" : "COMPLETE",
+      "expectedCredits" : 3,
+      "expectedDebits" : 9,
+      "observedCredits" : 3,
+      "observedDebits" : 9,
+      "expectedCreditAmount" : 3540.84,
+      "expectedDebitAmount" : 5020.94,
+      "observedCreditAmount" : 3540.84,
+      "observedDebitAmount" : 5020.94
+    },
+    "possibleUnrepresentedRows" : [ ],
+    "transactionDiscovery" : {
+      "discovered" : true,
+      "headers" : 2,
+      "boundaries" : [ {
+        "kind" : "HEADER",
+        "page" : 1,
+        "startSourceId" : "#/local_ocr/1/12"
+      }, {
+        "kind" : "SECTION_END",
+        "endSourceId" : "#/local_ocr/1/16",
+        "page" : 1
+      }, {
+        "kind" : "HEADER",
+        "page" : 1,
+        "startSourceId" : "#/local_ocr/1/24"
+      } ],
+      "pagesWithOcr" : [ 1 ],
+      "acceptedAdditionalRows" : 0,
+      "rejectedCandidates" : 3,
+      "alreadyRepresentedRows" : 6,
+      "rowEvidence" : [ {
+        "reason" : "AMBIGUOUS_AMOUNT_COLUMN",
+        "sourceIds" : [ "#/local_ocr/1/13" ],
+        "page" : 1
+      }, {
+        "reason" : "AMBIGUOUS_AMOUNT_COLUMN",
+        "sourceIds" : [ "#/local_ocr/1/29" ],
+        "page" : 1
+      }, {
+        "reason" : "AMBIGUOUS_ROW",
+        "sourceIds" : [ "#/local_ocr/1/30" ],
+        "page" : 1
+      } ]
+    },
+    "discoveryIntegrity" : {
+      "findings" : [ {
+        "transactionIndex" : 0,
+        "result" : "REPRESENTED",
+        "sourceIds" : [ "#/local_ocr/1/13" ]
+      }, {
+        "transactionIndex" : 11,
+        "result" : "REPRESENTED",
+        "sourceIds" : [ "#/local_ocr/1/29" ]
+      }, {
+        "result" : "SUMMARY",
+        "sourceIds" : [ "#/local_ocr/1/30" ]
+      } ],
+      "unresolvedCandidates" : 0,
+      "representedCandidates" : 2,
+      "summaryCandidates" : 1
+    },
+    "completenessLimit" : "Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts."
+  },
+  "processingMetrics" : {
+    "elapsedMs" : 28868,
+    "httpStatus" : 200
+  },
+  "httpStatus" : 200,
+  "response" : {
+    "extractedDocument" : {
+      "accountHolderName" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "institutionName" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "accountType" : {
+        "value" : "checking",
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/texts/14",
+          "page" : 1,
+          "quote" : "Account Type: Checking (USD)"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : null
+      },
+      "currencyCode" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "startDate" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "endDate" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "beginningBalance" : {
+        "value" : 3570.73,
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/tables/0/data/table_cells/2",
+          "page" : 1,
+          "quote" : "$3,570.73"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : {
+          "rawText" : "$3,570.73",
+          "normalizedValue" : 3570.73,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR" ],
+          "referenceText" : "$3,570.73",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/2"
+        }
+      },
+      "endingBalance" : {
+        "value" : 2090.63,
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/tables/0/data/table_cells/8",
+          "page" : 1,
+          "quote" : "$2,090.63"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : {
+          "rawText" : "$2,090.63",
+          "normalizedValue" : 2090.63,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR" ],
+          "referenceText" : "$2,090.63",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/8"
+        }
+      },
+      "totalCredits" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "totalDebits" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "transactions" : [ {
+        "transactionDate" : {
+          "value" : "2004-03-17",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/3",
+            "page" : 1,
+            "quote" : "2004-03-17"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "SSA Treas 310 Xxsoc Sec",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/4",
+            "page" : 1,
+            "quote" : "SSA Treas 310 Xxsoc Sec"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 1696.67,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/5",
+            "page" : 1,
+            "quote" : "1,696.67"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "CREDIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/11",
+            "page" : 1,
+            "quote" : "Deposits and Other Credits"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2004-03-19",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/3/data/table_cells/3",
+            "page" : 1,
+            "quote" : "2004-03-19"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "Debit Card Purchase Gas Station",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/3/data/table_cells/4",
+            "page" : 1,
+            "quote" : "Debit Card Purchase Gas Station"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 666.06,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/3/data/table_cells/5",
+            "page" : 1,
+            "quote" : "666.06"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/3/data/table_cells/5",
+            "page" : 1,
+            "quote" : "666.06"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2004-04-03",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/3/data/table_cells/6",
+            "page" : 1,
+            "quote" : "2004-04-03"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "ATM Withdrawal",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/3/data/table_cells/7",
+            "page" : 1,
+            "quote" : "ATM Withdrawal"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 275.42,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/3/data/table_cells/8",
+            "page" : 1,
+            "quote" : "275.42"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/3/data/table_cells/8",
+            "page" : 1,
+            "quote" : "275.42"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2004-04-09",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/3/data/table_cells/9",
+            "page" : 1,
+            "quote" : "2004-04-09"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "Debit Card Purchase Gas Station",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/3/data/table_cells/10",
+            "page" : 1,
+            "quote" : "Debit Card Purchase Gas Station"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 1033.54,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/3/data/table_cells/11",
+            "page" : 1,
+            "quote" : "1,033.54"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/3/data/table_cells/11",
+            "page" : 1,
+            "quote" : "1,033.54"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2004-04-15",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/16",
+            "page" : 1,
+            "quote" : "2004-04-15"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "Check #7485",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/15",
+            "page" : 1,
+            "quote" : "7485*"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 405.10,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/17",
+            "page" : 1,
+            "quote" : "405.10"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/texts/6",
+            "page" : 1,
+            "quote" : "Summary by Check Number"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2004-04-21",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/3/data/table_cells/12",
+            "page" : 1,
+            "quote" : "2004-04-21"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "Recurring Payment Insurance Co",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/3/data/table_cells/13",
+            "page" : 1,
+            "quote" : "Recurring Payment Insurance Co"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 925.11,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/3/data/table_cells/14",
+            "page" : 1,
+            "quote" : "925.11"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/3/data/table_cells/14",
+            "page" : 1,
+            "quote" : "925.11"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2004-04-29",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/7",
+            "page" : 1,
+            "quote" : "2004-04-29"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "Check #7479",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/6",
+            "page" : 1,
+            "quote" : "7479"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 592.83,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/8",
+            "page" : 1,
+            "quote" : "592.83"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/texts/6",
+            "page" : 1,
+            "quote" : "Summary by Check Number"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2004-05-10",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/13",
+            "page" : 1,
+            "quote" : "2004-05-10"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "Check #7480",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/12",
+            "page" : 1,
+            "quote" : "7480"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 115.24,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/14",
+            "page" : 1,
+            "quote" : "115.24"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/texts/6",
+            "page" : 1,
+            "quote" : "Summary by Check Number"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2004-05-29",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/10",
+            "page" : 1,
+            "quote" : "2004-05-29"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "Check #7482",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/9",
+            "page" : 1,
+            "quote" : "7482*"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 68.51,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/11",
+            "page" : 1,
+            "quote" : "68.51"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/texts/6",
+            "page" : 1,
+            "quote" : "Summary by Check Number"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2004-06-05",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/6",
+            "page" : 1,
+            "quote" : "2004-06-05"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "Mobile Check Deposit",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/7",
+            "page" : 1,
+            "quote" : "Mobile Check Deposit"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 1561.43,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/8",
+            "page" : 1,
+            "quote" : "1,561.43"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "CREDIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/8",
+            "page" : 1,
+            "quote" : "1,561.43"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2004-06-06",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/9",
+            "page" : 1,
+            "quote" : "2004-06-06"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "Mobile Check Deposit",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/10",
+            "page" : 1,
+            "quote" : "Mobile Check Deposit"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 282.74,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/11",
+            "page" : 1,
+            "quote" : "282.74"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "CREDIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/11",
+            "page" : 1,
+            "quote" : "282.74"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2004-06-11",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/3/data/table_cells/15",
+            "page" : 1,
+            "quote" : "2004-06-11"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "Transfer to Savings",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/3/data/table_cells/16",
+            "page" : 1,
+            "quote" : "Transfer to Savings"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 939.13,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/3/data/table_cells/17",
+            "page" : 1,
+            "quote" : "939.13"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/3/data/table_cells/17",
+            "page" : 1,
+            "quote" : "939.13"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      } ]
+    },
+    "trustAssessment" : {
+      "assessmentScope" : "EXTRACTION_RELIABILITY_ONLY",
+      "limitations" : [ "DOCUMENT_AUTHENTICITY_NOT_VERIFIED", "ELIGIBILITY_NOT_ASSESSED" ],
+      "overallScore" : 7.142857142857143,
+      "applicableWeightCoverage" : 25,
+      "acceptanceEligible" : false,
+      "scoringPolicyVersion" : "partial-1",
+      "signals" : {
+        "sourceQuality" : {
+          "status" : "UNKNOWN",
+          "score" : 0.0,
+          "mandatoryForAcceptance" : true,
+          "configuredWeight" : 10,
+          "effectiveWeight" : 10
+        },
+        "evidenceGrounding" : {
+          "status" : "ASSESSED",
+          "score" : 28.571428571428573,
+          "mandatoryForAcceptance" : true,
+          "configuredWeight" : 25,
+          "effectiveWeight" : 25
+        },
+        "extractionConfidence" : {
+          "status" : "UNKNOWN",
+          "score" : 0.0,
+          "mandatoryForAcceptance" : true,
+          "configuredWeight" : 10,
+          "effectiveWeight" : 10
+        },
+        "documentValidity" : {
+          "status" : "UNKNOWN",
+          "score" : 0.0,
+          "mandatoryForAcceptance" : true,
+          "configuredWeight" : 10,
+          "effectiveWeight" : 10
+        },
+        "ambiguityResolution" : {
+          "status" : "UNKNOWN",
+          "score" : 0.0,
+          "mandatoryForAcceptance" : true,
+          "configuredWeight" : 15,
+          "effectiveWeight" : 15
+        },
+        "crossFieldConsistency" : {
+          "status" : "UNKNOWN",
+          "score" : 0.0,
+          "mandatoryForAcceptance" : true,
+          "configuredWeight" : 30,
+          "effectiveWeight" : 30
+        },
+        "collectionCompleteness" : {
+          "status" : "ASSESSED",
+          "score" : 100,
+          "mandatoryForAcceptance" : true,
+          "configuredWeight" : 0,
+          "effectiveWeight" : 0
+        }
+      },
+      "fieldAssessments" : [ {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : 3570.73,
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/tables/0/data/table_cells/2",
+          "page" : 1,
+          "quote" : "$3,570.73"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : {
+          "rawText" : "$3,570.73",
+          "normalizedValue" : 3570.73,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR" ],
+          "referenceText" : "$3,570.73",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/2"
+        }
+      }, {
+        "value" : 2090.63,
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/tables/0/data/table_cells/8",
+          "page" : 1,
+          "quote" : "$2,090.63"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : {
+          "rawText" : "$2,090.63",
+          "normalizedValue" : 2090.63,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR" ],
+          "referenceText" : "$2,090.63",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/8"
+        }
+      } ],
+      "validations" : [ {
+        "status" : "UNKNOWN",
+        "rule" : "balanceOrNetReconciliation"
+      }, {
+        "rule" : "collectionCompleteness",
+        "status" : "COMPLETE",
+        "details" : {
+          "status" : "COMPLETE",
+          "recognizedTables" : 2,
+          "extractionStatus" : "ROWS_EXTRACTED",
+          "malformedAmounts" : 0,
+          "unresolvedRows" : 0,
+          "ocrUncertainRows" : 0,
+          "transactionCount" : 12,
+          "otherEarningsCount" : 0,
+          "deductionCount" : 0,
+          "employerContributionCount" : 0,
+          "tables" : [ {
+            "kind" : "TRANSACTIONS",
+            "status" : "ASSESSED",
+            "tableId" : "#/tables/1",
+            "rowsExtracted" : 3
+          }, {
+            "kind" : "TRANSACTIONS",
+            "status" : "ASSESSED",
+            "tableId" : "#/tables/3",
+            "rowsExtracted" : 5
+          }, {
+            "kind" : "CHECK_SUMMARY",
+            "rowsExtracted" : 4,
+            "status" : "ASSESSED"
+          } ],
+          "completenessVerified" : true,
+          "runningBalanceChecks" : [ ],
+          "supplementalEvidence" : [ ],
+          "runningBalanceConflicts" : 0,
+          "runningBalanceDiscrepancies" : [ ],
+          "coverage" : {
+            "status" : "COMPLETE",
+            "expectedCredits" : 3,
+            "expectedDebits" : 9,
+            "observedCredits" : 3,
+            "observedDebits" : 9,
+            "expectedCreditAmount" : 3540.84,
+            "expectedDebitAmount" : 5020.94,
+            "observedCreditAmount" : 3540.84,
+            "observedDebitAmount" : 5020.94
+          },
+          "possibleUnrepresentedRows" : [ ],
+          "transactionDiscovery" : {
+            "discovered" : true,
+            "headers" : 2,
+            "boundaries" : [ {
+              "kind" : "HEADER",
+              "page" : 1,
+              "startSourceId" : "#/local_ocr/1/12"
+            }, {
+              "kind" : "SECTION_END",
+              "endSourceId" : "#/local_ocr/1/16",
+              "page" : 1
+            }, {
+              "kind" : "HEADER",
+              "page" : 1,
+              "startSourceId" : "#/local_ocr/1/24"
+            } ],
+            "pagesWithOcr" : [ 1 ],
+            "acceptedAdditionalRows" : 0,
+            "rejectedCandidates" : 3,
+            "alreadyRepresentedRows" : 6,
+            "rowEvidence" : [ {
+              "reason" : "AMBIGUOUS_AMOUNT_COLUMN",
+              "sourceIds" : [ "#/local_ocr/1/13" ],
+              "page" : 1
+            }, {
+              "reason" : "AMBIGUOUS_AMOUNT_COLUMN",
+              "sourceIds" : [ "#/local_ocr/1/29" ],
+              "page" : 1
+            }, {
+              "reason" : "AMBIGUOUS_ROW",
+              "sourceIds" : [ "#/local_ocr/1/30" ],
+              "page" : 1
+            } ]
+          },
+          "discoveryIntegrity" : {
+            "findings" : [ {
+              "transactionIndex" : 0,
+              "result" : "REPRESENTED",
+              "sourceIds" : [ "#/local_ocr/1/13" ]
+            }, {
+              "transactionIndex" : 11,
+              "result" : "REPRESENTED",
+              "sourceIds" : [ "#/local_ocr/1/29" ]
+            }, {
+              "result" : "SUMMARY",
+              "sourceIds" : [ "#/local_ocr/1/30" ]
+            } ],
+            "unresolvedCandidates" : 0,
+            "representedCandidates" : 2,
+            "summaryCandidates" : 1
+          },
+          "completenessLimit" : "Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts."
+        }
+      }, {
+        "rule" : "transactionMovementReconciliation",
+        "status" : "PASS",
+        "details" : {
+          "delta" : "0.00",
+          "reason" : "Computed from complete signed transaction rows",
+          "usableTransactionRows" : 12,
+          "endingBalance" : "2090.63",
+          "collectionCompleteness" : "COMPLETE",
+          "beginningBalance" : "3570.73",
+          "signedTransactionTotal" : -1480.10
+        }
+      } ],
+      "dataIntegrity" : {
+        "scope" : "SOURCE_AND_RECONCILIATION",
+        "financialFields" : {
+          "beginningBalance" : {
+            "verificationStatus" : "UNVERIFIED",
+            "extractionStatus" : "EXTRACTED"
+          },
+          "endingBalance" : {
+            "verificationStatus" : "UNVERIFIED",
+            "extractionStatus" : "EXTRACTED"
+          },
+          "totalCredits" : {
+            "verificationStatus" : "UNVERIFIED",
+            "extractionStatus" : "MISSING"
+          },
+          "totalDebits" : {
+            "verificationStatus" : "UNVERIFIED",
+            "extractionStatus" : "MISSING"
+          }
+        },
+        "collectionVerification" : "VERIFIED",
+        "collectionStatus" : "COMPLETE"
+      }
+    },
+    "schemaVersion" : "1.0",
+    "documentType" : "BANK_STATEMENT",
+    "documentId" : "7aa791d7-1b30-40ef-9e82-b7e6d60b3832",
+    "processingStatus" : "COMPLETED",
+    "processingMetadata" : {
+      "gitCommit" : "unknown",
+      "buildVersion" : "1.0.0",
+      "model" : "qwen2.5:1.5b",
+      "executionId" : "7aa791d7-1b30-40ef-9e82-b7e6d60b3832",
+      "chunkCount" : 1,
+      "provider" : "Ollama",
+      "parser" : "Docling",
+      "executionStartedAt" : "2026-12-26T03:07:21.772997144Z"
+    },
+    "decision" : {
+      "reasonCodes" : [ "ASSESSMENT_INCOMPLETE" ],
+      "affectedFields" : [ ],
+      "nextStep" : "Review the source and extracted values.",
+      "action" : "HUMAN_REVIEW",
+      "explanation" : "Collection completeness and mandatory signals require review."
+    }
+  }
+}

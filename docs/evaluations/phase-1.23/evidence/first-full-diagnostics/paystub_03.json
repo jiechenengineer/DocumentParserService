@@ -1,0 +1,4935 @@
+{
+  "documentId" : "8ded6ae7-f0ed-4c47-af97-0b8f12c72bd0",
+  "schemaVersion" : "phase-1.3",
+  "executionStartedAt" : "2026-12-26T02:43:34.197907260Z",
+  "model" : "qwen2.5:1.5b",
+  "requestedType" : null,
+  "fields" : {
+    "netPay" : {
+      "field" : "netPay",
+      "candidates" : [ {
+        "rawValue" : "41350.24",
+        "normalizedValue" : 41350.24,
+        "sourceId" : "#/tables/0/data/table_cells/10",
+        "page" : 1,
+        "sourceText" : "Gross Pay",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "VALUE_NOT_IN_SOURCE",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "VALUE_NOT_IN_SOURCE",
+        "ocr" : {
+          "rawText" : "41350.24",
+          "normalizedValue" : 41350.24,
+          "verification" : "NOT_CHECKED",
+          "indicators" : [ "SEMANTIC_VALIDATION_FAILED" ],
+          "referenceText" : null,
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/10"
+        }
+      }, {
+        "rawValue" : "41350.24",
+        "normalizedValue" : 41350.24,
+        "sourceId" : "#/tables/0/data/table_cells/12",
+        "page" : 1,
+        "sourceText" : "41350.24",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "PAY_COLUMN_NOT_ESTABLISHED",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "PAY_COLUMN_NOT_ESTABLISHED",
+        "ocr" : {
+          "rawText" : "41350.24",
+          "normalizedValue" : 41350.24,
+          "verification" : "NOT_CHECKED",
+          "indicators" : [ "SEMANTIC_VALIDATION_FAILED" ],
+          "referenceText" : null,
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/12"
+        }
+      }, {
+        "rawValue" : "115.16",
+        "normalizedValue" : 115.16,
+        "sourceId" : "#/tables/0/data/table_cells/18",
+        "page" : 1,
+        "sourceText" : "115.16",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "PAY_COLUMN_NOT_ESTABLISHED",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "PAY_COLUMN_NOT_ESTABLISHED",
+        "ocr" : {
+          "rawText" : "115.16",
+          "normalizedValue" : 115.16,
+          "verification" : "NOT_CHECKED",
+          "indicators" : [ "SEMANTIC_VALIDATION_FAILED" ],
+          "referenceText" : null,
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/18"
+        }
+      }, {
+        "rawValue" : "921.28",
+        "normalizedValue" : 921.28,
+        "sourceId" : "#/tables/0/data/table_cells/19",
+        "page" : 1,
+        "sourceText" : "921.28",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "PAY_COLUMN_NOT_ESTABLISHED",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "PAY_COLUMN_NOT_ESTABLISHED",
+        "ocr" : {
+          "rawText" : "921.28",
+          "normalizedValue" : 921.28,
+          "verification" : "NOT_CHECKED",
+          "indicators" : [ "SEMANTIC_VALIDATION_FAILED" ],
+          "referenceText" : null,
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/19"
+        }
+      }, {
+        "rawValue" : "74.95",
+        "normalizedValue" : 74.95,
+        "sourceId" : "#/tables/0/data/table_cells/22",
+        "page" : 1,
+        "sourceText" : "Current",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "VALUE_NOT_IN_SOURCE",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "VALUE_NOT_IN_SOURCE",
+        "ocr" : {
+          "rawText" : "74.95",
+          "normalizedValue" : 74.95,
+          "verification" : "NOT_CHECKED",
+          "indicators" : [ "SEMANTIC_VALIDATION_FAILED" ],
+          "referenceText" : null,
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/22"
+        }
+      }, {
+        "rawValue" : "4289.55",
+        "normalizedValue" : 4289.55,
+        "sourceId" : "#/tables/0/data/table_cells/42",
+        "page" : 1,
+        "sourceText" : "4289.55",
+        "labelSourceId" : "#/tables/0/data/table_cells/41",
+        "labelSourceText" : "Net Pay",
+        "association" : "NUMERIC_ROW_AND_COLUMN_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : {
+          "rawText" : "4289.55",
+          "normalizedValue" : 4289.55,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR", "SPATIAL_CELL_CORROBORATION", "OCR_CONFIDENCE_96" ],
+          "referenceText" : "4289.55",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/42"
+        }
+      } ],
+      "status" : "EXTRACTED",
+      "mappedValue" : 4289.55,
+      "reason" : null
+    },
+    "payFrequency" : {
+      "field" : "payFrequency",
+      "candidates" : [ {
+        "rawValue" : "monthly",
+        "normalizedValue" : "monthly",
+        "sourceId" : "#/local_ocr/1/5",
+        "page" : 1,
+        "sourceText" : "Pay Period 2026-07-30 to 2026-08-28 Pay Frequency monthly",
+        "labelSourceId" : "#/local_ocr/1/5",
+        "labelSourceText" : "Pay Period 2026-07-30 to 2026-08-28 Pay Frequency monthly",
+        "association" : "EXPLICIT_BOUNDED_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : null
+      } ],
+      "status" : "EXTRACTED",
+      "mappedValue" : "monthly",
+      "reason" : null
+    },
+    "grossEarnings" : {
+      "field" : "grossEarnings",
+      "candidates" : [ {
+        "rawValue" : "5168.78",
+        "normalizedValue" : 5168.78,
+        "sourceId" : "#/tables/0/data/table_cells/8",
+        "page" : 1,
+        "sourceText" : "5168.78",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "PAY_COLUMN_NOT_ESTABLISHED",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "PAY_COLUMN_NOT_ESTABLISHED",
+        "ocr" : {
+          "rawText" : "5168.78",
+          "normalizedValue" : 5168.78,
+          "verification" : "NOT_CHECKED",
+          "indicators" : [ "SEMANTIC_VALIDATION_FAILED" ],
+          "referenceText" : null,
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/8"
+        }
+      }, {
+        "rawValue" : "Gross Pay",
+        "normalizedValue" : null,
+        "sourceId" : "#/tables/0/data/table_cells/11",
+        "page" : 1,
+        "sourceText" : "5168.78",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : {
+          "rawText" : "Gross Pay",
+          "normalizedValue" : null,
+          "verification" : "NOT_CHECKED",
+          "indicators" : [ "SEMANTIC_VALIDATION_FAILED" ],
+          "referenceText" : null,
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/11"
+        }
+      }, {
+        "rawValue" : "5168.78",
+        "normalizedValue" : 5168.78,
+        "sourceId" : "#/tables/0/data/table_cells/11",
+        "page" : 1,
+        "sourceText" : "5168.78",
+        "labelSourceId" : "#/tables/0/data/table_cells/10",
+        "labelSourceText" : "Gross Pay",
+        "association" : "NUMERIC_ROW_AND_COLUMN_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : {
+          "rawText" : "5168.78",
+          "normalizedValue" : 5168.78,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR", "SPATIAL_CELL_CORROBORATION", "OCR_CONFIDENCE_97" ],
+          "referenceText" : "5168.78",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/11"
+        }
+      }, {
+        "rawValue" : "5168.78",
+        "normalizedValue" : 5168.78,
+        "sourceId" : "#/tables/0/data/table_cells/36",
+        "page" : 1,
+        "sourceText" : "5168.78",
+        "labelSourceId" : "#/tables/0/data/table_cells/35",
+        "labelSourceText" : "Gross Pay",
+        "association" : "NUMERIC_ROW_AND_COLUMN_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : {
+          "rawText" : "5168.78",
+          "normalizedValue" : 5168.78,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR", "SPATIAL_CELL_CORROBORATION", "OCR_CONFIDENCE_97" ],
+          "referenceText" : "5168.78",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/36"
+        }
+      } ],
+      "status" : "EXTRACTED",
+      "mappedValue" : 5168.78,
+      "reason" : null
+    },
+    "netPayYtd" : {
+      "field" : "netPayYtd",
+      "candidates" : [ {
+        "rawValue" : "34316.40",
+        "normalizedValue" : 34316.40,
+        "sourceId" : "#/tables/0/data/table_cells/43",
+        "page" : 1,
+        "sourceText" : "34316.40",
+        "labelSourceId" : "#/tables/0/data/table_cells/41",
+        "labelSourceText" : "Net Pay",
+        "association" : "NUMERIC_ROW_AND_COLUMN_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : {
+          "rawText" : "34316.40",
+          "normalizedValue" : 34316.40,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR", "SPATIAL_CELL_CORROBORATION", "OCR_CONFIDENCE_92" ],
+          "referenceText" : "34316.40",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/43"
+        }
+      } ],
+      "status" : "EXTRACTED",
+      "mappedValue" : 34316.40,
+      "reason" : null
+    },
+    "grossEarningsYtd" : {
+      "field" : "grossEarningsYtd",
+      "candidates" : [ {
+        "rawValue" : "41350.24",
+        "normalizedValue" : 41350.24,
+        "sourceId" : "#/tables/0/data/table_cells/12",
+        "page" : 1,
+        "sourceText" : "41350.24",
+        "labelSourceId" : "#/tables/0/data/table_cells/10",
+        "labelSourceText" : "Gross Pay",
+        "association" : "NUMERIC_ROW_AND_COLUMN_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : {
+          "rawText" : "41350.24",
+          "normalizedValue" : 41350.24,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR", "SPATIAL_CELL_CORROBORATION", "OCR_CONFIDENCE_90" ],
+          "referenceText" : "41350.24",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/12"
+        }
+      }, {
+        "rawValue" : "41350.24",
+        "normalizedValue" : 41350.24,
+        "sourceId" : "#/tables/0/data/table_cells/37",
+        "page" : 1,
+        "sourceText" : "41350.24",
+        "labelSourceId" : "#/tables/0/data/table_cells/35",
+        "labelSourceText" : "Gross Pay",
+        "association" : "NUMERIC_ROW_AND_COLUMN_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : {
+          "rawText" : "41350.24",
+          "normalizedValue" : 41350.24,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR", "SPATIAL_CELL_CORROBORATION", "OCR_CONFIDENCE_92" ],
+          "referenceText" : "41350.24",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/37"
+        }
+      } ],
+      "status" : "EXTRACTED",
+      "mappedValue" : 41350.24,
+      "reason" : null
+    },
+    "employerName" : {
+      "field" : "employerName",
+      "candidates" : [ {
+        "rawValue" : "Coastal Health Partners",
+        "normalizedValue" : "Coastal Health Partners",
+        "sourceId" : "#/local_ocr/1/0",
+        "page" : 1,
+        "sourceText" : "Coastal Health Partners",
+        "labelSourceId" : "#/local_ocr/1/0",
+        "labelSourceText" : "Coastal Health Partners",
+        "association" : "EMPLOYER_HEADING_BLOCK",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : null
+      } ],
+      "status" : "EXTRACTED",
+      "mappedValue" : "Coastal Health Partners",
+      "reason" : null
+    },
+    "currencyCode" : {
+      "field" : "currencyCode",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "startDate" : {
+      "field" : "startDate",
+      "candidates" : [ {
+        "rawValue" : "2026-07-30",
+        "normalizedValue" : "2026-07-30",
+        "sourceId" : "#/local_ocr/1/5",
+        "page" : 1,
+        "sourceText" : "Pay Period 2026-07-30 to 2026-08-28 Pay Frequency monthly",
+        "labelSourceId" : "#/local_ocr/1/5",
+        "labelSourceText" : "Pay Period 2026-07-30 to 2026-08-28 Pay Frequency monthly",
+        "association" : "EXPLICIT_BOUNDED_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : null
+      } ],
+      "status" : "EXTRACTED",
+      "mappedValue" : "2026-07-30",
+      "reason" : null
+    },
+    "employerAddress" : {
+      "field" : "employerAddress",
+      "candidates" : [ {
+        "rawValue" : "12 Ocean Ave, Portland, ME 04102",
+        "normalizedValue" : "12 Ocean Ave, Portland, ME 04102",
+        "sourceId" : "#/local_ocr/1/1",
+        "page" : 1,
+        "sourceText" : "12 Ocean Ave, Portland, ME 04102",
+        "labelSourceId" : "#/local_ocr/1/1",
+        "labelSourceText" : "12 Ocean Ave, Portland, ME 04102",
+        "association" : "EMPLOYER_HEADING_BLOCK",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : null
+      } ],
+      "status" : "EXTRACTED",
+      "mappedValue" : "12 Ocean Ave, Portland, ME 04102",
+      "reason" : null
+    },
+    "endDate" : {
+      "field" : "endDate",
+      "candidates" : [ {
+        "rawValue" : "YTD",
+        "normalizedValue" : null,
+        "sourceId" : "#/tables/0/data/table_cells/2",
+        "page" : 1,
+        "sourceText" : "79255",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "2026-08-28",
+        "normalizedValue" : "2026-08-28",
+        "sourceId" : "#/local_ocr/1/5",
+        "page" : 1,
+        "sourceText" : "Pay Period 2026-07-30 to 2026-08-28 Pay Frequency monthly",
+        "labelSourceId" : "#/local_ocr/1/5",
+        "labelSourceText" : "Pay Period 2026-07-30 to 2026-08-28 Pay Frequency monthly",
+        "association" : "EXPLICIT_BOUNDED_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : null
+      } ],
+      "status" : "EXTRACTED",
+      "mappedValue" : "2026-08-28",
+      "reason" : null
+    },
+    "payDate" : {
+      "field" : "payDate",
+      "candidates" : [ {
+        "rawValue" : "2026-09-02",
+        "normalizedValue" : "2026-09-02",
+        "sourceId" : "#/local_ocr/1/6",
+        "page" : 1,
+        "sourceText" : "Pay Date 2026-09-02 Check No. 166233",
+        "labelSourceId" : "#/local_ocr/1/6",
+        "labelSourceText" : "Pay Date 2026-09-02 Check No. 166233",
+        "association" : "EXPLICIT_BOUNDED_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : null
+      } ],
+      "status" : "EXTRACTED",
+      "mappedValue" : "2026-09-02",
+      "reason" : null
+    },
+    "employeeName" : {
+      "field" : "employeeName",
+      "candidates" : [ {
+        "rawValue" : "Employee ID SSN",
+        "normalizedValue" : "Employee ID SSN",
+        "sourceId" : "#/texts/1",
+        "page" : 1,
+        "sourceText" : "This statement is provided for informational purposes only and is not a negotiable instrument.Retain for your records.",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "Regular Earnings",
+        "normalizedValue" : "Regular Earnings",
+        "sourceId" : "#/tables/0/data/table_cells/3",
+        "page" : 1,
+        "sourceText" : "EARNINGS",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "Pre-Tax Deductions",
+        "normalizedValue" : "Pre-Tax Deductions",
+        "sourceId" : "#/tables/0/data/table_cells/15",
+        "page" : 1,
+        "sourceText" : "Current",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "TAXES WITHHELD",
+        "normalizedValue" : "TAXES WITHHELD",
+        "sourceId" : "#/tables/0/data/table_cells/21",
+        "page" : 1,
+        "sourceText" : "Description",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "Jane Jones",
+        "normalizedValue" : "Jane Jones",
+        "sourceId" : "#/tables/0/data/table_cells/0",
+        "page" : 1,
+        "sourceText" : "Employee Jane Jones Address 679 Congress St, Augusta, ME 04330 Pay Period 2026-07-30 to 2026-08-28",
+        "labelSourceId" : "#/tables/0/data/table_cells/0",
+        "labelSourceText" : "Employee Jane Jones Address 679 Congress St, Augusta, ME 04330 Pay Period 2026-07-30 to 2026-08-28",
+        "association" : "EXPLICIT_BOUNDED_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : null
+      } ],
+      "status" : "EXTRACTED",
+      "mappedValue" : "Jane Jones",
+      "reason" : null
+    }
+  },
+  "stageAttempts" : [ {
+    "outcome" : "SUCCESS",
+    "elapsedMs" : 20043,
+    "attempt" : 1,
+    "stage" : "DOCLING"
+  }, {
+    "outcome" : "SUCCESS",
+    "elapsedMs" : 6546,
+    "attempt" : 1,
+    "stage" : "MODEL"
+  }, {
+    "outcome" : "SUCCESS",
+    "elapsedMs" : 537,
+    "attempt" : 1,
+    "stage" : "OCR_PAGE_1"
+  } ],
+  "doclingSourceElements" : [ {
+    "id" : "#/texts/0",
+    "page" : 1,
+    "text" : "Coastal Health Partners",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 55.666666666666664,
+      "top" : 736.6666666666666,
+      "right" : 239.33333333333334,
+      "bottom" : 718.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/1",
+    "page" : 1,
+    "text" : "This statement is provided for informational purposes only and is not a negotiable instrument.Retain for your records.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 235.0,
+      "right" : 414.0,
+      "bottom" : 225.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/0",
+    "page" : 1,
+    "text" : "Employee Jane Jones Address 679 Congress St, Augusta, ME 04330 Pay Period 2026-07-30 to 2026-08-28",
+    "row" : 0,
+    "column" : 1,
+    "box" : {
+      "left" : 83.66666666666667,
+      "top" : 128.66666666666666,
+      "right" : 294.3333333333333,
+      "bottom" : 181.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/1",
+    "page" : 1,
+    "text" : "Employee ID SSN",
+    "row" : 0,
+    "column" : 2,
+    "box" : {
+      "left" : 336.0,
+      "top" : 128.66666666666666,
+      "right" : 389.6666666666667,
+      "bottom" : 159.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/2",
+    "page" : 1,
+    "text" : "79255",
+    "row" : 0,
+    "column" : 3,
+    "box" : {
+      "left" : 401.3333333333333,
+      "top" : 129.33333333333334,
+      "right" : 427.3333333333333,
+      "bottom" : 139.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/3",
+    "page" : 1,
+    "text" : "EARNINGS",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 50.666666666666664,
+      "top" : 222.0,
+      "right" : 102.66666666666667,
+      "bottom" : 232.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/4",
+    "page" : 1,
+    "text" : "Description",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 238.0,
+      "right" : 97.66666666666667,
+      "bottom" : 250.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/5",
+    "page" : 1,
+    "text" : "Current",
+    "row" : 2,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 238.66666666666666,
+      "right" : 354.6666666666667,
+      "bottom" : 248.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/6",
+    "page" : 1,
+    "text" : "YTD",
+    "row" : 2,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 238.66666666666666,
+      "right" : 467.3333333333333,
+      "bottom" : 248.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/7",
+    "page" : 1,
+    "text" : "Regular Earnings",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 48.333333333333336,
+      "top" : 256.0,
+      "right" : 117.0,
+      "bottom" : 268.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/8",
+    "page" : 1,
+    "text" : "5168.78",
+    "row" : 3,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 256.6666666666667,
+      "right" : 354.6666666666667,
+      "bottom" : 266.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/9",
+    "page" : 1,
+    "text" : "41350.24",
+    "row" : 3,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 256.6666666666667,
+      "right" : 485.3333333333333,
+      "bottom" : 266.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/10",
+    "page" : 1,
+    "text" : "Gross Pay",
+    "row" : 4,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 274.04297559556653,
+      "right" : 91.95667406194953,
+      "bottom" : 286.95702440443347
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/11",
+    "page" : 1,
+    "text" : "5168.78",
+    "row" : 4,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 274.6666666666667,
+      "right" : 355.3333333333333,
+      "bottom" : 284.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/12",
+    "page" : 1,
+    "text" : "41350.24",
+    "row" : 4,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 274.6666666666667,
+      "right" : 486.0,
+      "bottom" : 284.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/13",
+    "page" : 1,
+    "text" : "PRE-TAX DEDUCTIONS",
+    "row" : 5,
+    "column" : 0,
+    "box" : {
+      "left" : 50.333333333333336,
+      "top" : 299.6666666666667,
+      "right" : 160.33333333333334,
+      "bottom" : 311.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/14",
+    "page" : 1,
+    "text" : "Description",
+    "row" : 6,
+    "column" : 0,
+    "box" : {
+      "left" : 48.333333333333336,
+      "top" : 317.0,
+      "right" : 97.66666666666667,
+      "bottom" : 329.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/15",
+    "page" : 1,
+    "text" : "Current",
+    "row" : 6,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 317.3333333333333,
+      "right" : 354.6666666666667,
+      "bottom" : 326.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/16",
+    "page" : 1,
+    "text" : "YTD",
+    "row" : 6,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 317.3333333333333,
+      "right" : 467.3333333333333,
+      "bottom" : 327.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/17",
+    "page" : 1,
+    "text" : "Pre Tax Health",
+    "row" : 7,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 335.3333333333333,
+      "right" : 107.33333333333333,
+      "bottom" : 345.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/18",
+    "page" : 1,
+    "text" : "115.16",
+    "row" : 7,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 335.3333333333333,
+      "right" : 350.6666666666667,
+      "bottom" : 345.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/19",
+    "page" : 1,
+    "text" : "921.28",
+    "row" : 7,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 335.3333333333333,
+      "right" : 476.6666666666667,
+      "bottom" : 345.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/20",
+    "page" : 1,
+    "text" : "TAXES WITHHELD",
+    "row" : 8,
+    "column" : 0,
+    "box" : {
+      "left" : 50.666666666666664,
+      "top" : 360.6666666666667,
+      "right" : 136.66666666666666,
+      "bottom" : 371.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/21",
+    "page" : 1,
+    "text" : "Description",
+    "row" : 9,
+    "column" : 0,
+    "box" : {
+      "left" : 48.333333333333336,
+      "top" : 377.6666666666667,
+      "right" : 97.0,
+      "bottom" : 388.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/22",
+    "page" : 1,
+    "text" : "Current",
+    "row" : 9,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 378.0,
+      "right" : 354.6666666666667,
+      "bottom" : 387.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/23",
+    "page" : 1,
+    "text" : "YTD",
+    "row" : 9,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 378.0,
+      "right" : 467.3333333333333,
+      "bottom" : 387.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/24",
+    "page" : 1,
+    "text" : "Medicare",
+    "row" : 10,
+    "column" : 0,
+    "box" : {
+      "left" : 48.333333333333336,
+      "top" : 395.3333333333333,
+      "right" : 85.33333333333333,
+      "bottom" : 405.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/25",
+    "page" : 1,
+    "text" : "74.95",
+    "row" : 10,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 396.0,
+      "right" : 345.3333333333333,
+      "bottom" : 404.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/26",
+    "page" : 1,
+    "text" : "599.60",
+    "row" : 10,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 396.0,
+      "right" : 476.6666666666667,
+      "bottom" : 406.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/27",
+    "page" : 1,
+    "text" : "State Tax",
+    "row" : 11,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 413.3333333333333,
+      "right" : 86.66666666666667,
+      "bottom" : 424.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/28",
+    "page" : 1,
+    "text" : "224.31",
+    "row" : 11,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 414.0,
+      "right" : 349.3333333333333,
+      "bottom" : 424.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/29",
+    "page" : 1,
+    "text" : "1794.48",
+    "row" : 11,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 414.0,
+      "right" : 480.6666666666667,
+      "bottom" : 424.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/30",
+    "page" : 1,
+    "text" : "Federal Tax",
+    "row" : 12,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 432.0,
+      "right" : 95.33333333333333,
+      "bottom" : 441.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/31",
+    "page" : 1,
+    "text" : "464.81",
+    "row" : 12,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 432.0,
+      "right" : 348.6666666666667,
+      "bottom" : 441.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/32",
+    "page" : 1,
+    "text" : "3718.48",
+    "row" : 12,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 432.0,
+      "right" : 481.3333333333333,
+      "bottom" : 442.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/33",
+    "page" : 1,
+    "text" : "Current",
+    "row" : 13,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 462.6666666666667,
+      "right" : 354.6666666666667,
+      "bottom" : 472.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/34",
+    "page" : 1,
+    "text" : "YTD",
+    "row" : 13,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 462.6666666666667,
+      "right" : 467.3333333333333,
+      "bottom" : 472.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/35",
+    "page" : 1,
+    "text" : "Gross Pay",
+    "row" : 14,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 480.04552002196493,
+      "right" : 89.29827499313593,
+      "bottom" : 492.6211466447017
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/36",
+    "page" : 1,
+    "text" : "5168.78",
+    "row" : 14,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 480.6666666666667,
+      "right" : 355.3333333333333,
+      "bottom" : 490.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/37",
+    "page" : 1,
+    "text" : "41350.24",
+    "row" : 14,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 480.6666666666667,
+      "right" : 486.0,
+      "bottom" : 490.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/38",
+    "page" : 1,
+    "text" : "Total Deductions",
+    "row" : 15,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 498.6666666666667,
+      "right" : 114.66666666666667,
+      "bottom" : 508.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/39",
+    "page" : 1,
+    "text" : "879.23",
+    "row" : 15,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 498.6666666666667,
+      "right" : 350.6666666666667,
+      "bottom" : 508.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/40",
+    "page" : 1,
+    "text" : "7033.84",
+    "row" : 15,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 498.6666666666667,
+      "right" : 480.6666666666667,
+      "bottom" : 508.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/41",
+    "page" : 1,
+    "text" : "Net Pay",
+    "row" : 16,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 516.0429755955665,
+      "right" : 80.95667406194954,
+      "bottom" : 528.9570244044335
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/42",
+    "page" : 1,
+    "text" : "4289.55",
+    "row" : 16,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 516.6666666666666,
+      "right" : 354.6666666666667,
+      "bottom" : 526.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/43",
+    "page" : 1,
+    "text" : "34316.40",
+    "row" : 16,
+    "column" : 3,
+    "box" : {
+      "left" : 447.3333333333333,
+      "top" : 516.6666666666666,
+      "right" : 486.0,
+      "bottom" : 526.6666666666666
+    },
+    "confidence" : null
+  } ],
+  "sourceElements" : [ {
+    "id" : "#/texts/0",
+    "page" : 1,
+    "text" : "Coastal Health Partners",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 55.666666666666664,
+      "top" : 736.6666666666666,
+      "right" : 239.33333333333334,
+      "bottom" : 718.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/1",
+    "page" : 1,
+    "text" : "This statement is provided for informational purposes only and is not a negotiable instrument.Retain for your records.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 235.0,
+      "right" : 414.0,
+      "bottom" : 225.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/0",
+    "page" : 1,
+    "text" : "Employee Jane Jones Address 679 Congress St, Augusta, ME 04330 Pay Period 2026-07-30 to 2026-08-28",
+    "row" : 0,
+    "column" : 1,
+    "box" : {
+      "left" : 83.66666666666667,
+      "top" : 128.66666666666666,
+      "right" : 294.3333333333333,
+      "bottom" : 181.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/1",
+    "page" : 1,
+    "text" : "Employee ID SSN",
+    "row" : 0,
+    "column" : 2,
+    "box" : {
+      "left" : 336.0,
+      "top" : 128.66666666666666,
+      "right" : 389.6666666666667,
+      "bottom" : 159.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/2",
+    "page" : 1,
+    "text" : "79255",
+    "row" : 0,
+    "column" : 3,
+    "box" : {
+      "left" : 401.3333333333333,
+      "top" : 129.33333333333334,
+      "right" : 427.3333333333333,
+      "bottom" : 139.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/3",
+    "page" : 1,
+    "text" : "EARNINGS",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 50.666666666666664,
+      "top" : 222.0,
+      "right" : 102.66666666666667,
+      "bottom" : 232.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/4",
+    "page" : 1,
+    "text" : "Description",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 238.0,
+      "right" : 97.66666666666667,
+      "bottom" : 250.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/5",
+    "page" : 1,
+    "text" : "Current",
+    "row" : 2,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 238.66666666666666,
+      "right" : 354.6666666666667,
+      "bottom" : 248.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/6",
+    "page" : 1,
+    "text" : "YTD",
+    "row" : 2,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 238.66666666666666,
+      "right" : 467.3333333333333,
+      "bottom" : 248.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/7",
+    "page" : 1,
+    "text" : "Regular Earnings",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 48.333333333333336,
+      "top" : 256.0,
+      "right" : 117.0,
+      "bottom" : 268.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/8",
+    "page" : 1,
+    "text" : "5168.78",
+    "row" : 3,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 256.6666666666667,
+      "right" : 354.6666666666667,
+      "bottom" : 266.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/9",
+    "page" : 1,
+    "text" : "41350.24",
+    "row" : 3,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 256.6666666666667,
+      "right" : 485.3333333333333,
+      "bottom" : 266.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/10",
+    "page" : 1,
+    "text" : "Gross Pay",
+    "row" : 4,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 274.04297559556653,
+      "right" : 91.95667406194953,
+      "bottom" : 286.95702440443347
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/11",
+    "page" : 1,
+    "text" : "5168.78",
+    "row" : 4,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 274.6666666666667,
+      "right" : 355.3333333333333,
+      "bottom" : 284.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/12",
+    "page" : 1,
+    "text" : "41350.24",
+    "row" : 4,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 274.6666666666667,
+      "right" : 486.0,
+      "bottom" : 284.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/13",
+    "page" : 1,
+    "text" : "PRE-TAX DEDUCTIONS",
+    "row" : 5,
+    "column" : 0,
+    "box" : {
+      "left" : 50.333333333333336,
+      "top" : 299.6666666666667,
+      "right" : 160.33333333333334,
+      "bottom" : 311.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/14",
+    "page" : 1,
+    "text" : "Description",
+    "row" : 6,
+    "column" : 0,
+    "box" : {
+      "left" : 48.333333333333336,
+      "top" : 317.0,
+      "right" : 97.66666666666667,
+      "bottom" : 329.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/15",
+    "page" : 1,
+    "text" : "Current",
+    "row" : 6,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 317.3333333333333,
+      "right" : 354.6666666666667,
+      "bottom" : 326.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/16",
+    "page" : 1,
+    "text" : "YTD",
+    "row" : 6,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 317.3333333333333,
+      "right" : 467.3333333333333,
+      "bottom" : 327.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/17",
+    "page" : 1,
+    "text" : "Pre Tax Health",
+    "row" : 7,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 335.3333333333333,
+      "right" : 107.33333333333333,
+      "bottom" : 345.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/18",
+    "page" : 1,
+    "text" : "115.16",
+    "row" : 7,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 335.3333333333333,
+      "right" : 350.6666666666667,
+      "bottom" : 345.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/19",
+    "page" : 1,
+    "text" : "921.28",
+    "row" : 7,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 335.3333333333333,
+      "right" : 476.6666666666667,
+      "bottom" : 345.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/20",
+    "page" : 1,
+    "text" : "TAXES WITHHELD",
+    "row" : 8,
+    "column" : 0,
+    "box" : {
+      "left" : 50.666666666666664,
+      "top" : 360.6666666666667,
+      "right" : 136.66666666666666,
+      "bottom" : 371.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/21",
+    "page" : 1,
+    "text" : "Description",
+    "row" : 9,
+    "column" : 0,
+    "box" : {
+      "left" : 48.333333333333336,
+      "top" : 377.6666666666667,
+      "right" : 97.0,
+      "bottom" : 388.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/22",
+    "page" : 1,
+    "text" : "Current",
+    "row" : 9,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 378.0,
+      "right" : 354.6666666666667,
+      "bottom" : 387.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/23",
+    "page" : 1,
+    "text" : "YTD",
+    "row" : 9,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 378.0,
+      "right" : 467.3333333333333,
+      "bottom" : 387.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/24",
+    "page" : 1,
+    "text" : "Medicare",
+    "row" : 10,
+    "column" : 0,
+    "box" : {
+      "left" : 48.333333333333336,
+      "top" : 395.3333333333333,
+      "right" : 85.33333333333333,
+      "bottom" : 405.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/25",
+    "page" : 1,
+    "text" : "74.95",
+    "row" : 10,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 396.0,
+      "right" : 345.3333333333333,
+      "bottom" : 404.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/26",
+    "page" : 1,
+    "text" : "599.60",
+    "row" : 10,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 396.0,
+      "right" : 476.6666666666667,
+      "bottom" : 406.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/27",
+    "page" : 1,
+    "text" : "State Tax",
+    "row" : 11,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 413.3333333333333,
+      "right" : 86.66666666666667,
+      "bottom" : 424.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/28",
+    "page" : 1,
+    "text" : "224.31",
+    "row" : 11,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 414.0,
+      "right" : 349.3333333333333,
+      "bottom" : 424.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/29",
+    "page" : 1,
+    "text" : "1794.48",
+    "row" : 11,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 414.0,
+      "right" : 480.6666666666667,
+      "bottom" : 424.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/30",
+    "page" : 1,
+    "text" : "Federal Tax",
+    "row" : 12,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 432.0,
+      "right" : 95.33333333333333,
+      "bottom" : 441.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/31",
+    "page" : 1,
+    "text" : "464.81",
+    "row" : 12,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 432.0,
+      "right" : 348.6666666666667,
+      "bottom" : 441.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/32",
+    "page" : 1,
+    "text" : "3718.48",
+    "row" : 12,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 432.0,
+      "right" : 481.3333333333333,
+      "bottom" : 442.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/33",
+    "page" : 1,
+    "text" : "Current",
+    "row" : 13,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 462.6666666666667,
+      "right" : 354.6666666666667,
+      "bottom" : 472.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/34",
+    "page" : 1,
+    "text" : "YTD",
+    "row" : 13,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 462.6666666666667,
+      "right" : 467.3333333333333,
+      "bottom" : 472.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/35",
+    "page" : 1,
+    "text" : "Gross Pay",
+    "row" : 14,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 480.04552002196493,
+      "right" : 89.29827499313593,
+      "bottom" : 492.6211466447017
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/36",
+    "page" : 1,
+    "text" : "5168.78",
+    "row" : 14,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 480.6666666666667,
+      "right" : 355.3333333333333,
+      "bottom" : 490.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/37",
+    "page" : 1,
+    "text" : "41350.24",
+    "row" : 14,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 480.6666666666667,
+      "right" : 486.0,
+      "bottom" : 490.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/38",
+    "page" : 1,
+    "text" : "Total Deductions",
+    "row" : 15,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 498.6666666666667,
+      "right" : 114.66666666666667,
+      "bottom" : 508.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/39",
+    "page" : 1,
+    "text" : "879.23",
+    "row" : 15,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 498.6666666666667,
+      "right" : 350.6666666666667,
+      "bottom" : 508.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/40",
+    "page" : 1,
+    "text" : "7033.84",
+    "row" : 15,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 498.6666666666667,
+      "right" : 480.6666666666667,
+      "bottom" : 508.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/41",
+    "page" : 1,
+    "text" : "Net Pay",
+    "row" : 16,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 516.0429755955665,
+      "right" : 80.95667406194954,
+      "bottom" : 528.9570244044335
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/42",
+    "page" : 1,
+    "text" : "4289.55",
+    "row" : 16,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 516.6666666666666,
+      "right" : 354.6666666666667,
+      "bottom" : 526.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/43",
+    "page" : 1,
+    "text" : "34316.40",
+    "row" : 16,
+    "column" : 3,
+    "box" : {
+      "left" : 447.3333333333333,
+      "top" : 516.6666666666666,
+      "right" : 486.0,
+      "bottom" : 526.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/local_ocr/1/0",
+    "page" : 1,
+    "text" : "Coastal Health Partners",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 57.9941141848146,
+      "top" : 57.96,
+      "right" : 237.3796350794585,
+      "bottom" : 70.2
+    },
+    "confidence" : 96.650024
+  }, {
+    "id" : "#/local_ocr/1/1",
+    "page" : 1,
+    "text" : "12 Ocean Ave, Portland, ME 04102",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 50.06945261918776,
+      "top" : 80.28,
+      "right" : 206.04120070629781,
+      "bottom" : 89.28
+    },
+    "confidence" : 96.43425
+  }, {
+    "id" : "#/local_ocr/1/2",
+    "page" : 1,
+    "text" : "EARNINGS STATEMENT — This is not a check",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 50.06945261918776,
+      "top" : 94.68,
+      "right" : 241.7021777516186,
+      "bottom" : 101.16
+    },
+    "confidence" : 90.511894
+  }, {
+    "id" : "#/local_ocr/1/5",
+    "page" : 1,
+    "text" : "Pay Period 2026-07-30 to 2026-08-28 Pay Frequency monthly",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 85.73042966450853,
+      "top" : 171.0,
+      "right" : 431.89405532666274,
+      "bottom" : 178.92
+    },
+    "confidence" : 95.888931
+  }, {
+    "id" : "#/local_ocr/1/6",
+    "page" : 1,
+    "text" : "Pay Date 2026-09-02 Check No. 166233",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 85.73042966450853,
+      "top" : 190.8,
+      "right" : 430.0929958799294,
+      "bottom" : 199.08
+    },
+    "confidence" : 96.194832
+  }, {
+    "id" : "#/local_ocr/1/7",
+    "page" : 1,
+    "text" : "Description Current YTD",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 238.68,
+      "right" : 465.75397292525014,
+      "bottom" : 249.84
+    },
+    "confidence" : 95.919662
+  }, {
+    "id" : "#/local_ocr/1/8",
+    "page" : 1,
+    "text" : "Regular Earnings 5168.78 41350.24",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 50.06945261918776,
+      "top" : 258.48,
+      "right" : 484.12477928193056,
+      "bottom" : 266.4
+    },
+    "confidence" : 91.104324
+  }, {
+    "id" : "#/local_ocr/1/9",
+    "page" : 1,
+    "text" : "Gross Pay 5168.78 41350.24",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 276.12,
+      "right" : 484.4849911712772,
+      "bottom" : 284.4
+    },
+    "confidence" : 90.1315
+  }, {
+    "id" : "#/local_ocr/1/10",
+    "page" : 1,
+    "text" : "PRE-TAX DEDUCTIONS",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 51.87051206592113,
+      "top" : 301.68,
+      "right" : 158.13301942319012,
+      "bottom" : 309.24
+    },
+    "confidence" : 90.559853
+  }, {
+    "id" : "#/local_ocr/1/11",
+    "page" : 1,
+    "text" : "Description Current YTD",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 317.16,
+      "right" : 465.75397292525014,
+      "bottom" : 328.32
+    },
+    "confidence" : 95.919662
+  }, {
+    "id" : "#/local_ocr/1/12",
+    "page" : 1,
+    "text" : "Pre Tax Health 115.16 921.28",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 50.06945261918776,
+      "top" : 336.96,
+      "right" : 474.759270158917,
+      "bottom" : 343.44
+    },
+    "confidence" : 96.542046
+  }, {
+    "id" : "#/local_ocr/1/13",
+    "page" : 1,
+    "text" : "Description Current YTD",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 377.64,
+      "right" : 465.75397292525014,
+      "bottom" : 388.8
+    },
+    "confidence" : 95.919662
+  }, {
+    "id" : "#/local_ocr/1/14",
+    "page" : 1,
+    "text" : "Medicare 74.95 599.60",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 396.0,
+      "right" : 474.759270158917,
+      "bottom" : 407.16
+    },
+    "confidence" : 94.912598
+  }, {
+    "id" : "#/local_ocr/1/15",
+    "page" : 1,
+    "text" : "State Tax 224.31 1794.48",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 415.08,
+      "right" : 479.4420247204238,
+      "bottom" : 421.92
+    },
+    "confidence" : 90.914429
+  }, {
+    "id" : "#/local_ocr/1/16",
+    "page" : 1,
+    "text" : "Federal Tax 464.81 3718.48",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 50.06945261918776,
+      "top" : 433.44,
+      "right" : 479.4420247204238,
+      "bottom" : 439.92
+    },
+    "confidence" : 95.076294
+  }, {
+    "id" : "#/local_ocr/1/17",
+    "page" : 1,
+    "text" : "Current YTD",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 323.4702766333137,
+      "top" : 462.6,
+      "right" : 465.75397292525014,
+      "bottom" : 474.12
+    },
+    "confidence" : 96.061523
+  }, {
+    "id" : "#/local_ocr/1/18",
+    "page" : 1,
+    "text" : "Gross Pay 5168.78 41350.24",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 482.04,
+      "right" : 484.12477928193056,
+      "bottom" : 490.32
+    },
+    "confidence" : 91.605423
+  }, {
+    "id" : "#/local_ocr/1/19",
+    "page" : 1,
+    "text" : "Total Deductions 879.23 7033.84",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 500.4,
+      "right" : 479.4420247204238,
+      "bottom" : 506.88
+    },
+    "confidence" : 96.648003
+  }, {
+    "id" : "#/local_ocr/1/20",
+    "page" : 1,
+    "text" : "Net Pay 4289.55 34316.40",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 518.4,
+      "right" : 484.12477928193056,
+      "bottom" : 526.32
+    },
+    "confidence" : 91.935738
+  }, {
+    "id" : "#/local_ocr/1/21",
+    "page" : 1,
+    "text" : "This statement is provided for informational purposes only and is not a negotiable instrument. Retain for your records.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 50.42966450853443,
+      "top" : 559.08,
+      "right" : 412.44261330194234,
+      "bottom" : 565.56
+    },
+    "confidence" : 95.321259
+  } ],
+  "imageClassifications" : [ ],
+  "ocrPages" : [ {
+    "page" : 1,
+    "width" : 612.0,
+    "height" : 792.0,
+    "rawTsv" : "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t1699\t2200\t-1\t\n2\t1\t1\t0\t0\t0\t161\t161\t498\t34\t-1\t\n3\t1\t1\t1\t0\t0\t161\t161\t498\t34\t-1\t\n4\t1\t1\t1\t1\t0\t161\t161\t498\t34\t-1\t\n5\t1\t1\t1\t1\t1\t161\t161\t155\t34\t96.820068\tCoastal\n5\t1\t1\t1\t1\t2\t335\t162\t130\t33\t96.650024\tHealth\n5\t1\t1\t1\t1\t3\t483\t162\t176\t33\t96.659882\tPartners\n2\t1\t2\t0\t0\t0\t139\t223\t532\t58\t-1\t\n3\t1\t2\t1\t0\t0\t139\t223\t532\t58\t-1\t\n4\t1\t2\t1\t1\t0\t139\t223\t433\t25\t-1\t\n5\t1\t2\t1\t1\t1\t139\t224\t27\t20\t96.675339\t12\n5\t1\t2\t1\t1\t2\t176\t223\t79\t22\t96.434250\tOcean\n5\t1\t2\t1\t1\t3\t265\t224\t53\t24\t96.434250\tAve,\n5\t1\t2\t1\t1\t4\t330\t224\t107\t24\t96.795868\tPortland,\n5\t1\t2\t1\t1\t5\t449\t224\t38\t20\t96.888977\tME\n5\t1\t2\t1\t1\t6\t497\t224\t75\t21\t96.912491\t04102\n4\t1\t2\t1\t2\t0\t139\t263\t532\t18\t-1\t\n5\t1\t2\t1\t2\t1\t139\t263\t127\t18\t96.328934\tEARNINGS\n5\t1\t2\t1\t2\t2\t275\t263\t150\t18\t93.301659\tSTATEMENT\n5\t1\t2\t1\t2\t3\t432\t273\t25\t2\t90.511894\t—\n5\t1\t2\t1\t2\t4\t465\t263\t45\t18\t94.949333\tThis\n5\t1\t2\t1\t2\t5\t520\t263\t15\t18\t96.108765\tis\n5\t1\t2\t1\t2\t6\t545\t264\t33\t17\t96.108765\tnot\n5\t1\t2\t1\t2\t7\t587\t268\t12\t13\t96.700325\ta\n5\t1\t2\t1\t2\t8\t607\t263\t64\t18\t96.793457\tcheck\n2\t1\t3\t0\t0\t0\t116\t112\t1468\t132\t-1\t\n3\t1\t3\t1\t0\t0\t116\t112\t1468\t132\t-1\t\n4\t1\t3\t1\t1\t0\t116\t112\t1468\t132\t-1\t\n5\t1\t3\t1\t1\t1\t116\t112\t1468\t132\t95.000000\t  \n5\t1\t3\t1\t1\t2\t572\t211\t1012\t33\t95.000000\t \n2\t1\t4\t0\t0\t0\t237\t360\t1026\t193\t-1\t\n3\t1\t4\t1\t0\t0\t237\t360\t1026\t137\t-1\t\n4\t1\t4\t1\t1\t0\t239\t360\t943\t31\t-1\t\n5\t1\t4\t1\t1\t1\t239\t360\t108\t31\t96.622612\tEmployee\n5\t1\t4\t1\t1\t2\t417\t364\t50\t18\t95.650040\tJane\n5\t1\t4\t1\t1\t3\t475\t364\t61\t18\t96.726128\tJones\n5\t1\t4\t1\t1\t4\t939\t364\t108\t22\t60.036892\tEmployee\n5\t1\t4\t1\t1\t5\t1056\t364\t21\t17\t60.036892\tID\n5\t1\t4\t1\t1\t6\t1118\t364\t64\t18\t77.902870\t79255\n4\t1\t4\t1\t2\t0\t237\t419\t1026\t23\t-1\t\n5\t1\t4\t1\t2\t1\t237\t420\t93\t18\t96.807335\tAddress\n5\t1\t4\t1\t2\t2\t418\t420\t37\t18\t96.901390\t679\n5\t1\t4\t1\t2\t3\t463\t419\t100\t23\t96.544502\tCongress\n5\t1\t4\t1\t2\t4\t571\t419\t26\t21\t95.795158\tSt,\n5\t1\t4\t1\t2\t5\t606\t420\t91\t22\t96.347435\tAugusta,\n5\t1\t4\t1\t2\t6\t707\t420\t33\t17\t95.851440\tME\n5\t1\t4\t1\t2\t7\t748\t420\t64\t18\t96.932037\t04330\n5\t1\t4\t1\t2\t8\t938\t419\t46\t19\t96.596176\tSSN\n5\t1\t4\t1\t2\t9\t1117\t420\t146\t18\t78.316780\tXXX-XX-1245\n4\t1\t4\t1\t3\t0\t238\t475\t961\t22\t-1\t\n5\t1\t4\t1\t3\t1\t238\t475\t40\t22\t96.841682\tPay\n5\t1\t4\t1\t3\t2\t287\t475\t70\t18\t96.382217\tPeriod\n5\t1\t4\t1\t3\t3\t417\t475\t119\t18\t96.474342\t2026-07-30\n5\t1\t4\t1\t3\t4\t544\t476\t19\t17\t96.490662\tto\n5\t1\t4\t1\t3\t5\t571\t475\t119\t18\t96.813553\t2026-08-28\n5\t1\t4\t1\t3\t6\t938\t475\t40\t22\t96.801811\tPay\n5\t1\t4\t1\t3\t7\t987\t475\t117\t22\t95.888931\tFrequency\n5\t1\t4\t1\t3\t8\t1118\t475\t81\t22\t96.103729\tmonthly\n3\t1\t4\t2\t0\t0\t238\t530\t956\t23\t-1\t\n4\t1\t4\t2\t1\t0\t238\t530\t956\t23\t-1\t\n5\t1\t4\t2\t1\t1\t238\t531\t40\t22\t96.503670\tPay\n5\t1\t4\t2\t1\t2\t287\t531\t49\t18\t96.503670\tDate\n5\t1\t4\t2\t1\t3\t417\t531\t119\t18\t96.194832\t2026-09-02\n5\t1\t4\t2\t1\t4\t938\t530\t69\t19\t96.786674\tCheck\n5\t1\t4\t2\t1\t5\t1016\t531\t35\t18\t96.834427\tNo.\n5\t1\t4\t2\t1\t6\t1119\t531\t75\t18\t96.516022\t166233\n2\t1\t5\t0\t0\t0\t138\t663\t1207\t127\t-1\t\n3\t1\t5\t1\t0\t0\t138\t663\t1207\t127\t-1\t\n4\t1\t5\t1\t1\t0\t138\t663\t1155\t31\t-1\t\n5\t1\t5\t1\t1\t1\t138\t664\t127\t30\t96.048248\tDescription\n5\t1\t5\t1\t1\t2\t898\t663\t83\t31\t96.442719\tCurrent\n5\t1\t5\t1\t1\t3\t1248\t668\t45\t17\t95.919662\tYTD\n4\t1\t5\t1\t2\t0\t139\t718\t1205\t22\t-1\t\n5\t1\t5\t1\t2\t1\t139\t718\t80\t22\t96.845818\tRegular\n5\t1\t5\t1\t2\t2\t228\t718\t90\t22\t96.290810\tEarnings\n5\t1\t5\t1\t2\t3\t898\t718\t83\t18\t96.573097\t5168.78\n5\t1\t5\t1\t2\t4\t1247\t718\t97\t18\t91.104324\t41350.24\n4\t1\t5\t1\t3\t0\t138\t767\t1207\t23\t-1\t\n5\t1\t5\t1\t3\t1\t138\t767\t66\t19\t96.948524\tGross\n5\t1\t5\t1\t3\t2\t213\t768\t40\t22\t96.807808\tPay\n5\t1\t5\t1\t3\t3\t897\t768\t84\t18\t96.908905\t5168.78\n5\t1\t5\t1\t3\t4\t1247\t768\t98\t18\t90.131500\t41350.24\n2\t1\t6\t0\t0\t0\t144\t838\t295\t21\t-1\t\n3\t1\t6\t1\t0\t0\t144\t838\t295\t21\t-1\t\n4\t1\t6\t1\t1\t0\t144\t838\t295\t21\t-1\t\n5\t1\t6\t1\t1\t1\t144\t839\t113\t19\t90.559853\tPRE-TAX\n5\t1\t6\t1\t1\t2\t268\t838\t171\t21\t95.948051\tDEDUCTIONS\n2\t1\t7\t0\t0\t0\t137\t881\t1207\t581\t-1\t\n3\t1\t7\t1\t0\t0\t137\t881\t1207\t581\t-1\t\n4\t1\t7\t1\t1\t0\t138\t881\t1155\t31\t-1\t\n5\t1\t7\t1\t1\t1\t138\t882\t127\t30\t96.048248\tDescription\n5\t1\t7\t1\t1\t2\t898\t881\t83\t31\t96.442719\tCurrent\n5\t1\t7\t1\t1\t3\t1248\t886\t45\t17\t95.919662\tYTD\n4\t1\t7\t1\t2\t0\t139\t936\t1179\t18\t-1\t\n5\t1\t7\t1\t2\t1\t139\t936\t34\t18\t96.989929\tPre\n5\t1\t7\t1\t2\t2\t180\t936\t39\t18\t96.408752\tTax\n5\t1\t7\t1\t2\t3\t228\t936\t65\t18\t96.408752\tHealth\n5\t1\t7\t1\t2\t4\t899\t936\t69\t18\t96.542046\t115.16\n5\t1\t7\t1\t2\t5\t1247\t936\t71\t18\t96.607552\t921.28\n4\t1\t7\t1\t3\t0\t138\t1049\t1155\t31\t-1\t\n5\t1\t7\t1\t3\t1\t138\t1050\t127\t30\t96.048248\tDescription\n5\t1\t7\t1\t3\t2\t898\t1049\t83\t31\t96.442719\tCurrent\n5\t1\t7\t1\t3\t3\t1248\t1054\t45\t17\t95.919662\tYTD\n4\t1\t7\t1\t4\t0\t138\t1100\t1180\t31\t-1\t\n5\t1\t7\t1\t4\t1\t138\t1100\t95\t31\t96.539391\tMedicare\n5\t1\t7\t1\t4\t2\t898\t1104\t57\t18\t94.912598\t74.95\n5\t1\t7\t1\t4\t3\t1248\t1104\t70\t18\t96.689034\t599.60\n4\t1\t7\t1\t5\t0\t138\t1153\t1193\t19\t-1\t\n5\t1\t7\t1\t5\t1\t138\t1153\t53\t19\t96.502754\tState\n5\t1\t7\t1\t5\t2\t199\t1154\t38\t18\t97.014656\tTax\n5\t1\t7\t1\t5\t3\t897\t1154\t67\t18\t90.914429\t224.31\n5\t1\t7\t1\t5\t4\t1249\t1154\t82\t18\t96.111320\t1794.48\n4\t1\t7\t1\t6\t0\t139\t1204\t1192\t18\t-1\t\n5\t1\t7\t1\t6\t1\t139\t1204\t76\t18\t96.791992\tFederal\n5\t1\t7\t1\t6\t2\t224\t1204\t38\t18\t96.791992\tTax\n5\t1\t7\t1\t6\t3\t897\t1204\t67\t18\t96.075272\t464.81\n5\t1\t7\t1\t6\t4\t1247\t1204\t84\t18\t95.076294\t3718.48\n4\t1\t7\t1\t7\t0\t898\t1285\t395\t32\t-1\t\n5\t1\t7\t1\t7\t1\t898\t1285\t83\t32\t96.617294\tCurrent\n5\t1\t7\t1\t7\t2\t1248\t1290\t45\t17\t96.061523\tYTD\n4\t1\t7\t1\t8\t0\t138\t1339\t1206\t23\t-1\t\n5\t1\t7\t1\t8\t1\t138\t1339\t61\t19\t96.889877\tGross\n5\t1\t7\t1\t8\t2\t208\t1340\t38\t22\t96.857933\tPay\n5\t1\t7\t1\t8\t3\t898\t1340\t83\t18\t96.850945\t5168.78\n5\t1\t7\t1\t8\t4\t1247\t1340\t97\t18\t91.605423\t41350.24\n4\t1\t7\t1\t9\t0\t137\t1390\t1194\t18\t-1\t\n5\t1\t7\t1\t9\t1\t137\t1390\t51\t18\t96.230515\tTotal\n5\t1\t7\t1\t9\t2\t198\t1390\t115\t18\t96.351761\tDeductions\n5\t1\t7\t1\t9\t3\t897\t1390\t71\t18\t96.648003\t879.23\n5\t1\t7\t1\t9\t4\t1248\t1390\t83\t18\t96.834564\t7033.84\n4\t1\t7\t1\t10\t0\t138\t1440\t1206\t22\t-1\t\n5\t1\t7\t1\t10\t1\t138\t1440\t36\t18\t96.884613\tNet\n5\t1\t7\t1\t10\t2\t183\t1440\t40\t22\t95.715523\tPay\n5\t1\t7\t1\t10\t3\t897\t1440\t84\t18\t95.938759\t4289.55\n5\t1\t7\t1\t10\t4\t1247\t1440\t97\t18\t91.935738\t34316.40\n2\t1\t8\t0\t0\t0\t140\t1553\t1005\t18\t-1\t\n3\t1\t8\t1\t0\t0\t140\t1553\t1005\t18\t-1\t\n4\t1\t8\t1\t1\t0\t140\t1553\t1005\t18\t-1\t\n5\t1\t8\t1\t1\t1\t140\t1553\t34\t14\t96.889610\tThis\n5\t1\t8\t1\t1\t2\t180\t1554\t86\t13\t96.799431\tstatement\n5\t1\t8\t1\t1\t3\t271\t1557\t13\t10\t96.924904\tis\n5\t1\t8\t1\t1\t4\t289\t1553\t76\t18\t96.910751\tprovided\n5\t1\t8\t1\t1\t5\t371\t1553\t22\t14\t96.877457\tfor\n5\t1\t8\t1\t1\t6\t398\t1553\t112\t14\t96.788971\tinformational\n5\t1\t8\t1\t1\t7\t514\t1557\t80\t14\t96.421532\tpurposes\n5\t1\t8\t1\t1\t8\t601\t1553\t35\t18\t96.939224\tonly\n5\t1\t8\t1\t1\t9\t642\t1553\t32\t14\t96.715096\tand\n5\t1\t8\t1\t1\t10\t679\t1553\t13\t14\t96.641548\tis\n5\t1\t8\t1\t1\t11\t699\t1554\t27\t13\t96.818039\tnot\n5\t1\t8\t1\t1\t12\t731\t1557\t10\t10\t96.818039\ta\n5\t1\t8\t1\t1\t13\t748\t1553\t88\t18\t96.828453\tnegotiable\n5\t1\t8\t1\t1\t14\t843\t1553\t93\t14\t96.725624\tinstrument.\n5\t1\t8\t1\t1\t15\t945\t1553\t54\t14\t96.183067\tRetain\n5\t1\t8\t1\t1\t16\t1006\t1553\t23\t14\t96.183067\tfor\n5\t1\t8\t1\t1\t17\t1033\t1557\t39\t14\t96.853416\tyour\n5\t1\t8\t1\t1\t18\t1077\t1553\t68\t14\t95.321259\trecords.\n",
+    "elements" : [ {
+      "id" : "#/local_ocr/1/0",
+      "page" : 1,
+      "text" : "Coastal Health Partners",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 57.9941141848146,
+        "top" : 57.96,
+        "right" : 237.3796350794585,
+        "bottom" : 70.2
+      },
+      "confidence" : 96.650024
+    }, {
+      "id" : "#/local_ocr/1/1",
+      "page" : 1,
+      "text" : "12 Ocean Ave, Portland, ME 04102",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 50.06945261918776,
+        "top" : 80.28,
+        "right" : 206.04120070629781,
+        "bottom" : 89.28
+      },
+      "confidence" : 96.43425
+    }, {
+      "id" : "#/local_ocr/1/2",
+      "page" : 1,
+      "text" : "EARNINGS STATEMENT — This is not a check",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 50.06945261918776,
+        "top" : 94.68,
+        "right" : 241.7021777516186,
+        "bottom" : 101.16
+      },
+      "confidence" : 90.511894
+    }, {
+      "id" : "#/local_ocr/1/3",
+      "page" : 1,
+      "text" : "Employee Jane Jones Employee ID 79255",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 86.0906415538552,
+        "top" : 129.6,
+        "right" : 425.77045320776926,
+        "bottom" : 140.76
+      },
+      "confidence" : 60.036892
+    }, {
+      "id" : "#/local_ocr/1/4",
+      "page" : 1,
+      "text" : "Address 679 Congress St, Augusta, ME 04330 SSN XXX-XX-1245",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 85.37021777516186,
+        "top" : 150.84,
+        "right" : 454.94761624484994,
+        "bottom" : 159.12
+      },
+      "confidence" : 78.31678
+    }, {
+      "id" : "#/local_ocr/1/5",
+      "page" : 1,
+      "text" : "Pay Period 2026-07-30 to 2026-08-28 Pay Frequency monthly",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 85.73042966450853,
+        "top" : 171.0,
+        "right" : 431.89405532666274,
+        "bottom" : 178.92
+      },
+      "confidence" : 95.888931
+    }, {
+      "id" : "#/local_ocr/1/6",
+      "page" : 1,
+      "text" : "Pay Date 2026-09-02 Check No. 166233",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 85.73042966450853,
+        "top" : 190.8,
+        "right" : 430.0929958799294,
+        "bottom" : 199.08
+      },
+      "confidence" : 96.194832
+    }, {
+      "id" : "#/local_ocr/1/7",
+      "page" : 1,
+      "text" : "Description Current YTD",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 238.68,
+        "right" : 465.75397292525014,
+        "bottom" : 249.84
+      },
+      "confidence" : 95.919662
+    }, {
+      "id" : "#/local_ocr/1/8",
+      "page" : 1,
+      "text" : "Regular Earnings 5168.78 41350.24",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 50.06945261918776,
+        "top" : 258.48,
+        "right" : 484.12477928193056,
+        "bottom" : 266.4
+      },
+      "confidence" : 91.104324
+    }, {
+      "id" : "#/local_ocr/1/9",
+      "page" : 1,
+      "text" : "Gross Pay 5168.78 41350.24",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 276.12,
+        "right" : 484.4849911712772,
+        "bottom" : 284.4
+      },
+      "confidence" : 90.1315
+    }, {
+      "id" : "#/local_ocr/1/10",
+      "page" : 1,
+      "text" : "PRE-TAX DEDUCTIONS",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 51.87051206592113,
+        "top" : 301.68,
+        "right" : 158.13301942319012,
+        "bottom" : 309.24
+      },
+      "confidence" : 90.559853
+    }, {
+      "id" : "#/local_ocr/1/11",
+      "page" : 1,
+      "text" : "Description Current YTD",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 317.16,
+        "right" : 465.75397292525014,
+        "bottom" : 328.32
+      },
+      "confidence" : 95.919662
+    }, {
+      "id" : "#/local_ocr/1/12",
+      "page" : 1,
+      "text" : "Pre Tax Health 115.16 921.28",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 50.06945261918776,
+        "top" : 336.96,
+        "right" : 474.759270158917,
+        "bottom" : 343.44
+      },
+      "confidence" : 96.542046
+    }, {
+      "id" : "#/local_ocr/1/13",
+      "page" : 1,
+      "text" : "Description Current YTD",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 377.64,
+        "right" : 465.75397292525014,
+        "bottom" : 388.8
+      },
+      "confidence" : 95.919662
+    }, {
+      "id" : "#/local_ocr/1/14",
+      "page" : 1,
+      "text" : "Medicare 74.95 599.60",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 396.0,
+        "right" : 474.759270158917,
+        "bottom" : 407.16
+      },
+      "confidence" : 94.912598
+    }, {
+      "id" : "#/local_ocr/1/15",
+      "page" : 1,
+      "text" : "State Tax 224.31 1794.48",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 415.08,
+        "right" : 479.4420247204238,
+        "bottom" : 421.92
+      },
+      "confidence" : 90.914429
+    }, {
+      "id" : "#/local_ocr/1/16",
+      "page" : 1,
+      "text" : "Federal Tax 464.81 3718.48",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 50.06945261918776,
+        "top" : 433.44,
+        "right" : 479.4420247204238,
+        "bottom" : 439.92
+      },
+      "confidence" : 95.076294
+    }, {
+      "id" : "#/local_ocr/1/17",
+      "page" : 1,
+      "text" : "Current YTD",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 323.4702766333137,
+        "top" : 462.6,
+        "right" : 465.75397292525014,
+        "bottom" : 474.12
+      },
+      "confidence" : 96.061523
+    }, {
+      "id" : "#/local_ocr/1/18",
+      "page" : 1,
+      "text" : "Gross Pay 5168.78 41350.24",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 482.04,
+        "right" : 484.12477928193056,
+        "bottom" : 490.32
+      },
+      "confidence" : 91.605423
+    }, {
+      "id" : "#/local_ocr/1/19",
+      "page" : 1,
+      "text" : "Total Deductions 879.23 7033.84",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 500.4,
+        "right" : 479.4420247204238,
+        "bottom" : 506.88
+      },
+      "confidence" : 96.648003
+    }, {
+      "id" : "#/local_ocr/1/20",
+      "page" : 1,
+      "text" : "Net Pay 4289.55 34316.40",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 518.4,
+        "right" : 484.12477928193056,
+        "bottom" : 526.32
+      },
+      "confidence" : 91.935738
+    }, {
+      "id" : "#/local_ocr/1/21",
+      "page" : 1,
+      "text" : "This statement is provided for informational purposes only and is not a negotiable instrument. Retain for your records.",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 50.42966450853443,
+        "top" : 559.08,
+        "right" : 412.44261330194234,
+        "bottom" : 565.56
+      },
+      "confidence" : 95.321259
+    } ],
+    "outcome" : "READ",
+    "clockwiseRotation" : 0,
+    "originalPageBoxes" : { },
+    "words" : [ {
+      "text" : "Coastal",
+      "confidence" : 96.820068,
+      "box" : {
+        "left" : 57.9941141848146,
+        "top" : 57.96,
+        "right" : 113.82695703354915,
+        "bottom" : 70.2
+      }
+    }, {
+      "text" : "Health",
+      "confidence" : 96.650024,
+      "box" : {
+        "left" : 120.67098293113597,
+        "top" : 58.32,
+        "right" : 167.49852854620366,
+        "bottom" : 70.2
+      }
+    }, {
+      "text" : "Partners",
+      "confidence" : 96.659882,
+      "box" : {
+        "left" : 173.9823425544438,
+        "top" : 58.32,
+        "right" : 237.3796350794585,
+        "bottom" : 70.2
+      }
+    }, {
+      "text" : "12",
+      "confidence" : 96.675339,
+      "box" : {
+        "left" : 50.06945261918776,
+        "top" : 80.64,
+        "right" : 59.79517363154797,
+        "bottom" : 87.84
+      }
+    }, {
+      "text" : "Ocean",
+      "confidence" : 96.43425,
+      "box" : {
+        "left" : 63.39729252501471,
+        "top" : 80.28,
+        "right" : 91.85403178340201,
+        "bottom" : 88.2
+      }
+    }, {
+      "text" : "Ave,",
+      "confidence" : 96.43425,
+      "box" : {
+        "left" : 95.45615067686875,
+        "top" : 80.64,
+        "right" : 114.5473808122425,
+        "bottom" : 89.28
+      }
+    }, {
+      "text" : "Portland,",
+      "confidence" : 96.795868,
+      "box" : {
+        "left" : 118.86992348440259,
+        "top" : 80.64,
+        "right" : 157.41259564449678,
+        "bottom" : 89.28
+      }
+    }, {
+      "text" : "ME",
+      "confidence" : 96.888977,
+      "box" : {
+        "left" : 161.73513831665684,
+        "top" : 80.64,
+        "right" : 175.42319011183048,
+        "bottom" : 87.84
+      }
+    }, {
+      "text" : "04102",
+      "confidence" : 96.912491,
+      "box" : {
+        "left" : 179.02530900529723,
+        "top" : 80.64,
+        "right" : 206.04120070629781,
+        "bottom" : 88.2
+      }
+    }, {
+      "text" : "EARNINGS",
+      "confidence" : 96.328934,
+      "box" : {
+        "left" : 50.06945261918776,
+        "top" : 94.68,
+        "right" : 95.81636256621542,
+        "bottom" : 101.16
+      }
+    }, {
+      "text" : "STATEMENT",
+      "confidence" : 93.301659,
+      "box" : {
+        "left" : 99.0582695703355,
+        "top" : 94.68,
+        "right" : 153.09005297233668,
+        "bottom" : 101.16
+      }
+    }, {
+      "text" : "—",
+      "confidence" : 90.511894,
+      "box" : {
+        "left" : 155.6115361977634,
+        "top" : 98.28,
+        "right" : 164.61683343143025,
+        "bottom" : 99.0
+      }
+    }, {
+      "text" : "This",
+      "confidence" : 94.949333,
+      "box" : {
+        "left" : 167.49852854620366,
+        "top" : 94.68,
+        "right" : 183.70806356680401,
+        "bottom" : 101.16
+      }
+    }, {
+      "text" : "is",
+      "confidence" : 96.108765,
+      "box" : {
+        "left" : 187.31018246027074,
+        "top" : 94.68,
+        "right" : 192.71336080047087,
+        "bottom" : 101.16
+      }
+    }, {
+      "text" : "not",
+      "confidence" : 96.108765,
+      "box" : {
+        "left" : 196.31547969393762,
+        "top" : 95.04,
+        "right" : 208.20247204237788,
+        "bottom" : 101.16
+      }
+    }, {
+      "text" : "a",
+      "confidence" : 96.700325,
+      "box" : {
+        "left" : 211.44437904649794,
+        "top" : 96.48,
+        "right" : 215.76692171865804,
+        "bottom" : 101.16
+      }
+    }, {
+      "text" : "check",
+      "confidence" : 96.793457,
+      "box" : {
+        "left" : 218.64861683343142,
+        "top" : 94.68,
+        "right" : 241.7021777516186,
+        "bottom" : 101.16
+      }
+    }, {
+      "text" : "Employee",
+      "confidence" : 96.622612,
+      "box" : {
+        "left" : 86.0906415538552,
+        "top" : 129.6,
+        "right" : 124.99352560329605,
+        "bottom" : 140.76
+      }
+    }, {
+      "text" : "Jane",
+      "confidence" : 95.65004,
+      "box" : {
+        "left" : 150.20835785756327,
+        "top" : 131.04,
+        "right" : 168.218952324897,
+        "bottom" : 137.52
+      }
+    }, {
+      "text" : "Jones",
+      "confidence" : 96.726128,
+      "box" : {
+        "left" : 171.10064743967038,
+        "top" : 131.04,
+        "right" : 193.07357268981755,
+        "bottom" : 137.52
+      }
+    }, {
+      "text" : "Employee",
+      "confidence" : 60.036892,
+      "box" : {
+        "left" : 338.23896409652735,
+        "top" : 131.04,
+        "right" : 377.1418481459682,
+        "bottom" : 138.96
+      }
+    }, {
+      "text" : "ID",
+      "confidence" : 60.036892,
+      "box" : {
+        "left" : 380.3837551500883,
+        "top" : 131.04,
+        "right" : 387.94820482636845,
+        "bottom" : 137.16
+      }
+    }, {
+      "text" : "79255",
+      "confidence" : 77.90287,
+      "box" : {
+        "left" : 402.7168922895821,
+        "top" : 131.04,
+        "right" : 425.77045320776926,
+        "bottom" : 137.52
+      }
+    }, {
+      "text" : "Address",
+      "confidence" : 96.807335,
+      "box" : {
+        "left" : 85.37021777516186,
+        "top" : 151.2,
+        "right" : 118.86992348440259,
+        "bottom" : 157.68
+      }
+    }, {
+      "text" : "679",
+      "confidence" : 96.90139,
+      "box" : {
+        "left" : 150.56856974690996,
+        "top" : 151.2,
+        "right" : 163.8964096527369,
+        "bottom" : 157.68
+      }
+    }, {
+      "text" : "Congress",
+      "confidence" : 96.544502,
+      "box" : {
+        "left" : 166.7781047675103,
+        "top" : 150.84,
+        "right" : 202.79929370217775,
+        "bottom" : 159.12
+      }
+    }, {
+      "text" : "St,",
+      "confidence" : 95.795158,
+      "box" : {
+        "left" : 205.68098881695116,
+        "top" : 150.84,
+        "right" : 215.0464979399647,
+        "bottom" : 158.4
+      }
+    }, {
+      "text" : "Augusta,",
+      "confidence" : 96.347435,
+      "box" : {
+        "left" : 218.28840494408476,
+        "top" : 151.2,
+        "right" : 251.06768687463213,
+        "bottom" : 159.12
+      }
+    }, {
+      "text" : "ME",
+      "confidence" : 95.85144,
+      "box" : {
+        "left" : 254.66980576809888,
+        "top" : 151.2,
+        "right" : 266.55679811653914,
+        "bottom" : 157.32
+      }
+    }, {
+      "text" : "04330",
+      "confidence" : 96.932037,
+      "box" : {
+        "left" : 269.4384932313125,
+        "top" : 151.2,
+        "right" : 292.4920541494997,
+        "bottom" : 157.68
+      }
+    }, {
+      "text" : "SSN",
+      "confidence" : 96.596176,
+      "box" : {
+        "left" : 337.8787522071807,
+        "top" : 150.84,
+        "right" : 354.4484991171277,
+        "bottom" : 157.68
+      }
+    }, {
+      "text" : "XXX-XX-1245",
+      "confidence" : 78.31678,
+      "box" : {
+        "left" : 402.3566804002354,
+        "top" : 151.2,
+        "right" : 454.94761624484994,
+        "bottom" : 157.68
+      }
+    }, {
+      "text" : "Pay",
+      "confidence" : 96.841682,
+      "box" : {
+        "left" : 85.73042966450853,
+        "top" : 171.0,
+        "right" : 100.13890523837551,
+        "bottom" : 178.92
+      }
+    }, {
+      "text" : "Period",
+      "confidence" : 96.382217,
+      "box" : {
+        "left" : 103.38081224249558,
+        "top" : 171.0,
+        "right" : 128.59564449676282,
+        "bottom" : 177.48
+      }
+    }, {
+      "text" : "2026-07-30",
+      "confidence" : 96.474342,
+      "box" : {
+        "left" : 150.20835785756327,
+        "top" : 171.0,
+        "right" : 193.07357268981755,
+        "bottom" : 177.48
+      }
+    }, {
+      "text" : "to",
+      "confidence" : 96.490662,
+      "box" : {
+        "left" : 195.95526780459093,
+        "top" : 171.36,
+        "right" : 202.79929370217775,
+        "bottom" : 177.48
+      }
+    }, {
+      "text" : "2026-08-28",
+      "confidence" : 96.813553,
+      "box" : {
+        "left" : 205.68098881695116,
+        "top" : 171.0,
+        "right" : 248.5462036492054,
+        "bottom" : 177.48
+      }
+    }, {
+      "text" : "Pay",
+      "confidence" : 96.801811,
+      "box" : {
+        "left" : 337.8787522071807,
+        "top" : 171.0,
+        "right" : 352.28722778104765,
+        "bottom" : 178.92
+      }
+    }, {
+      "text" : "Frequency",
+      "confidence" : 95.888931,
+      "box" : {
+        "left" : 355.52913478516774,
+        "top" : 171.0,
+        "right" : 397.6739258387287,
+        "bottom" : 178.92
+      }
+    }, {
+      "text" : "monthly",
+      "confidence" : 96.103729,
+      "box" : {
+        "left" : 402.7168922895821,
+        "top" : 171.0,
+        "right" : 431.89405532666274,
+        "bottom" : 178.92
+      }
+    }, {
+      "text" : "Pay",
+      "confidence" : 96.50367,
+      "box" : {
+        "left" : 85.73042966450853,
+        "top" : 191.16,
+        "right" : 100.13890523837551,
+        "bottom" : 199.08
+      }
+    }, {
+      "text" : "Date",
+      "confidence" : 96.50367,
+      "box" : {
+        "left" : 103.38081224249558,
+        "top" : 191.16,
+        "right" : 121.03119482048264,
+        "bottom" : 197.64
+      }
+    }, {
+      "text" : "2026-09-02",
+      "confidence" : 96.194832,
+      "box" : {
+        "left" : 150.20835785756327,
+        "top" : 191.16,
+        "right" : 193.07357268981755,
+        "bottom" : 197.64
+      }
+    }, {
+      "text" : "Check",
+      "confidence" : 96.786674,
+      "box" : {
+        "left" : 337.8787522071807,
+        "top" : 190.8,
+        "right" : 362.73337257210125,
+        "bottom" : 197.64
+      }
+    }, {
+      "text" : "No.",
+      "confidence" : 96.834427,
+      "box" : {
+        "left" : 365.9752795762213,
+        "top" : 191.16,
+        "right" : 378.5826957033549,
+        "bottom" : 197.64
+      }
+    }, {
+      "text" : "166233",
+      "confidence" : 96.516022,
+      "box" : {
+        "left" : 403.0771041789288,
+        "top" : 191.16,
+        "right" : 430.0929958799294,
+        "bottom" : 197.64
+      }
+    }, {
+      "text" : "Description",
+      "confidence" : 96.048248,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 239.04,
+        "right" : 95.45615067686875,
+        "bottom" : 249.84
+      }
+    }, {
+      "text" : "Current",
+      "confidence" : 96.442719,
+      "box" : {
+        "left" : 323.4702766333137,
+        "top" : 238.68,
+        "right" : 353.3678634490877,
+        "bottom" : 249.84
+      }
+    }, {
+      "text" : "YTD",
+      "confidence" : 95.919662,
+      "box" : {
+        "left" : 449.5444379046498,
+        "top" : 240.48,
+        "right" : 465.75397292525014,
+        "bottom" : 246.6
+      }
+    }, {
+      "text" : "Regular",
+      "confidence" : 96.845818,
+      "box" : {
+        "left" : 50.06945261918776,
+        "top" : 258.48,
+        "right" : 78.88640376692172,
+        "bottom" : 266.4
+      }
+    }, {
+      "text" : "Earnings",
+      "confidence" : 96.29081,
+      "box" : {
+        "left" : 82.12831077104178,
+        "top" : 258.48,
+        "right" : 114.5473808122425,
+        "bottom" : 266.4
+      }
+    }, {
+      "text" : "5168.78",
+      "confidence" : 96.573097,
+      "box" : {
+        "left" : 323.4702766333137,
+        "top" : 258.48,
+        "right" : 353.3678634490877,
+        "bottom" : 264.96
+      }
+    }, {
+      "text" : "41350.24",
+      "confidence" : 91.104324,
+      "box" : {
+        "left" : 449.1842260153031,
+        "top" : 258.48,
+        "right" : 484.12477928193056,
+        "bottom" : 264.96
+      }
+    }, {
+      "text" : "Gross",
+      "confidence" : 96.948524,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 276.12,
+        "right" : 73.4832254267216,
+        "bottom" : 282.96
+      }
+    }, {
+      "text" : "Pay",
+      "confidence" : 96.807808,
+      "box" : {
+        "left" : 76.72513243084167,
+        "top" : 276.48,
+        "right" : 91.13360800470865,
+        "bottom" : 284.4
+      }
+    }, {
+      "text" : "5168.78",
+      "confidence" : 96.908905,
+      "box" : {
+        "left" : 323.11006474396703,
+        "top" : 276.48,
+        "right" : 353.3678634490877,
+        "bottom" : 282.96
+      }
+    }, {
+      "text" : "41350.24",
+      "confidence" : 90.1315,
+      "box" : {
+        "left" : 449.1842260153031,
+        "top" : 276.48,
+        "right" : 484.4849911712772,
+        "bottom" : 282.96
+      }
+    }, {
+      "text" : "PRE-TAX",
+      "confidence" : 90.559853,
+      "box" : {
+        "left" : 51.87051206592113,
+        "top" : 302.04,
+        "right" : 92.57445556209535,
+        "bottom" : 308.88
+      }
+    }, {
+      "text" : "DEDUCTIONS",
+      "confidence" : 95.948051,
+      "box" : {
+        "left" : 96.53678634490878,
+        "top" : 301.68,
+        "right" : 158.13301942319012,
+        "bottom" : 309.24
+      }
+    }, {
+      "text" : "Description",
+      "confidence" : 96.048248,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 317.52,
+        "right" : 95.45615067686875,
+        "bottom" : 328.32
+      }
+    }, {
+      "text" : "Current",
+      "confidence" : 96.442719,
+      "box" : {
+        "left" : 323.4702766333137,
+        "top" : 317.16,
+        "right" : 353.3678634490877,
+        "bottom" : 328.32
+      }
+    }, {
+      "text" : "YTD",
+      "confidence" : 95.919662,
+      "box" : {
+        "left" : 449.5444379046498,
+        "top" : 318.96,
+        "right" : 465.75397292525014,
+        "bottom" : 325.08
+      }
+    }, {
+      "text" : "Pre",
+      "confidence" : 96.989929,
+      "box" : {
+        "left" : 50.06945261918776,
+        "top" : 336.96,
+        "right" : 62.31665685697469,
+        "bottom" : 343.44
+      }
+    }, {
+      "text" : "Tax",
+      "confidence" : 96.408752,
+      "box" : {
+        "left" : 64.83814008240141,
+        "top" : 336.96,
+        "right" : 78.88640376692172,
+        "bottom" : 343.44
+      }
+    }, {
+      "text" : "Health",
+      "confidence" : 96.408752,
+      "box" : {
+        "left" : 82.12831077104178,
+        "top" : 336.96,
+        "right" : 105.54208357857563,
+        "bottom" : 343.44
+      }
+    }, {
+      "text" : "115.16",
+      "confidence" : 96.542046,
+      "box" : {
+        "left" : 323.8304885226604,
+        "top" : 336.96,
+        "right" : 348.68510888758095,
+        "bottom" : 343.44
+      }
+    }, {
+      "text" : "921.28",
+      "confidence" : 96.607552,
+      "box" : {
+        "left" : 449.1842260153031,
+        "top" : 336.96,
+        "right" : 474.759270158917,
+        "bottom" : 343.44
+      }
+    }, {
+      "text" : "Description",
+      "confidence" : 96.048248,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 378.0,
+        "right" : 95.45615067686875,
+        "bottom" : 388.8
+      }
+    }, {
+      "text" : "Current",
+      "confidence" : 96.442719,
+      "box" : {
+        "left" : 323.4702766333137,
+        "top" : 377.64,
+        "right" : 353.3678634490877,
+        "bottom" : 388.8
+      }
+    }, {
+      "text" : "YTD",
+      "confidence" : 95.919662,
+      "box" : {
+        "left" : 449.5444379046498,
+        "top" : 379.44,
+        "right" : 465.75397292525014,
+        "bottom" : 385.56
+      }
+    }, {
+      "text" : "Medicare",
+      "confidence" : 96.539391,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 396.0,
+        "right" : 83.92937021777516,
+        "bottom" : 407.16
+      }
+    }, {
+      "text" : "74.95",
+      "confidence" : 94.912598,
+      "box" : {
+        "left" : 323.4702766333137,
+        "top" : 397.44,
+        "right" : 344.00235432607417,
+        "bottom" : 403.92
+      }
+    }, {
+      "text" : "599.60",
+      "confidence" : 96.689034,
+      "box" : {
+        "left" : 449.5444379046498,
+        "top" : 397.44,
+        "right" : 474.759270158917,
+        "bottom" : 403.92
+      }
+    }, {
+      "text" : "State",
+      "confidence" : 96.502754,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 415.08,
+        "right" : 68.80047086521483,
+        "bottom" : 421.92
+      }
+    }, {
+      "text" : "Tax",
+      "confidence" : 97.014656,
+      "box" : {
+        "left" : 71.68216597998823,
+        "top" : 415.44,
+        "right" : 85.37021777516186,
+        "bottom" : 421.92
+      }
+    }, {
+      "text" : "224.31",
+      "confidence" : 90.914429,
+      "box" : {
+        "left" : 323.11006474396703,
+        "top" : 415.44,
+        "right" : 347.2442613301942,
+        "bottom" : 421.92
+      }
+    }, {
+      "text" : "1794.48",
+      "confidence" : 96.11132,
+      "box" : {
+        "left" : 449.90464979399644,
+        "top" : 415.44,
+        "right" : 479.4420247204238,
+        "bottom" : 421.92
+      }
+    }, {
+      "text" : "Federal",
+      "confidence" : 96.791992,
+      "box" : {
+        "left" : 50.06945261918776,
+        "top" : 433.44,
+        "right" : 77.44555620953503,
+        "bottom" : 439.92
+      }
+    }, {
+      "text" : "Tax",
+      "confidence" : 96.791992,
+      "box" : {
+        "left" : 80.68746321365509,
+        "top" : 433.44,
+        "right" : 94.37551500882873,
+        "bottom" : 439.92
+      }
+    }, {
+      "text" : "464.81",
+      "confidence" : 96.075272,
+      "box" : {
+        "left" : 323.11006474396703,
+        "top" : 433.44,
+        "right" : 347.2442613301942,
+        "bottom" : 439.92
+      }
+    }, {
+      "text" : "3718.48",
+      "confidence" : 95.076294,
+      "box" : {
+        "left" : 449.1842260153031,
+        "top" : 433.44,
+        "right" : 479.4420247204238,
+        "bottom" : 439.92
+      }
+    }, {
+      "text" : "Current",
+      "confidence" : 96.617294,
+      "box" : {
+        "left" : 323.4702766333137,
+        "top" : 462.6,
+        "right" : 353.3678634490877,
+        "bottom" : 474.12
+      }
+    }, {
+      "text" : "YTD",
+      "confidence" : 96.061523,
+      "box" : {
+        "left" : 449.5444379046498,
+        "top" : 464.4,
+        "right" : 465.75397292525014,
+        "bottom" : 470.52
+      }
+    }, {
+      "text" : "Gross",
+      "confidence" : 96.889877,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 482.04,
+        "right" : 71.68216597998823,
+        "bottom" : 488.88
+      }
+    }, {
+      "text" : "Pay",
+      "confidence" : 96.857933,
+      "box" : {
+        "left" : 74.92407298410829,
+        "top" : 482.4,
+        "right" : 88.61212477928193,
+        "bottom" : 490.32
+      }
+    }, {
+      "text" : "5168.78",
+      "confidence" : 96.850945,
+      "box" : {
+        "left" : 323.4702766333137,
+        "top" : 482.4,
+        "right" : 353.3678634490877,
+        "bottom" : 488.88
+      }
+    }, {
+      "text" : "41350.24",
+      "confidence" : 91.605423,
+      "box" : {
+        "left" : 449.1842260153031,
+        "top" : 482.4,
+        "right" : 484.12477928193056,
+        "bottom" : 488.88
+      }
+    }, {
+      "text" : "Total",
+      "confidence" : 96.230515,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 500.4,
+        "right" : 67.7198351971748,
+        "bottom" : 506.88
+      }
+    }, {
+      "text" : "Deductions",
+      "confidence" : 96.351761,
+      "box" : {
+        "left" : 71.32195409064155,
+        "top" : 500.4,
+        "right" : 112.74632136550912,
+        "bottom" : 506.88
+      }
+    }, {
+      "text" : "879.23",
+      "confidence" : 96.648003,
+      "box" : {
+        "left" : 323.11006474396703,
+        "top" : 500.4,
+        "right" : 348.68510888758095,
+        "bottom" : 506.88
+      }
+    }, {
+      "text" : "7033.84",
+      "confidence" : 96.834564,
+      "box" : {
+        "left" : 449.5444379046498,
+        "top" : 500.4,
+        "right" : 479.4420247204238,
+        "bottom" : 506.88
+      }
+    }, {
+      "text" : "Net",
+      "confidence" : 96.884613,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 518.4,
+        "right" : 62.67686874632137,
+        "bottom" : 524.88
+      }
+    }, {
+      "text" : "Pay",
+      "confidence" : 95.715523,
+      "box" : {
+        "left" : 65.91877575044144,
+        "top" : 518.4,
+        "right" : 80.32725132430842,
+        "bottom" : 526.32
+      }
+    }, {
+      "text" : "4289.55",
+      "confidence" : 95.938759,
+      "box" : {
+        "left" : 323.11006474396703,
+        "top" : 518.4,
+        "right" : 353.3678634490877,
+        "bottom" : 524.88
+      }
+    }, {
+      "text" : "34316.40",
+      "confidence" : 91.935738,
+      "box" : {
+        "left" : 449.1842260153031,
+        "top" : 518.4,
+        "right" : 484.12477928193056,
+        "bottom" : 524.88
+      }
+    }, {
+      "text" : "This",
+      "confidence" : 96.88961,
+      "box" : {
+        "left" : 50.42966450853443,
+        "top" : 559.08,
+        "right" : 62.67686874632137,
+        "bottom" : 564.12
+      }
+    }, {
+      "text" : "statement",
+      "confidence" : 96.799431,
+      "box" : {
+        "left" : 64.83814008240141,
+        "top" : 559.44,
+        "right" : 95.81636256621542,
+        "bottom" : 564.12
+      }
+    }, {
+      "text" : "is",
+      "confidence" : 96.924904,
+      "box" : {
+        "left" : 97.6174220129488,
+        "top" : 560.52,
+        "right" : 102.30017657445556,
+        "bottom" : 564.12
+      }
+    }, {
+      "text" : "provided",
+      "confidence" : 96.910751,
+      "box" : {
+        "left" : 104.10123602118894,
+        "top" : 559.08,
+        "right" : 131.4773396115362,
+        "bottom" : 565.56
+      }
+    }, {
+      "text" : "for",
+      "confidence" : 96.877457,
+      "box" : {
+        "left" : 133.63861094761626,
+        "top" : 559.08,
+        "right" : 141.56327251324308,
+        "bottom" : 564.12
+      }
+    }, {
+      "text" : "informational",
+      "confidence" : 96.788971,
+      "box" : {
+        "left" : 143.36433195997645,
+        "top" : 559.08,
+        "right" : 183.70806356680401,
+        "bottom" : 564.12
+      }
+    }, {
+      "text" : "purposes",
+      "confidence" : 96.421532,
+      "box" : {
+        "left" : 185.1489111241907,
+        "top" : 560.52,
+        "right" : 213.96586227192466,
+        "bottom" : 565.56
+      }
+    }, {
+      "text" : "only",
+      "confidence" : 96.939224,
+      "box" : {
+        "left" : 216.48734549735138,
+        "top" : 559.08,
+        "right" : 229.094761624485,
+        "bottom" : 565.56
+      }
+    }, {
+      "text" : "and",
+      "confidence" : 96.715096,
+      "box" : {
+        "left" : 231.25603296056505,
+        "top" : 559.08,
+        "right" : 242.78281341965862,
+        "bottom" : 564.12
+      }
+    }, {
+      "text" : "is",
+      "confidence" : 96.641548,
+      "box" : {
+        "left" : 244.583872866392,
+        "top" : 559.08,
+        "right" : 249.26662742789875,
+        "bottom" : 564.12
+      }
+    }, {
+      "text" : "not",
+      "confidence" : 96.818039,
+      "box" : {
+        "left" : 251.78811065332548,
+        "top" : 559.44,
+        "right" : 261.5138316656857,
+        "bottom" : 564.12
+      }
+    }, {
+      "text" : "a",
+      "confidence" : 96.818039,
+      "box" : {
+        "left" : 263.31489111241905,
+        "top" : 560.52,
+        "right" : 266.9170100058858,
+        "bottom" : 564.12
+      }
+    }, {
+      "text" : "negotiable",
+      "confidence" : 96.828453,
+      "box" : {
+        "left" : 269.4384932313125,
+        "top" : 559.08,
+        "right" : 301.1371394938199,
+        "bottom" : 565.56
+      }
+    }, {
+      "text" : "instrument.",
+      "confidence" : 96.725624,
+      "box" : {
+        "left" : 303.65862271924664,
+        "top" : 559.08,
+        "right" : 337.1583284284873,
+        "bottom" : 564.12
+      }
+    }, {
+      "text" : "Retain",
+      "confidence" : 96.183067,
+      "box" : {
+        "left" : 340.4002354326074,
+        "top" : 559.08,
+        "right" : 359.85167745732787,
+        "bottom" : 564.12
+      }
+    }, {
+      "text" : "for",
+      "confidence" : 96.183067,
+      "box" : {
+        "left" : 362.3731606827546,
+        "top" : 559.08,
+        "right" : 370.65803413772807,
+        "bottom" : 564.12
+      }
+    }, {
+      "text" : "your",
+      "confidence" : 96.853416,
+      "box" : {
+        "left" : 372.09888169511476,
+        "top" : 560.52,
+        "right" : 386.1471453796351,
+        "bottom" : 565.56
+      }
+    }, {
+      "text" : "records.",
+      "confidence" : 95.321259,
+      "box" : {
+        "left" : 387.94820482636845,
+        "top" : 559.08,
+        "right" : 412.44261330194234,
+        "bottom" : 564.12
+      }
+    } ]
+  } ],
+  "classification" : {
+    "outcome" : "SUPPORTED",
+    "type" : "PAYSTUB",
+    "indicators" : [ "PAY_DETAILS" ]
+  },
+  "modelReply" : {
+    "documentType" : "PAYSTUB",
+    "proposals" : [ {
+      "path" : "employeeName",
+      "value" : "Employee ID SSN",
+      "sourceId" : "#/texts/1"
+    }, {
+      "path" : "endDate",
+      "value" : "YTD",
+      "sourceId" : "#/tables/0/data/table_cells/2"
+    }, {
+      "path" : "employeeName",
+      "value" : "Regular Earnings",
+      "sourceId" : "#/tables/0/data/table_cells/3"
+    }, {
+      "path" : "grossEarnings",
+      "value" : "5168.78",
+      "sourceId" : "#/tables/0/data/table_cells/8"
+    }, {
+      "path" : "netPay",
+      "value" : "41350.24",
+      "sourceId" : "#/tables/0/data/table_cells/10"
+    }, {
+      "path" : "grossEarnings",
+      "value" : "Gross Pay",
+      "sourceId" : "#/tables/0/data/table_cells/11"
+    }, {
+      "path" : "netPay",
+      "value" : "41350.24",
+      "sourceId" : "#/tables/0/data/table_cells/12"
+    }, {
+      "path" : "employeeName",
+      "value" : "Pre-Tax Deductions",
+      "sourceId" : "#/tables/0/data/table_cells/15"
+    }, {
+      "path" : "netPay",
+      "value" : "115.16",
+      "sourceId" : "#/tables/0/data/table_cells/18"
+    }, {
+      "path" : "netPay",
+      "value" : "921.28",
+      "sourceId" : "#/tables/0/data/table_cells/19"
+    }, {
+      "path" : "employeeName",
+      "value" : "TAXES WITHHELD",
+      "sourceId" : "#/tables/0/data/table_cells/21"
+    }, {
+      "path" : "netPay",
+      "value" : "74.95",
+      "sourceId" : "#/tables/0/data/table_cells/22"
+    } ]
+  },
+  "collectionSourceElements" : [ {
+    "id" : "#/texts/0",
+    "page" : 1,
+    "text" : "Coastal Health Partners",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 55.666666666666664,
+      "top" : 736.6666666666666,
+      "right" : 239.33333333333334,
+      "bottom" : 718.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/1",
+    "page" : 1,
+    "text" : "This statement is provided for informational purposes only and is not a negotiable instrument.Retain for your records.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 235.0,
+      "right" : 414.0,
+      "bottom" : 225.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/0",
+    "page" : 1,
+    "text" : "Employee Jane Jones Address 679 Congress St, Augusta, ME 04330 Pay Period 2026-07-30 to 2026-08-28",
+    "row" : 0,
+    "column" : 1,
+    "box" : {
+      "left" : 83.66666666666667,
+      "top" : 128.66666666666666,
+      "right" : 294.3333333333333,
+      "bottom" : 181.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/1",
+    "page" : 1,
+    "text" : "Employee ID SSN",
+    "row" : 0,
+    "column" : 2,
+    "box" : {
+      "left" : 336.0,
+      "top" : 128.66666666666666,
+      "right" : 389.6666666666667,
+      "bottom" : 159.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/2",
+    "page" : 1,
+    "text" : "79255",
+    "row" : 0,
+    "column" : 3,
+    "box" : {
+      "left" : 401.3333333333333,
+      "top" : 129.33333333333334,
+      "right" : 427.3333333333333,
+      "bottom" : 139.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/3",
+    "page" : 1,
+    "text" : "EARNINGS",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 50.666666666666664,
+      "top" : 222.0,
+      "right" : 102.66666666666667,
+      "bottom" : 232.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/4",
+    "page" : 1,
+    "text" : "Description",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 238.0,
+      "right" : 97.66666666666667,
+      "bottom" : 250.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/5",
+    "page" : 1,
+    "text" : "Current",
+    "row" : 2,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 238.66666666666666,
+      "right" : 354.6666666666667,
+      "bottom" : 248.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/6",
+    "page" : 1,
+    "text" : "YTD",
+    "row" : 2,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 238.66666666666666,
+      "right" : 467.3333333333333,
+      "bottom" : 248.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/7",
+    "page" : 1,
+    "text" : "Regular Earnings",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 48.333333333333336,
+      "top" : 256.0,
+      "right" : 117.0,
+      "bottom" : 268.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/8",
+    "page" : 1,
+    "text" : "5168.78",
+    "row" : 3,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 256.6666666666667,
+      "right" : 354.6666666666667,
+      "bottom" : 266.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/9",
+    "page" : 1,
+    "text" : "41350.24",
+    "row" : 3,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 256.6666666666667,
+      "right" : 485.3333333333333,
+      "bottom" : 266.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/10",
+    "page" : 1,
+    "text" : "Gross Pay",
+    "row" : 4,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 274.04297559556653,
+      "right" : 91.95667406194953,
+      "bottom" : 286.95702440443347
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/11",
+    "page" : 1,
+    "text" : "5168.78",
+    "row" : 4,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 274.6666666666667,
+      "right" : 355.3333333333333,
+      "bottom" : 284.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/12",
+    "page" : 1,
+    "text" : "41350.24",
+    "row" : 4,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 274.6666666666667,
+      "right" : 486.0,
+      "bottom" : 284.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/13",
+    "page" : 1,
+    "text" : "PRE-TAX DEDUCTIONS",
+    "row" : 5,
+    "column" : 0,
+    "box" : {
+      "left" : 50.333333333333336,
+      "top" : 299.6666666666667,
+      "right" : 160.33333333333334,
+      "bottom" : 311.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/14",
+    "page" : 1,
+    "text" : "Description",
+    "row" : 6,
+    "column" : 0,
+    "box" : {
+      "left" : 48.333333333333336,
+      "top" : 317.0,
+      "right" : 97.66666666666667,
+      "bottom" : 329.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/15",
+    "page" : 1,
+    "text" : "Current",
+    "row" : 6,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 317.3333333333333,
+      "right" : 354.6666666666667,
+      "bottom" : 326.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/16",
+    "page" : 1,
+    "text" : "YTD",
+    "row" : 6,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 317.3333333333333,
+      "right" : 467.3333333333333,
+      "bottom" : 327.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/17",
+    "page" : 1,
+    "text" : "Pre Tax Health",
+    "row" : 7,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 335.3333333333333,
+      "right" : 107.33333333333333,
+      "bottom" : 345.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/18",
+    "page" : 1,
+    "text" : "115.16",
+    "row" : 7,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 335.3333333333333,
+      "right" : 350.6666666666667,
+      "bottom" : 345.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/19",
+    "page" : 1,
+    "text" : "921.28",
+    "row" : 7,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 335.3333333333333,
+      "right" : 476.6666666666667,
+      "bottom" : 345.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/20",
+    "page" : 1,
+    "text" : "TAXES WITHHELD",
+    "row" : 8,
+    "column" : 0,
+    "box" : {
+      "left" : 50.666666666666664,
+      "top" : 360.6666666666667,
+      "right" : 136.66666666666666,
+      "bottom" : 371.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/21",
+    "page" : 1,
+    "text" : "Description",
+    "row" : 9,
+    "column" : 0,
+    "box" : {
+      "left" : 48.333333333333336,
+      "top" : 377.6666666666667,
+      "right" : 97.0,
+      "bottom" : 388.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/22",
+    "page" : 1,
+    "text" : "Current",
+    "row" : 9,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 378.0,
+      "right" : 354.6666666666667,
+      "bottom" : 387.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/23",
+    "page" : 1,
+    "text" : "YTD",
+    "row" : 9,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 378.0,
+      "right" : 467.3333333333333,
+      "bottom" : 387.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/24",
+    "page" : 1,
+    "text" : "Medicare",
+    "row" : 10,
+    "column" : 0,
+    "box" : {
+      "left" : 48.333333333333336,
+      "top" : 395.3333333333333,
+      "right" : 85.33333333333333,
+      "bottom" : 405.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/25",
+    "page" : 1,
+    "text" : "74.95",
+    "row" : 10,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 396.0,
+      "right" : 345.3333333333333,
+      "bottom" : 404.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/26",
+    "page" : 1,
+    "text" : "599.60",
+    "row" : 10,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 396.0,
+      "right" : 476.6666666666667,
+      "bottom" : 406.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/27",
+    "page" : 1,
+    "text" : "State Tax",
+    "row" : 11,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 413.3333333333333,
+      "right" : 86.66666666666667,
+      "bottom" : 424.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/28",
+    "page" : 1,
+    "text" : "224.31",
+    "row" : 11,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 414.0,
+      "right" : 349.3333333333333,
+      "bottom" : 424.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/29",
+    "page" : 1,
+    "text" : "1794.48",
+    "row" : 11,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 414.0,
+      "right" : 480.6666666666667,
+      "bottom" : 424.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/30",
+    "page" : 1,
+    "text" : "Federal Tax",
+    "row" : 12,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 432.0,
+      "right" : 95.33333333333333,
+      "bottom" : 441.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/31",
+    "page" : 1,
+    "text" : "464.81",
+    "row" : 12,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 432.0,
+      "right" : 348.6666666666667,
+      "bottom" : 441.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/32",
+    "page" : 1,
+    "text" : "3718.48",
+    "row" : 12,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 432.0,
+      "right" : 481.3333333333333,
+      "bottom" : 442.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/33",
+    "page" : 1,
+    "text" : "Current",
+    "row" : 13,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 462.6666666666667,
+      "right" : 354.6666666666667,
+      "bottom" : 472.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/34",
+    "page" : 1,
+    "text" : "YTD",
+    "row" : 13,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 462.6666666666667,
+      "right" : 467.3333333333333,
+      "bottom" : 472.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/35",
+    "page" : 1,
+    "text" : "Gross Pay",
+    "row" : 14,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 480.04552002196493,
+      "right" : 89.29827499313593,
+      "bottom" : 492.6211466447017
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/36",
+    "page" : 1,
+    "text" : "5168.78",
+    "row" : 14,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 480.6666666666667,
+      "right" : 355.3333333333333,
+      "bottom" : 490.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/37",
+    "page" : 1,
+    "text" : "41350.24",
+    "row" : 14,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 480.6666666666667,
+      "right" : 486.0,
+      "bottom" : 490.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/38",
+    "page" : 1,
+    "text" : "Total Deductions",
+    "row" : 15,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 498.6666666666667,
+      "right" : 114.66666666666667,
+      "bottom" : 508.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/39",
+    "page" : 1,
+    "text" : "879.23",
+    "row" : 15,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 498.6666666666667,
+      "right" : 350.6666666666667,
+      "bottom" : 508.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/40",
+    "page" : 1,
+    "text" : "7033.84",
+    "row" : 15,
+    "column" : 3,
+    "box" : {
+      "left" : 448.0,
+      "top" : 498.6666666666667,
+      "right" : 480.6666666666667,
+      "bottom" : 508.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/41",
+    "page" : 1,
+    "text" : "Net Pay",
+    "row" : 16,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 516.0429755955665,
+      "right" : 80.95667406194954,
+      "bottom" : 528.9570244044335
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/42",
+    "page" : 1,
+    "text" : "4289.55",
+    "row" : 16,
+    "column" : 2,
+    "box" : {
+      "left" : 322.0,
+      "top" : 516.6666666666666,
+      "right" : 354.6666666666667,
+      "bottom" : 526.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/43",
+    "page" : 1,
+    "text" : "34316.40",
+    "row" : 16,
+    "column" : 3,
+    "box" : {
+      "left" : 447.3333333333333,
+      "top" : 516.6666666666666,
+      "right" : 486.0,
+      "bottom" : 526.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/local_ocr/1/0",
+    "page" : 1,
+    "text" : "Coastal Health Partners",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 57.9941141848146,
+      "top" : 57.96,
+      "right" : 237.3796350794585,
+      "bottom" : 70.2
+    },
+    "confidence" : 96.650024
+  }, {
+    "id" : "#/local_ocr/1/1",
+    "page" : 1,
+    "text" : "12 Ocean Ave, Portland, ME 04102",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 50.06945261918776,
+      "top" : 80.28,
+      "right" : 206.04120070629781,
+      "bottom" : 89.28
+    },
+    "confidence" : 96.43425
+  }, {
+    "id" : "#/local_ocr/1/2",
+    "page" : 1,
+    "text" : "EARNINGS STATEMENT — This is not a check",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 50.06945261918776,
+      "top" : 94.68,
+      "right" : 241.7021777516186,
+      "bottom" : 101.16
+    },
+    "confidence" : 90.511894
+  }, {
+    "id" : "#/local_ocr/1/3",
+    "page" : 1,
+    "text" : "Employee Jane Jones Employee ID 79255",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 86.0906415538552,
+      "top" : 129.6,
+      "right" : 425.77045320776926,
+      "bottom" : 140.76
+    },
+    "confidence" : 60.036892
+  }, {
+    "id" : "#/local_ocr/1/4",
+    "page" : 1,
+    "text" : "Address 679 Congress St, Augusta, ME 04330 SSN XXX-XX-1245",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 85.37021777516186,
+      "top" : 150.84,
+      "right" : 454.94761624484994,
+      "bottom" : 159.12
+    },
+    "confidence" : 78.31678
+  }, {
+    "id" : "#/local_ocr/1/5",
+    "page" : 1,
+    "text" : "Pay Period 2026-07-30 to 2026-08-28 Pay Frequency monthly",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 85.73042966450853,
+      "top" : 171.0,
+      "right" : 431.89405532666274,
+      "bottom" : 178.92
+    },
+    "confidence" : 95.888931
+  }, {
+    "id" : "#/local_ocr/1/6",
+    "page" : 1,
+    "text" : "Pay Date 2026-09-02 Check No. 166233",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 85.73042966450853,
+      "top" : 190.8,
+      "right" : 430.0929958799294,
+      "bottom" : 199.08
+    },
+    "confidence" : 96.194832
+  }, {
+    "id" : "#/local_ocr/1/7",
+    "page" : 1,
+    "text" : "Description Current YTD",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 238.68,
+      "right" : 465.75397292525014,
+      "bottom" : 249.84
+    },
+    "confidence" : 95.919662
+  }, {
+    "id" : "#/local_ocr/1/8",
+    "page" : 1,
+    "text" : "Regular Earnings 5168.78 41350.24",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 50.06945261918776,
+      "top" : 258.48,
+      "right" : 484.12477928193056,
+      "bottom" : 266.4
+    },
+    "confidence" : 91.104324
+  }, {
+    "id" : "#/local_ocr/1/9",
+    "page" : 1,
+    "text" : "Gross Pay 5168.78 41350.24",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 276.12,
+      "right" : 484.4849911712772,
+      "bottom" : 284.4
+    },
+    "confidence" : 90.1315
+  }, {
+    "id" : "#/local_ocr/1/10",
+    "page" : 1,
+    "text" : "PRE-TAX DEDUCTIONS",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 51.87051206592113,
+      "top" : 301.68,
+      "right" : 158.13301942319012,
+      "bottom" : 309.24
+    },
+    "confidence" : 90.559853
+  }, {
+    "id" : "#/local_ocr/1/11",
+    "page" : 1,
+    "text" : "Description Current YTD",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 317.16,
+      "right" : 465.75397292525014,
+      "bottom" : 328.32
+    },
+    "confidence" : 95.919662
+  }, {
+    "id" : "#/local_ocr/1/12",
+    "page" : 1,
+    "text" : "Pre Tax Health 115.16 921.28",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 50.06945261918776,
+      "top" : 336.96,
+      "right" : 474.759270158917,
+      "bottom" : 343.44
+    },
+    "confidence" : 96.542046
+  }, {
+    "id" : "#/local_ocr/1/13",
+    "page" : 1,
+    "text" : "Description Current YTD",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 377.64,
+      "right" : 465.75397292525014,
+      "bottom" : 388.8
+    },
+    "confidence" : 95.919662
+  }, {
+    "id" : "#/local_ocr/1/14",
+    "page" : 1,
+    "text" : "Medicare 74.95 599.60",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 396.0,
+      "right" : 474.759270158917,
+      "bottom" : 407.16
+    },
+    "confidence" : 94.912598
+  }, {
+    "id" : "#/local_ocr/1/15",
+    "page" : 1,
+    "text" : "State Tax 224.31 1794.48",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 415.08,
+      "right" : 479.4420247204238,
+      "bottom" : 421.92
+    },
+    "confidence" : 90.914429
+  }, {
+    "id" : "#/local_ocr/1/16",
+    "page" : 1,
+    "text" : "Federal Tax 464.81 3718.48",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 50.06945261918776,
+      "top" : 433.44,
+      "right" : 479.4420247204238,
+      "bottom" : 439.92
+    },
+    "confidence" : 95.076294
+  }, {
+    "id" : "#/local_ocr/1/17",
+    "page" : 1,
+    "text" : "Current YTD",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 323.4702766333137,
+      "top" : 462.6,
+      "right" : 465.75397292525014,
+      "bottom" : 474.12
+    },
+    "confidence" : 96.061523
+  }, {
+    "id" : "#/local_ocr/1/18",
+    "page" : 1,
+    "text" : "Gross Pay 5168.78 41350.24",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 482.04,
+      "right" : 484.12477928193056,
+      "bottom" : 490.32
+    },
+    "confidence" : 91.605423
+  }, {
+    "id" : "#/local_ocr/1/19",
+    "page" : 1,
+    "text" : "Total Deductions 879.23 7033.84",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 500.4,
+      "right" : 479.4420247204238,
+      "bottom" : 506.88
+    },
+    "confidence" : 96.648003
+  }, {
+    "id" : "#/local_ocr/1/20",
+    "page" : 1,
+    "text" : "Net Pay 4289.55 34316.40",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 518.4,
+      "right" : 484.12477928193056,
+      "bottom" : 526.32
+    },
+    "confidence" : 91.935738
+  }, {
+    "id" : "#/local_ocr/1/21",
+    "page" : 1,
+    "text" : "This statement is provided for informational purposes only and is not a negotiable instrument. Retain for your records.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 50.42966450853443,
+      "top" : 559.08,
+      "right" : 412.44261330194234,
+      "bottom" : 565.56
+    },
+    "confidence" : 95.321259
+  } ],
+  "collectionAssessment" : {
+    "status" : "UNKNOWN",
+    "recognizedTables" : 1,
+    "extractionStatus" : "ROWS_EXTRACTED",
+    "malformedAmounts" : 0,
+    "unresolvedRows" : 0,
+    "ocrUncertainRows" : 0,
+    "transactionCount" : 0,
+    "otherEarningsCount" : 1,
+    "deductionCount" : 4,
+    "employerContributionCount" : 0,
+    "tables" : [ {
+      "tableId" : "#/tables/0",
+      "status" : "ASSESSED",
+      "kind" : "PAYSTUB_LINE_ITEMS",
+      "rowsExtracted" : 5
+    } ],
+    "completenessVerified" : false,
+    "runningBalanceChecks" : [ ],
+    "supplementalEvidence" : [ ],
+    "runningBalanceConflicts" : 0,
+    "runningBalanceDiscrepancies" : [ ],
+    "coverage" : {
+      "status" : "UNKNOWN"
+    },
+    "possibleUnrepresentedRows" : [ ],
+    "transactionDiscovery" : { },
+    "discoveryIntegrity" : { },
+    "completenessLimit" : "Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts."
+  },
+  "processingMetrics" : {
+    "elapsedMs" : 27162,
+    "httpStatus" : 200
+  },
+  "httpStatus" : 200,
+  "response" : {
+    "processingMetadata" : {
+      "chunkCount" : 1,
+      "executionId" : "8ded6ae7-f0ed-4c47-af97-0b8f12c72bd0",
+      "model" : "qwen2.5:1.5b",
+      "buildVersion" : "1.0.0",
+      "gitCommit" : "unknown",
+      "executionStartedAt" : "2026-12-26T02:43:34.197907260Z",
+      "parser" : "Docling",
+      "provider" : "Ollama"
+    },
+    "processingStatus" : "COMPLETED",
+    "documentId" : "8ded6ae7-f0ed-4c47-af97-0b8f12c72bd0",
+    "documentType" : "PAYSTUB",
+    "schemaVersion" : "1.0",
+    "trustAssessment" : {
+      "assessmentScope" : "EXTRACTION_RELIABILITY_ONLY",
+      "limitations" : [ "DOCUMENT_AUTHENTICITY_NOT_VERIFIED", "ELIGIBILITY_NOT_ASSESSED" ],
+      "overallScore" : 21.428571428571427,
+      "applicableWeightCoverage" : 25,
+      "acceptanceEligible" : false,
+      "scoringPolicyVersion" : "partial-1",
+      "signals" : {
+        "sourceQuality" : {
+          "effectiveWeight" : 10,
+          "configuredWeight" : 10,
+          "mandatoryForAcceptance" : true,
+          "score" : 0.0,
+          "status" : "UNKNOWN"
+        },
+        "evidenceGrounding" : {
+          "effectiveWeight" : 25,
+          "configuredWeight" : 25,
+          "mandatoryForAcceptance" : true,
+          "score" : 85.71428571428571,
+          "status" : "ASSESSED"
+        },
+        "extractionConfidence" : {
+          "effectiveWeight" : 10,
+          "configuredWeight" : 10,
+          "mandatoryForAcceptance" : true,
+          "score" : 0.0,
+          "status" : "UNKNOWN"
+        },
+        "documentValidity" : {
+          "effectiveWeight" : 10,
+          "configuredWeight" : 10,
+          "mandatoryForAcceptance" : true,
+          "score" : 0.0,
+          "status" : "UNKNOWN"
+        },
+        "ambiguityResolution" : {
+          "effectiveWeight" : 15,
+          "configuredWeight" : 15,
+          "mandatoryForAcceptance" : true,
+          "score" : 0.0,
+          "status" : "UNKNOWN"
+        },
+        "crossFieldConsistency" : {
+          "effectiveWeight" : 30,
+          "configuredWeight" : 30,
+          "mandatoryForAcceptance" : true,
+          "score" : 0.0,
+          "status" : "UNKNOWN"
+        },
+        "collectionCompleteness" : {
+          "effectiveWeight" : 0,
+          "configuredWeight" : 0,
+          "mandatoryForAcceptance" : true,
+          "score" : 0,
+          "status" : "UNKNOWN"
+        }
+      },
+      "fieldAssessments" : [ {
+        "value" : "Coastal Health Partners",
+        "status" : "EXTRACTED",
+        "origin" : "EXPLICIT",
+        "evidence" : {
+          "sourceId" : "#/local_ocr/1/0",
+          "page" : 1,
+          "quote" : "Coastal Health Partners"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : "Jane Jones",
+        "status" : "EXTRACTED",
+        "origin" : "EXPLICIT",
+        "evidence" : {
+          "sourceId" : "#/tables/0/data/table_cells/0",
+          "page" : 1,
+          "quote" : "Employee Jane Jones Address 679 Congress St, Augusta, ME 04330 Pay Period 2026-07-30 to 2026-08-28"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : "2026-07-30",
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/local_ocr/1/5",
+          "page" : 1,
+          "quote" : "Pay Period 2026-07-30 to 2026-08-28 Pay Frequency monthly"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : "2026-08-28",
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/local_ocr/1/5",
+          "page" : 1,
+          "quote" : "Pay Period 2026-07-30 to 2026-08-28 Pay Frequency monthly"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : 5168.78,
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/tables/0/data/table_cells/11",
+          "page" : 1,
+          "quote" : "5168.78"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : {
+          "rawText" : "5168.78",
+          "normalizedValue" : 5168.78,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR", "SPATIAL_CELL_CORROBORATION", "OCR_CONFIDENCE_97" ],
+          "referenceText" : "5168.78",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/11"
+        }
+      }, {
+        "value" : 4289.55,
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/tables/0/data/table_cells/42",
+          "page" : 1,
+          "quote" : "4289.55"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : {
+          "rawText" : "4289.55",
+          "normalizedValue" : 4289.55,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR", "SPATIAL_CELL_CORROBORATION", "OCR_CONFIDENCE_96" ],
+          "referenceText" : "4289.55",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/42"
+        }
+      } ],
+      "validations" : [ {
+        "status" : "UNKNOWN",
+        "rule" : "balanceOrNetReconciliation"
+      }, {
+        "rule" : "collectionCompleteness",
+        "details" : {
+          "status" : "UNKNOWN",
+          "recognizedTables" : 1,
+          "extractionStatus" : "ROWS_EXTRACTED",
+          "malformedAmounts" : 0,
+          "unresolvedRows" : 0,
+          "ocrUncertainRows" : 0,
+          "transactionCount" : 0,
+          "otherEarningsCount" : 1,
+          "deductionCount" : 4,
+          "employerContributionCount" : 0,
+          "tables" : [ {
+            "tableId" : "#/tables/0",
+            "status" : "ASSESSED",
+            "kind" : "PAYSTUB_LINE_ITEMS",
+            "rowsExtracted" : 5
+          } ],
+          "completenessVerified" : false,
+          "runningBalanceChecks" : [ ],
+          "supplementalEvidence" : [ ],
+          "runningBalanceConflicts" : 0,
+          "runningBalanceDiscrepancies" : [ ],
+          "coverage" : {
+            "status" : "UNKNOWN"
+          },
+          "possibleUnrepresentedRows" : [ ],
+          "transactionDiscovery" : { },
+          "discoveryIntegrity" : { },
+          "completenessLimit" : "Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts."
+        },
+        "status" : "UNKNOWN"
+      }, {
+        "rule" : "payrollGrossLessDeductionsEqualsNet",
+        "details" : {
+          "grossPay" : "5168.78",
+          "collectionCompleteness" : "UNKNOWN",
+          "reportedDeductions" : "879.23",
+          "deductionRowsWithAmounts" : 4,
+          "deductionRows" : 4,
+          "reason" : "Compared independently labeled payroll summary amounts",
+          "knownDeductionSum" : 879.23,
+          "netPay" : "4289.55",
+          "delta" : "0.00"
+        },
+        "status" : "PASS"
+      }, {
+        "rule" : "earningsToGross",
+        "details" : {
+          "rowCount" : 1,
+          "collectionCompleteness" : "UNKNOWN",
+          "reportedTotal" : "5168.78",
+          "knownRowSum" : 5168.78,
+          "rowsWithAmount" : 1
+        },
+        "status" : "PASS"
+      }, {
+        "rule" : "deductionsToReportedTotal",
+        "details" : {
+          "rowCount" : 4,
+          "collectionCompleteness" : "UNKNOWN",
+          "reportedTotal" : "879.23",
+          "knownRowSum" : 879.23,
+          "rowsWithAmount" : 4
+        },
+        "status" : "PASS"
+      }, {
+        "rule" : "employerContributionsToReportedTotal",
+        "details" : {
+          "rowCount" : 0,
+          "collectionCompleteness" : "UNKNOWN",
+          "reportedTotal" : "UNKNOWN",
+          "knownRowSum" : 0,
+          "rowsWithAmount" : 0
+        },
+        "status" : "UNKNOWN"
+      } ],
+      "dataIntegrity" : {
+        "collectionVerification" : "UNVERIFIED",
+        "financialFields" : {
+          "grossEarnings" : {
+            "extractionStatus" : "EXTRACTED",
+            "verificationStatus" : "UNVERIFIED"
+          },
+          "grossEarningsYtd" : {
+            "extractionStatus" : "EXTRACTED",
+            "verificationStatus" : "UNVERIFIED"
+          },
+          "netPay" : {
+            "extractionStatus" : "EXTRACTED",
+            "verificationStatus" : "UNVERIFIED"
+          },
+          "netPayYtd" : {
+            "extractionStatus" : "EXTRACTED",
+            "verificationStatus" : "UNVERIFIED"
+          }
+        },
+        "scope" : "SOURCE_AND_RECONCILIATION",
+        "collectionStatus" : "UNKNOWN"
+      }
+    },
+    "extractedDocument" : {
+      "employerName" : {
+        "value" : "Coastal Health Partners",
+        "status" : "EXTRACTED",
+        "origin" : "EXPLICIT",
+        "evidence" : {
+          "sourceId" : "#/local_ocr/1/0",
+          "page" : 1,
+          "quote" : "Coastal Health Partners"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : null
+      },
+      "employerAddress" : {
+        "value" : "12 Ocean Ave, Portland, ME 04102",
+        "status" : "EXTRACTED",
+        "origin" : "EXPLICIT",
+        "evidence" : {
+          "sourceId" : "#/local_ocr/1/1",
+          "page" : 1,
+          "quote" : "12 Ocean Ave, Portland, ME 04102"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : null
+      },
+      "employeeName" : {
+        "value" : "Jane Jones",
+        "status" : "EXTRACTED",
+        "origin" : "EXPLICIT",
+        "evidence" : {
+          "sourceId" : "#/tables/0/data/table_cells/0",
+          "page" : 1,
+          "quote" : "Employee Jane Jones Address 679 Congress St, Augusta, ME 04330 Pay Period 2026-07-30 to 2026-08-28"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : null
+      },
+      "currencyCode" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "startDate" : {
+        "value" : "2026-07-30",
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/local_ocr/1/5",
+          "page" : 1,
+          "quote" : "Pay Period 2026-07-30 to 2026-08-28 Pay Frequency monthly"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : null
+      },
+      "endDate" : {
+        "value" : "2026-08-28",
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/local_ocr/1/5",
+          "page" : 1,
+          "quote" : "Pay Period 2026-07-30 to 2026-08-28 Pay Frequency monthly"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : null
+      },
+      "payDate" : {
+        "value" : "2026-09-02",
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/local_ocr/1/6",
+          "page" : 1,
+          "quote" : "Pay Date 2026-09-02 Check No. 166233"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : null
+      },
+      "payFrequency" : {
+        "value" : "monthly",
+        "status" : "EXTRACTED",
+        "origin" : "EXPLICIT",
+        "evidence" : {
+          "sourceId" : "#/local_ocr/1/5",
+          "page" : 1,
+          "quote" : "Pay Period 2026-07-30 to 2026-08-28 Pay Frequency monthly"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : null
+      },
+      "grossEarnings" : {
+        "value" : 5168.78,
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/tables/0/data/table_cells/11",
+          "page" : 1,
+          "quote" : "5168.78"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : {
+          "rawText" : "5168.78",
+          "normalizedValue" : 5168.78,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR", "SPATIAL_CELL_CORROBORATION", "OCR_CONFIDENCE_97" ],
+          "referenceText" : "5168.78",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/11"
+        }
+      },
+      "grossEarningsYtd" : {
+        "value" : 41350.24,
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/tables/0/data/table_cells/12",
+          "page" : 1,
+          "quote" : "41350.24"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : {
+          "rawText" : "41350.24",
+          "normalizedValue" : 41350.24,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR", "SPATIAL_CELL_CORROBORATION", "OCR_CONFIDENCE_90" ],
+          "referenceText" : "41350.24",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/12"
+        }
+      },
+      "netPay" : {
+        "value" : 4289.55,
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/tables/0/data/table_cells/42",
+          "page" : 1,
+          "quote" : "4289.55"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : {
+          "rawText" : "4289.55",
+          "normalizedValue" : 4289.55,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR", "SPATIAL_CELL_CORROBORATION", "OCR_CONFIDENCE_96" ],
+          "referenceText" : "4289.55",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/42"
+        }
+      },
+      "netPayYtd" : {
+        "value" : 34316.40,
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/tables/0/data/table_cells/43",
+          "page" : 1,
+          "quote" : "34316.40"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : {
+          "rawText" : "34316.40",
+          "normalizedValue" : 34316.40,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR", "SPATIAL_CELL_CORROBORATION", "OCR_CONFIDENCE_92" ],
+          "referenceText" : "34316.40",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/43"
+        }
+      },
+      "otherEarnings" : [ {
+        "description" : {
+          "value" : "Regular Earnings",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/0/data/table_cells/7",
+            "page" : 1,
+            "quote" : "Regular Earnings"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 5168.78,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/0/data/table_cells/8",
+            "page" : 1,
+            "quote" : "5168.78"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "yearToDateAmount" : {
+          "value" : 41350.24,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/0/data/table_cells/9",
+            "page" : 1,
+            "quote" : "41350.24"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      } ],
+      "deductions" : [ {
+        "description" : {
+          "value" : "Pre Tax Health",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/0/data/table_cells/17",
+            "page" : 1,
+            "quote" : "Pre Tax Health"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 115.16,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/0/data/table_cells/18",
+            "page" : 1,
+            "quote" : "115.16"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "yearToDateAmount" : {
+          "value" : 921.28,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/0/data/table_cells/19",
+            "page" : 1,
+            "quote" : "921.28"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "description" : {
+          "value" : "Medicare",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/0/data/table_cells/24",
+            "page" : 1,
+            "quote" : "Medicare"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 74.95,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/0/data/table_cells/25",
+            "page" : 1,
+            "quote" : "74.95"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "yearToDateAmount" : {
+          "value" : 599.60,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/0/data/table_cells/26",
+            "page" : 1,
+            "quote" : "599.60"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "description" : {
+          "value" : "State Tax",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/0/data/table_cells/27",
+            "page" : 1,
+            "quote" : "State Tax"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 224.31,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/0/data/table_cells/28",
+            "page" : 1,
+            "quote" : "224.31"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "yearToDateAmount" : {
+          "value" : 1794.48,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/0/data/table_cells/29",
+            "page" : 1,
+            "quote" : "1794.48"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "description" : {
+          "value" : "Federal Tax",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/0/data/table_cells/30",
+            "page" : 1,
+            "quote" : "Federal Tax"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 464.81,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/0/data/table_cells/31",
+            "page" : 1,
+            "quote" : "464.81"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "yearToDateAmount" : {
+          "value" : 3718.48,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/0/data/table_cells/32",
+            "page" : 1,
+            "quote" : "3718.48"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      } ],
+      "employerContributions" : [ ]
+    },
+    "decision" : {
+      "action" : "HUMAN_REVIEW",
+      "nextStep" : "Review the source and extracted values.",
+      "affectedFields" : [ ],
+      "reasonCodes" : [ "ASSESSMENT_INCOMPLETE" ],
+      "explanation" : "Collection completeness and mandatory signals require review."
+    }
+  }
+}

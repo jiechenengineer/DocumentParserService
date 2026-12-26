@@ -19,7 +19,7 @@ class ReviewLifecycleTest {
         id=UUID.randomUUID();
         store.save(id,Map.of("httpStatus",200,"response",Map.of("extractedDocument",
             Map.of("employeeName",Map.of("value","Alex Reed","status","EXTRACTED")))));
-        controller=new ReviewController(store,json);
+        controller=TestReviewRepository.controller(store,json);
     }
     ReviewController.Transition transition(ReviewController.Lifecycle action) {
         return new ReviewController.Transition(action,"Reviewed source","reviewer");
@@ -33,7 +33,7 @@ class ReviewLifecycleTest {
             json.readTree("\"Alex R Reed\""),null,"Read source","reviewer");
         controller.submitDecision(id,correction,UUID.randomUUID(),1);
         controller.transition(id,transition(ReviewController.Lifecycle.CORRECT),UUID.randomUUID(),2);
-        controller=new ReviewController(new DiagnosticStore(json,dir),json);
+        controller=TestReviewRepository.controller(new DiagnosticStore(json,dir),json);
         assertEquals("CORRECTED",((Map<?,?>)controller.review(id)).get("reviewState"));
         assertThrows(ResponseStatusException.class,()->controller.submitDecision(id,correction,UUID.randomUUID(),3));
         controller.transition(id,transition(ReviewController.Lifecycle.REOPEN),UUID.randomUUID(),3);

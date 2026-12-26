@@ -1,0 +1,87 @@
+{
+  "phase": "1.17",
+  "status": "BLOCKED",
+  "timestamp_utc": "2026-12-25T23:19:36Z",
+  "frozen_commit_required": "0670b8cd5e17142f44ecd447e3674b831edf3dd9",
+  "actual_checkout_commit": "c0f44ce712f6caaa1b5ad9fee2f58060d8405d33",
+  "evaluation_executed": false,
+  "prerequisite_checks": [
+    {
+      "check": "Git checkout exactly frozen parser commit",
+      "status": "FAIL",
+      "evidence": "git rev-parse HEAD returned c0f44ce712f6caaa1b5ad9fee2f58060d8405d33; required 0670b8cd5e17142f44ecd447e3674b831edf3dd9."
+    },
+    {
+      "check": "Java 21 active",
+      "status": "FAIL",
+      "evidence": "java -version returned openjdk version 25.0.5.1 (2026-11-17)."
+    },
+    {
+      "check": "Maven uses Java 21",
+      "status": "FAIL",
+      "evidence": "mvn -version returned Maven 3.10.2 using Java version 25.0.5.1."
+    },
+    {
+      "check": "Docker access",
+      "status": "FAIL",
+      "evidence": "docker info failed: permission denied connecting to unix:///Users/j/.orbstack/run/docker.sock."
+    },
+    {
+      "check": "Java production/test diffs empty against frozen commit",
+      "status": "PASS",
+      "evidence": "git diff --quiet 0670b8cd5e17142f44ecd447e3674b831edf3dd9 -- src/main/java src/test/java exited 0."
+    },
+    {
+      "check": "Eight verified PDF/JSON SHA-256 pairs",
+      "status": "PASS",
+      "evidence": "All eight document pairs matched the recorded hashes in the starter-pack ground-truth manifest."
+    }
+  ],
+  "freshly_executed_tests": [],
+  "historical_regression_results": "Not rerun in Phase 1.17; historical results remain historical and are not represented as fresh passes.",
+  "reference_dataset_metrics": "Unmeasured; evaluation stopped before parser execution. Eight labels were hash-validated; 49 bank transaction rows and 14 paystub deduction rows were source-checked in the ground-truth audit.",
+  "independent_external_metrics": "Unmeasured; no independent external corpus was evaluated.",
+  "remaining_blockers": [
+    "Checkout must be exactly the frozen parser commit.",
+    "Java 21 must be installed and active for java and Maven.",
+    "Docker access must be restored if required by the evaluation workflow."
+  ],
+  "production_decision": "NO-GO",
+  "limitations": [
+    "Eight verified reference labels; four incomplete labels excluded.",
+    "No independent human reviewer sign-off.",
+    "Starter-pack development-data exposure.",
+    "No independent external corpus.",
+    "Do not characterize these results as production accuracy."
+  ],
+  "subsequent_executions": [
+    {
+      "execution_id": "phase-1.18-20261225-233336Z",
+      "recorded_utc": "2026-12-25T23:40:47Z",
+      "original_blocked_record_preserved": true,
+      "evaluation_status": "EXECUTED",
+      "evaluation_result": "PASS",
+      "full_maven_verify_status": "FAIL",
+      "full_maven_verify_failure": "ReviewLifecycleTest.approvalAndRejectionCanBeReopenedWithoutChangingMachineResult",
+      "details": "docs/evaluations/phase-1.18/evaluation-results.json",
+      "bank_metrics": "docs/evaluations/phase-1.18/bank-evaluation.json",
+      "paystub_metrics": "docs/evaluations/phase-1.18/paystub-evaluation.json",
+      "original_phase_1_17_status_remains": "BLOCKED_BEFORE_EXECUTION",
+      "summary_metrics": {
+        "bank_transaction_precision": 1.0,
+        "bank_transaction_recall": 1.0,
+        "bank_transaction_f1": 1.0,
+        "bank_expected_rows": 49,
+        "bank_missing": 0,
+        "bank_extra": 0,
+        "bank_duplicates": 0,
+        "paystub_scalar_exact": "20/40",
+        "paystub_deduction_rows_exact": "13/14",
+        "paystub_reconciliation": "1/4",
+        "should_fail_rejected": "3/3"
+      },
+      "evaluation_started_utc": "2026-12-25T23:28:55Z",
+      "evaluation_finished_utc": "2026-12-25T23:33:36Z"
+    }
+  ]
+}

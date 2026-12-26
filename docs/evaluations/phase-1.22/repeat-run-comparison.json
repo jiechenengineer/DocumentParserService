@@ -1,0 +1,143 @@
+{
+  "fieldChanges": [
+    {
+      "document": "bank_02",
+      "field": "accountHolderName",
+      "before": {
+        "status": "MISSING",
+        "exactMatch": false,
+        "correct": false
+      },
+      "after": {
+        "status": "UNSUPPORTED",
+        "exactMatch": false,
+        "correct": false
+      }
+    },
+    {
+      "document": "bank_02",
+      "field": "accountType",
+      "before": {
+        "status": "UNSUPPORTED",
+        "exactMatch": false,
+        "correct": false
+      },
+      "after": {
+        "status": "MISSING",
+        "exactMatch": false,
+        "correct": false
+      }
+    },
+    {
+      "document": "bank_02",
+      "field": "beginningBalance",
+      "before": {
+        "status": "MISSING",
+        "exactMatch": false,
+        "correct": false
+      },
+      "after": {
+        "status": "UNSUPPORTED",
+        "exactMatch": false,
+        "correct": false
+      }
+    },
+    {
+      "document": "bank_06",
+      "field": "accountHolderName",
+      "before": {
+        "status": "MISSING",
+        "exactMatch": false,
+        "correct": false
+      },
+      "after": {
+        "status": "UNSUPPORTED",
+        "exactMatch": false,
+        "correct": false
+      }
+    },
+    {
+      "document": "paystub_01",
+      "field": "employerName",
+      "before": {
+        "status": "UNSUPPORTED",
+        "exactMatch": false,
+        "correct": false
+      },
+      "after": {
+        "status": "MISSING",
+        "exactMatch": false,
+        "correct": false
+      }
+    },
+    {
+      "document": "paystub_01",
+      "field": "employerAddress",
+      "before": {
+        "status": "UNSUPPORTED",
+        "exactMatch": false,
+        "correct": false
+      },
+      "after": {
+        "status": "MISSING",
+        "exactMatch": false,
+        "correct": false
+      }
+    },
+    {
+      "document": "paystub_01",
+      "field": "employeeName",
+      "before": {
+        "status": "UNSUPPORTED",
+        "exactMatch": false,
+        "correct": false
+      },
+      "after": {
+        "status": "MISSING",
+        "exactMatch": false,
+        "correct": false
+      }
+    },
+    {
+      "document": "paystub_02",
+      "field": "employerAddress",
+      "before": {
+        "status": "UNSUPPORTED",
+        "exactMatch": false,
+        "correct": false
+      },
+      "after": {
+        "status": "MISSING",
+        "exactMatch": false,
+        "correct": false
+      }
+    },
+    {
+      "document": "paystub_02",
+      "field": "grossEarnings",
+      "before": {
+        "status": "UNSUPPORTED",
+        "exactMatch": false,
+        "correct": false
+      },
+      "after": {
+        "status": "MISSING",
+        "exactMatch": false,
+        "correct": false
+      }
+    }
+  ],
+  "preFinalStatuses": {
+    "EXTRACTED": 60,
+    "MISSING": 34,
+    "UNREADABLE": 1,
+    "UNSUPPORTED": 9
+  },
+  "finalStatuses": {
+    "EXTRACTED": 60,
+    "MISSING": 37,
+    "UNREADABLE": 1,
+    "UNSUPPORTED": 6
+  },
+  "sameExactMatchCount": true
+}

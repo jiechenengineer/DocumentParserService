@@ -9,5 +9,7 @@ services:
     extra_hosts:
       - "host.docker.internal:host-gateway"
     depends_on: !override
+      review-db:
+        condition: service_healthy
       docling:
         condition: service_started

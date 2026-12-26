@@ -1,0 +1,186 @@
+{
+  "scope": "Synthetic functional probes; not independent validation",
+  "counts": {
+    "CORRECT_EXTRACTION": 16,
+    "INCORRECT_ABSTENTION": 1,
+    "CORRECT_ABSTENTION": 3,
+    "INCORRECT_ACCEPTANCE": 1
+  },
+  "rows": [
+    {
+      "document": "baseline",
+      "field": "payDate",
+      "expected": "2026-04-06",
+      "actual": "2026-04-06",
+      "status": "EXTRACTED",
+      "outcome": "CORRECT_EXTRACTION"
+    },
+    {
+      "document": "baseline",
+      "field": "grossEarnings",
+      "expected": 3200,
+      "actual": 3200.0,
+      "status": "EXTRACTED",
+      "outcome": "CORRECT_EXTRACTION"
+    },
+    {
+      "document": "baseline",
+      "field": "netPay",
+      "expected": 2428.69,
+      "actual": 2428.69,
+      "status": "EXTRACTED",
+      "outcome": "CORRECT_EXTRACTION"
+    },
+    {
+      "document": "provider_footer",
+      "field": "employerName",
+      "expected": "Example Manufacturing LLC",
+      "actual": "Example Manufacturing LLC",
+      "status": "EXTRACTED",
+      "outcome": "CORRECT_EXTRACTION"
+    },
+    {
+      "document": "employee_address",
+      "field": "employerAddress",
+      "expected": "12 Main Street, Boston, MA 02101",
+      "actual": "12 Main Street, Boston, MA 02101",
+      "status": "EXTRACTED",
+      "outcome": "CORRECT_EXTRACTION"
+    },
+    {
+      "document": "similar_company",
+      "field": "employerName",
+      "expected": "Example Manufacturing LLC",
+      "actual": "Example Manufacturing LLC",
+      "status": "EXTRACTED",
+      "outcome": "CORRECT_EXTRACTION"
+    },
+    {
+      "document": "historical_date",
+      "field": "payDate",
+      "expected": "2026-04-06",
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "outcome": "INCORRECT_ABSTENTION"
+    },
+    {
+      "document": "date_formats",
+      "field": "startDate",
+      "expected": "2026-03-26",
+      "actual": "2026-03-26",
+      "status": "EXTRACTED",
+      "outcome": "CORRECT_EXTRACTION"
+    },
+    {
+      "document": "date_formats",
+      "field": "endDate",
+      "expected": "2026-04-01",
+      "actual": "2026-04-01",
+      "status": "EXTRACTED",
+      "outcome": "CORRECT_EXTRACTION"
+    },
+    {
+      "document": "conflicting_date",
+      "field": "payDate",
+      "expected": null,
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "outcome": "CORRECT_ABSTENTION"
+    },
+    {
+      "document": "current_ytd",
+      "field": "grossEarnings",
+      "expected": 3200,
+      "actual": 3200.0,
+      "status": "EXTRACTED",
+      "outcome": "CORRECT_EXTRACTION"
+    },
+    {
+      "document": "current_ytd",
+      "field": "netPay",
+      "expected": 2428.69,
+      "actual": 2428.69,
+      "status": "EXTRACTED",
+      "outcome": "CORRECT_EXTRACTION"
+    },
+    {
+      "document": "tax_rows",
+      "field": "netPay",
+      "expected": 2428.69,
+      "actual": 2428.69,
+      "status": "EXTRACTED",
+      "outcome": "CORRECT_EXTRACTION"
+    },
+    {
+      "document": "negative_adjustment",
+      "field": "netPay",
+      "expected": 2428.69,
+      "actual": 2428.69,
+      "status": "EXTRACTED",
+      "outcome": "CORRECT_EXTRACTION"
+    },
+    {
+      "document": "similar_amounts",
+      "field": "netPay",
+      "expected": 2428.69,
+      "actual": 2428.69,
+      "status": "EXTRACTED",
+      "outcome": "CORRECT_EXTRACTION"
+    },
+    {
+      "document": "missing_net",
+      "field": "netPay",
+      "expected": null,
+      "actual": null,
+      "status": "MISSING",
+      "outcome": "CORRECT_ABSTENTION"
+    },
+    {
+      "document": "conflicting_gross",
+      "field": "grossEarnings",
+      "expected": null,
+      "actual": null,
+      "status": "UNSUPPORTED",
+      "outcome": "CORRECT_ABSTENTION"
+    },
+    {
+      "document": "repeated_header",
+      "field": "payDate",
+      "expected": "2026-04-06",
+      "actual": "2026-04-06",
+      "status": "EXTRACTED",
+      "outcome": "CORRECT_EXTRACTION"
+    },
+    {
+      "document": "ambiguous_employer",
+      "field": "employerName",
+      "expected": null,
+      "actual": "Example Manufacturing LLC",
+      "status": "EXTRACTED",
+      "outcome": "INCORRECT_ACCEPTANCE"
+    },
+    {
+      "document": "currency_format",
+      "field": "grossEarnings",
+      "expected": 3200,
+      "actual": 3200.0,
+      "status": "EXTRACTED",
+      "outcome": "CORRECT_EXTRACTION"
+    },
+    {
+      "document": "currency_format",
+      "field": "netPay",
+      "expected": 2428.69,
+      "actual": 2428.69,
+      "status": "EXTRACTED",
+      "outcome": "CORRECT_EXTRACTION"
+    }
+  ],
+  "predictionsSha256": "caac8f13867d3c72a6b40c4d3afc00241e41398d5e3a359a0ee744734ee58ffb",
+  "incorrectAcceptanceDenominator": "All explicitly ambiguous field cases",
+  "falsePositiveRateOnAmbiguous": 0.25,
+  "incorrectAcceptanceRate": 0.058823529411764705,
+  "coverage": 0.8095238095238095,
+  "accuracyOnEligible": 0.9411764705882353,
+  "precision": 0.9411764705882353
+}

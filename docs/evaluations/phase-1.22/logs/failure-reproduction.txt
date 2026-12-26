@@ -1,0 +1,9 @@
+ambiguous_employer 1 200
+ambiguous_employer 2 200
+ambiguous_employer 3 200
+historical_date 1 200
+historical_date 2 200
+historical_date 3 200
+rotate90 1 422
+rotate90 2 422
+rotate90 3 422

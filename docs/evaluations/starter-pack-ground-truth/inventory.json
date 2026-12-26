@@ -1,0 +1,238 @@
+{
+  "schema_version": "1.0",
+  "audit_timestamp_utc": "2026-12-25T23:08:14Z",
+  "pdf_count": 15,
+  "json_label_count": 12,
+  "canonical_document_count": 12,
+  "matched_canonical_pairs": 12,
+  "missing_labels": [],
+  "orphan_json_labels": [],
+  "bank_statement_count": 6,
+  "paystub_count": 6,
+  "unknown_document_types": 0,
+  "physical_pdf_to_label_mapping": [
+    {
+      "pdf": "starter-pack/pdf/bank_01_p1.pdf",
+      "label": "starter-pack/labels/bank_01.json",
+      "relationship": "canonical source page",
+      "pdf_sha256": "066d09c36fa43df6d8be3e133c4751353afabc04ab0ca6bc7a6633ce51505b54",
+      "json_sha256": "e7f878ac576e6d3b4dc78e4aa71c13af4deb233c3ab89769d9d50991f600d683"
+    },
+    {
+      "pdf": "starter-pack/pdf/bank_01_p2.pdf",
+      "label": "starter-pack/labels/bank_01.json",
+      "relationship": "canonical source page",
+      "pdf_sha256": "35f23279205cd047fc10f42ae8fc66a354b1c64c8f275b28abf9a355d12f5f1f",
+      "json_sha256": "e7f878ac576e6d3b4dc78e4aa71c13af4deb233c3ab89769d9d50991f600d683"
+    },
+    {
+      "pdf": "starter-pack/pdf/bank_02.pdf",
+      "label": "starter-pack/labels/bank_02.json",
+      "relationship": "canonical source page",
+      "pdf_sha256": "2608c462830fe203e73831f6ee1fb02646878d8fbd157d0df1c7584979efc562",
+      "json_sha256": "478aac8198ad6405c1487653ff0c692ff8ba711a3dad6d4bd44f54d8ceecb219"
+    },
+    {
+      "pdf": "starter-pack/pdf/bank_03_p1.pdf",
+      "label": "starter-pack/labels/bank_03.json",
+      "relationship": "canonical source page",
+      "pdf_sha256": "1f8e5f2880144de5ec2feb38ecd6b28569703a63ffdc27b9aa7f52d7d948b79a",
+      "json_sha256": "5f9d56663d43278228bdb5bb94e4f269449f38fecb44c47deb62a5b63492cf10"
+    },
+    {
+      "pdf": "starter-pack/pdf/bank_03_p2.pdf",
+      "label": "starter-pack/labels/bank_03.json",
+      "relationship": "canonical source page",
+      "pdf_sha256": "acfc333be4c73294d08ddc8feaff60761443c5a81513fb77f1d69ae451f38d68",
+      "json_sha256": "5f9d56663d43278228bdb5bb94e4f269449f38fecb44c47deb62a5b63492cf10"
+    },
+    {
+      "pdf": "starter-pack/pdf/bank_04.pdf",
+      "label": "starter-pack/labels/bank_04.json",
+      "relationship": "canonical source page",
+      "pdf_sha256": "c9c61405220cb46b2a358ec18e56728ef64d944e2d9419be12c9754a40585cb6",
+      "json_sha256": "e35e62c7cb54850f7639c6ebf8ce8d127419505ebaa5020e164b96c48cb9a3ba"
+    },
+    {
+      "pdf": "starter-pack/pdf/bank_05.pdf",
+      "label": "starter-pack/labels/bank_05.json",
+      "relationship": "canonical source page",
+      "pdf_sha256": "e4c0041df23ba1b7979b5acedd093614f776a7f29df04da2e4e304fa5d6ff722",
+      "json_sha256": "329c460f46118e392f0c93ba9c626104999f3454b6562fcdcfbdd27fe8c88771"
+    },
+    {
+      "pdf": "starter-pack/pdf/bank_05.png.pdf",
+      "label": "starter-pack/labels/bank_05.json",
+      "relationship": "byte-identical duplicate source file",
+      "pdf_sha256": "e4c0041df23ba1b7979b5acedd093614f776a7f29df04da2e4e304fa5d6ff722",
+      "json_sha256": "329c460f46118e392f0c93ba9c626104999f3454b6562fcdcfbdd27fe8c88771"
+    },
+    {
+      "pdf": "starter-pack/pdf/bank_06.png.pdf",
+      "label": "starter-pack/labels/bank_06.json",
+      "relationship": "canonical source page",
+      "pdf_sha256": "1dba618a33606d32153315ea7c58765904f88aa28a4e2587b4e3dff2e27f8831",
+      "json_sha256": "44a6028822bce84a9f2f893d23659e4435766b944d86fce5ae91120d27fc349d"
+    },
+    {
+      "pdf": "starter-pack/pdf/paystub_01.pdf",
+      "label": "starter-pack/labels/paystub_01.json",
+      "relationship": "canonical source page",
+      "pdf_sha256": "5a9e9ddbea65efb538c8ee282c099fa27addef038aa48be3f100ea4fdb57919a",
+      "json_sha256": "15eed4326706f80a3dd8e3698e014d5a9954b851a8f0773b5ff61fa84e46059e"
+    },
+    {
+      "pdf": "starter-pack/pdf/paystub_02.pdf",
+      "label": "starter-pack/labels/paystub_02.json",
+      "relationship": "canonical source page",
+      "pdf_sha256": "a617fcbfebb44cfdd28dc6576ec84e94effe3e0e188ad91f94eba152a0ca4e88",
+      "json_sha256": "bc20aa53e9277b84bacc1ea2169661c0faece7c39ecf35b7c738e755d247f658"
+    },
+    {
+      "pdf": "starter-pack/pdf/paystub_03.pdf",
+      "label": "starter-pack/labels/paystub_03.json",
+      "relationship": "canonical source page",
+      "pdf_sha256": "92b0d7cb2f7e163e32bf6641e29b56751f7aaad509e3f79d86e6478a0fa179bd",
+      "json_sha256": "2e7c076bdbf69726f82de5e231248d1402329a1dadb984a05611628a426a3d95"
+    },
+    {
+      "pdf": "starter-pack/pdf/paystub_04.pdf",
+      "label": "starter-pack/labels/paystub_04.json",
+      "relationship": "canonical source page",
+      "pdf_sha256": "b44d77270e880fc0ae6d0fd1068295648ee272b98a1edc1594ac6e06c785bce5",
+      "json_sha256": "eccd829e10c8adfb7ab498a52dcb1481ad01bd2fccd64e1511c03e2bbc1bd332"
+    },
+    {
+      "pdf": "starter-pack/pdf/paystub_05.pdf",
+      "label": "starter-pack/labels/paystub_05.json",
+      "relationship": "canonical source page",
+      "pdf_sha256": "35d96da69e3ac06a107d3572e2e0a101be4f052441451762da81894b00029a76",
+      "json_sha256": "d9e4b7dc8d608fe299e59ebd51b3f6c9c316b6e04f53e06b3f637b03bc4da707"
+    },
+    {
+      "pdf": "starter-pack/pdf/paystub_06.pdf",
+      "label": "starter-pack/labels/paystub_06.json",
+      "relationship": "canonical source page",
+      "pdf_sha256": "e66d656f0dc5af6de8249572bef7eab98bf6f49bb3d9943d470b575554b4076c",
+      "json_sha256": "9250e8310bf8403948f32aac9a8a0aba7c5b51f9c87d1473f7a662bbaa4533db"
+    }
+  ],
+  "duplicate_pdf_files": [
+    "starter-pack/pdf/bank_05.png.pdf"
+  ],
+  "notes": [
+    "bank_01 and bank_03 each use two one-page PDF files for one canonical statement/label.",
+    "bank_05.pdf and bank_05.png.pdf are byte-identical (same SHA-256) and map to bank_05.json; the second is a duplicate filename, not a second statement.",
+    "The 15 physical PDFs therefore map to 12 canonical documents and 12 JSON labels."
+  ],
+  "bank_pdf_file_count": 8,
+  "paystub_pdf_file_count": 6,
+  "invalid_sources": [],
+  "classification_counts": {
+    "VERIFIED_GROUND_TRUTH": 8,
+    "LABEL_REQUIRES_CORRECTION": 0,
+    "UNVERIFIED": 4,
+    "MISSING_LABEL": 0,
+    "INVALID_SOURCE": 0
+  },
+  "canonical_pairs": [
+    {
+      "document_id": "bank_01",
+      "document_type": "BANK_STATEMENT",
+      "pdfs": [
+        "starter-pack/pdf/bank_01_p1.pdf",
+        "starter-pack/pdf/bank_01_p2.pdf"
+      ],
+      "json_label": "starter-pack/labels/bank_01.json"
+    },
+    {
+      "document_id": "bank_02",
+      "document_type": "BANK_STATEMENT",
+      "pdfs": [
+        "starter-pack/pdf/bank_02.pdf"
+      ],
+      "json_label": "starter-pack/labels/bank_02.json"
+    },
+    {
+      "document_id": "bank_03",
+      "document_type": "BANK_STATEMENT",
+      "pdfs": [
+        "starter-pack/pdf/bank_03_p1.pdf",
+        "starter-pack/pdf/bank_03_p2.pdf"
+      ],
+      "json_label": "starter-pack/labels/bank_03.json"
+    },
+    {
+      "document_id": "bank_04",
+      "document_type": "BANK_STATEMENT",
+      "pdfs": [
+        "starter-pack/pdf/bank_04.pdf"
+      ],
+      "json_label": "starter-pack/labels/bank_04.json"
+    },
+    {
+      "document_id": "bank_05",
+      "document_type": "BANK_STATEMENT",
+      "pdfs": [
+        "starter-pack/pdf/bank_05.pdf"
+      ],
+      "json_label": "starter-pack/labels/bank_05.json"
+    },
+    {
+      "document_id": "bank_06",
+      "document_type": "BANK_STATEMENT",
+      "pdfs": [
+        "starter-pack/pdf/bank_06.png.pdf"
+      ],
+      "json_label": "starter-pack/labels/bank_06.json"
+    },
+    {
+      "document_id": "paystub_01",
+      "document_type": "PAYSTUB",
+      "pdfs": [
+        "starter-pack/pdf/paystub_01.pdf"
+      ],
+      "json_label": "starter-pack/labels/paystub_01.json"
+    },
+    {
+      "document_id": "paystub_02",
+      "document_type": "PAYSTUB",
+      "pdfs": [
+        "starter-pack/pdf/paystub_02.pdf"
+      ],
+      "json_label": "starter-pack/labels/paystub_02.json"
+    },
+    {
+      "document_id": "paystub_03",
+      "document_type": "PAYSTUB",
+      "pdfs": [
+        "starter-pack/pdf/paystub_03.pdf"
+      ],
+      "json_label": "starter-pack/labels/paystub_03.json"
+    },
+    {
+      "document_id": "paystub_04",
+      "document_type": "PAYSTUB",
+      "pdfs": [
+        "starter-pack/pdf/paystub_04.pdf"
+      ],
+      "json_label": "starter-pack/labels/paystub_04.json"
+    },
+    {
+      "document_id": "paystub_05",
+      "document_type": "PAYSTUB",
+      "pdfs": [
+        "starter-pack/pdf/paystub_05.pdf"
+      ],
+      "json_label": "starter-pack/labels/paystub_05.json"
+    },
+    {
+      "document_id": "paystub_06",
+      "document_type": "PAYSTUB",
+      "pdfs": [
+        "starter-pack/pdf/paystub_06.pdf"
+      ],
+      "json_label": "starter-pack/labels/paystub_06.json"
+    }
+  ]
+}

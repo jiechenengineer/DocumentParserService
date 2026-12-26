@@ -1,0 +1,50 @@
+{
+  "status": "UNMEASURED",
+  "corpusManifest": "independent-corpus-manifest.json",
+  "methodology": "Blind evaluation not run because the corpus is BLOCKED and no eligible independent labels are available.",
+  "metrics": {
+    "transactionPrecision": {
+      "numerator": null,
+      "denominator": null,
+      "value": null,
+      "threshold": 0.99
+    },
+    "transactionRecall": {
+      "numerator": null,
+      "denominator": null,
+      "value": null,
+      "threshold": 0.95
+    },
+    "transactionF1": {
+      "numerator": null,
+      "denominator": null,
+      "value": null,
+      "threshold": 0.97
+    },
+    "collectionCompleteness": {
+      "numerator": null,
+      "denominator": null,
+      "value": null,
+      "threshold": 0.95
+    },
+    "incorrectAcceptedScalarValues": {
+      "count": null,
+      "threshold": 0
+    },
+    "duplicateTransactions": {
+      "count": null,
+      "threshold": 0
+    }
+  },
+  "aggregate": null,
+  "perInstitution": [],
+  "perDocument": [],
+  "falsePositives": null,
+  "falseNegatives": null,
+  "missingTransactionAnalysis": null,
+  "scalarFieldAccuracy": null,
+  "limitations": [
+    "Synthetic development data is excluded.",
+    "No independent denominator, source, or labels exist in this workspace."
+  ]
+}

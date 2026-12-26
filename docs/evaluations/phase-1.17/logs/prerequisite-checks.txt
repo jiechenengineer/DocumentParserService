@@ -1,0 +1,31 @@
+Phase 1.17 prerequisite verification
+Timestamp UTC: 2026-12-25T23:19:36Z
+Working directory: /Users/j/Documents/projects/DocumentParserService/DocumentParserService
+
+$ git rev-parse HEAD
+c0f44ce712f6caaa1b5ad9fee2f58060d8405d33
+exit_code=0
+
+$ java -version
+openjdk version "25.0.5.1" 2026-11-17
+OpenJDK Runtime Environment Homebrew (build 25.0.5.1+0)
+OpenJDK 64-Bit Server VM Homebrew (build 25.0.5.1+0, mixed mode, sharing)
+exit_code=0
+
+$ mvn -version
+Apache Maven 3.10.2 (61b8bc355f4c4325463c22aa9afe4e7811a290f8)
+Maven home: /opt/homebrew/Cellar/maven/3.10.2/libexec
+Java version: 25.0.5.1, vendor: Homebrew, runtime: /opt/homebrew/Cellar/openjdk@25/25.0.5.1/libexec/openjdk.jdk/Contents/Home
+Default locale: en_US, platform encoding: UTF-8, time zone: America/Los_Angeles
+OS name: mac os x, version: 15.7.3, arch: aarch64, family: mac
+exit_code=0
+
+$ docker info --format '{.ServerVersion}'
+permission denied while trying to connect to the Docker API at unix:///Users/j/.orbstack/run/docker.sock
+exit_code=1
+
+$ git diff --quiet 0670b8cd5e17142f44ecd447e3674b831edf3dd9 -- src/main/java src/test/java
+exit_code=0
+
+Dataset fingerprints: all eight selected PDF/JSON pairs match the source ground-truth manifest.
+Evaluation status: BLOCKED BEFORE EXECUTION. No parser evaluation commands were run.

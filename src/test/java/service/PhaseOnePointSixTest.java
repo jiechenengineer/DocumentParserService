@@ -23,7 +23,7 @@ class PhaseOnePointSixTest {
     }
     @Test void reviewPreservesMachineAndRequiresCorrectionReason() throws Exception {
         UUID id=snapshot();
-        var review=new ReviewController(store(),json);
+        var review=TestReviewRepository.controller(store(),json);
         var before=store().read(id);
         var value=json.readTree("\"Avery Reed\"");
         assertThrows(ResponseStatusException.class,()->review.decide(id,
@@ -34,7 +34,7 @@ class PhaseOnePointSixTest {
         assertTrue(review.review(id).toString().contains("Avery Reed"));
     }
     @Test void reviewValidatesTargetsAndCandidateIndices() throws Exception {
-        UUID id=snapshot(); var review=new ReviewController(store(),json);
+        UUID id=snapshot(); var review=TestReviewRepository.controller(store(),json);
         assertThrows(ResponseStatusException.class,()->review.decide(id,new ReviewController.Request(
             ReviewController.Decision.ACCEPT,"unknown",null,null,null,null)));
         assertThrows(ResponseStatusException.class,()->review.decide(id,new ReviewController.Request(
@@ -78,7 +78,7 @@ class PhaseOnePointSixTest {
     @Test void retainedOriginalCanBeViewedAndAllReviewDecisionsRemainSeparate() throws Exception {
         UUID id=snapshot();
         store().saveOriginal(id,TestData.pdf(1).getBytes());
-        var review=new ReviewController(store(),json);
+        var review=TestReviewRepository.controller(store(),json);
         assertTrue(review.page(id,1).getBody().length>0);
         assertTrue(review.original(id).getBody().length>0);
         for(var decision:List.of(ReviewController.Decision.ACCEPT,ReviewController.Decision.MISSING,

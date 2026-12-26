@@ -1,0 +1,97 @@
+{
+  "status": "EXECUTED",
+  "documents": 4,
+  "expected_transaction_rows": 49,
+  "predicted_transaction_rows": 49,
+  "matching": {
+    "transaction_identity_rule": "One-to-one multiset equality on normalized ISO date, case/whitespace-normalized description, amount in cents signed from the separate debit/credit direction, and uppercased direction. For amount-only accuracy, compare absolute amount magnitudes; direction is scored separately.",
+    "row_true_positives": 49,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "field_metrics": {
+    "date": {
+      "correct": 49,
+      "denominator": 49,
+      "accuracy": 1.0
+    },
+    "description": {
+      "correct": 49,
+      "denominator": 49,
+      "accuracy": 1.0
+    },
+    "amount_magnitude": {
+      "correct": 49,
+      "denominator": 49,
+      "accuracy": 1.0
+    },
+    "debit_credit_classification": {
+      "correct": 49,
+      "denominator": 49,
+      "accuracy": 1.0
+    },
+    "beginning_and_ending_balance": {
+      "correct": 8,
+      "denominator": 8,
+      "accuracy": 1.0
+    }
+  },
+  "missing_transactions": 0,
+  "extra_transactions": 0,
+  "duplicate_transactions": 0,
+  "per_document": [
+    {
+      "document_id": "bank_03",
+      "expected_transactions": 18,
+      "predicted_transactions": 18,
+      "exact_rows": 18,
+      "missing_rows": 0,
+      "extra_rows": 0,
+      "duplicate_predictions": 0,
+      "collection_status": "COMPLETE",
+      "classification": "BANK_STATEMENT"
+    },
+    {
+      "document_id": "bank_04",
+      "expected_transactions": 10,
+      "predicted_transactions": 10,
+      "exact_rows": 10,
+      "missing_rows": 0,
+      "extra_rows": 0,
+      "duplicate_predictions": 0,
+      "collection_status": "COMPLETE",
+      "classification": "BANK_STATEMENT"
+    },
+    {
+      "document_id": "bank_05",
+      "expected_transactions": 12,
+      "predicted_transactions": 12,
+      "exact_rows": 12,
+      "missing_rows": 0,
+      "extra_rows": 0,
+      "duplicate_predictions": 0,
+      "collection_status": "COMPLETE",
+      "classification": "BANK_STATEMENT"
+    },
+    {
+      "document_id": "bank_06",
+      "expected_transactions": 9,
+      "predicted_transactions": 9,
+      "exact_rows": 9,
+      "missing_rows": 0,
+      "extra_rows": 0,
+      "duplicate_predictions": 0,
+      "collection_status": "COMPLETE",
+      "classification": "BANK_STATEMENT"
+    }
+  ],
+  "denominators_and_matching": {
+    "transaction_rows_expected": 49,
+    "transaction_rows_predicted": 49,
+    "row_match": "Full one-to-one multiset match on ISO date, case/whitespace-normalized description, numeric amount in cents normalized with the separately predicted DEBIT/CREDIT direction, and direction. Amount magnitude accuracy compares absolute cents; direction accuracy is reported separately.",
+    "missing_extra_duplicate_rule": "Missing and extra are multiset differences of canonical complete transaction tuples; duplicates are repeated predicted canonical tuples beyond the first.",
+    "date_description_amount_direction_field_denominator": 49,
+    "balance_denominator": "Eight scalar values: beginning and ending balance for each of four bank statements."
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "documentId" : "8740f01c-e108-4ebb-ac7d-5763bb2451db",
+  "schemaVersion" : "phase-1.3",
+  "executionStartedAt" : "2026-12-26T02:53:14.925224389Z",
+  "model" : "qwen2.5:1.5b",
+  "requestedType" : null,
+  "fields" : {
+    "accountHolderName" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "candidates" : [ ],
+      "field" : "accountHolderName",
+      "status" : "NOT_EVALUATED"
+    },
+    "accountType" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "candidates" : [ ],
+      "field" : "accountType",
+      "status" : "NOT_EVALUATED"
+    },
+    "beginningBalance" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "candidates" : [ ],
+      "field" : "beginningBalance",
+      "status" : "NOT_EVALUATED"
+    },
+    "currencyCode" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "candidates" : [ ],
+      "field" : "currencyCode",
+      "status" : "NOT_EVALUATED"
+    },
+    "employeeName" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "candidates" : [ ],
+      "field" : "employeeName",
+      "status" : "NOT_EVALUATED"
+    },
+    "employerAddress" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "candidates" : [ ],
+      "field" : "employerAddress",
+      "status" : "NOT_EVALUATED"
+    },
+    "employerName" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "candidates" : [ ],
+      "field" : "employerName",
+      "status" : "NOT_EVALUATED"
+    },
+    "endDate" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "candidates" : [ ],
+      "field" : "endDate",
+      "status" : "NOT_EVALUATED"
+    },
+    "endingBalance" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "candidates" : [ ],
+      "field" : "endingBalance",
+      "status" : "NOT_EVALUATED"
+    },
+    "grossEarnings" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "candidates" : [ ],
+      "field" : "grossEarnings",
+      "status" : "NOT_EVALUATED"
+    },
+    "grossEarningsYtd" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "candidates" : [ ],
+      "field" : "grossEarningsYtd",
+      "status" : "NOT_EVALUATED"
+    },
+    "institutionName" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "candidates" : [ ],
+      "field" : "institutionName",
+      "status" : "NOT_EVALUATED"
+    },
+    "netPay" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "candidates" : [ ],
+      "field" : "netPay",
+      "status" : "NOT_EVALUATED"
+    },
+    "netPayYtd" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "candidates" : [ ],
+      "field" : "netPayYtd",
+      "status" : "NOT_EVALUATED"
+    },
+    "payDate" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "candidates" : [ ],
+      "field" : "payDate",
+      "status" : "NOT_EVALUATED"
+    },
+    "payFrequency" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "candidates" : [ ],
+      "field" : "payFrequency",
+      "status" : "NOT_EVALUATED"
+    },
+    "startDate" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "candidates" : [ ],
+      "field" : "startDate",
+      "status" : "NOT_EVALUATED"
+    },
+    "totalCredits" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "candidates" : [ ],
+      "field" : "totalCredits",
+      "status" : "NOT_EVALUATED"
+    },
+    "totalDebits" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "candidates" : [ ],
+      "field" : "totalDebits",
+      "status" : "NOT_EVALUATED"
+    }
+  },
+  "stageAttempts" : [ {
+    "attempt" : 1,
+    "stage" : "DOCLING",
+    "outcome" : "SUCCESS",
+    "elapsedMs" : 15039
+  }, {
+    "attempt" : 1,
+    "stage" : "OCR_PAGE_1",
+    "outcome" : "SUCCESS",
+    "elapsedMs" : 330
+  } ],
+  "doclingSourceElements" : [ {
+    "id" : "#/texts/0",
+    "page" : 1,
+    "text" : "5",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 399.0,
+      "top" : 668.3333333333334,
+      "right" : 443.0,
+      "bottom" : 631.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/1",
+    "page" : 1,
+    "text" : "5",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 44.666666666666664,
+      "top" : 357.3333333333333,
+      "right" : 115.33333333333333,
+      "bottom" : 291.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/2",
+    "page" : 1,
+    "text" : "2",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 445.6666666666667,
+      "top" : 372.0,
+      "right" : 488.3333333333333,
+      "bottom" : 296.3333333333333
+    },
+    "confidence" : null
+  } ],
+  "sourceElements" : [ {
+    "id" : "#/texts/0",
+    "page" : 1,
+    "text" : "5",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 399.0,
+      "top" : 668.3333333333334,
+      "right" : 443.0,
+      "bottom" : 631.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/1",
+    "page" : 1,
+    "text" : "5",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 44.666666666666664,
+      "top" : 357.3333333333333,
+      "right" : 115.33333333333333,
+      "bottom" : 291.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/2",
+    "page" : 1,
+    "text" : "2",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 445.6666666666667,
+      "top" : 372.0,
+      "right" : 488.3333333333333,
+      "bottom" : 296.3333333333333
+    },
+    "confidence" : null
+  } ],
+  "imageClassifications" : [ {
+    "outcome" : "AMBIGUOUS",
+    "type" : null,
+    "indicators" : [ "IMAGE_OCR_UNAVAILABLE" ]
+  } ],
+  "ocrPages" : [ {
+    "page" : 1,
+    "width" : 612.0,
+    "height" : 792.0,
+    "rawTsv" : "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t1699\t2200\t-1\t\n",
+    "elements" : [ ],
+    "outcome" : "NO_TEXT",
+    "clockwiseRotation" : 0,
+    "originalPageBoxes" : { },
+    "words" : [ ]
+  } ],
+  "classification" : {
+    "outcome" : "AMBIGUOUS",
+    "type" : null,
+    "indicators" : [ ]
+  },
+  "processingMetrics" : {
+    "elapsedMs" : 15410,
+    "httpStatus" : 422
+  },
+  "httpStatus" : 422,
+  "response" : {
+    "error" : "DOCUMENT_TYPE_UNDETERMINED"
+  }
+}

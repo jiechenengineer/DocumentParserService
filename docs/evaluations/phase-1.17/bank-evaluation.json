@@ -1,0 +1,25 @@
+{
+  "status": "NOT_RUN_BLOCKED",
+  "population": [
+    "bank_03",
+    "bank_04",
+    "bank_05",
+    "bank_06"
+  ],
+  "verified_transaction_rows": 49,
+  "metrics": {
+    "transaction_precision": null,
+    "transaction_recall": null,
+    "transaction_f1": null,
+    "date_accuracy": null,
+    "description_accuracy": null,
+    "amount_accuracy": null,
+    "debit_credit_classification_accuracy": null,
+    "balance_accuracy": null,
+    "missing_transactions": null,
+    "extra_transactions": null,
+    "duplicate_transactions": null,
+    "denominator": null
+  },
+  "reason": "Evaluation stopped at prerequisite gate; no parser predictions were produced."
+}

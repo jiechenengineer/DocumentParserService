@@ -1,0 +1,22 @@
+{
+  "status": "BLOCKED",
+  "reason": "No previously unseen locked paystub corpus with independently prepared ground truth was available.",
+  "documents": null,
+  "employers": null,
+  "layouts": null,
+  "eligibleFields": null,
+  "correct": null,
+  "incorrect": null,
+  "incorrectlyAccepted": null,
+  "missing": null,
+  "correctAbstentions": null,
+  "incorrectAbstentions": null,
+  "accuracy": null,
+  "coverage": null,
+  "precision": null,
+  "confidenceIntervals": null,
+  "fieldResults": [],
+  "documentResults": [],
+  "supplementaryEvidence": "payslip-validation-results.json",
+  "limitations": "Previously evaluated Payslips validation data is supplementary and cannot establish independent generalization."
+}

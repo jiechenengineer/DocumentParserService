@@ -33,3 +33,6 @@ parser:
   tolerance: 0.01
   weights: [10, 25, 10, 10, 15, 30]
   diagnostics-directory: ${PARSER_DIAGNOSTICS_DIR:./diagnostics}
+  review-jdbc-url: ${REVIEW_JDBC_URL:jdbc:postgresql://localhost:5432/document_parser}
+  review-jdbc-user: ${REVIEW_JDBC_USER:document_parser}
+  review-jdbc-password: ${REVIEW_JDBC_PASSWORD:}

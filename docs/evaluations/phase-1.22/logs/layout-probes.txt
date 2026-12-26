@@ -1,0 +1,14 @@
+native 200
+raster72 200
+raster150 200
+raster300 200
+jpeg20 200
+rotate90 422
+skew4 200
+lowcontrast 200
+smallfont 200
+tightrows 200
+widecolumns 200
+tableborders 200
+smallpage 200
+multipage 200

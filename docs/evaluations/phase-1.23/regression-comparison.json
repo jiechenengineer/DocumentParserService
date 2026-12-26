@@ -1,0 +1,133 @@
+{
+  "scope": "Comparable development-exposed starter-pack references; independent metrics unavailable",
+  "phase1.20": {
+    "paystubScalar": {
+      "correct": 20,
+      "eligible": 40
+    },
+    "deductions": {
+      "matched": 13,
+      "expected": 14
+    },
+    "reconciliations": {
+      "passed": 1,
+      "total": 4
+    },
+    "bankTransactions": {
+      "matched": 49,
+      "expected": 49
+    },
+    "incorrectAcceptedScalars": 0,
+    "shouldFailRejected": {
+      "rejected": 3,
+      "total": 3
+    },
+    "independentBank": null
+  },
+  "phase1.21": {
+    "paystubScalar": {
+      "correct": 40,
+      "eligible": 40
+    },
+    "deductions": {
+      "matched": 14,
+      "expected": 14
+    },
+    "reconciliations": {
+      "passed": 4,
+      "total": 4
+    },
+    "bankTransactions": {
+      "matched": 49,
+      "expected": 49
+    },
+    "incorrectAcceptedScalars": 0,
+    "shouldFailRejected": {
+      "rejected": 3,
+      "total": 3
+    },
+    "independentBank": null
+  },
+  "phase1.22": {
+    "paystubScalar": {
+      "correct": 40,
+      "eligible": 40
+    },
+    "deductions": {
+      "matched": 14,
+      "expected": 14
+    },
+    "reconciliations": {
+      "passed": 4,
+      "total": 4
+    },
+    "bankTransactions": {
+      "matched": 49,
+      "expected": 49
+    },
+    "incorrectAcceptedScalars": 0,
+    "shouldFailRejected": {
+      "rejected": 3,
+      "total": 3
+    },
+    "independentBank": null
+  },
+  "regressions": [
+    "Synthetic ambiguous employer probe accepted a value",
+    "Two-instance review test accepted duplicate revisions in 4 of 10 trials"
+  ],
+  "independentPaystub": null,
+  "phase1.23": {
+    "paystubScalar": {
+      "correct": 40,
+      "eligible": 40
+    },
+    "deductions": {
+      "matched": 14,
+      "expected": 14
+    },
+    "reconciliations": {
+      "passed": 4,
+      "total": 4
+    },
+    "bankTransactions": {
+      "matched": 49,
+      "expected": 49
+    },
+    "incorrectAcceptedScalars": 0,
+    "shouldFailRejected": {
+      "rejected": 3,
+      "total": 3
+    },
+    "starterPackAllFields": {
+      "correct": 58,
+      "eligible": 104
+    },
+    "supplementary": {
+      "correct": 29,
+      "eligible": 89,
+      "outcomes": {
+        "PROCESSING_FAILED": 3,
+        "WITHHELD": 57,
+        "CORRECT": 29
+      },
+      "baselineCorrect": 6,
+      "scope": "Development-exposed, derived PDFs"
+    },
+    "review": {
+      "completed": 1000,
+      "doubleAcceptances": 0,
+      "staleAcceptances": 0,
+      "inconsistentStates": 0
+    },
+    "negativeProbes": {
+      "CORRECT": 17,
+      "CORRECT_ABSTENTION": 4
+    },
+    "layoutProbes": {
+      "CORRECT": 39,
+      "WITHHELD": 3
+    },
+    "independentBank": null
+  }
+}

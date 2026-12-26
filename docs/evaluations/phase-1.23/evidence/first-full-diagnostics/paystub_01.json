@@ -1,0 +1,3450 @@
+{
+  "documentId" : "c3edbb33-869d-417e-b162-bb3cac02a195",
+  "schemaVersion" : "phase-1.3",
+  "executionStartedAt" : "2026-12-26T02:42:34.388409710Z",
+  "model" : "qwen2.5:1.5b",
+  "requestedType" : null,
+  "fields" : {
+    "netPay" : {
+      "field" : "netPay",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "payFrequency" : {
+      "field" : "payFrequency",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "grossEarnings" : {
+      "field" : "grossEarnings",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "netPayYtd" : {
+      "field" : "netPayYtd",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "grossEarningsYtd" : {
+      "field" : "grossEarningsYtd",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "employerName" : {
+      "field" : "employerName",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "currencyCode" : {
+      "field" : "currencyCode",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "startDate" : {
+      "field" : "startDate",
+      "candidates" : [ {
+        "rawValue" : "03/30/2015",
+        "normalizedValue" : "2015-03-30",
+        "sourceId" : "#/local_ocr/1/3",
+        "page" : 1,
+        "sourceText" : "Now Corp Retail Period Beginning: 03/30/2015",
+        "labelSourceId" : "#/local_ocr/1/3",
+        "labelSourceText" : "Now Corp Retail Period Beginning: 03/30/2015",
+        "association" : "EXPLICIT_BOUNDED_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : null
+      } ],
+      "status" : "EXTRACTED",
+      "mappedValue" : "2015-03-30",
+      "reason" : null
+    },
+    "employerAddress" : {
+      "field" : "employerAddress",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "endDate" : {
+      "field" : "endDate",
+      "candidates" : [ {
+        "rawValue" : "04/05/2015",
+        "normalizedValue" : "2015-04-05",
+        "sourceId" : "#/local_ocr/1/4",
+        "page" : 1,
+        "sourceText" : "5800 Windward Pkwy Period Ending: 04/05/2015",
+        "labelSourceId" : "#/local_ocr/1/4",
+        "labelSourceText" : "5800 Windward Pkwy Period Ending: 04/05/2015",
+        "association" : "EXPLICIT_BOUNDED_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : null
+      } ],
+      "status" : "EXTRACTED",
+      "mappedValue" : "2015-04-05",
+      "reason" : null
+    },
+    "payDate" : {
+      "field" : "payDate",
+      "candidates" : [ {
+        "rawValue" : "Jm",
+        "normalizedValue" : null,
+        "sourceId" : "#/texts/10",
+        "page" : 1,
+        "sourceText" : "8",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "1",
+        "normalizedValue" : null,
+        "sourceId" : "#/texts/11",
+        "page" : 1,
+        "sourceText" : "1",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "6",
+        "normalizedValue" : null,
+        "sourceId" : "#/texts/2",
+        "page" : 1,
+        "sourceText" : "6",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "1",
+        "normalizedValue" : null,
+        "sourceId" : "#/texts/3",
+        "page" : 1,
+        "sourceText" : "1",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "; 1",
+        "normalizedValue" : null,
+        "sourceId" : "#/texts/4",
+        "page" : 1,
+        "sourceText" : "; 1",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "1",
+        "normalizedValue" : null,
+        "sourceId" : "#/texts/5",
+        "page" : 1,
+        "sourceText" : "1",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "8",
+        "normalizedValue" : null,
+        "sourceId" : "#/texts/7",
+        "page" : 1,
+        "sourceText" : "8",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "9",
+        "normalizedValue" : null,
+        "sourceId" : "#/texts/8",
+        "page" : 1,
+        "sourceText" : "9",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "É",
+        "normalizedValue" : null,
+        "sourceId" : "#/texts/9",
+        "page" : 1,
+        "sourceText" : "É",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "8",
+        "normalizedValue" : null,
+        "sourceId" : "#/texts/10",
+        "page" : 1,
+        "sourceText" : "8",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "1",
+        "normalizedValue" : null,
+        "sourceId" : "#/texts/11",
+        "page" : 1,
+        "sourceText" : "1",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "1 1 1",
+        "normalizedValue" : null,
+        "sourceId" : "#/texts/12",
+        "page" : 1,
+        "sourceText" : "1 1 1",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      } ],
+      "status" : "UNSUPPORTED",
+      "mappedValue" : null,
+      "reason" : "NO_SUPPORTED_CANDIDATE"
+    },
+    "employeeName" : {
+      "field" : "employeeName",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    }
+  },
+  "stageAttempts" : [ {
+    "outcome" : "SUCCESS",
+    "elapsedMs" : 10027,
+    "attempt" : 1,
+    "stage" : "DOCLING"
+  }, {
+    "outcome" : "SUCCESS",
+    "elapsedMs" : 1053,
+    "attempt" : 1,
+    "stage" : "OCR_PAGE_1"
+  }, {
+    "outcome" : "SUCCESS",
+    "elapsedMs" : 5005,
+    "attempt" : 1,
+    "stage" : "MODEL"
+  } ],
+  "doclingSourceElements" : [ {
+    "id" : "#/texts/0",
+    "page" : 1,
+    "text" : "Jm",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 114.66666666666667,
+      "top" : 666.0,
+      "right" : 197.33333333333331,
+      "bottom" : 551.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/1",
+    "page" : 1,
+    "text" : "1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 115.33333333333333,
+      "top" : 556.0,
+      "right" : 149.33333333333334,
+      "bottom" : 457.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/2",
+    "page" : 1,
+    "text" : "6",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 184.0,
+      "top" : 222.66666666666663,
+      "right" : 200.0,
+      "bottom" : 198.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/3",
+    "page" : 1,
+    "text" : "1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 182.33333333333331,
+      "top" : 186.66666666666663,
+      "right" : 202.66666666666669,
+      "bottom" : 117.33333333333337
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/4",
+    "page" : 1,
+    "text" : "; 1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 245.33333333333334,
+      "top" : 620.0,
+      "right" : 298.66666666666663,
+      "bottom" : 506.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/5",
+    "page" : 1,
+    "text" : "1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 246.33333333333334,
+      "top" : 165.66666666666663,
+      "right" : 259.0,
+      "bottom" : 125.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/6",
+    "page" : 1,
+    "text" : "|",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 262.33333333333337,
+      "top" : 211.66666666666663,
+      "right" : 277.0,
+      "bottom" : 79.66666666666663
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/7",
+    "page" : 1,
+    "text" : "8",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 293.66666666666663,
+      "top" : 164.33333333333337,
+      "right" : 305.66666666666663,
+      "bottom" : 148.33333333333337
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/8",
+    "page" : 1,
+    "text" : "9",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 332.0,
+      "top" : 398.0,
+      "right" : 342.6666666666667,
+      "bottom" : 384.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/9",
+    "page" : 1,
+    "text" : "É",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 330.33333333333337,
+      "top" : 294.3333333333333,
+      "right" : 342.3333333333333,
+      "bottom" : 266.33333333333337
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/10",
+    "page" : 1,
+    "text" : "8",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 379.3333333333333,
+      "top" : 416.6666666666667,
+      "right" : 388.0,
+      "bottom" : 404.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/11",
+    "page" : 1,
+    "text" : "1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 444.0,
+      "top" : 680.0,
+      "right" : 457.0,
+      "bottom" : 619.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/12",
+    "page" : 1,
+    "text" : "1 1 1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 430.3333333333333,
+      "top" : 558.0,
+      "right" : 455.6666666666667,
+      "bottom" : 461.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/13",
+    "page" : 1,
+    "text" : "2",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 463.3333333333333,
+      "top" : 130.0,
+      "right" : 474.0,
+      "bottom" : 116.66666666666663
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/14",
+    "page" : 1,
+    "text" : ";",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 499.6666666666667,
+      "top" : 333.6666666666667,
+      "right" : 508.3333333333333,
+      "bottom" : 299.6666666666667
+    },
+    "confidence" : null
+  } ],
+  "sourceElements" : [ {
+    "id" : "#/texts/0",
+    "page" : 1,
+    "text" : "Jm",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 114.66666666666667,
+      "top" : 666.0,
+      "right" : 197.33333333333331,
+      "bottom" : 551.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/1",
+    "page" : 1,
+    "text" : "1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 115.33333333333333,
+      "top" : 556.0,
+      "right" : 149.33333333333334,
+      "bottom" : 457.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/2",
+    "page" : 1,
+    "text" : "6",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 184.0,
+      "top" : 222.66666666666663,
+      "right" : 200.0,
+      "bottom" : 198.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/3",
+    "page" : 1,
+    "text" : "1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 182.33333333333331,
+      "top" : 186.66666666666663,
+      "right" : 202.66666666666669,
+      "bottom" : 117.33333333333337
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/4",
+    "page" : 1,
+    "text" : "; 1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 245.33333333333334,
+      "top" : 620.0,
+      "right" : 298.66666666666663,
+      "bottom" : 506.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/5",
+    "page" : 1,
+    "text" : "1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 246.33333333333334,
+      "top" : 165.66666666666663,
+      "right" : 259.0,
+      "bottom" : 125.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/6",
+    "page" : 1,
+    "text" : "|",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 262.33333333333337,
+      "top" : 211.66666666666663,
+      "right" : 277.0,
+      "bottom" : 79.66666666666663
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/7",
+    "page" : 1,
+    "text" : "8",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 293.66666666666663,
+      "top" : 164.33333333333337,
+      "right" : 305.66666666666663,
+      "bottom" : 148.33333333333337
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/8",
+    "page" : 1,
+    "text" : "9",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 332.0,
+      "top" : 398.0,
+      "right" : 342.6666666666667,
+      "bottom" : 384.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/9",
+    "page" : 1,
+    "text" : "É",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 330.33333333333337,
+      "top" : 294.3333333333333,
+      "right" : 342.3333333333333,
+      "bottom" : 266.33333333333337
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/10",
+    "page" : 1,
+    "text" : "8",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 379.3333333333333,
+      "top" : 416.6666666666667,
+      "right" : 388.0,
+      "bottom" : 404.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/11",
+    "page" : 1,
+    "text" : "1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 444.0,
+      "top" : 680.0,
+      "right" : 457.0,
+      "bottom" : 619.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/12",
+    "page" : 1,
+    "text" : "1 1 1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 430.3333333333333,
+      "top" : 558.0,
+      "right" : 455.6666666666667,
+      "bottom" : 461.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/13",
+    "page" : 1,
+    "text" : "2",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 463.3333333333333,
+      "top" : 130.0,
+      "right" : 474.0,
+      "bottom" : 116.66666666666663
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/14",
+    "page" : 1,
+    "text" : ";",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 499.6666666666667,
+      "top" : 333.6666666666667,
+      "right" : 508.3333333333333,
+      "bottom" : 299.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/local_ocr/1/0",
+    "page" : 1,
+    "text" : "co. FILE DEPT. CLOCK CHK.NO.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 118.44,
+      "top" : 119.59034726309594,
+      "right" : 348.84,
+      "bottom" : 132.19776339022954
+    },
+    "confidence" : 64.429207
+  }, {
+    "id" : "#/local_ocr/1/1",
+    "page" : 1,
+    "text" : "Earnings Statement",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 461.52,
+      "top" : 122.83225426721602,
+      "right" : 657.36,
+      "bottom" : 144.0847557386698
+    },
+    "confidence" : 96.304024
+  }, {
+    "id" : "#/local_ocr/1/2",
+    "page" : 1,
+    "text" : "VK4 401080 10068 0000090013",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 118.44,
+      "top" : 133.63861094761626,
+      "right" : 356.04,
+      "bottom" : 141.20306062389642
+    },
+    "confidence" : 78.288025
+  }, {
+    "id" : "#/local_ocr/1/3",
+    "page" : 1,
+    "text" : "Now Corp Retail Period Beginning: 03/30/2015",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 118.08,
+      "top" : 149.48793407886993,
+      "right" : 631.44,
+      "bottom" : 163.53619776339022
+    },
+    "confidence" : 46.041756
+  }, {
+    "id" : "#/local_ocr/1/4",
+    "page" : 1,
+    "text" : "5800 Windward Pkwy Period Ending: 04/05/2015",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 118.44,
+      "top" : 164.97704532077694,
+      "right" : 631.44,
+      "bottom" : 182.2672160094173
+    },
+    "confidence" : 96.174828
+  }, {
+    "id" : "#/local_ocr/1/5",
+    "page" : 1,
+    "text" : "Pay Date: 04/10/201",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 463.32,
+      "top" : 180.46615656268392,
+      "right" : 624.24,
+      "bottom" : 189.1112419070041
+    },
+    "confidence" : 92.756371
+  }, {
+    "id" : "#/local_ocr/1/6",
+    "page" : 1,
+    "text" : "Alpharetta, GA 30005 ay Date (10/2015",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 118.08,
+      "top" : 180.46615656268392,
+      "right" : 631.44,
+      "bottom" : 200.99823425544437
+    },
+    "confidence" : 34.901665
+  }, {
+    "id" : "#/local_ocr/1/7",
+    "page" : 1,
+    "text" : "Taxable Marital Status: Single AMIS SMITH",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 81.0,
+      "top" : 248.18599175985875,
+      "right" : 557.64,
+      "bottom" : 260.072984108299
+    },
+    "confidence" : 95.691833
+  }, {
+    "id" : "#/local_ocr/1/8",
+    "page" : 1,
+    "text" : "Exemptions/ Allowances: 23423 FOGHORN DR",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 81.36,
+      "top" : 262.2342554443791,
+      "right" : 611.28,
+      "bottom" : 289.6103590347263
+    },
+    "confidence" : 0.0
+  }, {
+    "id" : "#/local_ocr/1/9",
+    "page" : 1,
+    "text" : "Federal: 00 ASHLAND, IA 41132",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 103.68,
+      "top" : 285.6480282519129,
+      "right" : 617.4,
+      "bottom" : 304.0188346085933
+    },
+    "confidence" : 63.678745
+  }, {
+    "id" : "#/local_ocr/1/10",
+    "page" : 1,
+    "text" : "Earnings Rate Hours This Period Year to Date Important Notes",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 34.92,
+      "top" : 329.9540906415539,
+      "right" : 563.04,
+      "bottom" : 345.44320188346086
+    },
+    "confidence" : 0.0
+  }, {
+    "id" : "#/local_ocr/1/11",
+    "page" : 1,
+    "text" : "Regular 14.9000 40.00 596.00 Sample Check",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 34.92,
+      "top" : 350.84638022366096,
+      "right" : 537.84,
+      "bottom" : 364.8946439081813
+    },
+    "confidence" : 96.374313
+  }, {
+    "id" : "#/local_ocr/1/12",
+    "page" : 1,
+    "text" : "Overtime 22.3500 5.00 111.75",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 34.92,
+      "top" : 364.8946439081813,
+      "right" : 331.92,
+      "bottom" : 378.5826957033549
+    },
+    "confidence" : 95.484863
+  }, {
+    "id" : "#/local_ocr/1/13",
+    "page" : 1,
+    "text" : "Gross Pay $ 707.75 -00",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 118.44,
+      "top" : 380.3837551500883,
+      "right" : 415.44,
+      "bottom" : 391.91053560918186
+    },
+    "confidence" : 95.57785
+  }, {
+    "id" : "#/local_ocr/1/14",
+    "page" : 1,
+    "text" : "Deductions Statutory",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 34.92,
+      "top" : 403.0771041789288,
+      "right" : 167.76,
+      "bottom" : 414.96409652736907
+    },
+    "confidence" : 75.790543
+  }, {
+    "id" : "#/local_ocr/1/15",
+    "page" : 1,
+    "text" : "Federal Withholding Tax 90.66 - .",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 118.44,
+      "top" : 422.5285462036492,
+      "right" : 526.32,
+      "bottom" : 433.69511477339614
+    },
+    "confidence" : 92.720467
+  }, {
+    "id" : "#/local_ocr/1/16",
+    "page" : 1,
+    "text" : "Social Security Tax 43.88 - Other Benefits and",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 118.8,
+      "top" : 432.6144791053561,
+      "right" : 556.56,
+      "bottom" : 447.74337845791644
+    },
+    "confidence" : 83.868401
+  }, {
+    "id" : "#/local_ocr/1/17",
+    "page" : 1,
+    "text" : "Medicare Tax 10.26 - Information This Period Year to Date",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 118.44,
+      "top" : 444.861683343143,
+      "right" : 758.52,
+      "bottom" : 458.90994702766335
+    },
+    "confidence" : 92.221985
+  }, {
+    "id" : "#/local_ocr/1/18",
+    "page" : 1,
+    "text" : "IA Withholding Tax 30.19 -",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 118.44,
+      "top" : 464.6733372572101,
+      "right" : 341.64,
+      "bottom" : 475.1194820482637
+    },
+    "confidence" : 93.230049
+  }, {
+    "id" : "#/local_ocr/1/19",
+    "page" : 1,
+    "text" : "Others",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 118.44,
+      "top" : 478.72160094173046,
+      "right" : 152.28,
+      "bottom" : 486.6462625073573
+    },
+    "confidence" : 96.491913
+  }, {
+    "id" : "#/local_ocr/1/20",
+    "page" : 1,
+    "text" : "Net Pay $ 532.76",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 118.44,
+      "top" : 500.69452619187757,
+      "right" : 331.92,
+      "bottom" : 512.2213066509712
+    },
+    "confidence" : 89.924927
+  } ],
+  "imageClassifications" : [ {
+    "outcome" : "SUPPORTED",
+    "type" : "PAYSTUB",
+    "indicators" : [ "IMAGE_PAY_TITLE", "IMAGE_PAY_PERIOD_STRUCTURE", "IMAGE_EARNINGS_STRUCTURE" ]
+  } ],
+  "ocrPages" : [ {
+    "page" : 1,
+    "width" : 792.0,
+    "height" : 612.0,
+    "rawTsv" : "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t2200\t1699\t-1\t\n2\t1\t1\t0\t0\t0\t329\t332\t640\t35\t-1\t\n3\t1\t1\t1\t0\t0\t329\t332\t640\t35\t-1\t\n4\t1\t1\t1\t1\t0\t329\t332\t640\t35\t-1\t\n5\t1\t1\t1\t1\t1\t329\t332\t46\t35\t64.429207\tco.\n5\t1\t1\t1\t1\t2\t459\t336\t59\t20\t96.146805\tFILE\n5\t1\t1\t1\t1\t3\t588\t336\t78\t20\t95.404335\tDEPT.\n5\t1\t1\t1\t1\t4\t717\t336\t97\t20\t92.605347\tCLOCK\n5\t1\t1\t1\t1\t5\t847\t336\t122\t20\t90.501450\tCHK.NO.\n2\t1\t2\t0\t0\t0\t1282\t341\t544\t59\t-1\t\n3\t1\t2\t1\t0\t0\t1282\t341\t544\t59\t-1\t\n4\t1\t2\t1\t1\t0\t1282\t341\t544\t59\t-1\t\n5\t1\t2\t1\t1\t1\t1282\t341\t248\t59\t96.410233\tEarnings\n5\t1\t2\t1\t1\t2\t1552\t341\t274\t46\t96.304024\tStatement\n2\t1\t3\t0\t0\t0\t96\t958\t2019\t5\t-1\t\n3\t1\t3\t1\t0\t0\t96\t958\t2019\t5\t-1\t\n4\t1\t3\t1\t1\t0\t96\t958\t2019\t5\t-1\t\n5\t1\t3\t1\t1\t1\t96\t958\t2019\t5\t95.000000\t \n2\t1\t4\t0\t0\t0\t329\t1052\t828\t1\t-1\t\n3\t1\t4\t1\t0\t0\t329\t1052\t828\t1\t-1\t\n4\t1\t4\t1\t1\t0\t329\t1052\t828\t1\t-1\t\n5\t1\t4\t1\t1\t1\t329\t1052\t828\t1\t95.000000\t \n2\t1\t5\t0\t0\t0\t96\t1158\t1087\t1\t-1\t\n3\t1\t5\t1\t0\t0\t96\t1158\t1087\t1\t-1\t\n4\t1\t5\t1\t1\t0\t96\t1158\t1087\t1\t-1\t\n5\t1\t5\t1\t1\t1\t96\t1158\t1087\t1\t95.000000\t \n2\t1\t6\t0\t0\t0\t1286\t1274\t829\t2\t-1\t\n3\t1\t6\t1\t0\t0\t1286\t1274\t829\t2\t-1\t\n4\t1\t6\t1\t1\t0\t1286\t1274\t829\t2\t-1\t\n5\t1\t6\t1\t1\t1\t1286\t1274\t829\t2\t95.000000\t \n2\t1\t7\t0\t0\t0\t97\t371\t2010\t980\t-1\t\n3\t1\t7\t1\t0\t0\t97\t371\t2010\t980\t-1\t\n4\t1\t7\t1\t1\t0\t329\t371\t660\t21\t-1\t\n5\t1\t7\t1\t1\t1\t329\t371\t55\t20\t92.529190\tVK4\n5\t1\t7\t1\t1\t2\t458\t371\t86\t20\t78.288025\t401080\n5\t1\t7\t1\t1\t3\t592\t371\t66\t20\t78.288025\t10068\n5\t1\t7\t1\t1\t4\t846\t371\t143\t21\t96.415474\t0000090013\n4\t1\t7\t1\t2\t0\t328\t415\t1426\t39\t-1\t\n5\t1\t7\t1\t2\t1\t328\t416\t82\t30\t96.713203\tNow\n5\t1\t7\t1\t2\t2\t424\t416\t84\t38\t96.707214\tCorp\n5\t1\t7\t1\t2\t3\t521\t415\t100\t30\t96.569504\tRetail\n5\t1\t7\t1\t2\t4\t1288\t415\t91\t25\t96.902153\tPeriod\n5\t1\t7\t1\t2\t5\t1390\t415\t155\t33\t95.381744\tBeginning:\n5\t1\t7\t1\t2\t6\t1593\t415\t161\t25\t46.041756\t03/30/2015\n4\t1\t7\t1\t3\t0\t329\t458\t1425\t48\t-1\t\n5\t1\t7\t1\t3\t1\t329\t468\t84\t29\t96.830284\t5800\n5\t1\t7\t1\t3\t2\t426\t467\t181\t30\t96.235382\tWindward\n5\t1\t7\t1\t3\t3\t620\t467\t95\t39\t96.611137\tPkwy\n5\t1\t7\t1\t3\t4\t1288\t458\t91\t25\t96.174828\tPeriod\n5\t1\t7\t1\t3\t5\t1390\t458\t110\t32\t96.485466\tEnding:\n5\t1\t7\t1\t3\t6\t1593\t458\t161\t25\t96.608917\t04/05/2015\n4\t1\t7\t1\t4\t0\t1287\t501\t447\t24\t-1\t\n5\t1\t7\t1\t4\t1\t1287\t501\t19\t24\t96.988960\tPay\n5\t1\t7\t1\t4\t2\t1350\t501\t74\t24\t96.904846\tDate:\n5\t1\t7\t1\t4\t3\t1593\t501\t141\t24\t92.756371\t04/10/201\n4\t1\t7\t1\t5\t0\t328\t501\t1426\t57\t-1\t\n5\t1\t7\t1\t5\t1\t328\t519\t192\t39\t96.359207\tAlpharetta,\n5\t1\t7\t1\t5\t2\t555\t519\t60\t30\t84.481133\tGA\n5\t1\t7\t1\t5\t3\t650\t519\t102\t30\t84.481133\t30005\n5\t1\t7\t1\t5\t4\t1307\t508\t32\t25\t96.650764\tay\n5\t1\t7\t1\t5\t5\t1376\t508\t40\t18\t95.777100\tDate\n5\t1\t7\t1\t5\t6\t1629\t501\t125\t25\t34.901665\t(10/2015\n4\t1\t7\t1\t6\t0\t225\t689\t1324\t33\t-1\t\n5\t1\t7\t1\t6\t1\t225\t690\t114\t25\t96.432343\tTaxable\n5\t1\t7\t1\t6\t2\t351\t689\t103\t25\t96.921844\tMarital\n5\t1\t7\t1\t6\t3\t466\t690\t93\t25\t96.844719\tStatus:\n5\t1\t7\t1\t6\t4\t640\t690\t90\t32\t95.880371\tSingle\n5\t1\t7\t1\t6\t5\t1286\t690\t110\t30\t95.691833\tAMIS\n5\t1\t7\t1\t6\t6\t1411\t690\t138\t30\t96.637398\tSMITH\n4\t1\t7\t1\t7\t0\t226\t728\t1472\t76\t-1\t\n5\t1\t7\t1\t7\t1\t226\t732\t180\t68\t0.000000\tExemptions/\n5\t1\t7\t1\t7\t2\t411\t728\t172\t76\t0.000000\tAllowances:\n5\t1\t7\t1\t7\t3\t1286\t742\t105\t29\t95.459709\t23423\n5\t1\t7\t1\t7\t4\t1405\t742\t221\t30\t96.077881\tFOGHORN\n5\t1\t7\t1\t7\t5\t1639\t742\t59\t29\t96.403824\tDR\n4\t1\t7\t1\t8\t0\t288\t793\t1427\t51\t-1\t\n5\t1\t7\t1\t8\t1\t288\t819\t114\t25\t96.867859\tFederal:\n5\t1\t7\t1\t8\t2\t417\t819\t34\t25\t93.052505\t00\n5\t1\t7\t1\t8\t3\t1286\t793\t221\t35\t95.057755\tASHLAND,\n5\t1\t7\t1\t8\t4\t1530\t794\t45\t29\t63.678745\tIA\n5\t1\t7\t1\t8\t5\t1610\t793\t105\t30\t63.678745\t41132\n4\t1\t7\t1\t9\t0\t97\t916\t1467\t43\t-1\t\n5\t1\t7\t1\t9\t1\t97\t916\t137\t43\t96.310928\tEarnings\n5\t1\t7\t1\t9\t2\t403\t916\t69\t43\t96.993217\tRate\n5\t1\t7\t1\t9\t3\t604\t922\t94\t24\t59.616222\tHours\n5\t1\t7\t1\t9\t4\t744\t921\t66\t25\t0.000000\tThis\n5\t1\t7\t1\t9\t5\t822\t921\t98\t25\t0.000000\tPeriod\n5\t1\t7\t1\t9\t6\t989\t922\t70\t24\t57.302467\tYear\n5\t1\t7\t1\t9\t7\t1073\t925\t28\t21\t96.992096\tto\n5\t1\t7\t1\t9\t8\t1112\t922\t69\t24\t96.656319\tDate\n5\t1\t7\t1\t9\t9\t1286\t920\t173\t35\t96.572342\tImportant\n5\t1\t7\t1\t9\t10\t1472\t920\t92\t27\t96.732773\tNotes\n4\t1\t7\t1\t10\t0\t97\t974\t1397\t39\t-1\t\n5\t1\t7\t1\t10\t1\t97\t974\t101\t39\t96.551910\tRegular\n5\t1\t7\t1\t10\t2\t407\t983\t100\t16\t96.374313\t14.9000\n5\t1\t7\t1\t10\t3\t643\t983\t71\t16\t96.832069\t40.00\n5\t1\t7\t1\t10\t4\t836\t983\t86\t16\t96.448006\t596.00\n5\t1\t7\t1\t10\t5\t1288\t978\t105\t33\t96.856026\tSample\n5\t1\t7\t1\t10\t6\t1404\t978\t90\t26\t96.399971\tCheck\n4\t1\t7\t1\t11\t0\t97\t1013\t825\t38\t-1\t\n5\t1\t7\t1\t11\t1\t97\t1013\t120\t38\t96.590416\tOvertime\n5\t1\t7\t1\t11\t2\t406\t1022\t101\t16\t96.346031\t22.3500\n5\t1\t7\t1\t11\t3\t659\t1022\t55\t16\t96.233414\t5.00\n5\t1\t7\t1\t11\t4\t837\t1022\t85\t16\t95.484863\t111.75\n4\t1\t7\t1\t12\t0\t329\t1056\t825\t32\t-1\t\n5\t1\t7\t1\t12\t1\t329\t1058\t80\t23\t96.764992\tGross\n5\t1\t7\t1\t12\t2\t418\t1058\t51\t30\t96.764992\tPay\n5\t1\t7\t1\t12\t3\t705\t1056\t11\t20\t92.840286\t$\n5\t1\t7\t1\t12\t4\t836\t1058\t86\t17\t95.577850\t707.75\n5\t1\t7\t1\t12\t5\t1117\t1058\t37\t16\t69.548553\t-00\n4\t1\t7\t1\t13\t0\t97\t1119\t369\t33\t-1\t\n5\t1\t7\t1\t13\t1\t97\t1119\t169\t25\t95.209900\tDeductions\n5\t1\t7\t1\t13\t2\t323\t1119\t143\t33\t75.790543\tStatutory\n4\t1\t7\t1\t14\t0\t329\t1173\t1133\t31\t-1\t\n5\t1\t7\t1\t14\t1\t329\t1174\t95\t22\t96.224045\tFederal\n5\t1\t7\t1\t14\t2\t434\t1173\t162\t30\t96.662025\tWithholding\n5\t1\t7\t1\t14\t3\t606\t1174\t48\t22\t96.565926\tTax\n5\t1\t7\t1\t14\t4\t850\t1178\t72\t17\t92.720467\t90.66\n5\t1\t7\t1\t14\t5\t942\t1188\t7\t1\t92.102859\t-\n5\t1\t7\t1\t14\t6\t1458\t1201\t4\t3\t13.108788\t.\n4\t1\t7\t1\t15\t0\t330\t1201\t1518\t42\t-1\t\n5\t1\t7\t1\t15\t1\t330\t1212\t78\t23\t96.746864\tSocial\n5\t1\t7\t1\t15\t2\t419\t1212\t105\t30\t96.820892\tSecurity\n5\t1\t7\t1\t15\t3\t534\t1213\t48\t22\t96.923874\tTax\n5\t1\t7\t1\t15\t4\t850\t1217\t71\t16\t83.868401\t43.88\n5\t1\t7\t1\t15\t5\t942\t1226\t7\t2\t83.868401\t-\n5\t1\t7\t1\t15\t6\t1287\t1201\t78\t22\t96.407158\tOther\n5\t1\t7\t1\t15\t7\t1378\t1201\t109\t42\t96.945412\tBenefits\n5\t1\t7\t1\t15\t8\t1497\t1201\t49\t22\t96.867836\tand\n4\t1\t7\t1\t16\t0\t329\t1235\t1778\t39\t-1\t\n5\t1\t7\t1\t16\t1\t329\t1251\t121\t23\t96.373146\tMedicare\n5\t1\t7\t1\t16\t2\t459\t1251\t49\t22\t95.887115\tTax\n5\t1\t7\t1\t16\t3\t852\t1256\t69\t16\t92.221985\t10.26\n5\t1\t7\t1\t16\t4\t942\t1265\t7\t2\t91.624977\t-\n5\t1\t7\t1\t16\t5\t1287\t1235\t165\t39\t93.501961\tInformation\n5\t1\t7\t1\t16\t6\t1725\t1240\t60\t22\t96.288170\tThis\n5\t1\t7\t1\t16\t7\t1795\t1240\t88\t22\t87.523514\tPeriod\n5\t1\t7\t1\t16\t8\t1933\t1240\t64\t22\t87.523514\tYear\n5\t1\t7\t1\t16\t9\t2009\t1244\t25\t18\t96.902565\tto\n5\t1\t7\t1\t16\t10\t2044\t1240\t63\t22\t96.658859\tDate\n4\t1\t7\t1\t17\t0\t329\t1290\t620\t29\t-1\t\n5\t1\t7\t1\t17\t1\t329\t1290\t33\t22\t92.531006\tIA\n5\t1\t7\t1\t17\t2\t371\t1290\t162\t29\t96.076759\tWithholding\n5\t1\t7\t1\t17\t3\t543\t1290\t48\t22\t96.781677\tTax\n5\t1\t7\t1\t17\t4\t850\t1295\t71\t16\t93.230049\t30.19\n5\t1\t7\t1\t17\t5\t942\t1304\t7\t2\t90.737000\t-\n4\t1\t7\t1\t18\t0\t329\t1329\t94\t22\t-1\t\n5\t1\t7\t1\t18\t1\t329\t1329\t94\t22\t96.491913\tOthers\n2\t1\t8\t0\t0\t0\t329\t1390\t593\t32\t-1\t\n3\t1\t8\t1\t0\t0\t329\t1390\t593\t32\t-1\t\n4\t1\t8\t1\t1\t0\t329\t1390\t593\t32\t-1\t\n5\t1\t8\t1\t1\t1\t329\t1392\t46\t23\t96.686218\tNet\n5\t1\t8\t1\t1\t2\t386\t1392\t50\t30\t96.367516\tPay\n5\t1\t8\t1\t1\t3\t705\t1390\t11\t19\t87.446243\t$\n5\t1\t8\t1\t1\t4\t836\t1392\t86\t16\t89.924927\t532.76\n2\t1\t9\t0\t0\t0\t329\t1427\t854\t2\t-1\t\n3\t1\t9\t1\t0\t0\t329\t1427\t854\t2\t-1\t\n4\t1\t9\t1\t1\t0\t329\t1427\t854\t2\t-1\t\n5\t1\t9\t1\t1\t1\t329\t1427\t854\t2\t95.000000\t \n",
+    "elements" : [ {
+      "id" : "#/local_ocr/1/0",
+      "page" : 1,
+      "text" : "co. FILE DEPT. CLOCK CHK.NO.",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 118.44,
+        "top" : 119.59034726309594,
+        "right" : 348.84,
+        "bottom" : 132.19776339022954
+      },
+      "confidence" : 64.429207
+    }, {
+      "id" : "#/local_ocr/1/1",
+      "page" : 1,
+      "text" : "Earnings Statement",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 461.52,
+        "top" : 122.83225426721602,
+        "right" : 657.36,
+        "bottom" : 144.0847557386698
+      },
+      "confidence" : 96.304024
+    }, {
+      "id" : "#/local_ocr/1/2",
+      "page" : 1,
+      "text" : "VK4 401080 10068 0000090013",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 118.44,
+        "top" : 133.63861094761626,
+        "right" : 356.04,
+        "bottom" : 141.20306062389642
+      },
+      "confidence" : 78.288025
+    }, {
+      "id" : "#/local_ocr/1/3",
+      "page" : 1,
+      "text" : "Now Corp Retail Period Beginning: 03/30/2015",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 118.08,
+        "top" : 149.48793407886993,
+        "right" : 631.44,
+        "bottom" : 163.53619776339022
+      },
+      "confidence" : 46.041756
+    }, {
+      "id" : "#/local_ocr/1/4",
+      "page" : 1,
+      "text" : "5800 Windward Pkwy Period Ending: 04/05/2015",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 118.44,
+        "top" : 164.97704532077694,
+        "right" : 631.44,
+        "bottom" : 182.2672160094173
+      },
+      "confidence" : 96.174828
+    }, {
+      "id" : "#/local_ocr/1/5",
+      "page" : 1,
+      "text" : "Pay Date: 04/10/201",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 463.32,
+        "top" : 180.46615656268392,
+        "right" : 624.24,
+        "bottom" : 189.1112419070041
+      },
+      "confidence" : 92.756371
+    }, {
+      "id" : "#/local_ocr/1/6",
+      "page" : 1,
+      "text" : "Alpharetta, GA 30005 ay Date (10/2015",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 118.08,
+        "top" : 180.46615656268392,
+        "right" : 631.44,
+        "bottom" : 200.99823425544437
+      },
+      "confidence" : 34.901665
+    }, {
+      "id" : "#/local_ocr/1/7",
+      "page" : 1,
+      "text" : "Taxable Marital Status: Single AMIS SMITH",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 81.0,
+        "top" : 248.18599175985875,
+        "right" : 557.64,
+        "bottom" : 260.072984108299
+      },
+      "confidence" : 95.691833
+    }, {
+      "id" : "#/local_ocr/1/8",
+      "page" : 1,
+      "text" : "Exemptions/ Allowances: 23423 FOGHORN DR",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 81.36,
+        "top" : 262.2342554443791,
+        "right" : 611.28,
+        "bottom" : 289.6103590347263
+      },
+      "confidence" : 0.0
+    }, {
+      "id" : "#/local_ocr/1/9",
+      "page" : 1,
+      "text" : "Federal: 00 ASHLAND, IA 41132",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 103.68,
+        "top" : 285.6480282519129,
+        "right" : 617.4,
+        "bottom" : 304.0188346085933
+      },
+      "confidence" : 63.678745
+    }, {
+      "id" : "#/local_ocr/1/10",
+      "page" : 1,
+      "text" : "Earnings Rate Hours This Period Year to Date Important Notes",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 34.92,
+        "top" : 329.9540906415539,
+        "right" : 563.04,
+        "bottom" : 345.44320188346086
+      },
+      "confidence" : 0.0
+    }, {
+      "id" : "#/local_ocr/1/11",
+      "page" : 1,
+      "text" : "Regular 14.9000 40.00 596.00 Sample Check",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 34.92,
+        "top" : 350.84638022366096,
+        "right" : 537.84,
+        "bottom" : 364.8946439081813
+      },
+      "confidence" : 96.374313
+    }, {
+      "id" : "#/local_ocr/1/12",
+      "page" : 1,
+      "text" : "Overtime 22.3500 5.00 111.75",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 34.92,
+        "top" : 364.8946439081813,
+        "right" : 331.92,
+        "bottom" : 378.5826957033549
+      },
+      "confidence" : 95.484863
+    }, {
+      "id" : "#/local_ocr/1/13",
+      "page" : 1,
+      "text" : "Gross Pay $ 707.75 -00",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 118.44,
+        "top" : 380.3837551500883,
+        "right" : 415.44,
+        "bottom" : 391.91053560918186
+      },
+      "confidence" : 95.57785
+    }, {
+      "id" : "#/local_ocr/1/14",
+      "page" : 1,
+      "text" : "Deductions Statutory",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 34.92,
+        "top" : 403.0771041789288,
+        "right" : 167.76,
+        "bottom" : 414.96409652736907
+      },
+      "confidence" : 75.790543
+    }, {
+      "id" : "#/local_ocr/1/15",
+      "page" : 1,
+      "text" : "Federal Withholding Tax 90.66 - .",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 118.44,
+        "top" : 422.5285462036492,
+        "right" : 526.32,
+        "bottom" : 433.69511477339614
+      },
+      "confidence" : 92.720467
+    }, {
+      "id" : "#/local_ocr/1/16",
+      "page" : 1,
+      "text" : "Social Security Tax 43.88 - Other Benefits and",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 118.8,
+        "top" : 432.6144791053561,
+        "right" : 556.56,
+        "bottom" : 447.74337845791644
+      },
+      "confidence" : 83.868401
+    }, {
+      "id" : "#/local_ocr/1/17",
+      "page" : 1,
+      "text" : "Medicare Tax 10.26 - Information This Period Year to Date",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 118.44,
+        "top" : 444.861683343143,
+        "right" : 758.52,
+        "bottom" : 458.90994702766335
+      },
+      "confidence" : 92.221985
+    }, {
+      "id" : "#/local_ocr/1/18",
+      "page" : 1,
+      "text" : "IA Withholding Tax 30.19 -",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 118.44,
+        "top" : 464.6733372572101,
+        "right" : 341.64,
+        "bottom" : 475.1194820482637
+      },
+      "confidence" : 93.230049
+    }, {
+      "id" : "#/local_ocr/1/19",
+      "page" : 1,
+      "text" : "Others",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 118.44,
+        "top" : 478.72160094173046,
+        "right" : 152.28,
+        "bottom" : 486.6462625073573
+      },
+      "confidence" : 96.491913
+    }, {
+      "id" : "#/local_ocr/1/20",
+      "page" : 1,
+      "text" : "Net Pay $ 532.76",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 118.44,
+        "top" : 500.69452619187757,
+        "right" : 331.92,
+        "bottom" : 512.2213066509712
+      },
+      "confidence" : 89.924927
+    } ],
+    "outcome" : "READ",
+    "clockwiseRotation" : 90,
+    "originalPageBoxes" : {
+      "#/local_ocr/1/20" : {
+        "left" : 500.69452619187757,
+        "top" : 460.08,
+        "right" : 512.2213066509712,
+        "bottom" : 673.56
+      },
+      "#/local_ocr/1/10" : {
+        "left" : 329.9540906415539,
+        "top" : 228.96000000000004,
+        "right" : 345.44320188346086,
+        "bottom" : 757.08
+      },
+      "#/local_ocr/1/0" : {
+        "left" : 119.59034726309594,
+        "top" : 443.16,
+        "right" : 132.19776339022954,
+        "bottom" : 673.56
+      },
+      "#/local_ocr/1/1" : {
+        "left" : 122.83225426721602,
+        "top" : 134.64,
+        "right" : 144.0847557386698,
+        "bottom" : 330.48
+      },
+      "#/local_ocr/1/2" : {
+        "left" : 133.63861094761626,
+        "top" : 435.96,
+        "right" : 141.20306062389642,
+        "bottom" : 673.56
+      },
+      "#/local_ocr/1/3" : {
+        "left" : 149.48793407886993,
+        "top" : 160.55999999999995,
+        "right" : 163.53619776339022,
+        "bottom" : 673.92
+      },
+      "#/local_ocr/1/4" : {
+        "left" : 164.97704532077694,
+        "top" : 160.55999999999995,
+        "right" : 182.2672160094173,
+        "bottom" : 673.56
+      },
+      "#/local_ocr/1/5" : {
+        "left" : 180.46615656268392,
+        "top" : 167.76,
+        "right" : 189.1112419070041,
+        "bottom" : 328.68
+      },
+      "#/local_ocr/1/6" : {
+        "left" : 180.46615656268392,
+        "top" : 160.55999999999995,
+        "right" : 200.99823425544437,
+        "bottom" : 673.92
+      },
+      "#/local_ocr/1/7" : {
+        "left" : 248.18599175985875,
+        "top" : 234.36,
+        "right" : 260.072984108299,
+        "bottom" : 711.0
+      },
+      "#/local_ocr/1/8" : {
+        "left" : 262.2342554443791,
+        "top" : 180.72000000000003,
+        "right" : 289.6103590347263,
+        "bottom" : 710.64
+      },
+      "#/local_ocr/1/9" : {
+        "left" : 285.6480282519129,
+        "top" : 174.60000000000002,
+        "right" : 304.0188346085933,
+        "bottom" : 688.3199999999999
+      },
+      "#/local_ocr/1/11" : {
+        "left" : 350.84638022366096,
+        "top" : 254.15999999999997,
+        "right" : 364.8946439081813,
+        "bottom" : 757.08
+      },
+      "#/local_ocr/1/12" : {
+        "left" : 364.8946439081813,
+        "top" : 460.08,
+        "right" : 378.5826957033549,
+        "bottom" : 757.08
+      },
+      "#/local_ocr/1/13" : {
+        "left" : 380.3837551500883,
+        "top" : 376.56,
+        "right" : 391.91053560918186,
+        "bottom" : 673.56
+      },
+      "#/local_ocr/1/14" : {
+        "left" : 403.0771041789288,
+        "top" : 624.24,
+        "right" : 414.96409652736907,
+        "bottom" : 757.08
+      },
+      "#/local_ocr/1/15" : {
+        "left" : 422.5285462036492,
+        "top" : 265.67999999999995,
+        "right" : 433.69511477339614,
+        "bottom" : 673.56
+      },
+      "#/local_ocr/1/16" : {
+        "left" : 432.6144791053561,
+        "top" : 235.44000000000005,
+        "right" : 447.74337845791644,
+        "bottom" : 673.2
+      },
+      "#/local_ocr/1/17" : {
+        "left" : 444.861683343143,
+        "top" : 33.48000000000002,
+        "right" : 458.90994702766335,
+        "bottom" : 673.56
+      },
+      "#/local_ocr/1/18" : {
+        "left" : 464.6733372572101,
+        "top" : 450.36,
+        "right" : 475.1194820482637,
+        "bottom" : 673.56
+      },
+      "#/local_ocr/1/19" : {
+        "left" : 478.72160094173046,
+        "top" : 639.72,
+        "right" : 486.6462625073573,
+        "bottom" : 673.56
+      }
+    },
+    "words" : [ {
+      "text" : "co.",
+      "confidence" : 64.429207,
+      "box" : {
+        "left" : 92.35636363636364,
+        "top" : 617.1912889935256,
+        "right" : 102.09272727272727,
+        "bottom" : 638.6344908769864
+      }
+    }, {
+      "text" : "FILE",
+      "confidence" : 96.146805,
+      "box" : {
+        "left" : 93.46909090909091,
+        "top" : 550.5309005297233,
+        "right" : 99.03272727272727,
+        "bottom" : 578.0341377280754
+      }
+    }, {
+      "text" : "DEPT.",
+      "confidence" : 95.404335,
+      "box" : {
+        "left" : 93.46909090909091,
+        "top" : 481.53972925250144,
+        "right" : 99.03272727272727,
+        "bottom" : 517.8999411418481
+      }
+    }, {
+      "text" : "CLOCK",
+      "confidence" : 92.605347,
+      "box" : {
+        "left" : 93.46909090909091,
+        "top" : 412.54855797527955,
+        "right" : 99.03272727272727,
+        "bottom" : 457.7657445556209
+      }
+    }, {
+      "text" : "CHK.NO.",
+      "confidence" : 90.50145,
+      "box" : {
+        "left" : 93.46909090909091,
+        "top" : 340.29429075927015,
+        "right" : 99.03272727272727,
+        "bottom" : 397.16539140670983
+      }
+    }, {
+      "text" : "Earnings",
+      "confidence" : 96.410233,
+      "box" : {
+        "left" : 94.86,
+        "top" : 78.78045909358445,
+        "right" : 111.27272727272727,
+        "bottom" : 194.3872866391995
+      }
+    }, {
+      "text" : "Statement",
+      "confidence" : 96.304024,
+      "box" : {
+        "left" : 94.86,
+        "top" : -59.201883460859335,
+        "right" : 107.65636363636364,
+        "bottom" : 68.52501471453797
+      }
+    }, {
+      "text" : "VK4",
+      "confidence" : 92.52919,
+      "box" : {
+        "left" : 103.20545454545454,
+        "top" : 612.9958799293702,
+        "right" : 108.7690909090909,
+        "bottom" : 638.6344908769864
+      }
+    }, {
+      "text" : "401080",
+      "confidence" : 78.288025,
+      "box" : {
+        "left" : 103.20545454545454,
+        "top" : 538.4108298999412,
+        "right" : 108.7690909090909,
+        "bottom" : 578.5002942907593
+      }
+    }, {
+      "text" : "10068",
+      "confidence" : 78.288025,
+      "box" : {
+        "left" : 103.20545454545454,
+        "top" : 485.2689817539729,
+        "right" : 108.7690909090909,
+        "bottom" : 516.0353148911124
+      }
+    }, {
+      "text" : "0000090013",
+      "confidence" : 96.415474,
+      "box" : {
+        "left" : 103.20545454545454,
+        "top" : 330.9711595055915,
+        "right" : 109.04727272727273,
+        "bottom" : 397.63154796939375
+      }
+    }, {
+      "text" : "Now",
+      "confidence" : 96.713203,
+      "box" : {
+        "left" : 115.72363636363636,
+        "top" : 600.875809299588,
+        "right" : 124.0690909090909,
+        "bottom" : 639.1006474396704
+      }
+    }, {
+      "text" : "Corp",
+      "confidence" : 96.707214,
+      "box" : {
+        "left" : 115.72363636363636,
+        "top" : 555.1924661565627,
+        "right" : 126.29454545454546,
+        "bottom" : 594.3496174220129
+      }
+    }, {
+      "text" : "Retail",
+      "confidence" : 96.569504,
+      "box" : {
+        "left" : 115.44545454545455,
+        "top" : 502.5167745732784,
+        "right" : 123.7909090909091,
+        "bottom" : 549.1324308416715
+      }
+    }, {
+      "text" : "Period",
+      "confidence" : 96.902153,
+      "box" : {
+        "left" : 115.44545454545455,
+        "top" : 149.1701000588581,
+        "right" : 122.4,
+        "bottom" : 191.59034726309596
+      }
+    }, {
+      "text" : "Beginning:",
+      "confidence" : 95.381744,
+      "box" : {
+        "left" : 115.44545454545455,
+        "top" : 71.78811065332548,
+        "right" : 124.62545454545455,
+        "bottom" : 144.04237786933493
+      }
+    }, {
+      "text" : "03/30/2015",
+      "confidence" : 46.041756,
+      "box" : {
+        "left" : 115.44545454545455,
+        "top" : -25.638610947616257,
+        "right" : 122.4,
+        "bottom" : 49.41259564449672
+      }
+    }, {
+      "text" : "5800",
+      "confidence" : 96.830284,
+      "box" : {
+        "left" : 130.1890909090909,
+        "top" : 599.4773396115362,
+        "right" : 138.25636363636363,
+        "bottom" : 638.6344908769864
+      }
+    }, {
+      "text" : "Windward",
+      "confidence" : 96.235382,
+      "box" : {
+        "left" : 129.9109090909091,
+        "top" : 509.04296645085344,
+        "right" : 138.25636363636363,
+        "bottom" : 593.417304296645
+      }
+    }, {
+      "text" : "Pkwy",
+      "confidence" : 96.611137,
+      "box" : {
+        "left" : 129.9109090909091,
+        "top" : 458.6980576809888,
+        "right" : 140.76,
+        "bottom" : 502.9829311359623
+      }
+    }, {
+      "text" : "Period",
+      "confidence" : 96.174828,
+      "box" : {
+        "left" : 127.40727272727273,
+        "top" : 149.1701000588581,
+        "right" : 134.3618181818182,
+        "bottom" : 191.59034726309596
+      }
+    }, {
+      "text" : "Ending:",
+      "confidence" : 96.485466,
+      "box" : {
+        "left" : 127.40727272727273,
+        "top" : 92.76515597410241,
+        "right" : 136.3090909090909,
+        "bottom" : 144.04237786933493
+      }
+    }, {
+      "text" : "04/05/2015",
+      "confidence" : 96.608917,
+      "box" : {
+        "left" : 127.40727272727273,
+        "top" : -25.638610947616257,
+        "right" : 134.3618181818182,
+        "bottom" : 49.41259564449672
+      }
+    }, {
+      "text" : "Pay",
+      "confidence" : 96.98896,
+      "box" : {
+        "left" : 139.36909090909091,
+        "top" : 183.19952913478517,
+        "right" : 146.04545454545453,
+        "bottom" : 192.05650382577983
+      }
+    }, {
+      "text" : "Date:",
+      "confidence" : 96.904846,
+      "box" : {
+        "left" : 139.36909090909091,
+        "top" : 128.19305473808117,
+        "right" : 146.04545454545453,
+        "bottom" : 162.6886403766922
+      }
+    }, {
+      "text" : "04/10/201",
+      "confidence" : 92.756371,
+      "box" : {
+        "left" : 139.36909090909091,
+        "top" : -16.31547969393762,
+        "right" : 146.04545454545453,
+        "bottom" : 49.41259564449672
+      }
+    }, {
+      "text" : "Alpharetta,",
+      "confidence" : 96.359207,
+      "box" : {
+        "left" : 144.37636363636364,
+        "top" : 549.5985874043555,
+        "right" : 155.22545454545454,
+        "bottom" : 639.1006474396704
+      }
+    }, {
+      "text" : "GA",
+      "confidence" : 84.481133,
+      "box" : {
+        "left" : 144.37636363636364,
+        "top" : 505.31371394938196,
+        "right" : 152.72181818181818,
+        "bottom" : 533.2831077104179
+      }
+    }, {
+      "text" : "30005",
+      "confidence" : 84.481133,
+      "box" : {
+        "left" : 144.37636363636364,
+        "top" : 441.45026486168337,
+        "right" : 152.72181818181818,
+        "bottom" : 488.9982342554444
+      }
+    }, {
+      "text" : "ay",
+      "confidence" : 96.650764,
+      "box" : {
+        "left" : 141.31636363636363,
+        "top" : 167.8163625662154,
+        "right" : 148.2709090909091,
+        "bottom" : 182.7333725721012
+      }
+    }, {
+      "text" : "Date",
+      "confidence" : 95.7771,
+      "box" : {
+        "left" : 141.31636363636363,
+        "top" : 131.92230723955265,
+        "right" : 146.32363636363635,
+        "bottom" : 150.56856974690993
+      }
+    }, {
+      "text" : "(10/2015",
+      "confidence" : 34.901665,
+      "box" : {
+        "left" : 139.36909090909091,
+        "top" : -25.638610947616257,
+        "right" : 146.32363636363635,
+        "bottom" : 32.63095938787524
+      }
+    }, {
+      "text" : "Taxable",
+      "confidence" : 96.432343,
+      "box" : {
+        "left" : 191.94545454545454,
+        "top" : 633.9729252501471,
+        "right" : 198.9,
+        "bottom" : 687.1147733961154
+      }
+    }, {
+      "text" : "Marital",
+      "confidence" : 96.921844,
+      "box" : {
+        "left" : 191.66727272727272,
+        "top" : 580.3649205414949,
+        "right" : 198.62181818181818,
+        "bottom" : 628.37904649794
+      }
+    }, {
+      "text" : "Status:",
+      "confidence" : 96.844719,
+      "box" : {
+        "left" : 191.94545454545454,
+        "top" : 531.4184814596822,
+        "right" : 198.9,
+        "bottom" : 574.7710417892878
+      }
+    }, {
+      "text" : "Single",
+      "confidence" : 95.880371,
+      "box" : {
+        "left" : 191.94545454545454,
+        "top" : 451.70570924072985,
+        "right" : 200.84727272727272,
+        "bottom" : 493.6597998822837
+      }
+    }, {
+      "text" : "AMIS",
+      "confidence" : 95.691833,
+      "box" : {
+        "left" : 191.94545454545454,
+        "top" : 141.2454384932313,
+        "right" : 200.29090909090908,
+        "bottom" : 192.5226603884638
+      }
+    }, {
+      "text" : "SMITH",
+      "confidence" : 96.637398,
+      "box" : {
+        "left" : 191.94545454545454,
+        "top" : 69.92348440258979,
+        "right" : 200.29090909090908,
+        "bottom" : 134.2530900529723
+      }
+    }, {
+      "text" : "Exemptions/",
+      "confidence" : 0.0,
+      "box" : {
+        "left" : 203.6290909090909,
+        "top" : 602.7404355503237,
+        "right" : 222.54545454545453,
+        "bottom" : 686.6486168334314
+      }
+    }, {
+      "text" : "Allowances:",
+      "confidence" : 0.0,
+      "box" : {
+        "left" : 202.51636363636365,
+        "top" : 520.2307239552679,
+        "right" : 223.65818181818182,
+        "bottom" : 600.409652736904
+      }
+    }, {
+      "text" : "23423",
+      "confidence" : 95.459709,
+      "box" : {
+        "left" : 206.4109090909091,
+        "top" : 143.57622130665095,
+        "right" : 214.4781818181818,
+        "bottom" : 192.5226603884638
+      }
+    }, {
+      "text" : "FOGHORN",
+      "confidence" : 96.077881,
+      "box" : {
+        "left" : 206.4109090909091,
+        "top" : 34.029429075927055,
+        "right" : 214.75636363636363,
+        "bottom" : 137.05002942907595
+      }
+    }, {
+      "text" : "DR",
+      "confidence" : 96.403824,
+      "box" : {
+        "left" : 206.4109090909091,
+        "top" : 0.4661565626839774,
+        "right" : 214.4781818181818,
+        "bottom" : 27.969393761035917
+      }
+    }, {
+      "text" : "Federal:",
+      "confidence" : 96.867859,
+      "box" : {
+        "left" : 227.8309090909091,
+        "top" : 604.6050618010595,
+        "right" : 234.78545454545454,
+        "bottom" : 657.7469099470277
+      }
+    }, {
+      "text" : "00",
+      "confidence" : 93.052505,
+      "box" : {
+        "left" : 227.8309090909091,
+        "top" : 581.7633902295468,
+        "right" : 234.78545454545454,
+        "bottom" : 597.6127133608005
+      }
+    }, {
+      "text" : "ASHLAND,",
+      "confidence" : 95.057755,
+      "box" : {
+        "left" : 220.5981818181818,
+        "top" : 89.50206003531491,
+        "right" : 230.33454545454546,
+        "bottom" : 192.5226603884638
+      }
+    }, {
+      "text" : "IA",
+      "confidence" : 63.678745,
+      "box" : {
+        "left" : 220.87636363636364,
+        "top" : 57.80341377280752,
+        "right" : 228.94363636363636,
+        "bottom" : 78.78045909358445
+      }
+    }, {
+      "text" : "41132",
+      "confidence" : 63.678745,
+      "box" : {
+        "left" : 220.5981818181818,
+        "top" : -7.458505002942957,
+        "right" : 228.94363636363636,
+        "bottom" : 41.4879340788699
+      }
+    }, {
+      "text" : "Earnings",
+      "confidence" : 96.310928,
+      "box" : {
+        "left" : 254.81454545454545,
+        "top" : 682.91936433196,
+        "right" : 266.7763636363636,
+        "bottom" : 746.7828134196586
+      }
+    }, {
+      "text" : "Rate",
+      "confidence" : 96.993217,
+      "box" : {
+        "left" : 254.81454545454545,
+        "top" : 571.9741024131843,
+        "right" : 266.7763636363636,
+        "bottom" : 604.1389052383755
+      }
+    }, {
+      "text" : "Hours",
+      "confidence" : 59.616222,
+      "box" : {
+        "left" : 256.4836363636364,
+        "top" : 466.62271924661565,
+        "right" : 263.16,
+        "bottom" : 510.44143613890526
+      }
+    }, {
+      "text" : "This",
+      "confidence" : 0.0,
+      "box" : {
+        "left" : 256.20545454545453,
+        "top" : 414.4131842260153,
+        "right" : 263.16,
+        "bottom" : 445.1795173631548
+      }
+    }, {
+      "text" : "Period",
+      "confidence" : 0.0,
+      "box" : {
+        "left" : 256.20545454545453,
+        "top" : 363.13596233078283,
+        "right" : 263.16,
+        "bottom" : 408.81930547380813
+      }
+    }, {
+      "text" : "Year",
+      "confidence" : 57.302467,
+      "box" : {
+        "left" : 256.4836363636364,
+        "top" : 298.3402001177163,
+        "right" : 263.16,
+        "bottom" : 330.9711595055915
+      }
+    }, {
+      "text" : "to",
+      "confidence" : 96.992096,
+      "box" : {
+        "left" : 257.3181818181818,
+        "top" : 278.7616244849912,
+        "right" : 263.16,
+        "bottom" : 291.8140082401413
+      }
+    }, {
+      "text" : "Date",
+      "confidence" : 96.656319,
+      "box" : {
+        "left" : 256.4836363636364,
+        "top" : 241.46909947027666,
+        "right" : 263.16,
+        "bottom" : 273.6339022954679
+      }
+    }, {
+      "text" : "Important",
+      "confidence" : 96.572342,
+      "box" : {
+        "left" : 255.92727272727274,
+        "top" : 111.87757504414367,
+        "right" : 265.6636363636364,
+        "bottom" : 192.5226603884638
+      }
+    }, {
+      "text" : "Notes",
+      "confidence" : 96.732773,
+      "box" : {
+        "left" : 255.92727272727274,
+        "top" : 62.93113596233081,
+        "right" : 263.4381818181818,
+        "bottom" : 105.81753972925253
+      }
+    }, {
+      "text" : "Regular",
+      "confidence" : 96.55191,
+      "box" : {
+        "left" : 270.9490909090909,
+        "top" : 699.7010005885816,
+        "right" : 281.79818181818183,
+        "bottom" : 746.7828134196586
+      }
+    }, {
+      "text" : "14.9000",
+      "confidence" : 96.374313,
+      "box" : {
+        "left" : 273.45272727272726,
+        "top" : 555.6586227192466,
+        "right" : 277.90363636363634,
+        "bottom" : 602.2742789876397
+      }
+    }, {
+      "text" : "40.00",
+      "confidence" : 96.832069,
+      "box" : {
+        "left" : 273.45272727272726,
+        "top" : 459.16421424367275,
+        "right" : 277.90363636363634,
+        "bottom" : 492.2613301942319
+      }
+    }, {
+      "text" : "596.00",
+      "confidence" : 96.448006,
+      "box" : {
+        "left" : 273.45272727272726,
+        "top" : 362.20364920541493,
+        "right" : 277.90363636363634,
+        "bottom" : 402.29311359623307
+      }
+    }, {
+      "text" : "Sample",
+      "confidence" : 96.856026,
+      "box" : {
+        "left" : 272.0618181818182,
+        "top" : 142.6439081812831,
+        "right" : 281.2418181818182,
+        "bottom" : 191.59034726309596
+      }
+    }, {
+      "text" : "Check",
+      "confidence" : 96.399971,
+      "box" : {
+        "left" : 272.0618181818182,
+        "top" : 95.56209535020605,
+        "right" : 279.29454545454547,
+        "bottom" : 137.5161859917598
+      }
+    }, {
+      "text" : "Overtime",
+      "confidence" : 96.590416,
+      "box" : {
+        "left" : 281.79818181818183,
+        "top" : 690.8440258975868,
+        "right" : 292.3690909090909,
+        "bottom" : 746.7828134196586
+      }
+    }, {
+      "text" : "22.3500",
+      "confidence" : 96.346031,
+      "box" : {
+        "left" : 284.3018181818182,
+        "top" : 555.6586227192466,
+        "right" : 288.75272727272727,
+        "bottom" : 602.7404355503237
+      }
+    }, {
+      "text" : "5.00",
+      "confidence" : 96.233414,
+      "box" : {
+        "left" : 284.3018181818182,
+        "top" : 459.16421424367275,
+        "right" : 288.75272727272727,
+        "bottom" : 484.802825191289
+      }
+    }, {
+      "text" : "111.75",
+      "confidence" : 95.484863,
+      "box" : {
+        "left" : 284.3018181818182,
+        "top" : 362.20364920541493,
+        "right" : 288.75272727272727,
+        "bottom" : 401.82695703354915
+      }
+    }, {
+      "text" : "Gross",
+      "confidence" : 96.764992,
+      "box" : {
+        "left" : 294.31636363636363,
+        "top" : 601.341965862272,
+        "right" : 300.71454545454543,
+        "bottom" : 638.6344908769864
+      }
+    }, {
+      "text" : "Pay",
+      "confidence" : 96.764992,
+      "box" : {
+        "left" : 294.31636363636363,
+        "top" : 573.3725721012361,
+        "right" : 302.6618181818182,
+        "bottom" : 597.1465567981165
+      }
+    }, {
+      "text" : "$",
+      "confidence" : 92.840286,
+      "box" : {
+        "left" : 293.76,
+        "top" : 458.2319011183049,
+        "right" : 299.32363636363635,
+        "bottom" : 463.35962330782814
+      }
+    }, {
+      "text" : "707.75",
+      "confidence" : 95.57785,
+      "box" : {
+        "left" : 294.31636363636363,
+        "top" : 362.20364920541493,
+        "right" : 299.04545454545456,
+        "bottom" : 402.29311359623307
+      }
+    }, {
+      "text" : "-00",
+      "confidence" : 69.548553,
+      "box" : {
+        "left" : 294.31636363636363,
+        "top" : 254.0553266627428,
+        "right" : 298.7672727272727,
+        "bottom" : 271.30311948204826
+      }
+    }, {
+      "text" : "Deductions",
+      "confidence" : 95.2099,
+      "box" : {
+        "left" : 311.28545454545457,
+        "top" : 668.0023543260742,
+        "right" : 318.24,
+        "bottom" : 746.7828134196586
+      }
+    }, {
+      "text" : "Statutory",
+      "confidence" : 75.790543,
+      "box" : {
+        "left" : 311.28545454545457,
+        "top" : 574.7710417892878,
+        "right" : 320.4654545454545,
+        "bottom" : 641.4314302530901
+      }
+    }, {
+      "text" : "Federal",
+      "confidence" : 96.224045,
+      "box" : {
+        "left" : 326.5854545454545,
+        "top" : 594.3496174220129,
+        "right" : 332.70545454545453,
+        "bottom" : 638.6344908769864
+      }
+    }, {
+      "text" : "Withholding",
+      "confidence" : 96.662025,
+      "box" : {
+        "left" : 326.30727272727273,
+        "top" : 514.1706886403767,
+        "right" : 334.65272727272725,
+        "bottom" : 589.6880517951736
+      }
+    }, {
+      "text" : "Tax",
+      "confidence" : 96.565926,
+      "box" : {
+        "left" : 326.5854545454545,
+        "top" : 487.13360800470866,
+        "right" : 332.70545454545453,
+        "bottom" : 509.50912301353736
+      }
+    }, {
+      "text" : "90.66",
+      "confidence" : 92.720467,
+      "box" : {
+        "left" : 327.6981818181818,
+        "top" : 362.20364920541493,
+        "right" : 332.42727272727274,
+        "bottom" : 395.766921718658
+      }
+    }, {
+      "text" : "-",
+      "confidence" : 92.102859,
+      "box" : {
+        "left" : 330.48,
+        "top" : 349.6174220129488,
+        "right" : 330.7581818181818,
+        "bottom" : 352.8805179517363
+      }
+    }, {
+      "text" : ".",
+      "confidence" : 13.108788,
+      "box" : {
+        "left" : 334.09636363636366,
+        "top" : 110.47910535609185,
+        "right" : 334.9309090909091,
+        "bottom" : 112.34373160682753
+      }
+    }, {
+      "text" : "Social",
+      "confidence" : 96.746864,
+      "box" : {
+        "left" : 337.15636363636366,
+        "top" : 601.8081224249559,
+        "right" : 343.55454545454546,
+        "bottom" : 638.1683343143026
+      }
+    }, {
+      "text" : "Security",
+      "confidence" : 96.820892,
+      "box" : {
+        "left" : 337.15636363636366,
+        "top" : 547.7339611536198,
+        "right" : 345.5018181818182,
+        "bottom" : 596.6804002354327
+      }
+    }, {
+      "text" : "Tax",
+      "confidence" : 96.923874,
+      "box" : {
+        "left" : 337.43454545454546,
+        "top" : 520.6968805179517,
+        "right" : 343.55454545454546,
+        "bottom" : 543.0723955267805
+      }
+    }, {
+      "text" : "43.88",
+      "confidence" : 83.868401,
+      "box" : {
+        "left" : 338.54727272727274,
+        "top" : 362.66980576809885,
+        "right" : 342.9981818181818,
+        "bottom" : 395.766921718658
+      }
+    }, {
+      "text" : "-",
+      "confidence" : 83.868401,
+      "box" : {
+        "left" : 341.0509090909091,
+        "top" : 349.6174220129488,
+        "right" : 341.60727272727274,
+        "bottom" : 352.8805179517363
+      }
+    }, {
+      "text" : "Other",
+      "confidence" : 96.407158,
+      "box" : {
+        "left" : 334.09636363636366,
+        "top" : 155.69629193643323,
+        "right" : 340.2163636363636,
+        "bottom" : 192.05650382577983
+      }
+    }, {
+      "text" : "Benefits",
+      "confidence" : 96.945412,
+      "box" : {
+        "left" : 334.09636363636366,
+        "top" : 98.82519128899355,
+        "right" : 345.78,
+        "bottom" : 149.6362566215421
+      }
+    }, {
+      "text" : "and",
+      "confidence" : 96.867836,
+      "box" : {
+        "left" : 334.09636363636366,
+        "top" : 71.3219540906415,
+        "right" : 340.2163636363636,
+        "bottom" : 94.16362566215423
+      }
+    }, {
+      "text" : "Medicare",
+      "confidence" : 96.373146,
+      "box" : {
+        "left" : 348.00545454545454,
+        "top" : 582.2295467922307,
+        "right" : 354.40363636363634,
+        "bottom" : 638.6344908769864
+      }
+    }, {
+      "text" : "Tax",
+      "confidence" : 95.887115,
+      "box" : {
+        "left" : 348.00545454545454,
+        "top" : 555.1924661565627,
+        "right" : 354.12545454545455,
+        "bottom" : 578.0341377280754
+      }
+    }, {
+      "text" : "10.26",
+      "confidence" : 92.221985,
+      "box" : {
+        "left" : 349.3963636363636,
+        "top" : 362.66980576809885,
+        "right" : 353.84727272727275,
+        "bottom" : 394.83460859329017
+      }
+    }, {
+      "text" : "-",
+      "confidence" : 91.624977,
+      "box" : {
+        "left" : 351.9,
+        "top" : 349.6174220129488,
+        "right" : 352.4563636363636,
+        "bottom" : 352.8805179517363
+      }
+    }, {
+      "text" : "Information",
+      "confidence" : 93.501961,
+      "box" : {
+        "left" : 343.55454545454546,
+        "top" : 115.14067098293117,
+        "right" : 354.40363636363634,
+        "bottom" : 192.05650382577983
+      }
+    }, {
+      "text" : "This",
+      "confidence" : 96.28817,
+      "box" : {
+        "left" : 344.94545454545454,
+        "top" : -40.08946439081808,
+        "right" : 351.06545454545454,
+        "bottom" : -12.120070629782276
+      }
+    }, {
+      "text" : "Period",
+      "confidence" : 87.523514,
+      "box" : {
+        "left" : 344.94545454545454,
+        "top" : -85.77280753384343,
+        "right" : 351.06545454545454,
+        "bottom" : -44.7510300176574
+      }
+    }, {
+      "text" : "Year",
+      "confidence" : 87.523514,
+      "box" : {
+        "left" : 344.94545454545454,
+        "top" : -138.91465567981163,
+        "right" : 351.06545454545454,
+        "bottom" : -109.08063566804003
+      }
+    }, {
+      "text" : "to",
+      "confidence" : 96.902565,
+      "box" : {
+        "left" : 346.0581818181818,
+        "top" : -156.1624484991171,
+        "right" : 351.06545454545454,
+        "bottom" : -144.5085344320188
+      }
+    }, {
+      "text" : "Date",
+      "confidence" : 96.658859,
+      "box" : {
+        "left" : 344.94545454545454,
+        "top" : -190.19187757504415,
+        "right" : 351.06545454545454,
+        "bottom" : -160.8240141259564
+      }
+    }, {
+      "text" : "IA",
+      "confidence" : 92.531006,
+      "box" : {
+        "left" : 358.8545454545455,
+        "top" : 623.2513243084168,
+        "right" : 364.9745454545455,
+        "bottom" : 638.6344908769864
+      }
+    }, {
+      "text" : "Withholding",
+      "confidence" : 96.076759,
+      "box" : {
+        "left" : 358.8545454545455,
+        "top" : 543.5385520894644,
+        "right" : 366.9218181818182,
+        "bottom" : 619.0559152442613
+      }
+    }, {
+      "text" : "Tax",
+      "confidence" : 96.781677,
+      "box" : {
+        "left" : 358.8545454545455,
+        "top" : 516.5014714537963,
+        "right" : 364.9745454545455,
+        "bottom" : 538.876986462625
+      }
+    }, {
+      "text" : "30.19",
+      "confidence" : 93.230049,
+      "box" : {
+        "left" : 360.24545454545455,
+        "top" : 362.66980576809885,
+        "right" : 364.6963636363636,
+        "bottom" : 395.766921718658
+      }
+    }, {
+      "text" : "-",
+      "confidence" : 90.737,
+      "box" : {
+        "left" : 362.7490909090909,
+        "top" : 349.6174220129488,
+        "right" : 363.30545454545455,
+        "bottom" : 352.8805179517363
+      }
+    }, {
+      "text" : "Others",
+      "confidence" : 96.491913,
+      "box" : {
+        "left" : 369.70363636363635,
+        "top" : 594.8157739846969,
+        "right" : 375.82363636363635,
+        "bottom" : 638.6344908769864
+      }
+    }, {
+      "text" : "Net",
+      "confidence" : 96.686218,
+      "box" : {
+        "left" : 387.2290909090909,
+        "top" : 617.1912889935256,
+        "right" : 393.6272727272727,
+        "bottom" : 638.6344908769864
+      }
+    }, {
+      "text" : "Pay",
+      "confidence" : 96.367516,
+      "box" : {
+        "left" : 387.2290909090909,
+        "top" : 588.7557386698057,
+        "right" : 395.57454545454544,
+        "bottom" : 612.0635668040023
+      }
+    }, {
+      "text" : "$",
+      "confidence" : 87.446243,
+      "box" : {
+        "left" : 386.6727272727273,
+        "top" : 458.2319011183049,
+        "right" : 391.9581818181818,
+        "bottom" : 463.35962330782814
+      }
+    }, {
+      "text" : "532.76",
+      "confidence" : 89.924927,
+      "box" : {
+        "left" : 387.2290909090909,
+        "top" : 362.20364920541493,
+        "right" : 391.68,
+        "bottom" : 402.29311359623307
+      }
+    } ]
+  } ],
+  "classification" : {
+    "outcome" : "SUPPORTED",
+    "type" : "PAYSTUB",
+    "indicators" : [ "IMAGE_PAY_TITLE", "IMAGE_PAY_PERIOD_STRUCTURE", "IMAGE_EARNINGS_STRUCTURE" ]
+  },
+  "modelReply" : {
+    "documentType" : "PAYSTUB",
+    "proposals" : [ {
+      "path" : "payDate",
+      "value" : "Jm",
+      "sourceId" : "#/texts/10"
+    }, {
+      "path" : "payDate",
+      "value" : "1",
+      "sourceId" : "#/texts/11"
+    }, {
+      "path" : "payDate",
+      "value" : "6",
+      "sourceId" : "#/texts/2"
+    }, {
+      "path" : "payDate",
+      "value" : "1",
+      "sourceId" : "#/texts/3"
+    }, {
+      "path" : "payDate",
+      "value" : "; 1",
+      "sourceId" : "#/texts/4"
+    }, {
+      "path" : "payDate",
+      "value" : "1",
+      "sourceId" : "#/texts/5"
+    }, {
+      "path" : "payDate",
+      "value" : "8",
+      "sourceId" : "#/texts/7"
+    }, {
+      "path" : "payDate",
+      "value" : "9",
+      "sourceId" : "#/texts/8"
+    }, {
+      "path" : "payDate",
+      "value" : "É",
+      "sourceId" : "#/texts/9"
+    }, {
+      "path" : "payDate",
+      "value" : "8",
+      "sourceId" : "#/texts/10"
+    }, {
+      "path" : "payDate",
+      "value" : "1",
+      "sourceId" : "#/texts/11"
+    }, {
+      "path" : "payDate",
+      "value" : "1 1 1",
+      "sourceId" : "#/texts/12"
+    } ]
+  },
+  "collectionSourceElements" : [ {
+    "id" : "#/texts/0",
+    "page" : 1,
+    "text" : "Jm",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 114.66666666666667,
+      "top" : 666.0,
+      "right" : 197.33333333333331,
+      "bottom" : 551.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/1",
+    "page" : 1,
+    "text" : "1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 115.33333333333333,
+      "top" : 556.0,
+      "right" : 149.33333333333334,
+      "bottom" : 457.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/2",
+    "page" : 1,
+    "text" : "6",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 184.0,
+      "top" : 222.66666666666663,
+      "right" : 200.0,
+      "bottom" : 198.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/3",
+    "page" : 1,
+    "text" : "1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 182.33333333333331,
+      "top" : 186.66666666666663,
+      "right" : 202.66666666666669,
+      "bottom" : 117.33333333333337
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/4",
+    "page" : 1,
+    "text" : "; 1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 245.33333333333334,
+      "top" : 620.0,
+      "right" : 298.66666666666663,
+      "bottom" : 506.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/5",
+    "page" : 1,
+    "text" : "1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 246.33333333333334,
+      "top" : 165.66666666666663,
+      "right" : 259.0,
+      "bottom" : 125.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/6",
+    "page" : 1,
+    "text" : "|",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 262.33333333333337,
+      "top" : 211.66666666666663,
+      "right" : 277.0,
+      "bottom" : 79.66666666666663
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/7",
+    "page" : 1,
+    "text" : "8",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 293.66666666666663,
+      "top" : 164.33333333333337,
+      "right" : 305.66666666666663,
+      "bottom" : 148.33333333333337
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/8",
+    "page" : 1,
+    "text" : "9",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 332.0,
+      "top" : 398.0,
+      "right" : 342.6666666666667,
+      "bottom" : 384.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/9",
+    "page" : 1,
+    "text" : "É",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 330.33333333333337,
+      "top" : 294.3333333333333,
+      "right" : 342.3333333333333,
+      "bottom" : 266.33333333333337
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/10",
+    "page" : 1,
+    "text" : "8",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 379.3333333333333,
+      "top" : 416.6666666666667,
+      "right" : 388.0,
+      "bottom" : 404.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/11",
+    "page" : 1,
+    "text" : "1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 444.0,
+      "top" : 680.0,
+      "right" : 457.0,
+      "bottom" : 619.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/12",
+    "page" : 1,
+    "text" : "1 1 1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 430.3333333333333,
+      "top" : 558.0,
+      "right" : 455.6666666666667,
+      "bottom" : 461.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/13",
+    "page" : 1,
+    "text" : "2",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 463.3333333333333,
+      "top" : 130.0,
+      "right" : 474.0,
+      "bottom" : 116.66666666666663
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/14",
+    "page" : 1,
+    "text" : ";",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 499.6666666666667,
+      "top" : 333.6666666666667,
+      "right" : 508.3333333333333,
+      "bottom" : 299.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/local_ocr/1/0",
+    "page" : 1,
+    "text" : "co. FILE DEPT. CLOCK CHK.NO.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 118.44,
+      "top" : 119.59034726309594,
+      "right" : 348.84,
+      "bottom" : 132.19776339022954
+    },
+    "confidence" : 64.429207
+  }, {
+    "id" : "#/local_ocr/1/1",
+    "page" : 1,
+    "text" : "Earnings Statement",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 461.52,
+      "top" : 122.83225426721602,
+      "right" : 657.36,
+      "bottom" : 144.0847557386698
+    },
+    "confidence" : 96.304024
+  }, {
+    "id" : "#/local_ocr/1/2",
+    "page" : 1,
+    "text" : "VK4 401080 10068 0000090013",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 118.44,
+      "top" : 133.63861094761626,
+      "right" : 356.04,
+      "bottom" : 141.20306062389642
+    },
+    "confidence" : 78.288025
+  }, {
+    "id" : "#/local_ocr/1/3",
+    "page" : 1,
+    "text" : "Now Corp Retail Period Beginning: 03/30/2015",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 118.08,
+      "top" : 149.48793407886993,
+      "right" : 631.44,
+      "bottom" : 163.53619776339022
+    },
+    "confidence" : 46.041756
+  }, {
+    "id" : "#/local_ocr/1/4",
+    "page" : 1,
+    "text" : "5800 Windward Pkwy Period Ending: 04/05/2015",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 118.44,
+      "top" : 164.97704532077694,
+      "right" : 631.44,
+      "bottom" : 182.2672160094173
+    },
+    "confidence" : 96.174828
+  }, {
+    "id" : "#/local_ocr/1/5",
+    "page" : 1,
+    "text" : "Pay Date: 04/10/201",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 463.32,
+      "top" : 180.46615656268392,
+      "right" : 624.24,
+      "bottom" : 189.1112419070041
+    },
+    "confidence" : 92.756371
+  }, {
+    "id" : "#/local_ocr/1/6",
+    "page" : 1,
+    "text" : "Alpharetta, GA 30005 ay Date (10/2015",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 118.08,
+      "top" : 180.46615656268392,
+      "right" : 631.44,
+      "bottom" : 200.99823425544437
+    },
+    "confidence" : 34.901665
+  }, {
+    "id" : "#/local_ocr/1/7",
+    "page" : 1,
+    "text" : "Taxable Marital Status: Single AMIS SMITH",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 81.0,
+      "top" : 248.18599175985875,
+      "right" : 557.64,
+      "bottom" : 260.072984108299
+    },
+    "confidence" : 95.691833
+  }, {
+    "id" : "#/local_ocr/1/8",
+    "page" : 1,
+    "text" : "Exemptions/ Allowances: 23423 FOGHORN DR",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 81.36,
+      "top" : 262.2342554443791,
+      "right" : 611.28,
+      "bottom" : 289.6103590347263
+    },
+    "confidence" : 0.0
+  }, {
+    "id" : "#/local_ocr/1/9",
+    "page" : 1,
+    "text" : "Federal: 00 ASHLAND, IA 41132",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 103.68,
+      "top" : 285.6480282519129,
+      "right" : 617.4,
+      "bottom" : 304.0188346085933
+    },
+    "confidence" : 63.678745
+  }, {
+    "id" : "#/local_ocr/1/10",
+    "page" : 1,
+    "text" : "Earnings Rate Hours This Period Year to Date Important Notes",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 34.92,
+      "top" : 329.9540906415539,
+      "right" : 563.04,
+      "bottom" : 345.44320188346086
+    },
+    "confidence" : 0.0
+  }, {
+    "id" : "#/local_ocr/1/11",
+    "page" : 1,
+    "text" : "Regular 14.9000 40.00 596.00 Sample Check",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 34.92,
+      "top" : 350.84638022366096,
+      "right" : 537.84,
+      "bottom" : 364.8946439081813
+    },
+    "confidence" : 96.374313
+  }, {
+    "id" : "#/local_ocr/1/12",
+    "page" : 1,
+    "text" : "Overtime 22.3500 5.00 111.75",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 34.92,
+      "top" : 364.8946439081813,
+      "right" : 331.92,
+      "bottom" : 378.5826957033549
+    },
+    "confidence" : 95.484863
+  }, {
+    "id" : "#/local_ocr/1/13",
+    "page" : 1,
+    "text" : "Gross Pay $ 707.75 -00",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 118.44,
+      "top" : 380.3837551500883,
+      "right" : 415.44,
+      "bottom" : 391.91053560918186
+    },
+    "confidence" : 95.57785
+  }, {
+    "id" : "#/local_ocr/1/14",
+    "page" : 1,
+    "text" : "Deductions Statutory",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 34.92,
+      "top" : 403.0771041789288,
+      "right" : 167.76,
+      "bottom" : 414.96409652736907
+    },
+    "confidence" : 75.790543
+  }, {
+    "id" : "#/local_ocr/1/15",
+    "page" : 1,
+    "text" : "Federal Withholding Tax 90.66 - .",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 118.44,
+      "top" : 422.5285462036492,
+      "right" : 526.32,
+      "bottom" : 433.69511477339614
+    },
+    "confidence" : 92.720467
+  }, {
+    "id" : "#/local_ocr/1/16",
+    "page" : 1,
+    "text" : "Social Security Tax 43.88 - Other Benefits and",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 118.8,
+      "top" : 432.6144791053561,
+      "right" : 556.56,
+      "bottom" : 447.74337845791644
+    },
+    "confidence" : 83.868401
+  }, {
+    "id" : "#/local_ocr/1/17",
+    "page" : 1,
+    "text" : "Medicare Tax 10.26 - Information This Period Year to Date",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 118.44,
+      "top" : 444.861683343143,
+      "right" : 758.52,
+      "bottom" : 458.90994702766335
+    },
+    "confidence" : 92.221985
+  }, {
+    "id" : "#/local_ocr/1/18",
+    "page" : 1,
+    "text" : "IA Withholding Tax 30.19 -",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 118.44,
+      "top" : 464.6733372572101,
+      "right" : 341.64,
+      "bottom" : 475.1194820482637
+    },
+    "confidence" : 93.230049
+  }, {
+    "id" : "#/local_ocr/1/19",
+    "page" : 1,
+    "text" : "Others",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 118.44,
+      "top" : 478.72160094173046,
+      "right" : 152.28,
+      "bottom" : 486.6462625073573
+    },
+    "confidence" : 96.491913
+  }, {
+    "id" : "#/local_ocr/1/20",
+    "page" : 1,
+    "text" : "Net Pay $ 532.76",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 118.44,
+      "top" : 500.69452619187757,
+      "right" : 331.92,
+      "bottom" : 512.2213066509712
+    },
+    "confidence" : 89.924927
+  } ],
+  "collectionAssessment" : {
+    "status" : "UNKNOWN",
+    "recognizedTables" : 1,
+    "extractionStatus" : "ROWS_EXTRACTED",
+    "malformedAmounts" : 0,
+    "unresolvedRows" : 0,
+    "ocrUncertainRows" : 0,
+    "transactionCount" : 0,
+    "otherEarningsCount" : 2,
+    "deductionCount" : 3,
+    "employerContributionCount" : 0,
+    "tables" : [ {
+      "rowsExtracted" : 5,
+      "kind" : "OCR_TEXT_PAYROLL",
+      "status" : "ASSESSED"
+    } ],
+    "completenessVerified" : false,
+    "runningBalanceChecks" : [ ],
+    "supplementalEvidence" : [ ],
+    "runningBalanceConflicts" : 0,
+    "runningBalanceDiscrepancies" : [ ],
+    "coverage" : {
+      "status" : "UNKNOWN"
+    },
+    "possibleUnrepresentedRows" : [ ],
+    "transactionDiscovery" : { },
+    "discoveryIntegrity" : { },
+    "completenessLimit" : "Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts."
+  },
+  "processingMetrics" : {
+    "elapsedMs" : 16119,
+    "httpStatus" : 200
+  },
+  "httpStatus" : 200,
+  "response" : {
+    "processingMetadata" : {
+      "chunkCount" : 1,
+      "executionId" : "c3edbb33-869d-417e-b162-bb3cac02a195",
+      "model" : "qwen2.5:1.5b",
+      "buildVersion" : "1.0.0",
+      "gitCommit" : "unknown",
+      "executionStartedAt" : "2026-12-26T02:42:34.388409710Z",
+      "parser" : "Docling",
+      "provider" : "Ollama"
+    },
+    "processingStatus" : "COMPLETED",
+    "documentId" : "c3edbb33-869d-417e-b162-bb3cac02a195",
+    "documentType" : "PAYSTUB",
+    "schemaVersion" : "1.0",
+    "trustAssessment" : {
+      "assessmentScope" : "EXTRACTION_RELIABILITY_ONLY",
+      "limitations" : [ "DOCUMENT_AUTHENTICITY_NOT_VERIFIED", "ELIGIBILITY_NOT_ASSESSED" ],
+      "overallScore" : 7.142857142857143,
+      "applicableWeightCoverage" : 25,
+      "acceptanceEligible" : false,
+      "scoringPolicyVersion" : "partial-1",
+      "signals" : {
+        "sourceQuality" : {
+          "effectiveWeight" : 10,
+          "configuredWeight" : 10,
+          "mandatoryForAcceptance" : true,
+          "score" : 0.0,
+          "status" : "UNKNOWN"
+        },
+        "evidenceGrounding" : {
+          "effectiveWeight" : 25,
+          "configuredWeight" : 25,
+          "mandatoryForAcceptance" : true,
+          "score" : 28.571428571428573,
+          "status" : "ASSESSED"
+        },
+        "extractionConfidence" : {
+          "effectiveWeight" : 10,
+          "configuredWeight" : 10,
+          "mandatoryForAcceptance" : true,
+          "score" : 0.0,
+          "status" : "UNKNOWN"
+        },
+        "documentValidity" : {
+          "effectiveWeight" : 10,
+          "configuredWeight" : 10,
+          "mandatoryForAcceptance" : true,
+          "score" : 0.0,
+          "status" : "UNKNOWN"
+        },
+        "ambiguityResolution" : {
+          "effectiveWeight" : 15,
+          "configuredWeight" : 15,
+          "mandatoryForAcceptance" : true,
+          "score" : 0.0,
+          "status" : "UNKNOWN"
+        },
+        "crossFieldConsistency" : {
+          "effectiveWeight" : 30,
+          "configuredWeight" : 30,
+          "mandatoryForAcceptance" : true,
+          "score" : 0.0,
+          "status" : "UNKNOWN"
+        },
+        "collectionCompleteness" : {
+          "effectiveWeight" : 0,
+          "configuredWeight" : 0,
+          "mandatoryForAcceptance" : true,
+          "score" : 0,
+          "status" : "UNKNOWN"
+        }
+      },
+      "fieldAssessments" : [ {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : "2015-03-30",
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/local_ocr/1/3",
+          "page" : 1,
+          "quote" : "Now Corp Retail Period Beginning: 03/30/2015"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : "2015-04-05",
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/local_ocr/1/4",
+          "page" : 1,
+          "quote" : "5800 Windward Pkwy Period Ending: 04/05/2015"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      } ],
+      "validations" : [ {
+        "status" : "UNKNOWN",
+        "rule" : "balanceOrNetReconciliation"
+      }, {
+        "rule" : "collectionCompleteness",
+        "details" : {
+          "status" : "UNKNOWN",
+          "recognizedTables" : 1,
+          "extractionStatus" : "ROWS_EXTRACTED",
+          "malformedAmounts" : 0,
+          "unresolvedRows" : 0,
+          "ocrUncertainRows" : 0,
+          "transactionCount" : 0,
+          "otherEarningsCount" : 2,
+          "deductionCount" : 3,
+          "employerContributionCount" : 0,
+          "tables" : [ {
+            "rowsExtracted" : 5,
+            "kind" : "OCR_TEXT_PAYROLL",
+            "status" : "ASSESSED"
+          } ],
+          "completenessVerified" : false,
+          "runningBalanceChecks" : [ ],
+          "supplementalEvidence" : [ ],
+          "runningBalanceConflicts" : 0,
+          "runningBalanceDiscrepancies" : [ ],
+          "coverage" : {
+            "status" : "UNKNOWN"
+          },
+          "possibleUnrepresentedRows" : [ ],
+          "transactionDiscovery" : { },
+          "discoveryIntegrity" : { },
+          "completenessLimit" : "Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts."
+        },
+        "status" : "UNKNOWN"
+      }, {
+        "rule" : "payrollGrossLessDeductionsEqualsNet",
+        "details" : {
+          "grossPay" : "UNKNOWN",
+          "collectionCompleteness" : "UNKNOWN",
+          "reportedDeductions" : "UNKNOWN",
+          "deductionRowsWithAmounts" : 3,
+          "deductionRows" : 3,
+          "reason" : "Required summary amounts are unavailable",
+          "knownDeductionSum" : 131.11,
+          "netPay" : "UNKNOWN",
+          "delta" : "UNKNOWN"
+        },
+        "status" : "UNKNOWN"
+      }, {
+        "rule" : "earningsToGross",
+        "details" : {
+          "rowCount" : 2,
+          "collectionCompleteness" : "UNKNOWN",
+          "reportedTotal" : "UNKNOWN",
+          "knownRowSum" : 707.75,
+          "rowsWithAmount" : 2
+        },
+        "status" : "UNKNOWN"
+      }, {
+        "rule" : "deductionsToReportedTotal",
+        "details" : {
+          "rowCount" : 3,
+          "collectionCompleteness" : "UNKNOWN",
+          "reportedTotal" : "UNKNOWN",
+          "knownRowSum" : 131.11,
+          "rowsWithAmount" : 3
+        },
+        "status" : "UNKNOWN"
+      }, {
+        "rule" : "employerContributionsToReportedTotal",
+        "details" : {
+          "rowCount" : 0,
+          "collectionCompleteness" : "UNKNOWN",
+          "reportedTotal" : "UNKNOWN",
+          "knownRowSum" : 0,
+          "rowsWithAmount" : 0
+        },
+        "status" : "UNKNOWN"
+      } ],
+      "dataIntegrity" : {
+        "collectionVerification" : "UNVERIFIED",
+        "financialFields" : {
+          "grossEarnings" : {
+            "extractionStatus" : "MISSING",
+            "verificationStatus" : "UNVERIFIED"
+          },
+          "grossEarningsYtd" : {
+            "extractionStatus" : "MISSING",
+            "verificationStatus" : "UNVERIFIED"
+          },
+          "netPay" : {
+            "extractionStatus" : "MISSING",
+            "verificationStatus" : "UNVERIFIED"
+          },
+          "netPayYtd" : {
+            "extractionStatus" : "MISSING",
+            "verificationStatus" : "UNVERIFIED"
+          }
+        },
+        "scope" : "SOURCE_AND_RECONCILIATION",
+        "collectionStatus" : "UNKNOWN"
+      }
+    },
+    "extractedDocument" : {
+      "employerName" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "employerAddress" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "employeeName" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "currencyCode" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "startDate" : {
+        "value" : "2015-03-30",
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/local_ocr/1/3",
+          "page" : 1,
+          "quote" : "Now Corp Retail Period Beginning: 03/30/2015"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : null
+      },
+      "endDate" : {
+        "value" : "2015-04-05",
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/local_ocr/1/4",
+          "page" : 1,
+          "quote" : "5800 Windward Pkwy Period Ending: 04/05/2015"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : null
+      },
+      "payDate" : {
+        "value" : null,
+        "status" : "UNSUPPORTED",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : 0.0,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "payFrequency" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "grossEarnings" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "grossEarningsYtd" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "netPay" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "netPayYtd" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "otherEarnings" : [ {
+        "description" : {
+          "value" : "Regular",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/11",
+            "page" : 1,
+            "quote" : "Regular 14.9000 40.00 596.00 Sample Check"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 596.00,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/11",
+            "page" : 1,
+            "quote" : "Regular 14.9000 40.00 596.00 Sample Check"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "yearToDateAmount" : {
+          "value" : null,
+          "status" : "MISSING",
+          "origin" : null,
+          "evidence" : null,
+          "trustScore" : null,
+          "grounding" : 0.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "description" : {
+          "value" : "Overtime",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/12",
+            "page" : 1,
+            "quote" : "Overtime 22.3500 5.00 111.75"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 111.75,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/12",
+            "page" : 1,
+            "quote" : "Overtime 22.3500 5.00 111.75"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "yearToDateAmount" : {
+          "value" : null,
+          "status" : "MISSING",
+          "origin" : null,
+          "evidence" : null,
+          "trustScore" : null,
+          "grounding" : 0.0,
+          "ocrAssessment" : null
+        }
+      } ],
+      "deductions" : [ {
+        "description" : {
+          "value" : "Federal Withholding Tax",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/15",
+            "page" : 1,
+            "quote" : "Federal Withholding Tax 90.66 - ."
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 90.66,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/15",
+            "page" : 1,
+            "quote" : "Federal Withholding Tax 90.66 - ."
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "yearToDateAmount" : {
+          "value" : null,
+          "status" : "MISSING",
+          "origin" : null,
+          "evidence" : null,
+          "trustScore" : null,
+          "grounding" : 0.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "description" : {
+          "value" : "Medicare Tax",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/17",
+            "page" : 1,
+            "quote" : "Medicare Tax 10.26 - Information This Period Year to Date"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 10.26,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/17",
+            "page" : 1,
+            "quote" : "Medicare Tax 10.26 - Information This Period Year to Date"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "yearToDateAmount" : {
+          "value" : null,
+          "status" : "MISSING",
+          "origin" : null,
+          "evidence" : null,
+          "trustScore" : null,
+          "grounding" : 0.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "description" : {
+          "value" : "IA Withholding Tax",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/18",
+            "page" : 1,
+            "quote" : "IA Withholding Tax 30.19 -"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 30.19,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/18",
+            "page" : 1,
+            "quote" : "IA Withholding Tax 30.19 -"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "yearToDateAmount" : {
+          "value" : null,
+          "status" : "MISSING",
+          "origin" : null,
+          "evidence" : null,
+          "trustScore" : null,
+          "grounding" : 0.0,
+          "ocrAssessment" : null
+        }
+      } ],
+      "employerContributions" : [ ]
+    },
+    "decision" : {
+      "action" : "HUMAN_REVIEW",
+      "nextStep" : "Review the source and extracted values.",
+      "affectedFields" : [ ],
+      "reasonCodes" : [ "ASSESSMENT_INCOMPLETE" ],
+      "explanation" : "Collection completeness and mandatory signals require review."
+    }
+  }
+}

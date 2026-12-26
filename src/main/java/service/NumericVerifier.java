@@ -71,6 +71,13 @@ final class NumericVerifier {
             : EvidenceSupport.recoverAll(path,new Source(e.page(),page.elements())).stream()
                 .map(Proposal::value).distinct().toList();
         List<PageOcr.Word> cellWords=List.of();
+        if(page.method().equals("LOCAL_IMAGE_OCR") && e.box()!=null && e.row()!=null && e.column()!=null) {
+            // A table cell is more specific than a distant row label in a
+            // multi-column page. Vision sometimes merges a numeric cell and
+            // the following column's label into one observation.
+            cellWords=spatialCellWords(page.words(),e.box());
+            if(!cellWords.isEmpty()) readings=cellWords.stream().map(PageOcr.Word::text).distinct().toList();
+        }
         if(readings.isEmpty() && page.method().equals("LOCAL_IMAGE_OCR") && e.box()!=null) {
             cellWords=spatialNumericWords(page.words(),e.box());
             if(!cellWords.isEmpty()) readings=cellWords.stream().map(PageOcr.Word::text).distinct().toList();
@@ -122,6 +129,27 @@ final class NumericVerifier {
     static List<PageOcr.Word> spatialNumericWords(List<PageOcr.Word> words,Box cell) {
         if(cell==null) return List.of();
         return words.stream().filter(w -> overlaps(cell,w.box())).filter(w -> numberToken(w.text())).toList();
+    }
+    private static final java.util.regex.Pattern LEADING_CELL_NUMBER=java.util.regex.Pattern.compile(
+        "^\\s*(\\$?\\s*-?(?:\\d{1,3}(?:,\\d{3})+|\\d+)\\.\\d{2}-?)(?=\\s+[\\p{L}])");
+    static List<PageOcr.Word> spatialCellWords(List<PageOcr.Word> words,Box cell) {
+        if(cell==null) return List.of();
+        List<PageOcr.Word> out=new ArrayList<>();
+        for(var w:words) {
+            Box b=w.box();
+            if(b==null || Math.abs(b.left()-cell.left())>3
+                || Math.abs((b.top()+b.bottom()-cell.top()-cell.bottom())/2)>3) continue;
+            if(numberToken(w.text()) && overlaps(cell,b)) { out.add(w); continue; }
+            var m=LEADING_CELL_NUMBER.matcher(w.text());
+            if(!m.find()) continue;
+            String prefix=m.group(1).trim();
+            double estimatedWidth=(b.right()-b.left())*m.end(1)/Math.max(1,w.text().length());
+            double cellWidth=cell.right()-cell.left();
+            if(cellWidth<=0 || estimatedWidth<cellWidth*0.55 || estimatedWidth>cellWidth*1.4) continue;
+            out.add(new PageOcr.Word(prefix,w.confidence(),
+                new Box(b.left(),b.top(),b.left()+estimatedWidth,b.bottom())));
+        }
+        return List.copyOf(out);
     }
     private static boolean numberToken(String text) {
         if(text==null) return false;

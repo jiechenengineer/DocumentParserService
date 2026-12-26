@@ -24,7 +24,10 @@ class ReviewController {
     record Transition(Lifecycle action,String reason,String reviewer) {}
     private final DiagnosticStore store;
     private final ObjectMapper json;
-    ReviewController(DiagnosticStore store,ObjectMapper json) { this.store=store; this.json=json; }
+    private final ReviewRepository repository;
+    ReviewController(DiagnosticStore store,ObjectMapper json,ReviewRepository repository) {
+        this.store=store; this.json=json; this.repository=repository;
+    }
 
     private JsonNode snapshot(UUID id) {
         try {
@@ -34,7 +37,6 @@ class ReviewController {
         } catch(NoSuchFileException e) { throw new ResponseStatusException(HttpStatus.NOT_FOUND); }
         catch(IOException e) { throw new ResponseStatusException(HttpStatus.INTERNAL_SERVER_ERROR,"Snapshot unavailable",e); }
     }
-    private Path decisions(UUID id) { return store.directory().resolve(id+".review"); }
     @GetMapping
     Object review(@PathVariable UUID id) {
         JsonNode n=snapshot(id);
@@ -48,24 +50,12 @@ class ReviewController {
         result.put("fieldDiagnostics",n.path("fields"));
         result.put("sourceElements",sources);
         result.put("collectionAssessment",n.path("collectionAssessment"));
-        var history=readHistory(id);
+        var history=repository.transaction(id,ReviewRepository.Session::history);
         result.put("reviewDecisions",history.stream().filter(e->!e.path("kind").asText().equals("LIFECYCLE")).toList());
         result.put("reviewHistory",history);
         result.put("reviewRevision",history.size());
         result.put("reviewState",state(history));
         return result;
-    }
-    private List<JsonNode> readHistory(UUID id) {
-        Path dir=decisions(id);
-        if(!Files.exists(dir)) return List.of();
-        try(var files=Files.list(dir)) {
-            var entries=new ArrayList<JsonNode>();
-            for(Path p:files.filter(f->f.toString().endsWith(".json")).toList())
-                entries.add(json.readTree(p.toFile()));
-            entries.sort(Comparator.comparing((JsonNode n)->n.path("timestamp").asText())
-                .thenComparing(n->n.path("decisionId").asText()));
-            return entries;
-        } catch(IOException e) { throw new ResponseStatusException(HttpStatus.INTERNAL_SERVER_ERROR,"Review history unavailable",e); }
     }
     private String state(List<JsonNode> history) {
         return history.isEmpty()?"PENDING":history.get(history.size()-1).path("reviewState").asText("IN_PROGRESS");
@@ -91,11 +81,15 @@ class ReviewController {
         return submitDecision(id,request,submission,revision(revision));
     }
     // Convenience entry point for in-process callers and existing tests.
-    synchronized ResponseEntity<?> decide(UUID id,Request request) {
-        return submitDecision(id,request,UUID.randomUUID(),readHistory(id).size());
+    ResponseEntity<?> decide(UUID id,Request request) {
+        return submitDecision(id,request,UUID.randomUUID(),repository.transaction(id,ReviewRepository.Session::history).size());
     }
-    synchronized ResponseEntity<?> submitDecision(UUID id,Request request,UUID submission,int revision) {
-        var history=readHistory(id);
+    ResponseEntity<?> submitDecision(UUID id,Request request,UUID submission,int revision) {
+        return repository.transaction(id,tx -> submitDecisionLocked(id,request,submission,revision,tx));
+    }
+    private ResponseEntity<?> submitDecisionLocked(UUID id,Request request,UUID submission,int revision,
+                                                   ReviewRepository.Session tx) {
+        var history=tx.history();
         var replay=replay(history,submission,"DECISION",request);
         if(replay!=null) return replay;
         checkRevision(history,revision);
@@ -126,17 +120,21 @@ class ReviewController {
         var record=new LinkedHashMap<String,Object>();
         record.put("machineTarget",field);
         record.put("machineVerified",false);
-        return append(id,submission,revision,"DECISION","IN_PROGRESS",request,record);
+        return append(tx,id,submission,revision,"DECISION","IN_PROGRESS",request,record);
     }
     @PostMapping("/lifecycle")
     ResponseEntity<?> transitionRequest(@PathVariable UUID id,@RequestBody Transition request,
             @RequestHeader("Idempotency-Key") UUID submission,@RequestHeader("If-Match") String revision) {
         return transition(id,request,submission,revision(revision));
     }
-    synchronized ResponseEntity<?> transition(UUID id,Transition request,UUID submission,int revision) {
+    ResponseEntity<?> transition(UUID id,Transition request,UUID submission,int revision) {
+        return repository.transaction(id,tx -> transitionLocked(id,request,submission,revision,tx));
+    }
+    private ResponseEntity<?> transitionLocked(UUID id,Transition request,UUID submission,int revision,
+                                               ReviewRepository.Session tx) {
         snapshot(id);
         if(request==null || request.action()==null) throw bad("A lifecycle action is required");
-        var history=readHistory(id);
+        var history=tx.history();
         var replay=replay(history,submission,"LIFECYCLE",request);
         if(replay!=null) return replay;
         checkRevision(history,revision);
@@ -154,25 +152,19 @@ class ReviewController {
         if(request.action()==Lifecycle.CORRECT && history.stream().noneMatch(e->
             Set.of("CORRECT","RESOLVE_CONFLICT").contains(e.path("request").path("decision").asText())))
             throw bad("Record a correction before closing the review as corrected");
-        return append(id,submission,revision,"LIFECYCLE",next,request,new LinkedHashMap<>());
+        return append(tx,id,submission,revision,"LIFECYCLE",next,request,new LinkedHashMap<>());
     }
-    private ResponseEntity<?> append(UUID id,UUID submission,int revision,String kind,String state,
+    private ResponseEntity<?> append(ReviewRepository.Session tx,UUID id,UUID submission,int revision,String kind,String state,
                                       Object request,Map<String,Object> record) {
         UUID decisionId=UUID.randomUUID();
         record.put("decisionId",decisionId); record.put("documentId",id);
         record.put("submissionId",submission); record.put("revision",revision+1);
         record.put("kind",kind); record.put("reviewState",state);
         record.put("timestamp",Instant.now()); record.put("request",request);
-        Path dir=decisions(id),temp=null;
-        try {
-            Files.createDirectories(dir);
-            temp=Files.createTempFile(dir,".pending-",".tmp");
-            json.writeValue(temp.toFile(),record);
-            Files.move(temp,dir.resolve(decisionId+".json"),StandardCopyOption.ATOMIC_MOVE);
-            return ResponseEntity.status(HttpStatus.CREATED).body(record);
-        } catch(IOException e) { throw new ResponseStatusException(HttpStatus.INTERNAL_SERVER_ERROR,"Review persistence failed",e); }
-        finally { if(temp!=null) try { Files.deleteIfExists(temp); } catch(IOException ignored) { } }
+        tx.append(json.valueToTree(record));
+        return ResponseEntity.status(HttpStatus.CREATED).body(record);
     }
+
     @GetMapping(value="/pages/{page}",produces=MediaType.IMAGE_PNG_VALUE)
     ResponseEntity<byte[]> page(@PathVariable UUID id,@PathVariable int page) {
         snapshot(id);

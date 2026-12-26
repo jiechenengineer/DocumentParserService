@@ -1,11 +1,23 @@
 openapi: 3.0.3
 info:
-  title: DocumentParserService
+  title: DocumentParserService API
   version: 1.0.0
+  description: >-
+    Local prototype for evidence-grounded extraction from bank statement and
+    paystub PDFs. HTTP 200 indicates processing completion, not approval.
+servers:
+  - url: http://127.0.0.1:8080
 paths:
   /api/v1/documents/parse:
     post:
-      summary: Parse one PDF income document
+      summary: Parse one bank statement or paystub PDF
+      description: A caller-supplied documentType is a hint and does not override contradictory source evidence.
+      parameters:
+        - in: header
+          name: Idempotency-Key
+          required: false
+          schema: {type: string, format: uuid}
+          description: Replays a completed request with the same input. Reusing the key for different input returns 409.
       requestBody:
         required: true
         content:
@@ -14,35 +26,259 @@ paths:
               type: object
               required: [file]
               properties:
-                file: {type: string, format: binary}
+                file: {type: string, format: binary, description: One PDF document}
                 documentType:
                   type: string
+                  nullable: true
                   enum: [BANK_STATEMENT, PAYSTUB]
+                  description: Optional expected type; omitted for automatic classification.
       responses:
         '200':
-          description: Completed assessment
+          description: Processing completed. Inspect field evidence and the decision action.
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/ParseResponse'}
+        '400': {$ref: '#/components/responses/BadRequest'}
+        '409': {$ref: '#/components/responses/Conflict'}
+        '413': {$ref: '#/components/responses/TooLarge'}
+        '415': {$ref: '#/components/responses/UnsupportedMedia'}
+        '422': {$ref: '#/components/responses/Unprocessable'}
+        '503': {$ref: '#/components/responses/Unavailable'}
+  /api/v1/jobs/{key}:
+    get:
+      summary: Get the recorded idempotent request status
+      parameters:
+        - in: path
+          name: key
+          required: true
+          schema: {type: string, format: uuid}
+      responses:
+        '200':
+          description: Request history and latest result.
           content:
             application/json:
               schema:
-                type: object
-                properties:
-                  documentId: {type: string}
-                  processingStatus: {type: string}
-                  documentType: {type: string}
-                  schemaVersion: {type: string}
-                  extractedDocument: {type: object}
-                  trustAssessment: {type: object}
-                  decision:
-                    type: object
-                    properties:
-                      action:
-                        type: string
-                        enum: [ACCEPT, HUMAN_REVIEW, RETRY, REJECT]
-                  processingMetadata: {type: object}
-        '415': {description: PDF required}
-        '422': {description: Unusable document or undetermined type}
-        '503': {description: Processing unavailable or capacity exceeded}
+                type: array
+                items: {type: object, additionalProperties: true}
+        '404': {$ref: '#/components/responses/NotFound'}
+        '503': {$ref: '#/components/responses/Unavailable'}
+  /api/v1/documents/{id}/review:
+    parameters:
+      - in: path
+        name: id
+        required: true
+        schema: {type: string, format: uuid}
+    get:
+      summary: Read the machine result, source evidence and review history
+      responses:
+        '200':
+          description: Completed extraction and append-only review history.
+          content:
+            application/json:
+              schema: {type: object, additionalProperties: true}
+        '404': {$ref: '#/components/responses/ReviewProblem'}
+        '409': {$ref: '#/components/responses/ReviewProblem'}
+    post:
+      summary: Append a reviewer decision
+      parameters:
+        - $ref: '#/components/parameters/IdempotencyKey'
+        - $ref: '#/components/parameters/IfMatch'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: '#/components/schemas/ReviewDecision'}
+      responses:
+        '201':
+          description: Review event recorded.
+          content:
+            application/json:
+              schema: {type: object, additionalProperties: true}
+        '400': {$ref: '#/components/responses/ReviewProblem'}
+        '404': {$ref: '#/components/responses/ReviewProblem'}
+        '409': {$ref: '#/components/responses/ReviewProblem'}
+  /api/v1/documents/{id}/review/lifecycle:
+    post:
+      summary: Advance or reopen the review lifecycle
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {type: string, format: uuid}
+        - $ref: '#/components/parameters/IdempotencyKey'
+        - $ref: '#/components/parameters/IfMatch'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: '#/components/schemas/ReviewLifecycle'}
+      responses:
+        '201':
+          description: Lifecycle event recorded.
+          content:
+            application/json:
+              schema: {type: object, additionalProperties: true}
+        '400': {$ref: '#/components/responses/ReviewProblem'}
+        '404': {$ref: '#/components/responses/ReviewProblem'}
+        '409': {$ref: '#/components/responses/ReviewProblem'}
+  /api/v1/documents/{id}/review/original:
+    get:
+      summary: Retrieve the stored original PDF
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {type: string, format: uuid}
+      responses:
+        '200':
+          description: Original PDF.
+          content:
+            application/pdf:
+              schema: {type: string, format: binary}
+        '404': {$ref: '#/components/responses/ReviewProblem'}
+  /api/v1/documents/{id}/review/pages/{page}:
+    get:
+      summary: Retrieve a rendered source page
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: {type: string, format: uuid}
+        - in: path
+          name: page
+          required: true
+          schema: {type: integer, minimum: 1}
+      responses:
+        '200':
+          description: Rendered source page PNG.
+          content:
+            image/png:
+              schema: {type: string, format: binary}
+        '404': {$ref: '#/components/responses/ReviewProblem'}
   /actuator/health:
     get:
+      summary: Check application process health
+      description: Does not check Ollama or Docling readiness.
       responses:
-        '200': {description: Application health}
+        '200':
+          description: Application is running.
+          content:
+            application/vnd.spring-boot.actuator.v3+json:
+              schema: {type: object, additionalProperties: true}
+components:
+  parameters:
+    IdempotencyKey:
+      in: header
+      name: Idempotency-Key
+      required: true
+      schema: {type: string, format: uuid}
+    IfMatch:
+      in: header
+      name: If-Match
+      required: true
+      schema: {type: string}
+      description: Current integer review revision, for example 0.
+  schemas:
+    Evidence:
+      type: object
+      nullable: true
+      properties:
+        sourceId: {type: string}
+        page: {type: integer}
+        quote: {type: string}
+    Field:
+      type: object
+      required: [status, grounding]
+      properties:
+        value: {description: Field value; scalar types vary by field and unavailable values are null.}
+        status: {type: string, enum: [EXTRACTED, MISSING, UNREADABLE, UNSUPPORTED]}
+        origin: {type: string, nullable: true, enum: [EXPLICIT, NORMALIZED, DERIVED]}
+        evidence: {$ref: '#/components/schemas/Evidence'}
+        trustScore: {type: number, nullable: true}
+        grounding: {type: number}
+        ocrAssessment: {type: object, nullable: true, additionalProperties: true}
+    Decision:
+      type: object
+      properties:
+        action: {type: string, enum: [ACCEPT, HUMAN_REVIEW, RETRY, REJECT]}
+        reasonCodes: {type: array, items: {type: string}}
+        affectedFields: {type: array, items: {type: string}}
+        nextStep: {type: string}
+        explanation: {type: string}
+    ParseResponse:
+      type: object
+      required: [documentId, processingStatus, documentType, extractedDocument, trustAssessment, decision]
+      properties:
+        documentId: {type: string, format: uuid}
+        processingStatus: {type: string, enum: [COMPLETED]}
+        documentType: {type: string, enum: [BANK_STATEMENT, PAYSTUB]}
+        schemaVersion: {type: string}
+        extractedDocument: {type: object, additionalProperties: true}
+        trustAssessment: {type: object, additionalProperties: true}
+        decision: {$ref: '#/components/schemas/Decision'}
+        processingMetadata: {type: object, additionalProperties: true}
+    ReviewDecision:
+      type: object
+      required: [decision, path]
+      properties:
+        decision:
+          type: string
+          enum: [ACCEPT, CORRECT, MISSING, UNSUPPORTED, UNREADABLE, RESOLVE_CONFLICT, CONFIRM_COLLECTION_COMPLETE]
+        path: {type: string, example: accountHolderName}
+        value: {description: Corrected scalar value, when the decision is CORRECT.}
+        candidateIndex: {type: integer, nullable: true}
+        reason: {type: string, nullable: true}
+        reviewer: {type: string, nullable: true}
+    ReviewLifecycle:
+      type: object
+      required: [action]
+      properties:
+        action: {type: string, enum: [START, APPROVE, CORRECT, REJECT, REOPEN]}
+        reason: {type: string, nullable: true}
+        reviewer: {type: string, nullable: true}
+    Error:
+      type: object
+      required: [error]
+      properties:
+        error: {type: string}
+  responses:
+    BadRequest:
+      description: Invalid request or review value.
+      content:
+        application/json:
+          schema: {$ref: '#/components/schemas/Error'}
+    Conflict:
+      description: Idempotency conflict or stale/invalid review transition.
+      content:
+        application/json:
+          schema: {$ref: '#/components/schemas/Error'}
+    TooLarge:
+      description: Request or configured page limit exceeded.
+      content:
+        application/json:
+          schema: {$ref: '#/components/schemas/Error'}
+    UnsupportedMedia:
+      description: A PDF is required.
+      content:
+        application/json:
+          schema: {$ref: '#/components/schemas/Error'}
+    Unprocessable:
+      description: PDF or document content cannot be processed.
+      content:
+        application/json:
+          schema: {$ref: '#/components/schemas/Error'}
+    Unavailable:
+      description: Processing dependency or capacity unavailable; no completed decision is returned.
+      content:
+        application/json:
+          schema: {$ref: '#/components/schemas/Error'}
+    NotFound:
+      description: Document, job or source page not found.
+      content:
+        application/json:
+          schema: {$ref: '#/components/schemas/Error'}
+    ReviewProblem:
+      description: Review endpoint problem response from Spring MVC.
+      content:
+        application/problem+json:
+          schema: {type: object, additionalProperties: true}

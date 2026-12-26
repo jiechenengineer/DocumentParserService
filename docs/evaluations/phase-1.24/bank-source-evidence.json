@@ -1,0 +1,62 @@
+{
+  "method": "Visual inspection of rendered original PDF pages, independent of parser output; no external reviewer or institution confirmation.",
+  "bank_01": {
+    "sources": [
+      {
+        "path": "starter-pack/pdf/bank_01_p1.pdf",
+        "sha256": "066d09c36fa43df6d8be3e133c4751353afabc04ab0ca6bc7a6633ce51505b54"
+      },
+      {
+        "path": "starter-pack/pdf/bank_01_p2.pdf",
+        "sha256": "35f23279205cd047fc10f42ae8fc66a354b1c64c8f275b28abf9a355d12f5f1f"
+      }
+    ],
+    "summaryDebitCount": 6,
+    "summaryDebitTotal": "149.70",
+    "debitAmounts": [
+      "17.75",
+      "9.45",
+      "18.00",
+      "63.00",
+      "20.00",
+      "20.00",
+      "1.50"
+    ],
+    "separatelyItemizedFee": "1.50",
+    "nonFeeDebitCount": 6,
+    "nonFeeDebitTotal": "148.20",
+    "beginningBalance": "300.00",
+    "creditTotal": "211.50",
+    "endingBalance": "361.80",
+    "interpretation": "Six non-fee debit rows plus a separately itemized fee reconcile numerically. The summary wording does not establish whether the fee is excluded from its count.",
+    "parserCompleteness": "INCOMPLETE",
+    "externalConfirmation": "UNKNOWN"
+  },
+  "bank_02": {
+    "sources": [
+      {
+        "path": "starter-pack/pdf/bank_02.pdf",
+        "sha256": "2608c462830fe203e73831f6ee1fb02646878d8fbd157d0df1c7584979efc562"
+      }
+    ],
+    "opening": "1000.00",
+    "credits": [
+      "1475.13"
+    ],
+    "debits": [
+      "112.89",
+      "85.00",
+      "200.00",
+      "1024.75",
+      "5.00",
+      "35.00",
+      "163.50"
+    ],
+    "debitTotal": "1626.14",
+    "closing": "848.99",
+    "footerText": "Ending Balance 848.99",
+    "interpretation": "Visual reading and arithmetic agree. Original automated footer confidence was 21.08%; no independently reviewed evidence is available to promote the parser status.",
+    "parserCompleteness": "UNKNOWN",
+    "externalConfirmation": "UNKNOWN"
+  }
+}

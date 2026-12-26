@@ -1,0 +1,48 @@
+{
+  "evaluationStatus": "NOT_RUN",
+  "reason": "No independently sourced and independently reviewed real-world bank corpus was provided or available in the workspace.",
+  "corpus": null,
+  "coverageRequirements": {
+    "documents": 100,
+    "financialInstitutions": 5,
+    "bankStatements": 30,
+    "labeledTransactions": 500,
+    "statementLayouts": "multiple",
+    "statementPeriods": "multiple",
+    "transactionTypes": [
+      "deposits",
+      "withdrawals",
+      "transfers",
+      "fees",
+      "refunds",
+      "other relevant types"
+    ],
+    "independentLabelingAndReview": true
+  },
+  "metrics": {
+    "aggregate": {
+      "transactionPrecision": null,
+      "transactionRecall": null,
+      "transactionF1": null,
+      "collectionCompleteness": null,
+      "incorrectAcceptedScalarValues": null,
+      "duplicateTransactions": null
+    },
+    "perInstitution": [],
+    "perDocument": [],
+    "falsePositives": null,
+    "falseNegatives": null,
+    "missingTransactionAnalysis": null,
+    "scalarFieldAccuracy": null,
+    "interpretation": "null means not measured; synthetic development results are not substituted."
+  },
+  "acceptanceThresholds": {
+    "transactionPrecision": 0.99,
+    "transactionRecall": 0.95,
+    "transactionF1": 0.97,
+    "collectionCompleteness": 0.95,
+    "incorrectAcceptedScalarValues": 0,
+    "duplicateTransactions": 0
+  },
+  "productionGate": "BLOCKED"
+}

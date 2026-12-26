@@ -1,0 +1,16 @@
+baseline 200
+provider_footer 200
+employee_address 200
+similar_company 200
+historical_date 200
+date_formats 200
+conflicting_date 200
+current_ytd 200
+tax_rows 200
+negative_adjustment 200
+similar_amounts 200
+missing_net 200
+conflicting_gross 200
+repeated_header 200
+ambiguous_employer 200
+currency_format 200

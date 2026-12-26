@@ -1,0 +1,565 @@
+[
+  {
+    "id": "validation-0000",
+    "httpStatus": 422,
+    "type": null,
+    "fields": {
+      "startDate": {
+        "value": null,
+        "status": null
+      },
+      "grossEarnings": {
+        "value": null,
+        "status": null
+      },
+      "netPay": {
+        "value": null,
+        "status": null
+      }
+    }
+  },
+  {
+    "id": "validation-0001",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {
+      "endDate": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "grossEarnings": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "netPay": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "payDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      }
+    }
+  },
+  {
+    "id": "validation-0002",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {
+      "startDate": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "netPay": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "payDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      }
+    }
+  },
+  {
+    "id": "validation-0003",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {
+      "startDate": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "netPay": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "payDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "endDate": {
+        "value": null,
+        "status": "MISSING"
+      }
+    }
+  },
+  {
+    "id": "validation-0004",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {
+      "netPay": {
+        "value": null,
+        "status": "MISSING"
+      }
+    }
+  },
+  {
+    "id": "validation-0005",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {
+      "netPay": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "grossEarnings": {
+        "value": null,
+        "status": "MISSING"
+      }
+    }
+  },
+  {
+    "id": "validation-0006",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {
+      "grossEarnings": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "netPay": {
+        "value": null,
+        "status": "MISSING"
+      }
+    }
+  },
+  {
+    "id": "validation-0007",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {
+      "startDate": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "endDate": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "payDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "grossEarnings": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "netPay": {
+        "value": null,
+        "status": "MISSING"
+      }
+    }
+  },
+  {
+    "id": "validation-0008",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {
+      "startDate": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "endDate": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "payDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "grossEarnings": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "netPay": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      }
+    }
+  },
+  {
+    "id": "validation-0009",
+    "httpStatus": 422,
+    "type": null,
+    "fields": {}
+  },
+  {
+    "id": "validation-0010",
+    "httpStatus": 422,
+    "type": null,
+    "fields": {}
+  },
+  {
+    "id": "validation-0011",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {
+      "grossEarnings": {
+        "value": 14597.85,
+        "status": "EXTRACTED"
+      },
+      "netPay": {
+        "value": 10147.85,
+        "status": "EXTRACTED"
+      }
+    }
+  },
+  {
+    "id": "validation-0012",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {
+      "grossEarnings": {
+        "value": 14597.85,
+        "status": "EXTRACTED"
+      },
+      "netPay": {
+        "value": 10147.85,
+        "status": "EXTRACTED"
+      }
+    }
+  },
+  {
+    "id": "validation-0013",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {
+      "payDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "endDate": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "grossEarnings": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "netPay": {
+        "value": null,
+        "status": "MISSING"
+      }
+    }
+  },
+  {
+    "id": "validation-0014",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {
+      "startDate": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "endDate": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "payDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "grossEarnings": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "netPay": {
+        "value": 6507.5,
+        "status": "EXTRACTED"
+      }
+    }
+  },
+  {
+    "id": "validation-0015",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {
+      "endDate": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "payDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "grossEarnings": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "netPay": {
+        "value": null,
+        "status": "MISSING"
+      }
+    }
+  },
+  {
+    "id": "validation-0016",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {
+      "endDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "payDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "grossEarnings": {
+        "value": null,
+        "status": "MISSING"
+      }
+    }
+  },
+  {
+    "id": "validation-0017",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {
+      "endDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "payDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "netPay": {
+        "value": null,
+        "status": "MISSING"
+      }
+    }
+  },
+  {
+    "id": "validation-0018",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {
+      "startDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "endDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "payDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      }
+    }
+  },
+  {
+    "id": "validation-0019",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {
+      "startDate": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "endDate": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "payDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "netPay": {
+        "value": null,
+        "status": "MISSING"
+      }
+    }
+  },
+  {
+    "id": "validation-0020",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {
+      "endDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "payDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "netPay": {
+        "value": 1273.2,
+        "status": "EXTRACTED"
+      },
+      "grossEarnings": {
+        "value": null,
+        "status": "MISSING"
+      }
+    }
+  },
+  {
+    "id": "validation-0021",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {}
+  },
+  {
+    "id": "validation-0022",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {
+      "netPay": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "payDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      }
+    }
+  },
+  {
+    "id": "validation-0023",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {
+      "endDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "payDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "grossEarnings": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "netPay": {
+        "value": null,
+        "status": "MISSING"
+      }
+    }
+  },
+  {
+    "id": "validation-0024",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {
+      "endDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "netPay": {
+        "value": null,
+        "status": "MISSING"
+      }
+    }
+  },
+  {
+    "id": "validation-0025",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {
+      "endDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "grossEarnings": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "netPay": {
+        "value": null,
+        "status": "MISSING"
+      }
+    }
+  },
+  {
+    "id": "validation-0026",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {
+      "payDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "endDate": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "grossEarnings": {
+        "value": null,
+        "status": "UNREADABLE"
+      },
+      "netPay": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      }
+    }
+  },
+  {
+    "id": "validation-0027",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {
+      "payDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "grossEarnings": {
+        "value": null,
+        "status": "UNREADABLE"
+      },
+      "netPay": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      }
+    }
+  },
+  {
+    "id": "validation-0028",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {
+      "payDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "endDate": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "grossEarnings": {
+        "value": null,
+        "status": "UNREADABLE"
+      },
+      "netPay": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      }
+    }
+  },
+  {
+    "id": "validation-0029",
+    "httpStatus": 200,
+    "type": "PAYSTUB",
+    "fields": {
+      "payDate": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      },
+      "endDate": {
+        "value": null,
+        "status": "MISSING"
+      },
+      "grossEarnings": {
+        "value": null,
+        "status": "UNREADABLE"
+      },
+      "netPay": {
+        "value": null,
+        "status": "UNSUPPORTED"
+      }
+    }
+  }
+]
