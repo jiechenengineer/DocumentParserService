@@ -1,0 +1,29 @@
+{
+  "rollback": {
+    "status": 500,
+    "head": 0,
+    "events": 0
+  },
+  "retry": {
+    "status": 201,
+    "replay": 200
+  },
+  "differentRevisions": {
+    "statuses": [
+      201,
+      409
+    ]
+  },
+  "databaseRestart": {
+    "status": 200,
+    "revision": 2,
+    "state": "APPROVED"
+  },
+  "applicationRestart": {
+    "status": 200,
+    "revision": 2,
+    "state": "APPROVED",
+    "restarts": 2
+  },
+  "status": "PASS"
+}

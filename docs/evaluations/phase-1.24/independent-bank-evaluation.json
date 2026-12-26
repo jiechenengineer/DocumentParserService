@@ -1,0 +1,34 @@
+{
+  "status": "BLOCKED",
+  "independentExternalCorpus": null,
+  "documents": null,
+  "institutions": null,
+  "statements": null,
+  "transactions": null,
+  "metrics": {
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "collectionCompleteness": null
+  },
+  "reason": "No authorized independently sourced and independently labeled external bank corpus was supplied.",
+  "developmentExposedReference": {
+    "documents": 4,
+    "institutions": 1,
+    "transactionsExpected": 49,
+    "transactionsPredicted": 49,
+    "matched": 49,
+    "missing": 0,
+    "extra": 0,
+    "duplicates": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "status": "DEVELOPMENT_REFERENCE_ONLY"
+  },
+  "limitations": [
+    "All four scored bank labels are development-exposed starter-pack documents.",
+    "All four scored statements are from the synthetic Atlantic Coast Savings fixture population.",
+    "These results do not satisfy multi-institution independent validation."
+  ]
+}

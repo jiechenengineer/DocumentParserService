@@ -1,0 +1,483 @@
+--- phase-1.23/src/main/java/service/EvidenceSupport.java
++++ phase-1.24/src/main/java/service/EvidenceSupport.java
+@@ -20,11 +20,11 @@
+         Map.entry("employerName","employer of record|legal employer|employer name|employer"),
+         Map.entry("employerAddress","legal employer address|employer address"),
+         Map.entry("employeeName","employee name|employee|pay to the order of"),
+-        Map.entry("payDate","pay date|check date|payment date"),
++        Map.entry("payDate","pay\\s*date|check\\s*date|payment\\s*date"),
+         Map.entry("payFrequency","pay frequency|frequency"),
+-        Map.entry("grossEarnings","gross (?:pay|earnings|wages)|total (?:gross earnings|earnings)"),
++        Map.entry("grossEarnings","gross\\s*(?:pay|earnings|wages)|total (?:gross earnings|earnings)"),
+         Map.entry("grossEarningsYtd","(?:gross (?:pay|earnings|wages) (?:ytd|year to date)|(?:ytd|year to date) gross (?:pay|earnings|wages))"),
+-        Map.entry("netPay","net (?:pay|payment)"),
++        Map.entry("netPay","net\\s*(?:payment|pay)"),
+         Map.entry("netPayYtd","net pay (?:ytd|year to date)|(?:ytd|year to date) net pay")
+     );
+     static final Set<String> MONEY=Set.of("beginningBalance","endingBalance","totalCredits",
+@@ -101,7 +101,7 @@
+             if(a.top()>a.bottom()) { at=-a.top(); ab=-a.bottom(); }
+             if(b.top()>b.bottom()) { bt=-b.top(); bb=-b.bottom(); }
+             boolean sameRow=Math.abs((at+ab)/2-(bt+bb)/2)<=Math.max(ah,bh)*0.6;
+-            boolean toRight=b.left()>=a.right()-2 && b.left()-a.right()<Math.max(ah,bh)*8;
++            boolean toRight=b.left()>=a.right()-3 && b.left()-a.right()<Math.max(ah,bh)*8;
+             boolean sameCol=Math.abs(a.left()-b.left())<=Math.max(ah,bh)*1.5;
+             boolean below=bt>=ab-2 && bt-ab<Math.max(ah,bh)*2.5;
+             return (sameRow && toRight) || (sameCol && below);
+@@ -125,7 +125,7 @@
+         if(pattern==null) return out;
+         if(DATES.contains(path)) {
+             String date=DATE_TEXT;
+-            var pair=Pattern.compile("(?i)^\\s*(?:pay|statement)\\s+period(?:\\s+from)?\\s*[:=]?\\s*("+date+
++            var pair=Pattern.compile("(?i)^\\s*(?:pay|statement)\\s*period(?:\\s+from)?\\s*[:=]?\\s*("+date+
+                 ")\\s*(?:to|through|[-–]|\\s+)\\s*("+date+")").matcher(text);
+             if(pair.find()) out.add(path.equals("startDate")?pair.group(1):path.equals("endDate")?pair.group(2):"");
+             if(path.equals("payDate") && Pattern.compile("(?i)\\bpay\\s+period\\b").matcher(text).find()) {
+@@ -136,8 +136,15 @@
+         }
+         if(path.equals("payDate")) {
+             String date=DATE_TEXT;
+-            var m=Pattern.compile("(?i)^\\s*(?:pay date|check date|payment date)\\s*[:=]?\\s*("+date+")(?=\\s|$)").matcher(text);
++            var m=Pattern.compile("(?i)^\\s*(?:pay\\s*date|check\\s*date|payment\\s*date)\\s*[:=]?\\s*("+date+")(?=\\s|[|]|$)").matcher(text);
+             if(m.find()) out.add(m.group(1));
++        }
++        // Some payroll exports concatenate label words. Accept an unpunctuated
++        // label only when it bounds one complete amount on its own line.
++        if(path.equals("grossEarnings") || path.equals("netPay")) {
++            String compact=path.equals("grossEarnings")?"gross\\s*(?:pay|earnings|wages)":"net\\s*(?:payment|pay)";
++            var m=Pattern.compile("(?i)^\\s*(?:"+compact+")\\s*[,=:]?\\s*("+NUMBER+")\\s*[|]?$").matcher(text);
++            if(m.matches()) out.add(m.group(1).trim());
+         }
+         if(path.equals("payFrequency")) {
+             var m=Pattern.compile("(?i)\\b(?:pay frequency|frequency)\\s*[:=]?\\s*(weekly|bi-weekly|biweekly|semi-monthly|semimonthly|monthly|annually)\\b").matcher(text);
+@@ -236,7 +243,15 @@
+         var out=new ArrayList<Proposal>();
+         for(Element label:source.elements()) {
+             if(label==null || label.text()==null ||
+-                !label.text().trim().matches("(?i)(?:pay|statement)\\s+period(?:\\s+from)?\\s*[:=]?")) continue;
++                !label.text().trim().matches("(?i)(?:pay|statement)\\s*period(?:\\s+from)?\\s*[:=]?")) continue;
++            // OCR may group the two dates and separator into one cell next
++            // to a separately recognized Pay Period label.
++            var combined=Pattern.compile("(?i)^\\s*("+DATE_TEXT+")\\s*(?:to|through|[-–])\\s*("+DATE_TEXT+")\\s*$");
++            for(Element value:source.elements()) {
++                if(value==null || value.text()==null || !related(label,value,source.elements())) continue;
++                var pair=combined.matcher(value.text());
++                if(pair.matches()) out.add(new Proposal(path,pair.group(path.equals("startDate")?1:2),value.id()));
++            }
+             var starts=source.elements().stream().filter(e->e!=null && e!=label && e.text()!=null
+                 && DATE.matcher(e.text().trim()).matches() && related(label,e,source.elements())).toList();
+             for(Element first:starts) for(Element to:source.elements()) {
+@@ -434,6 +449,7 @@
+             while(m.find()) result.add(m.group(1).trim());
+         }
+         for(int i=0;i<lines.length;i++) {
++            if(MONEY.contains(path)) result.addAll(spans(path,lines[i].trim()));
+             var m=p.matcher(lines[i].trim());
+             if(!m.matches()) continue;
+             String value=m.group(1).trim();
+@@ -442,5 +458,35 @@
+         }
+         return result.stream().distinct().toList();
+     }
++    /** Establish a consistent numeric date order from another explicitly
++     * associated date on every page containing the proposed value. */
++    static Optional<String> dateOrder(String path,String raw,Source source) {
++        var slash=Pattern.compile("^(\\d{1,2})/(\\d{1,2})/(\\d{4})$");
++        var targets=recoverAll(path,source).stream().filter(p->raw.equals(p.value()))
++            .map(p->source.elements().stream().filter(e->e!=null && p.sourceId().equals(e.id()))
++                .findFirst().orElse(null)).filter(Objects::nonNull).map(Element::page).distinct().toList();
++        if(targets.isEmpty() || !slash.matcher(raw).matches()) return Optional.empty();
++        Set<String> established=new HashSet<>();
++        for(int page:targets) {
++            Set<String> orders=new HashSet<>();
++            for(String other:DATES) {
++                if(other.equals(path)) continue;
++                for(Proposal p:recoverAll(other,source)) {
++                    if(raw.equals(p.value())) continue;
++                    Element e=source.elements().stream().filter(x->x!=null && p.sourceId().equals(x.id())
++                        && x.page()==page).findFirst().orElse(null);
++                    if(e==null || !associate(other,p.value(),e,source).supported()) continue;
++                    var m=slash.matcher(p.value());
++                    if(!m.matches()) continue;
++                    int a=Integer.parseInt(m.group(1)), b=Integer.parseInt(m.group(2));
++                    if(a>12 && a<=31 && b>=1 && b<=12) orders.add("DMY");
++                    if(b>12 && b<=31 && a>=1 && a<=12) orders.add("MDY");
++                }
++            }
++            if(orders.size()!=1) return Optional.empty();
++            established.addAll(orders);
++        }
++        return established.size()==1?Optional.of(established.iterator().next()):Optional.empty();
++    }
+     private EvidenceSupport() {}
+ }
+--- phase-1.23/src/main/java/service/Grounding.java
++++ phase-1.24/src/main/java/service/Grounding.java
+@@ -112,8 +112,13 @@
+         var slash=java.util.regex.Pattern.compile("^(\\d{1,2})/(\\d{1,2})/(?:\\d{2}|\\d{4})$").matcher(text);
+         if(slash.matches()) {
+             int first=Integer.parseInt(slash.group(1)), second=Integer.parseInt(slash.group(2));
+-            if(first>=1 && first<=12 && second>=1 && second<=12 && first!=second)
+-                throw new IllegalArgumentException("Ambiguous numeric date order");
++            if(first>=1 && first<=12 && second>=1 && second<=12 && first!=second) {
++                String order=EvidenceSupport.dateOrder(p,text,s)
++                    .orElseThrow(()->new IllegalArgumentException("Ambiguous numeric date order"));
++                return LocalDate.parse(text,java.time.format.DateTimeFormatter.ofPattern(
++                    order.equals("DMY")?"d/M/uuuu":"M/d/uuuu")
++                    .withResolverStyle(java.time.format.ResolverStyle.STRICT));
++            }
+         }
+         for(var format:List.of(java.time.format.DateTimeFormatter.ISO_LOCAL_DATE,
+             new java.time.format.DateTimeFormatterBuilder().parseCaseInsensitive().appendPattern("d-MMM-uuuu")
+--- phase-1.23/src/main/java/service/CollectionExtractor.java
++++ phase-1.24/src/main/java/service/CollectionExtractor.java
+@@ -212,6 +212,9 @@
+         }
+         if(type==Type.PAYSTUB) {
+             int added=extractOcrPayroll(source,earnings,deductions,contributions,seenItems,supplementalEvidence);
++            enrichSeparatedPayrollColumns(source,earnings,supplementalEvidence);
++            enrichSeparatedPayrollColumns(source,deductions,supplementalEvidence);
++            enrichSeparatedPayrollColumns(source,contributions,supplementalEvidence);
+             if(added>0) {
+                 recognized++;
+                 tableResults.add(Map.of("kind","OCR_TEXT_PAYROLL","rowsExtracted",added,"status","ASSESSED"));
+@@ -676,6 +679,53 @@
+             row.put("yearToDateAmount",field(ytd,Status.EXTRACTED,ocr,"OCR_YTD_AMOUNT"));
+             evidence.add(Map.of("kind","PAYROLL_YTD_OCR","ocrSourceId",ocr.id(),"description",description));
+         }
++    }
++    // Vision may return each table cell as a separate OCR element. Fill only a
++    // missing YTD value when the table's label and current amount agree with a
++    // unique OCR row under explicit Current and YTD headers.
++    static void enrichSeparatedPayrollColumns(Source source,List<Map<String,Field<?>>> rows,
++            List<Map<String,Object>> evidence) {
++        var cells=source.collectionElements().stream().filter(Objects::nonNull)
++            .filter(e->e.id()!=null && e.id().startsWith("#/local_ocr/") && e.box()!=null
++                && e.text()!=null && e.confidence()!=null && e.confidence()>=90).toList();
++        for(var row:rows) {
++            Field<?> label=row.get("description"), current=row.get("amount"), year=row.get("yearToDateAmount");
++            if(label==null || !(label.value() instanceof String name) || label.evidence()==null
++                || current==null || !(current.value() instanceof BigDecimal amount)
++                || year==null || year.status()!=Status.MISSING || year.value()!=null) continue;
++            int page=label.evidence().page();
++            var labels=cells.stream().filter(e->e.page()==page && headerKey(e.text()).equals(headerKey(name))).toList();
++            if(labels.size()!=1) continue;
++            Element anchor=labels.get(0);
++            var headers=cells.stream().filter(e->e.page()==page && e.box().bottom()<anchor.box().top()
++                && anchor.box().top()-e.box().bottom()<=100
++                && headerKey(e.text()).matches("current|this period|ytd|year to date")).toList();
++            var pairs=new ArrayList<List<Element>>();
++            for(Element c:headers) if(headerKey(c.text()).matches("current|this period"))
++                for(Element y:headers) if(headerKey(y.text()).matches("ytd|year to date")
++                    && sameOcrRow(c,y) && centerX(y)>centerX(c)) pairs.add(List.of(c,y));
++            if(pairs.isEmpty()) continue;
++            double nearest=pairs.stream().mapToDouble(p->anchor.box().top()-p.get(0).box().bottom()).min().orElseThrow();
++            var nearestPairs=pairs.stream().filter(p->Math.abs(anchor.box().top()-p.get(0).box().bottom()-nearest)<2).toList();
++            if(nearestPairs.size()!=1) continue;
++            var pair=nearestPairs.get(0);
++            var currentCells=cells.stream().filter(e->e.page()==page && sameOcrRow(anchor,e)
++                && Math.abs(centerX(e)-centerX(pair.get(0)))<=22 && isMoney(e.text())).toList();
++            var yearCells=cells.stream().filter(e->e.page()==page && sameOcrRow(anchor,e)
++                && Math.abs(centerX(e)-centerX(pair.get(1)))<=22 && isMoney(e.text())).toList();
++            if(currentCells.size()!=1 || yearCells.size()!=1
++                || parseMoney(currentCells.get(0).text()).compareTo(amount)!=0) continue;
++            Element y=yearCells.get(0);
++            row.put("yearToDateAmount",field(parseMoney(y.text()),Status.EXTRACTED,y,"OCR_ALIGNED_YTD_AMOUNT"));
++            evidence.add(Map.of("kind","PAYROLL_ALIGNED_YTD_OCR","description",name,
++                "labelSourceId",anchor.id(),"currentSourceId",currentCells.get(0).id(),
++                "headerSourceId",pair.get(1).id(),"ocrSourceId",y.id()));
++        }
++    }
++    private static double centerX(Element e) { return (e.box().left()+e.box().right())/2; }
++    private static boolean sameOcrRow(Element a,Element b) {
++        return a.box()!=null && b.box()!=null && a.page()==b.page()
++            && Math.abs((a.box().top()+a.box().bottom())/2-(b.box().top()+b.box().bottom())/2)<=3;
+     }
+     private static boolean ocrOnly(Field<?> field) {
+         return field!=null && field.evidence()!=null && field.evidence().sourceId()!=null
+--- phase-1.23/src/main/java/service/NumericVerifier.java
++++ phase-1.24/src/main/java/service/NumericVerifier.java
+@@ -71,6 +71,13 @@
+             : EvidenceSupport.recoverAll(path,new Source(e.page(),page.elements())).stream()
+                 .map(Proposal::value).distinct().toList();
+         List<PageOcr.Word> cellWords=List.of();
++        if(page.method().equals("LOCAL_IMAGE_OCR") && e.box()!=null && e.row()!=null && e.column()!=null) {
++            // A table cell is more specific than a distant row label in a
++            // multi-column page. Vision sometimes merges a numeric cell and
++            // the following column's label into one observation.
++            cellWords=spatialCellWords(page.words(),e.box());
++            if(!cellWords.isEmpty()) readings=cellWords.stream().map(PageOcr.Word::text).distinct().toList();
++        }
+         if(readings.isEmpty() && page.method().equals("LOCAL_IMAGE_OCR") && e.box()!=null) {
+             cellWords=spatialNumericWords(page.words(),e.box());
+             if(!cellWords.isEmpty()) readings=cellWords.stream().map(PageOcr.Word::text).distinct().toList();
+@@ -123,6 +130,27 @@
+         if(cell==null) return List.of();
+         return words.stream().filter(w -> overlaps(cell,w.box())).filter(w -> numberToken(w.text())).toList();
+     }
++    private static final java.util.regex.Pattern LEADING_CELL_NUMBER=java.util.regex.Pattern.compile(
++        "^\\s*(\\$?\\s*-?(?:\\d{1,3}(?:,\\d{3})+|\\d+)\\.\\d{2}-?)(?=\\s+[\\p{L}])");
++    static List<PageOcr.Word> spatialCellWords(List<PageOcr.Word> words,Box cell) {
++        if(cell==null) return List.of();
++        List<PageOcr.Word> out=new ArrayList<>();
++        for(var w:words) {
++            Box b=w.box();
++            if(b==null || Math.abs(b.left()-cell.left())>3
++                || Math.abs((b.top()+b.bottom()-cell.top()-cell.bottom())/2)>3) continue;
++            if(numberToken(w.text()) && overlaps(cell,b)) { out.add(w); continue; }
++            var m=LEADING_CELL_NUMBER.matcher(w.text());
++            if(!m.find()) continue;
++            String prefix=m.group(1).trim();
++            double estimatedWidth=(b.right()-b.left())*m.end(1)/Math.max(1,w.text().length());
++            double cellWidth=cell.right()-cell.left();
++            if(cellWidth<=0 || estimatedWidth<cellWidth*0.55 || estimatedWidth>cellWidth*1.4) continue;
++            out.add(new PageOcr.Word(prefix,w.confidence(),
++                new Box(b.left(),b.top(),b.left()+estimatedWidth,b.bottom())));
++        }
++        return List.copyOf(out);
++    }
+     private static boolean numberToken(String text) {
+         if(text==null) return false;
+         try { number(text); return true; } catch(NumberFormatException e) { return false; }
+--- phase-1.23/src/main/java/service/DocumentController.java
++++ phase-1.24/src/main/java/service/DocumentController.java
+@@ -18,6 +18,7 @@
+     private final DiagnosticStore diagnostics;
+     private final JobStore jobs;
+     private final RetryExecutor retries;
++    private final OperationalTelemetry telemetry=new OperationalTelemetry();
+     private final DocumentClassifier classifier=new DocumentClassifier();
+     private final Semaphore slots, admission;
+     DocumentController(DoclingClient docling,ModelClient model,Assessment assessment,Settings settings,DiagnosticStore diagnostics) {
+@@ -88,8 +89,10 @@
+         }
+         catch(java.io.IOException | RuntimeException e) {
+             FailureLog.error("DIAGNOSTIC_PERSISTENCE_FAILED",e);
++            telemetry.record(503,(System.nanoTime()-started)/1_000_000);
+             return error(503,"DIAGNOSTIC_PERSISTENCE_FAILED");
+         }
++        telemetry.record(response.getStatusCode().value(),(System.nanoTime()-started)/1_000_000);
+         if(response.getBody() instanceof Map<?,?> body && !body.containsKey("documentId")) {
+             var enriched=new LinkedHashMap<Object,Object>(body);
+             enriched.put("documentId",id.toString());
+--- phase-1.23/src/main/java/service/OperationalTelemetry.java
++++ phase-1.24/src/main/java/service/OperationalTelemetry.java
+@@ -0,0 +1,26 @@
++package service;
++
++import java.util.concurrent.atomic.LongAdder;
++import org.slf4j.Logger;
++import org.slf4j.LoggerFactory;
++
++/** Aggregate operational events contain no document content or identifiers. */
++final class OperationalTelemetry {
++    private static final Logger LOG=LoggerFactory.getLogger(OperationalTelemetry.class);
++    private final LongAdder completed=new LongAdder(), rejected=new LongAdder(),
++        unavailable=new LongAdder(), elapsed=new LongAdder();
++
++    record Snapshot(long completed,long rejected,long unavailable,long elapsedMs) {}
++    Snapshot snapshot() {
++        return new Snapshot(completed.sum(),rejected.sum(),unavailable.sum(),elapsed.sum());
++    }
++    void record(int status,long elapsedMs) {
++        if(status>=500) unavailable.increment();
++        else if(status>=400) rejected.increment();
++        else completed.increment();
++        elapsed.add(Math.max(0,elapsedMs));
++        Snapshot s=snapshot();
++        LOG.info("document_processing status={} elapsedMs={} completed={} rejected={} unavailable={} totalElapsedMs={}",
++            status,elapsedMs,s.completed(),s.rejected(),s.unavailable(),s.elapsedMs());
++    }
++}
+--- phase-1.23/src/test/java/service/PhaseOnePointTwentyFourTest.java
++++ phase-1.24/src/test/java/service/PhaseOnePointTwentyFourTest.java
+@@ -0,0 +1,120 @@
++package service;
++
++import java.util.*;
++import org.junit.jupiter.api.Test;
++import static org.junit.jupiter.api.Assertions.*;
++import static service.Domain.*;
++
++class PhaseOnePointTwentyFourTest {
++    private Source source(String... lines) {
++        var elements=new ArrayList<Element>();
++        for(int i=0;i<lines.length;i++) elements.add(new Element("#/texts/"+i,1,lines[i]));
++        return new Source(1,elements);
++    }
++    private String date(String field,Source source) {
++        var g=new Grounding();
++        return Objects.toString(g.date(field,g.complete(Type.PAYSTUB,List.of(),source),source).value(),null);
++    }
++    @Test void corroboratedDateOrderIsUsedForPayPeriod() {
++        assertEquals("2015-04-05",date("endDate",source("Pay Period: 03/30/2015 to 04/05/2015")));
++        assertEquals("2004-07-02",date("startDate",source("Pay Period: 07/02/2004 to 07/15/2004","Pay Date: 07/23/2004")));
++        assertEquals("2022-05-02",date("startDate",source("Pay Period: 02/05/2022 to 15/05/2022")));
++    }
++    @Test void ambiguousDatesNeedSamePageUnambiguousLabeledEvidence() {
++        assertNull(date("payDate",source("Pay Date: 03/08/2022","Other date: 18/07/2022")));
++        assertNull(date("startDate",source("Pay Period: 03/04/2022 to 04/05/2022")));
++        assertNull(date("startDate",source("Pay Period: 03/04/2022 to 18/07/2022","Pay Date: 07/23/2022")));
++        var s=new Source(2,List.of(new Element("#/texts/0",1,"Pay Date: 03/08/2022"),
++            new Element("#/texts/1",2,"Pay Period: 18/07/2022 to 20/07/2022")));
++        assertNull(date("payDate",s));
++    }
++    @Test void separatedPayPeriodLabelSupportsExplicitDatePair() {
++        var label=new Element("#/local_ocr/1/11",1,"Pay Period",null,null,new Box(85,170,130,179),100.0);
++        var value=new Element("#/local_ocr/1/12",1,"2026-03-26 to 2026-04-01",null,null,new Box(149,170,249,179),100.0);
++        var s=new Source(1,List.of(label,value));
++        assertEquals("2026-03-26",date("startDate",s));
++        assertEquals("2026-04-01",date("endDate",s));
++        var unrelated=new Source(2,List.of(label,new Element("#/local_ocr/2/12",2,value.text(),
++            null,null,value.box(),100.0)));
++        assertNull(date("startDate",unrelated));
++    }
++    @Test void minorOcrBoxOverlapDoesNotLoseCorroboratingDate() {
++        var s=new Source(1,List.of(
++            new Element("#/local_ocr/1/0",1,"Period Beginning:",null,null,new Box(461.52,146,559.08,163),100.0),
++            new Element("#/local_ocr/1/1",1,"03/30/2015",null,null,new Box(556.92,149,631.44,161),100.0),
++            new Element("#/local_ocr/1/2",1,"Period Ending:",null,null,new Box(461.52,162,543.24,178),100.0),
++            new Element("#/local_ocr/1/3",1,"04/05/2015",null,null,new Box(572.04,164,631.8,175),100.0)));
++        assertEquals("2015-03-30",date("startDate",s));
++        assertEquals("2015-04-05",date("endDate",s));
++    }
++    @Test void compactLabelsRequireOneCompleteAmountAndIndependentReading() {
++        var s=source("NetPayment $3208.80","GrossPay: $4342.80","PaymentDate: 05-FEB-2021");
++        var g=new Grounding(NumericVerifier.fromPages(Map.of(1,"NetPayment $3208.80\nGrossPay: $4342.80")));
++        var proposals=g.complete(Type.PAYSTUB,List.of(),s);
++        assertEquals("3208.80",g.money("netPay",proposals,s).value().toString());
++        assertEquals("4342.80",g.money("grossEarnings",proposals,s).value().toString());
++        assertEquals("2021-02-05",date("payDate",s));
++        var ambiguous=source("NetPayment $3208.80 $53953.85","Total Payments $4342.80");
++        var no=new Grounding(NumericVerifier.fromPages(Map.of(1,"NetPayment $3208.80 $53953.85")));
++        assertNull(no.money("netPay",no.complete(Type.PAYSTUB,List.of(),ambiguous),ambiguous).value());
++        assertNull(no.money("grossEarnings",no.complete(Type.PAYSTUB,List.of(),ambiguous),ambiguous).value());
++    }
++    @Test void compactAmountMismatchIsNeverVerified() {
++        var s=source("NetPayment $8678.81");
++        var g=new Grounding(NumericVerifier.fromPages(Map.of(1,"NetPayment $678.81")));
++        assertNull(g.money("netPay",g.complete(Type.PAYSTUB,List.of(),s),s).value());
++    }
++    private Element cell(int id,int page,String text,double x,double y) {
++        return new Element("#/local_ocr/"+page+"/"+id,page,text,null,null,new Box(x,y,x+24,y+9),100.0);
++    }
++    private Map<String,Field<?>> deduction() {
++        var row=new HashMap<String,Field<?>>();
++        row.put("description",new Field<>("State Tax",Status.EXTRACTED,Origin.EXPLICIT,
++            new Evidence("#/tables/0/data/table_cells/27",1,"State Tax"),null,100));
++        row.put("amount",new Field<>(new java.math.BigDecimal("59.95"),Status.EXTRACTED,Origin.EXPLICIT,
++            new Evidence("#/tables/0/data/table_cells/28",1,"59.95"),null,100));
++        row.put("yearToDateAmount",new Field<>(null,Status.MISSING,null,null,null,0));
++        return row;
++    }
++    @Test void separatedPayrollCellsRequireExplicitAlignedColumns() {
++        var cells=List.of(cell(0,1,"Current",320,100),cell(1,1,"YTD",447,100),
++            cell(2,1,"State Tax",49,120),cell(3,1,"59.95",320,120),cell(4,1,"779.35",447,120));
++        var row=deduction();var evidence=new ArrayList<Map<String,Object>>();
++        CollectionExtractor.enrichSeparatedPayrollColumns(new Source(1,cells),List.of(row),evidence);
++        assertEquals(new java.math.BigDecimal("779.35"),row.get("yearToDateAmount").value());
++        assertEquals("#/local_ocr/1/4",row.get("yearToDateAmount").evidence().sourceId());
++        assertEquals("PAYROLL_ALIGNED_YTD_OCR",evidence.get(0).get("kind"));
++    }
++    @Test void separatedPayrollCellsAbstainOnConflictOrAmbiguity() {
++        var base=List.of(cell(0,1,"Current",320,100),cell(1,1,"YTD",447,100),
++            cell(2,1,"State Tax",49,120),cell(3,1,"59.95",320,120),cell(4,1,"779.35",447,120));
++        for(var replacement:List.of(cell(3,1,"60.00",320,120),cell(4,2,"779.35",447,120),
++            cell(1,1,"Other",447,100),cell(2,1,"Other Tax",49,120))) {
++            var cells=new ArrayList<>(base);
++            cells.set(replacement.id().endsWith("/3")?3:replacement.id().endsWith("/4")?4:
++                replacement.id().endsWith("/1")?1:2,replacement);
++            var row=deduction();var evidence=new ArrayList<Map<String,Object>>();
++            CollectionExtractor.enrichSeparatedPayrollColumns(new Source(2,cells),List.of(row),evidence);
++            assertNull(row.get("yearToDateAmount").value());assertTrue(evidence.isEmpty());
++        }
++        var duplicate=new ArrayList<>(base);duplicate.add(cell(5,1,"780.35",447,120));
++        var row=deduction();
++        CollectionExtractor.enrichSeparatedPayrollColumns(new Source(1,duplicate),List.of(row),new ArrayList<>());
++        assertNull(row.get("yearToDateAmount").value());
++    }
++    @Test void mergedOcrCellUsesItsPositionWithoutChoosingTheProposedValue() {
++        var box=new Box(298,214,333,223);
++        var words=List.of(new PageOcr.Word("36109.92 Loan Amt Paid",100,new Box(298,213,386,224)),
++            new PageOcr.Word("17.43",100,new Box(549,213,570,224)));
++        var found=NumericVerifier.spatialCellWords(words,box);
++        assertEquals(1,found.size());assertEquals("36109.92",found.get(0).text());
++        assertTrue(NumericVerifier.spatialCellWords(words,new Box(450,214,485,223)).isEmpty());
++        var changed=List.of(new PageOcr.Word("8678.81 Other",100,new Box(298,213,355,224)));
++        assertEquals("8678.81",NumericVerifier.spatialCellWords(changed,box).get(0).text());
++    }
++    @Test void operationalCountersSeparateRejectionsAndUnavailable() {
++        var t=new OperationalTelemetry();
++        t.record(200,10); t.record(422,20); t.record(503,30);
++        assertEquals(new OperationalTelemetry.Snapshot(1,1,1,60),t.snapshot());
++    }
++}
+--- phase-1.23/src/test/java/service/StarterPackEvaluationIT.java
++++ phase-1.24/src/test/java/service/StarterPackEvaluationIT.java
+@@ -128,6 +128,7 @@
+         int classificationFailures=0, ocrFailures=0, semanticFailures=0, rejectedCandidateFields=0,
+             retained=0, exactFalsePositives=0;
+         List<Map<String,Object>> shouldFailResults=new ArrayList<>();
++        List<String> regressionFailures=new ArrayList<>();
+         Map<String,Integer> statuses=new TreeMap<>();
+         Map<String,Integer> errors=new TreeMap<>(), fieldStatuses=new TreeMap<>(), actions=new TreeMap<>();
+         Map<String,Integer> collectionStatuses=new TreeMap<>(), collectionRows=new TreeMap<>();
+@@ -192,16 +193,19 @@
+             documentResult.put("fields",fieldResults);
+             documentResults.add(documentResult);
+             if(data.path("id").asText().equals("paystub_04")) {
+-                JsonNode expectedTax=null, actualTax=null;
++                var expectedTax=new ArrayList<JsonNode>();
++                var actualTax=new ArrayList<JsonNode>();
+                 for(JsonNode row:data.path("fields").path("deductions"))
+-                    if(row.path("type").asText().equals("state_tax")) expectedTax=row;
++                    if(row.path("type").asText().equals("state_tax")) expectedTax.add(row);
+                 for(JsonNode row:extracted.path("deductions"))
+-                    if(row.path("description").path("value").asText().equalsIgnoreCase("State Tax")) {
+-                        assertNull(actualTax,"Duplicate State Tax"); actualTax=row;
+-                    }
+-                assertNotNull(expectedTax); assertNotNull(actualTax);
+-                assertTrue(exact(expectedTax.path("current_amount"),actualTax.path("amount").path("value")));
+-                assertTrue(exact(expectedTax.path("ytd_amount"),actualTax.path("yearToDateAmount").path("value")));
++                    if(row.path("description").path("value").asText().equalsIgnoreCase("State Tax")) actualTax.add(row);
++                if(expectedTax.size()!=1 || actualTax.size()!=1) regressionFailures.add("paystub_04 State Tax row count");
++                else {
++                    if(!exact(expectedTax.get(0).path("current_amount"),actualTax.get(0).path("amount").path("value")))
++                        regressionFailures.add("paystub_04 State Tax current amount");
++                    if(!exact(expectedTax.get(0).path("ytd_amount"),actualTax.get(0).path("yearToDateAmount").path("value")))
++                        regressionFailures.add("paystub_04 State Tax YTD amount");
++                }
+             }
+             Map<String,JsonNode> expected=new LinkedHashMap<>();
+             leaves(data.path("fields"),"",expected);
+@@ -214,9 +218,11 @@
+                 boolean isExact=exact(entry.getValue(),actual.path("value"));
+                 String fixture=data.path("id").asText();
+                 if(PAYSTUB_REGRESSIONS.getOrDefault(fixture,Set.of()).contains(entry.getKey())) {
+-                    assertTrue(isExact,fixture+" "+entry.getKey()+" differs from the reference");
+-                    assertEquals("EXTRACTED",actual.path("status").asText(),fixture+" "+entry.getKey());
+-                    assertFalse(actual.path("evidence").path("sourceId").asText().isBlank(),fixture+" "+entry.getKey());
++                    if(!isExact) regressionFailures.add(fixture+" "+entry.getKey()+" differs from reference");
++                    if(!"EXTRACTED".equals(actual.path("status").asText()))
++                        regressionFailures.add(fixture+" "+entry.getKey()+" not extracted");
++                    if(actual.path("evidence").path("sourceId").asText().isBlank())
++                        regressionFailures.add(fixture+" "+entry.getKey()+" lacks source evidence");
+                 }
+ 
+                 if(isExact) exactCorrect++;
+@@ -276,6 +282,7 @@
+         report.put("semanticCandidateDefinition","At least one candidate was rejected for semantic association, regardless of final field outcome");
+         report.put("developmentDiagnosticsRetained",retained);
+         report.put("shouldFailResults",shouldFailResults);
++        report.put("regressionFailures",regressionFailures);
+         report.put("missingFields",missing); report.put("valuesWithoutEvidenceReferences",unsupportedEvidence);
+         report.put("collectionStatuses",collectionStatuses);
+         report.put("collectionRecordCounts",collectionRows);
+@@ -291,6 +298,7 @@
+         json.writerWithDefaultPrettyPrinter().writeValue(Path.of("target","evaluation-report.json").toFile(),report);
+         assertEquals(documents,completed,"Some development documents did not complete; inspect the report and API logs");
+         assertEquals(0,badAccepted,"A should-fail document was accepted");
++        assertTrue(regressionFailures.isEmpty(),regressionFailures.toString());
+     }
+     @Test void preservedAmbiguityAndHistoricalDateProbes() throws Exception {
+         Path evidence=Path.of("docs/evaluations/phase-1.22/evidence");

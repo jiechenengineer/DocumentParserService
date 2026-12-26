@@ -1,0 +1,12 @@
+{
+  "fixture": "synthetic starter-pack document",
+  "initialReviewState": "PENDING",
+  "lifecycleEvents": [
+    {"action": "START", "httpStatus": 201, "nextState": "IN_PROGRESS"},
+    {"action": "REJECT", "httpStatus": 201, "nextState": "REJECTED"}
+  ],
+  "finalRevision": 2,
+  "originalPdfRetrieval": "PASS",
+  "renderedPageRetrieval": "PASS",
+  "scope": "Disposable local Phase 1.25 verification database"
+}

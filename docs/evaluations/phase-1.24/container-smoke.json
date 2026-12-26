@@ -1,0 +1,40 @@
+{
+  "results": [
+    {
+      "fixture": "bank_04.pdf",
+      "httpStatus": 200,
+      "documentType": "BANK_STATEMENT",
+      "processingStatus": "COMPLETED",
+      "metadata": {
+        "chunkCount": 1,
+        "executionId": "01a3beb7-2900-4ca2-8bcb-0aedf7cb22db",
+        "model": "qwen2.5:1.5b",
+        "buildVersion": "phase-1.24",
+        "gitCommit": "0670b8cd5e17142f44ecd447e3674b831edf3dd9-phase124-worktree",
+        "executionStartedAt": "2026-12-26T06:28:27.888544982Z",
+        "parser": "Docling",
+        "provider": "Ollama"
+      },
+      "elapsedMs": 23981,
+      "reviewStatus": 200
+    },
+    {
+      "fixture": "paystub_03.pdf",
+      "httpStatus": 200,
+      "documentType": "PAYSTUB",
+      "processingStatus": "COMPLETED",
+      "metadata": {
+        "chunkCount": 1,
+        "executionId": "d3de486e-9a19-44f5-9833-a1316cae17f5",
+        "model": "qwen2.5:1.5b",
+        "buildVersion": "phase-1.24",
+        "gitCommit": "0670b8cd5e17142f44ecd447e3674b831edf3dd9-phase124-worktree",
+        "executionStartedAt": "2026-12-26T06:28:51.950135693Z",
+        "parser": "Docling",
+        "provider": "Ollama"
+      },
+      "elapsedMs": 18924,
+      "reviewStatus": 200
+    }
+  ]
+}

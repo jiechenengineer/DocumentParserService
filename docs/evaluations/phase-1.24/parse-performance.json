@@ -1,0 +1,93 @@
+{
+  "scope": "Local sequential development parses during verification; not a production load test",
+  "samples": 12,
+  "p50Ms": 28618.0,
+  "p95Ms": 49691,
+  "maxMs": 49691,
+  "documents": [
+    {
+      "fixture": "bank_01",
+      "documentId": "66ffd161-e678-4eaf-a706-31ed17b6479f",
+      "startedAt": "2026-12-26T06:04:03.682568843Z",
+      "elapsedMs": 49691,
+      "sha256": "95bc2005ae6868220195490ddc35fa83110c225741487065338fd35f2801984b"
+    },
+    {
+      "fixture": "bank_02",
+      "documentId": "87ad3e03-b4ec-4033-bda0-4e0e62cb27bc",
+      "startedAt": "2026-12-26T06:04:53.415879385Z",
+      "elapsedMs": 23385,
+      "sha256": "25f1e077acd1fea51897616265fbf378c9345cf3f4960e9a2e484bd50ee8449e"
+    },
+    {
+      "fixture": "bank_03",
+      "documentId": "0da9b0db-243c-4843-bc0e-1b3d59c0a748",
+      "startedAt": "2026-12-26T06:05:16.829256249Z",
+      "elapsedMs": 46356,
+      "sha256": "7fd8fc063e2a3b72a09595dcf191a69d09b8cd5b992712e789179bd150b90de2"
+    },
+    {
+      "fixture": "bank_04",
+      "documentId": "11ab1085-2d52-45d8-8b89-b07422cadbd2",
+      "startedAt": "2026-12-26T06:06:03.209196788Z",
+      "elapsedMs": 28847,
+      "sha256": "d03f574287222010a2a073f17c60eee5d893f534887300b0b9ac91a69af96c87"
+    },
+    {
+      "fixture": "bank_05",
+      "documentId": "8a4e53ec-6e44-47c0-8064-53be851f061b",
+      "startedAt": "2026-12-26T06:06:32.076276321Z",
+      "elapsedMs": 29360,
+      "sha256": "fd87a70ae1a8708f1843df38f8440932a7d674b5ab97094ac69c6da7feacc415"
+    },
+    {
+      "fixture": "bank_06",
+      "documentId": "c41db456-253f-40b0-a819-eb59bde480e6",
+      "startedAt": "2026-12-26T06:07:01.455206646Z",
+      "elapsedMs": 27399,
+      "sha256": "09a51e1dbe3877bb358852c852926f0f36709807bd5c9ee93c7f57875ee22278"
+    },
+    {
+      "fixture": "paystub_01",
+      "documentId": "a629aeb9-31ec-4182-b3a3-189b656f7f2f",
+      "startedAt": "2026-12-26T06:07:28.873556165Z",
+      "elapsedMs": 28389,
+      "sha256": "22ef9b62152b2f1949e554f6a64ac6f945a19b8330492c7e37d65298c8b905db"
+    },
+    {
+      "fixture": "paystub_02",
+      "documentId": "28fd5690-5971-4d52-aff1-713957b42077",
+      "startedAt": "2026-12-26T06:07:57.285389939Z",
+      "elapsedMs": 43525,
+      "sha256": "9254bb766c01fa1b6d144750f2a157fe7bf5b6e47e33b4f8aebf7548bd329886"
+    },
+    {
+      "fixture": "paystub_03",
+      "documentId": "f0e58751-f558-489e-9be5-6371b5beac1d",
+      "startedAt": "2026-12-26T06:08:40.837492108Z",
+      "elapsedMs": 27032,
+      "sha256": "0881803a0542c4c586e44edcf0ec8e5bbe21d8467800272d29703b8523879b38"
+    },
+    {
+      "fixture": "paystub_04",
+      "documentId": "4a46d087-2950-4768-9fa7-fd32c2259a15",
+      "startedAt": "2026-12-26T06:09:07.888597668Z",
+      "elapsedMs": 26948,
+      "sha256": "29d22a3cd50c525893d61c28acff44670c59fedc6b3c132eda460d02eebcc666"
+    },
+    {
+      "fixture": "paystub_05",
+      "documentId": "f87330dc-bf5f-4b06-bb14-709f6c80b920",
+      "startedAt": "2026-12-26T06:09:34.859936855Z",
+      "elapsedMs": 29620,
+      "sha256": "f4290211b4cc61bbdbb334cd45ba6e22103e614f30a754d31fa0bae4a4125817"
+    },
+    {
+      "fixture": "paystub_06",
+      "documentId": "6b3a91a0-90a1-4320-8065-4b5e28af8c73",
+      "startedAt": "2026-12-26T06:10:04.496542269Z",
+      "elapsedMs": 22304,
+      "sha256": "dce555d09e7a07db38a6a43df8cdc06acb9a5453e5ad41d90447bab63a0f1458"
+    }
+  ]
+}

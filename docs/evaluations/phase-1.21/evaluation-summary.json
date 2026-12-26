@@ -1,0 +1,89 @@
+{
+  "fullPack": {
+    "documents": 12,
+    "completed": 12,
+    "correctClassifications": 12,
+    "labeledMappedFields": 104,
+    "exactMatchFields": 60,
+    "incorrectExtractedValues": 0,
+    "shouldFailDocuments": 3,
+    "shouldFailAccepted": 0,
+    "shouldFailResults": [
+      {
+        "id": "blank_page.png",
+        "httpStatus": 422,
+        "outcome": "NO_USABLE_SOURCE_ELEMENTS"
+      },
+      {
+        "id": "not_financial_letter.png",
+        "httpStatus": 422,
+        "outcome": "DOCUMENT_TYPE_UNDETERMINED"
+      },
+      {
+        "id": "blurred_paystub.png",
+        "httpStatus": 422,
+        "outcome": "DOCUMENT_TYPE_UNDETERMINED"
+      }
+    ]
+  },
+  "verifiedSubset": {
+    "documents": 8,
+    "scalarExact": 54,
+    "scalarDenominator": 72,
+    "paystubExact": 40,
+    "paystubDenominator": 40
+  },
+  "bankTransactions": {
+    "documents": [
+      {
+        "documentId": "bank_03",
+        "expected": 18,
+        "predicted": 18,
+        "matched": 18,
+        "missing": 0,
+        "extra": 0,
+        "duplicates": 0
+      },
+      {
+        "documentId": "bank_04",
+        "expected": 10,
+        "predicted": 10,
+        "matched": 10,
+        "missing": 0,
+        "extra": 0,
+        "duplicates": 0
+      },
+      {
+        "documentId": "bank_05",
+        "expected": 12,
+        "predicted": 12,
+        "matched": 12,
+        "missing": 0,
+        "extra": 0,
+        "duplicates": 0
+      },
+      {
+        "documentId": "bank_06",
+        "expected": 9,
+        "predicted": 9,
+        "matched": 9,
+        "missing": 0,
+        "extra": 0,
+        "duplicates": 0
+      }
+    ],
+    "expected": 49,
+    "predicted": 49,
+    "matched": 49,
+    "missing": 0,
+    "extra": 0,
+    "duplicates": 0
+  },
+  "limitations": "Synthetic development-exposed references. Four partial labels excluded from verified-subset metrics and retained in the full-pack report.",
+  "paystubDeductions": {
+    "exactRows": 14,
+    "expectedRows": 14,
+    "currentPeriodReconciliations": 4,
+    "documents": 4
+  }
+}

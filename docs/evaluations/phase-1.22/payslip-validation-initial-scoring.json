@@ -1,0 +1,1288 @@
+{
+  "status": "PRELIMINARY",
+  "scope": "Previously exposed upstream validation split, derived PDFs, not a locked independent test",
+  "datasetSha256": "61b4525ac83fe1ca55e1a3587bef79abb93ee79c604672e8d7b4b8c757e32a3f",
+  "documents": 30,
+  "customerGroups": 10,
+  "metrics": {
+    "eligible": 89,
+    "abstained": 83,
+    "correct": 6,
+    "accuracy": 0.06741573033707865,
+    "coverage": 0.06741573033707865,
+    "precision": 1.0,
+    "accuracyWilson95": [
+      0.03126138505292394,
+      0.1393677608256297
+    ]
+  },
+  "byField": {
+    "startDate": {
+      "eligible": 8,
+      "abstained": 8,
+      "accuracy": 0.0,
+      "coverage": 0.0,
+      "precision": null,
+      "accuracyWilson95": [
+        0,
+        0.3244075648838681
+      ]
+    },
+    "grossEarnings": {
+      "eligible": 19,
+      "abstained": 17,
+      "correct": 2,
+      "accuracy": 0.10526315789473684,
+      "coverage": 0.10526315789473684,
+      "precision": 1.0,
+      "accuracyWilson95": [
+        0.029358560298871045,
+        0.31394082711108295
+      ]
+    },
+    "netPay": {
+      "eligible": 25,
+      "abstained": 21,
+      "correct": 4,
+      "accuracy": 0.16,
+      "coverage": 0.16,
+      "precision": 1.0,
+      "accuracyWilson95": [
+        0.06403451456676595,
+        0.3465362160717827
+      ]
+    },
+    "endDate": {
+      "eligible": 18,
+      "abstained": 18,
+      "accuracy": 0.0,
+      "coverage": 0.0,
+      "precision": null,
+      "accuracyWilson95": [
+        0,
+        0.17587922364664965
+      ]
+    },
+    "payDate": {
+      "eligible": 19,
+      "abstained": 19,
+      "accuracy": 0.0,
+      "coverage": 0.0,
+      "precision": null,
+      "accuracyWilson95": [
+        0,
+        0.16817922405260854
+      ]
+    }
+  },
+  "byCustomerGroup": {
+    "3": {
+      "eligible": 14,
+      "abstained": 14,
+      "accuracy": 0.0,
+      "coverage": 0.0,
+      "precision": null,
+      "accuracyWilson95": [
+        0,
+        0.2153108027376265
+      ]
+    },
+    "6": {
+      "eligible": 5,
+      "abstained": 5,
+      "accuracy": 0.0,
+      "coverage": 0.0,
+      "precision": null,
+      "accuracyWilson95": [
+        5.551115123125783e-17,
+        0.4344824647831612
+      ]
+    },
+    "8": {
+      "eligible": 10,
+      "abstained": 10,
+      "accuracy": 0.0,
+      "coverage": 0.0,
+      "precision": null,
+      "accuracyWilson95": [
+        2.7755575615628914e-17,
+        0.27753279986287815
+      ]
+    },
+    "50": {
+      "eligible": 4,
+      "correct": 4,
+      "accuracy": 1.0,
+      "coverage": 1.0,
+      "precision": 1.0,
+      "accuracyWilson95": [
+        0.5101091635454165,
+        1
+      ]
+    },
+    "51": {
+      "eligible": 4,
+      "abstained": 4,
+      "accuracy": 0.0,
+      "coverage": 0.0,
+      "precision": null,
+      "accuracyWilson95": [
+        0,
+        0.48989083645458353
+      ]
+    },
+    "55": {
+      "eligible": 9,
+      "abstained": 8,
+      "correct": 1,
+      "accuracy": 0.1111111111111111,
+      "coverage": 0.1111111111111111,
+      "precision": 1.0,
+      "accuracyWilson95": [
+        0.019890887638545657,
+        0.43499970557664625
+      ]
+    },
+    "69": {
+      "eligible": 13,
+      "abstained": 13,
+      "accuracy": 0.0,
+      "coverage": 0.0,
+      "precision": null,
+      "accuracyWilson95": [
+        0,
+        0.22809537235418867
+      ]
+    },
+    "75": {
+      "eligible": 6,
+      "abstained": 5,
+      "correct": 1,
+      "accuracy": 0.16666666666666666,
+      "coverage": 0.16666666666666666,
+      "precision": 1.0,
+      "accuracyWilson95": [
+        0.030053369748307746,
+        0.5635028221864603
+      ]
+    },
+    "92": {
+      "eligible": 9,
+      "abstained": 9,
+      "accuracy": 0.0,
+      "coverage": 0.0,
+      "precision": null,
+      "accuracyWilson95": [
+        0,
+        0.2991450484195325
+      ]
+    },
+    "94": {
+      "eligible": 15,
+      "abstained": 15,
+      "accuracy": 0.0,
+      "coverage": 0.0,
+      "precision": null,
+      "accuracyWilson95": [
+        0,
+        0.20388330103583963
+      ]
+    }
+  },
+  "perDocument": [
+    {
+      "id": "validation-0000",
+      "customerGroup": "3",
+      "httpStatus": 422,
+      "classification": null,
+      "metrics": {
+        "eligible": 3,
+        "abstained": 3,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "precision": null,
+        "accuracyWilson95": [
+          0,
+          0.561497031755032
+        ]
+      },
+      "fields": {
+        "startDate": {
+          "expected": "2020-12-26",
+          "actual": null,
+          "status": null,
+          "outcome": "abstained"
+        },
+        "grossEarnings": {
+          "expected": 4722.8,
+          "actual": null,
+          "status": null,
+          "outcome": "abstained"
+        },
+        "netPay": {
+          "expected": 3452.8,
+          "actual": null,
+          "status": null,
+          "outcome": "abstained"
+        }
+      }
+    },
+    {
+      "id": "validation-0001",
+      "customerGroup": "3",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "eligible": 4,
+        "abstained": 4,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "precision": null,
+        "accuracyWilson95": [
+          0,
+          0.48989083645458353
+        ]
+      },
+      "fields": {
+        "endDate": {
+          "expected": "2021-01-22",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "grossEarnings": {
+          "expected": 432.5,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "netPay": {
+          "expected": 3208.8,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "payDate": {
+          "expected": "2021-01-22",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        }
+      }
+    },
+    {
+      "id": "validation-0002",
+      "customerGroup": "3",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "eligible": 3,
+        "abstained": 3,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "precision": null,
+        "accuracyWilson95": [
+          0,
+          0.561497031755032
+        ]
+      },
+      "fields": {
+        "startDate": {
+          "expected": "2021-01-23",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "netPay": {
+          "expected": 3208.8,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "payDate": {
+          "expected": "2021-02-05",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        }
+      }
+    },
+    {
+      "id": "validation-0003",
+      "customerGroup": "3",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "eligible": 4,
+        "abstained": 4,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "precision": null,
+        "accuracyWilson95": [
+          0,
+          0.48989083645458353
+        ]
+      },
+      "fields": {
+        "startDate": {
+          "expected": "2021-02-06",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "netPay": {
+          "expected": 3208.2,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "payDate": {
+          "expected": "2021-02-19",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        },
+        "endDate": {
+          "expected": "2021-02-19",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        }
+      }
+    },
+    {
+      "id": "validation-0004",
+      "customerGroup": "6",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "eligible": 1,
+        "abstained": 1,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "precision": null,
+        "accuracyWilson95": [
+          0,
+          0.7934506856227534
+        ]
+      },
+      "fields": {
+        "netPay": {
+          "expected": 3532.8,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        }
+      }
+    },
+    {
+      "id": "validation-0005",
+      "customerGroup": "6",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "eligible": 2,
+        "abstained": 2,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "precision": null,
+        "accuracyWilson95": [
+          0,
+          0.6576197724933345
+        ]
+      },
+      "fields": {
+        "netPay": {
+          "expected": 3532.9,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "grossEarnings": {
+          "expected": 6332.6,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        }
+      }
+    },
+    {
+      "id": "validation-0006",
+      "customerGroup": "6",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "eligible": 2,
+        "abstained": 2,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "precision": null,
+        "accuracyWilson95": [
+          0,
+          0.6576197724933345
+        ]
+      },
+      "fields": {
+        "grossEarnings": {
+          "expected": 6332.6,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "netPay": {
+          "expected": 3532.84,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        }
+      }
+    },
+    {
+      "id": "validation-0007",
+      "customerGroup": "8",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "eligible": 5,
+        "abstained": 5,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "precision": null,
+        "accuracyWilson95": [
+          5.551115123125783e-17,
+          0.4344824647831612
+        ]
+      },
+      "fields": {
+        "startDate": {
+          "expected": "2022-05-14",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "endDate": {
+          "expected": "2022-05-27",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "payDate": {
+          "expected": "2022-05-27",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        },
+        "grossEarnings": {
+          "expected": 1605.68,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "netPay": {
+          "expected": 1175.68,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        }
+      }
+    },
+    {
+      "id": "validation-0008",
+      "customerGroup": "8",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "eligible": 5,
+        "abstained": 5,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "precision": null,
+        "accuracyWilson95": [
+          5.551115123125783e-17,
+          0.4344824647831612
+        ]
+      },
+      "fields": {
+        "startDate": {
+          "expected": "2022-04-30",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "endDate": {
+          "expected": "2022-05-13",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "payDate": {
+          "expected": "2022-05-13",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        },
+        "grossEarnings": {
+          "expected": 707.1,
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        },
+        "netPay": {
+          "expected": 549.1,
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        }
+      }
+    },
+    {
+      "id": "validation-0009",
+      "customerGroup": "28",
+      "httpStatus": 422,
+      "classification": null,
+      "metrics": {
+        "accuracy": null,
+        "coverage": null,
+        "precision": null,
+        "accuracyWilson95": null
+      },
+      "fields": {}
+    },
+    {
+      "id": "validation-0010",
+      "customerGroup": "28",
+      "httpStatus": 422,
+      "classification": null,
+      "metrics": {
+        "accuracy": null,
+        "coverage": null,
+        "precision": null,
+        "accuracyWilson95": null
+      },
+      "fields": {}
+    },
+    {
+      "id": "validation-0011",
+      "customerGroup": "50",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "eligible": 2,
+        "correct": 2,
+        "accuracy": 1.0,
+        "coverage": 1.0,
+        "precision": 1.0,
+        "accuracyWilson95": [
+          0.34238022750666547,
+          1
+        ]
+      },
+      "fields": {
+        "grossEarnings": {
+          "expected": 14597.85,
+          "actual": 14597.85,
+          "status": "EXTRACTED",
+          "outcome": "correct"
+        },
+        "netPay": {
+          "expected": 10147.85,
+          "actual": 10147.85,
+          "status": "EXTRACTED",
+          "outcome": "correct"
+        }
+      }
+    },
+    {
+      "id": "validation-0012",
+      "customerGroup": "50",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "eligible": 2,
+        "correct": 2,
+        "accuracy": 1.0,
+        "coverage": 1.0,
+        "precision": 1.0,
+        "accuracyWilson95": [
+          0.34238022750666547,
+          1
+        ]
+      },
+      "fields": {
+        "grossEarnings": {
+          "expected": 14597.85,
+          "actual": 14597.85,
+          "status": "EXTRACTED",
+          "outcome": "correct"
+        },
+        "netPay": {
+          "expected": 10147.85,
+          "actual": 10147.85,
+          "status": "EXTRACTED",
+          "outcome": "correct"
+        }
+      }
+    },
+    {
+      "id": "validation-0013",
+      "customerGroup": "51",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "eligible": 4,
+        "abstained": 4,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "precision": null,
+        "accuracyWilson95": [
+          0,
+          0.48989083645458353
+        ]
+      },
+      "fields": {
+        "payDate": {
+          "expected": "2022-06-16",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        },
+        "endDate": {
+          "expected": "2022-06-17",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "grossEarnings": {
+          "expected": 16010.58,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "netPay": {
+          "expected": 8938.28,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        }
+      }
+    },
+    {
+      "id": "validation-0014",
+      "customerGroup": "55",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "eligible": 5,
+        "abstained": 4,
+        "correct": 1,
+        "accuracy": 0.2,
+        "coverage": 0.2,
+        "precision": 1.0,
+        "accuracyWilson95": [
+          0.036224108632431695,
+          0.6244653702374652
+        ]
+      },
+      "fields": {
+        "startDate": {
+          "expected": "2022-02-16",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "endDate": {
+          "expected": "2022-02-28",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "payDate": {
+          "expected": "2022-02-28",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        },
+        "grossEarnings": {
+          "expected": 13750.5,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "netPay": {
+          "expected": 6507.5,
+          "actual": 6507.5,
+          "status": "EXTRACTED",
+          "outcome": "correct"
+        }
+      }
+    },
+    {
+      "id": "validation-0015",
+      "customerGroup": "55",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "eligible": 4,
+        "abstained": 4,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "precision": null,
+        "accuracyWilson95": [
+          0,
+          0.48989083645458353
+        ]
+      },
+      "fields": {
+        "endDate": {
+          "expected": "2022-03-15",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "payDate": {
+          "expected": "2022-03-15",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        },
+        "grossEarnings": {
+          "expected": 13750.5,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "netPay": {
+          "expected": 6507.5,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        }
+      }
+    },
+    {
+      "id": "validation-0016",
+      "customerGroup": "69",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "eligible": 3,
+        "abstained": 3,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "precision": null,
+        "accuracyWilson95": [
+          0,
+          0.561497031755032
+        ]
+      },
+      "fields": {
+        "endDate": {
+          "expected": "2022-05-15",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        },
+        "payDate": {
+          "expected": "2022-05-13",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        },
+        "grossEarnings": {
+          "expected": 1407.43,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        }
+      }
+    },
+    {
+      "id": "validation-0017",
+      "customerGroup": "69",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "eligible": 3,
+        "abstained": 3,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "precision": null,
+        "accuracyWilson95": [
+          0,
+          0.561497031755032
+        ]
+      },
+      "fields": {
+        "endDate": {
+          "expected": "2022-05-15",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        },
+        "payDate": {
+          "expected": "2022-05-13",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        },
+        "netPay": {
+          "expected": 965.04,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        }
+      }
+    },
+    {
+      "id": "validation-0018",
+      "customerGroup": "69",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "eligible": 3,
+        "abstained": 3,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "precision": null,
+        "accuracyWilson95": [
+          0,
+          0.561497031755032
+        ]
+      },
+      "fields": {
+        "startDate": {
+          "expected": "2022-05-16",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        },
+        "endDate": {
+          "expected": "2022-05-29",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        },
+        "payDate": {
+          "expected": "2022-05-27",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        }
+      }
+    },
+    {
+      "id": "validation-0019",
+      "customerGroup": "69",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "eligible": 4,
+        "abstained": 4,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "precision": null,
+        "accuracyWilson95": [
+          0,
+          0.48989083645458353
+        ]
+      },
+      "fields": {
+        "startDate": {
+          "expected": "2022-05-16",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "endDate": {
+          "expected": "2022-05-29",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "payDate": {
+          "expected": "2022-05-27",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        },
+        "netPay": {
+          "expected": 588.48,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        }
+      }
+    },
+    {
+      "id": "validation-0020",
+      "customerGroup": "75",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "eligible": 4,
+        "abstained": 3,
+        "correct": 1,
+        "accuracy": 0.25,
+        "coverage": 0.25,
+        "precision": 1.0,
+        "accuracyWilson95": [
+          0.04558726080970238,
+          0.6993581574175893
+        ]
+      },
+      "fields": {
+        "endDate": {
+          "expected": "2022-06-26",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        },
+        "payDate": {
+          "expected": "2022-06-28",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        },
+        "netPay": {
+          "expected": 1273.2,
+          "actual": 1273.2,
+          "status": "EXTRACTED",
+          "outcome": "correct"
+        },
+        "grossEarnings": {
+          "expected": 1520.0,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        }
+      }
+    },
+    {
+      "id": "validation-0021",
+      "customerGroup": "75",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "accuracy": null,
+        "coverage": null,
+        "precision": null,
+        "accuracyWilson95": null
+      },
+      "fields": {}
+    },
+    {
+      "id": "validation-0022",
+      "customerGroup": "75",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "eligible": 2,
+        "abstained": 2,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "precision": null,
+        "accuracyWilson95": [
+          0,
+          0.6576197724933345
+        ]
+      },
+      "fields": {
+        "netPay": {
+          "expected": 5146.52,
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        },
+        "payDate": {
+          "expected": "2022-06-29",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        }
+      }
+    },
+    {
+      "id": "validation-0023",
+      "customerGroup": "92",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "eligible": 4,
+        "abstained": 4,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "precision": null,
+        "accuracyWilson95": [
+          0,
+          0.48989083645458353
+        ]
+      },
+      "fields": {
+        "endDate": {
+          "expected": "2022-07-17",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        },
+        "payDate": {
+          "expected": "2022-07-20",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        },
+        "grossEarnings": {
+          "expected": 18659.55,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "netPay": {
+          "expected": 11063.5,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        }
+      }
+    },
+    {
+      "id": "validation-0024",
+      "customerGroup": "92",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "eligible": 2,
+        "abstained": 2,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "precision": null,
+        "accuracyWilson95": [
+          0,
+          0.6576197724933345
+        ]
+      },
+      "fields": {
+        "endDate": {
+          "expected": "2022-07-18",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        },
+        "netPay": {
+          "expected": 11063.5,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        }
+      }
+    },
+    {
+      "id": "validation-0025",
+      "customerGroup": "92",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "eligible": 3,
+        "abstained": 3,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "precision": null,
+        "accuracyWilson95": [
+          0,
+          0.561497031755032
+        ]
+      },
+      "fields": {
+        "endDate": {
+          "expected": "2022-07-31",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        },
+        "grossEarnings": {
+          "expected": 18659.55,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "netPay": {
+          "expected": 11063.5,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        }
+      }
+    },
+    {
+      "id": "validation-0026",
+      "customerGroup": "94",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "eligible": 4,
+        "abstained": 4,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "precision": null,
+        "accuracyWilson95": [
+          0,
+          0.48989083645458353
+        ]
+      },
+      "fields": {
+        "payDate": {
+          "expected": "2022-07-19",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        },
+        "endDate": {
+          "expected": "2022-07-17",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "grossEarnings": {
+          "expected": 6063.45,
+          "actual": null,
+          "status": "UNREADABLE",
+          "outcome": "abstained"
+        },
+        "netPay": {
+          "expected": 4311.45,
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        }
+      }
+    },
+    {
+      "id": "validation-0027",
+      "customerGroup": "94",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "eligible": 3,
+        "abstained": 3,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "precision": null,
+        "accuracyWilson95": [
+          0,
+          0.561497031755032
+        ]
+      },
+      "fields": {
+        "payDate": {
+          "expected": "2022-07-19",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        },
+        "grossEarnings": {
+          "expected": 6063.45,
+          "actual": null,
+          "status": "UNREADABLE",
+          "outcome": "abstained"
+        },
+        "netPay": {
+          "expected": 4311.45,
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        }
+      }
+    },
+    {
+      "id": "validation-0028",
+      "customerGroup": "94",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "eligible": 4,
+        "abstained": 4,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "precision": null,
+        "accuracyWilson95": [
+          0,
+          0.48989083645458353
+        ]
+      },
+      "fields": {
+        "payDate": {
+          "expected": "2022-07-19",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        },
+        "endDate": {
+          "expected": "2022-07-17",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "grossEarnings": {
+          "expected": 6063.45,
+          "actual": null,
+          "status": "UNREADABLE",
+          "outcome": "abstained"
+        },
+        "netPay": {
+          "expected": 4311.45,
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        }
+      }
+    },
+    {
+      "id": "validation-0029",
+      "customerGroup": "94",
+      "httpStatus": 200,
+      "classification": "PAYSTUB",
+      "metrics": {
+        "eligible": 4,
+        "abstained": 4,
+        "accuracy": 0.0,
+        "coverage": 0.0,
+        "precision": null,
+        "accuracyWilson95": [
+          0,
+          0.48989083645458353
+        ]
+      },
+      "fields": {
+        "payDate": {
+          "expected": "2022-07-19",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        },
+        "endDate": {
+          "expected": "2022-07-17",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "abstained"
+        },
+        "grossEarnings": {
+          "expected": 6063.45,
+          "actual": null,
+          "status": "UNREADABLE",
+          "outcome": "abstained"
+        },
+        "netPay": {
+          "expected": 4311.45,
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "abstained"
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "Only five mapped scalar fields where source annotations yield unique parseable values",
+    "No original scans or template identity; no independent local second review",
+    "This validation split was evaluated in Phase 1.7; not independent or locked",
+    "Wilson intervals treat fields as independent and do not account for customer clustering"
+  ]
+}

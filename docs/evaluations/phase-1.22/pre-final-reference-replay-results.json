@@ -1,0 +1,115 @@
+{
+  "scope": "Development-exposed starter-pack verified subset; no independent validation",
+  "banks": [
+    {
+      "expected": 18,
+      "predicted": 18,
+      "matched": 18,
+      "missing": 0,
+      "extra": 0,
+      "duplicates": 0,
+      "id": "bank_03",
+      "balanceRollForward": true,
+      "accountAssociation": "Document-level only"
+    },
+    {
+      "expected": 10,
+      "predicted": 10,
+      "matched": 10,
+      "missing": 0,
+      "extra": 0,
+      "duplicates": 0,
+      "id": "bank_04",
+      "balanceRollForward": true,
+      "accountAssociation": "Document-level only"
+    },
+    {
+      "expected": 12,
+      "predicted": 12,
+      "matched": 12,
+      "missing": 0,
+      "extra": 0,
+      "duplicates": 0,
+      "id": "bank_05",
+      "balanceRollForward": true,
+      "accountAssociation": "Document-level only"
+    },
+    {
+      "expected": 9,
+      "predicted": 9,
+      "matched": 9,
+      "missing": 0,
+      "extra": 0,
+      "duplicates": 0,
+      "id": "bank_06",
+      "balanceRollForward": true,
+      "accountAssociation": "Document-level only"
+    }
+  ],
+  "paystubs": [
+    {
+      "id": "paystub_03",
+      "deductions": {
+        "expected": 4,
+        "predicted": 4,
+        "matched": 4,
+        "missing": 0,
+        "extra": 0,
+        "duplicates": 0
+      },
+      "currentPeriodReconciles": true
+    },
+    {
+      "id": "paystub_04",
+      "deductions": {
+        "expected": 4,
+        "predicted": 4,
+        "matched": 4,
+        "missing": 0,
+        "extra": 0,
+        "duplicates": 0
+      },
+      "currentPeriodReconciles": true
+    },
+    {
+      "id": "paystub_05",
+      "deductions": {
+        "expected": 4,
+        "predicted": 4,
+        "matched": 4,
+        "missing": 0,
+        "extra": 0,
+        "duplicates": 0
+      },
+      "currentPeriodReconciles": true
+    },
+    {
+      "id": "paystub_06",
+      "deductions": {
+        "expected": 2,
+        "predicted": 2,
+        "matched": 2,
+        "missing": 0,
+        "extra": 0,
+        "duplicates": 0
+      },
+      "currentPeriodReconciles": true
+    }
+  ],
+  "bankTotals": {
+    "expected": 49,
+    "predicted": 49,
+    "matched": 49,
+    "missing": 0,
+    "extra": 0,
+    "duplicates": 0
+  },
+  "deductionTotals": {
+    "expected": 14,
+    "predicted": 14,
+    "matched": 14,
+    "missing": 0,
+    "extra": 0,
+    "duplicates": 0
+  }
+}

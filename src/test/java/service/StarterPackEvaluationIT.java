@@ -22,6 +22,14 @@ class StarterPackEvaluationIT {
     private final HttpClient http=HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(10)).build();
     private final String base=System.getenv().getOrDefault("PARSER_BASE_URL","http://127.0.0.1:8080");
     private final Path pack=Path.of("starter-pack");
+    // Phase 1.20 omissions, compared with the unchanged source-checked labels.
+    private static final Map<String,Set<String>> PAYSTUB_REGRESSIONS=Map.of(
+        "paystub_03",Set.of("employer.name","employer.address","pay_period.pay_date","pay_period.pay_frequency","pay_period.net_pay"),
+        "paystub_04",Set.of("employer.name","employer.address","pay_period.start_date","pay_period.end_date",
+            "pay_period.pay_date","pay_period.pay_frequency","pay_period.net_pay"),
+        "paystub_05",Set.of("employer.name","employer.address","pay_period.gross_earnings_ytd","pay_period.net_pay"),
+        "paystub_06",Set.of("employer.name","employer.address","pay_period.start_date","pay_period.end_date"));
+
     private final Map<String,String> paths=Map.ofEntries(
         Map.entry("account.account_holder_name","accountHolderName"),
         Map.entry("account.institution_name","institutionName"), Map.entry("account.account_type","accountType"),
@@ -120,6 +128,7 @@ class StarterPackEvaluationIT {
         int classificationFailures=0, ocrFailures=0, semanticFailures=0, rejectedCandidateFields=0,
             retained=0, exactFalsePositives=0;
         List<Map<String,Object>> shouldFailResults=new ArrayList<>();
+        List<String> regressionFailures=new ArrayList<>();
         Map<String,Integer> statuses=new TreeMap<>();
         Map<String,Integer> errors=new TreeMap<>(), fieldStatuses=new TreeMap<>(), actions=new TreeMap<>();
         Map<String,Integer> collectionStatuses=new TreeMap<>(), collectionRows=new TreeMap<>();
@@ -183,6 +192,21 @@ class StarterPackEvaluationIT {
             var fieldResults=new LinkedHashMap<String,Object>();
             documentResult.put("fields",fieldResults);
             documentResults.add(documentResult);
+            if(data.path("id").asText().equals("paystub_04")) {
+                var expectedTax=new ArrayList<JsonNode>();
+                var actualTax=new ArrayList<JsonNode>();
+                for(JsonNode row:data.path("fields").path("deductions"))
+                    if(row.path("type").asText().equals("state_tax")) expectedTax.add(row);
+                for(JsonNode row:extracted.path("deductions"))
+                    if(row.path("description").path("value").asText().equalsIgnoreCase("State Tax")) actualTax.add(row);
+                if(expectedTax.size()!=1 || actualTax.size()!=1) regressionFailures.add("paystub_04 State Tax row count");
+                else {
+                    if(!exact(expectedTax.get(0).path("current_amount"),actualTax.get(0).path("amount").path("value")))
+                        regressionFailures.add("paystub_04 State Tax current amount");
+                    if(!exact(expectedTax.get(0).path("ytd_amount"),actualTax.get(0).path("yearToDateAmount").path("value")))
+                        regressionFailures.add("paystub_04 State Tax YTD amount");
+                }
+            }
             Map<String,JsonNode> expected=new LinkedHashMap<>();
             leaves(data.path("fields"),"",expected);
             for (var entry:expected.entrySet()) {
@@ -192,6 +216,15 @@ class StarterPackEvaluationIT {
                 JsonNode actual=result.path("extractedDocument").path(field);
                 fieldStatuses.merge(actual.path("status").asText("NO_RESPONSE_FIELD"),1,Integer::sum);
                 boolean isExact=exact(entry.getValue(),actual.path("value"));
+                String fixture=data.path("id").asText();
+                if(PAYSTUB_REGRESSIONS.getOrDefault(fixture,Set.of()).contains(entry.getKey())) {
+                    if(!isExact) regressionFailures.add(fixture+" "+entry.getKey()+" differs from reference");
+                    if(!"EXTRACTED".equals(actual.path("status").asText()))
+                        regressionFailures.add(fixture+" "+entry.getKey()+" not extracted");
+                    if(actual.path("evidence").path("sourceId").asText().isBlank())
+                        regressionFailures.add(fixture+" "+entry.getKey()+" lacks source evidence");
+                }
+
                 if(isExact) exactCorrect++;
                 if("EXTRACTED".equals(actual.path("status").asText()) && !isExact) exactFalsePositives++;
                 if("EXTRACTED".equals(actual.path("status").asText()) && !equal(entry.getValue(),actual.path("value"))) incorrectExtracted++;
@@ -249,6 +282,7 @@ class StarterPackEvaluationIT {
         report.put("semanticCandidateDefinition","At least one candidate was rejected for semantic association, regardless of final field outcome");
         report.put("developmentDiagnosticsRetained",retained);
         report.put("shouldFailResults",shouldFailResults);
+        report.put("regressionFailures",regressionFailures);
         report.put("missingFields",missing); report.put("valuesWithoutEvidenceReferences",unsupportedEvidence);
         report.put("collectionStatuses",collectionStatuses);
         report.put("collectionRecordCounts",collectionRows);
@@ -264,5 +298,19 @@ class StarterPackEvaluationIT {
         json.writerWithDefaultPrettyPrinter().writeValue(Path.of("target","evaluation-report.json").toFile(),report);
         assertEquals(documents,completed,"Some development documents did not complete; inspect the report and API logs");
         assertEquals(0,badAccepted,"A should-fail document was accepted");
+        assertTrue(regressionFailures.isEmpty(),regressionFailures.toString());
+    }
+    @Test void preservedAmbiguityAndHistoricalDateProbes() throws Exception {
+        Path evidence=Path.of("docs/evaluations/phase-1.22/evidence");
+        var ambiguous=parse(Files.readAllBytes(evidence.resolve("ambiguous_employer.pdf")));
+        assertEquals(200,ambiguous.statusCode());
+        JsonNode employer=json.readTree(ambiguous.body()).path("extractedDocument").path("employerName");
+        assertTrue(employer.path("value").isNull() || employer.path("value").isMissingNode(),
+            "Unlabeled competing organization blocks must be withheld");
+        var historical=parse(Files.readAllBytes(evidence.resolve("historical_date.pdf")));
+        assertEquals(200,historical.statusCode());
+        JsonNode date=json.readTree(historical.body()).path("extractedDocument").path("payDate");
+        assertEquals("2026-04-06",date.path("value").asText());
+        assertEquals("EXTRACTED",date.path("status").asText());
     }
 }

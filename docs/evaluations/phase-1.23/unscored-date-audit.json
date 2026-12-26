@@ -1,0 +1,351 @@
+{
+  "scope": "Unscored fields, outside the original 89-field denominator. Date-order inference is not independent ground truth.",
+  "rows": [
+    {
+      "document": "validation-0006",
+      "field": "startDate",
+      "priorValue": "2020-07-20",
+      "evidence": {
+        "sourceId": "#/texts/4",
+        "page": 1,
+        "quote": "Pay Period 20 Jul 2020to 02 Aug 2020"
+      },
+      "sourceDateAnnotations": [
+        {
+          "tag": "BEGIN_PAY_PERIOD",
+          "text": "20 Jul 2020"
+        },
+        {
+          "tag": "END_PAY_PERIOD",
+          "text": "02 Aug 2020"
+        },
+        {
+          "tag": "PAY_DATE",
+          "text": "02 Aug 2020"
+        }
+      ],
+      "observedDateOrder": [],
+      "inferredValue": null,
+      "basis": "MONTH_NAME_SOURCE_REQUIRES_FIELD_CHECK",
+      "inferredMismatch": null,
+      "finalAcceptedValue": "2020-07-20"
+    },
+    {
+      "document": "validation-0006",
+      "field": "endDate",
+      "priorValue": "2020-08-02",
+      "evidence": {
+        "sourceId": "#/texts/4",
+        "page": 1,
+        "quote": "Pay Period 20 Jul 2020to 02 Aug 2020"
+      },
+      "sourceDateAnnotations": [
+        {
+          "tag": "BEGIN_PAY_PERIOD",
+          "text": "20 Jul 2020"
+        },
+        {
+          "tag": "END_PAY_PERIOD",
+          "text": "02 Aug 2020"
+        },
+        {
+          "tag": "PAY_DATE",
+          "text": "02 Aug 2020"
+        }
+      ],
+      "observedDateOrder": [],
+      "inferredValue": null,
+      "basis": "MONTH_NAME_SOURCE_REQUIRES_FIELD_CHECK",
+      "inferredMismatch": null,
+      "finalAcceptedValue": "2020-08-02"
+    },
+    {
+      "document": "validation-0016",
+      "field": "startDate",
+      "priorValue": "2022-02-05",
+      "evidence": {
+        "sourceId": "#/local_ocr/1/0",
+        "page": 1,
+        "quote": "Pay Period 02/05/2022 To 15/05/2022"
+      },
+      "sourceDateAnnotations": [
+        {
+          "tag": "BEGIN_PAY_PERIOD",
+          "text": "02/05/2022"
+        },
+        {
+          "tag": "END_PAY_PERIOD",
+          "text": "15/05/2022"
+        },
+        {
+          "tag": "PAY_DATE",
+          "text": "13/05/2022"
+        }
+      ],
+      "observedDateOrder": [
+        "DMY"
+      ],
+      "inferredValue": "2022-05-02",
+      "basis": "INFERRED_FROM_OTHER_SOURCE_DATE",
+      "inferredMismatch": true,
+      "finalAcceptedValue": null
+    },
+    {
+      "document": "validation-0017",
+      "field": "startDate",
+      "priorValue": "2022-02-05",
+      "evidence": {
+        "sourceId": "#/local_ocr/1/0",
+        "page": 1,
+        "quote": "Pay Period 02/05/2022 To 15/05/2022"
+      },
+      "sourceDateAnnotations": [
+        {
+          "tag": "BEGIN_PAY_PERIOD",
+          "text": "02/05/2022"
+        },
+        {
+          "tag": "END_PAY_PERIOD",
+          "text": "15/05/2022"
+        },
+        {
+          "tag": "PAY_DATE",
+          "text": "13/05/2022"
+        }
+      ],
+      "observedDateOrder": [
+        "DMY"
+      ],
+      "inferredValue": "2022-05-02",
+      "basis": "INFERRED_FROM_OTHER_SOURCE_DATE",
+      "inferredMismatch": true,
+      "finalAcceptedValue": null
+    },
+    {
+      "document": "validation-0024",
+      "field": "payDate",
+      "priorValue": "2022-03-08",
+      "evidence": {
+        "sourceId": "#/texts/5",
+        "page": 1,
+        "quote": "Pay Date 03/08/2022"
+      },
+      "sourceDateAnnotations": [
+        {
+          "tag": "END_PAY_PERIOD",
+          "text": "18/07/2022"
+        },
+        {
+          "tag": "PAY_DATE",
+          "text": "03/08/2022"
+        }
+      ],
+      "observedDateOrder": [
+        "DMY"
+      ],
+      "inferredValue": "2022-08-03",
+      "basis": "INFERRED_FROM_OTHER_SOURCE_DATE",
+      "inferredMismatch": true,
+      "finalAcceptedValue": null
+    },
+    {
+      "document": "validation-0025",
+      "field": "payDate",
+      "priorValue": "2022-03-08",
+      "evidence": {
+        "sourceId": "#/texts/7",
+        "page": 1,
+        "quote": "03/08/2022"
+      },
+      "sourceDateAnnotations": [
+        {
+          "tag": "END_PAY_PERIOD",
+          "text": "31/07/2022"
+        },
+        {
+          "tag": "PAY_DATE",
+          "text": "03/08/2022"
+        }
+      ],
+      "observedDateOrder": [
+        "DMY"
+      ],
+      "inferredValue": "2022-08-03",
+      "basis": "INFERRED_FROM_OTHER_SOURCE_DATE",
+      "inferredMismatch": true,
+      "finalAcceptedValue": null
+    },
+    {
+      "document": "validation-0026",
+      "field": "startDate",
+      "priorValue": "2022-04-07",
+      "evidence": {
+        "sourceId": "#/texts/15",
+        "page": 1,
+        "quote": "4/7/2022"
+      },
+      "sourceDateAnnotations": [
+        {
+          "tag": "PAY_DATE",
+          "text": "19/7/2022"
+        },
+        {
+          "tag": "BEGIN_PAY_PERIOD",
+          "text": "4/7/2022"
+        },
+        {
+          "tag": "END_PAY_PERIOD",
+          "text": "17/7/2022"
+        }
+      ],
+      "observedDateOrder": [
+        "DMY"
+      ],
+      "inferredValue": "2022-07-04",
+      "basis": "INFERRED_FROM_OTHER_SOURCE_DATE",
+      "inferredMismatch": true,
+      "finalAcceptedValue": null
+    },
+    {
+      "document": "validation-0027",
+      "field": "startDate",
+      "priorValue": "2022-04-07",
+      "evidence": {
+        "sourceId": "#/texts/14",
+        "page": 1,
+        "quote": "4/7/2022"
+      },
+      "sourceDateAnnotations": [
+        {
+          "tag": "PAY_DATE",
+          "text": "19/7/2022"
+        }
+      ],
+      "observedDateOrder": [
+        "DMY"
+      ],
+      "inferredValue": "2022-07-04",
+      "basis": "INFERRED_FROM_OTHER_SOURCE_DATE",
+      "inferredMismatch": true,
+      "finalAcceptedValue": null
+    },
+    {
+      "document": "validation-0027",
+      "field": "endDate",
+      "priorValue": "2022-07-17",
+      "evidence": {
+        "sourceId": "#/texts/16",
+        "page": 1,
+        "quote": "17/7/2022"
+      },
+      "sourceDateAnnotations": [
+        {
+          "tag": "PAY_DATE",
+          "text": "19/7/2022"
+        }
+      ],
+      "observedDateOrder": [
+        "DMY"
+      ],
+      "inferredValue": "2022-07-17",
+      "basis": "INFERRED_FROM_OTHER_SOURCE_DATE",
+      "inferredMismatch": false,
+      "finalAcceptedValue": "2022-07-17"
+    },
+    {
+      "document": "validation-0028",
+      "field": "startDate",
+      "priorValue": "2022-04-07",
+      "evidence": {
+        "sourceId": "#/texts/14",
+        "page": 1,
+        "quote": "4/7/2022"
+      },
+      "sourceDateAnnotations": [
+        {
+          "tag": "PAY_DATE",
+          "text": "19/7/2022"
+        },
+        {
+          "tag": "BEGIN_PAY_PERIOD",
+          "text": "4/7/2022"
+        },
+        {
+          "tag": "END_PAY_PERIOD",
+          "text": "17/7/2022"
+        }
+      ],
+      "observedDateOrder": [
+        "DMY"
+      ],
+      "inferredValue": "2022-07-04",
+      "basis": "INFERRED_FROM_OTHER_SOURCE_DATE",
+      "inferredMismatch": true,
+      "finalAcceptedValue": null
+    },
+    {
+      "document": "validation-0029",
+      "field": "startDate",
+      "priorValue": "2022-04-07",
+      "evidence": {
+        "sourceId": "#/texts/14",
+        "page": 1,
+        "quote": "4/7/2022"
+      },
+      "sourceDateAnnotations": [
+        {
+          "tag": "PAY_DATE",
+          "text": "19/7/2022"
+        },
+        {
+          "tag": "BEGIN_PAY_PERIOD",
+          "text": "4/7/2022"
+        },
+        {
+          "tag": "END_PAY_PERIOD",
+          "text": "17/7/2022"
+        }
+      ],
+      "observedDateOrder": [
+        "DMY"
+      ],
+      "inferredValue": "2022-07-04",
+      "basis": "INFERRED_FROM_OTHER_SOURCE_DATE",
+      "inferredMismatch": true,
+      "finalAcceptedValue": null
+    }
+  ],
+  "inferredMismatches": 8,
+  "finalUnscoredAcceptedFields": [
+    {
+      "document": "validation-0006",
+      "field": "startDate",
+      "value": "2020-07-20",
+      "evidence": {
+        "sourceId": "#/texts/4",
+        "page": 1,
+        "quote": "Pay Period 20 Jul 2020to 02 Aug 2020"
+      }
+    },
+    {
+      "document": "validation-0006",
+      "field": "endDate",
+      "value": "2020-08-02",
+      "evidence": {
+        "sourceId": "#/texts/4",
+        "page": 1,
+        "quote": "Pay Period 20 Jul 2020to 02 Aug 2020"
+      }
+    },
+    {
+      "document": "validation-0027",
+      "field": "endDate",
+      "value": "2022-07-17",
+      "evidence": {
+        "sourceId": "#/texts/16",
+        "page": 1,
+        "quote": "17/7/2022"
+      }
+    }
+  ]
+}

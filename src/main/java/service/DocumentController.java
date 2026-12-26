@@ -18,6 +18,7 @@ class DocumentController {
     private final DiagnosticStore diagnostics;
     private final JobStore jobs;
     private final RetryExecutor retries;
+    private final OperationalTelemetry telemetry=new OperationalTelemetry();
     private final DocumentClassifier classifier=new DocumentClassifier();
     private final Semaphore slots, admission;
     DocumentController(DoclingClient docling,ModelClient model,Assessment assessment,Settings settings,DiagnosticStore diagnostics) {
@@ -88,8 +89,10 @@ class DocumentController {
         }
         catch(java.io.IOException | RuntimeException e) {
             FailureLog.error("DIAGNOSTIC_PERSISTENCE_FAILED",e);
+            telemetry.record(503,(System.nanoTime()-started)/1_000_000);
             return error(503,"DIAGNOSTIC_PERSISTENCE_FAILED");
         }
+        telemetry.record(response.getStatusCode().value(),(System.nanoTime()-started)/1_000_000);
         if(response.getBody() instanceof Map<?,?> body && !body.containsKey("documentId")) {
             var enriched=new LinkedHashMap<Object,Object>(body);
             enriched.put("documentId",id.toString());
@@ -170,6 +173,19 @@ class DocumentController {
                     if(ids.add(e.id())) collectionElements.add(e);
                 source=new Source(pageCount,source.elements(),List.copyOf(collectionElements));
                 audit.put("collectionSourceElements",source.collectionElements());
+            }
+            // Page-level OCR is also useful when a readable Docling page omits a
+            // particular labeled field. Keep its original IDs and page coordinates.
+            // Monetary values still require independent numeric corroboration.
+            if(detected==Type.PAYSTUB) {
+                var scalarElements=new ArrayList<Element>(source.elements());
+                var ids=new HashSet<String>(); scalarElements.forEach(e->ids.add(e.id()));
+                for(int page=1;page<=pageCount;page++) {
+                    for(Element e:readOcr(ocr,page,attempts).elements())
+                        if(e.confidence()!=null && e.confidence()>=90 && ids.add(e.id())) scalarElements.add(e);
+                }
+                source=new Source(pageCount,List.copyOf(scalarElements),source.collectionElements());
+                audit.put("sourceElements",source.elements());
             }
             Grounding session=new Grounding(NumericVerifier.forPdf(bytes,ocr));
             var result=assessment.assess(detected,reply,source,session);

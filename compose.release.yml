@@ -1,0 +1,5 @@
+# Use with compose.yml for an explicitly selected, locally available release image.
+services:
+  api:
+    image: ${PARSER_IMAGE:?Set PARSER_IMAGE to the approved immutable image reference}
+    pull_policy: never

@@ -1,0 +1,80 @@
+{
+  "scope": "Comparable development-exposed starter-pack references; independent metrics unavailable",
+  "phase1.20": {
+    "paystubScalar": {
+      "correct": 20,
+      "eligible": 40
+    },
+    "deductions": {
+      "matched": 13,
+      "expected": 14
+    },
+    "reconciliations": {
+      "passed": 1,
+      "total": 4
+    },
+    "bankTransactions": {
+      "matched": 49,
+      "expected": 49
+    },
+    "incorrectAcceptedScalars": 0,
+    "shouldFailRejected": {
+      "rejected": 3,
+      "total": 3
+    },
+    "independentBank": null
+  },
+  "phase1.21": {
+    "paystubScalar": {
+      "correct": 40,
+      "eligible": 40
+    },
+    "deductions": {
+      "matched": 14,
+      "expected": 14
+    },
+    "reconciliations": {
+      "passed": 4,
+      "total": 4
+    },
+    "bankTransactions": {
+      "matched": 49,
+      "expected": 49
+    },
+    "incorrectAcceptedScalars": 0,
+    "shouldFailRejected": {
+      "rejected": 3,
+      "total": 3
+    },
+    "independentBank": null
+  },
+  "phase1.22": {
+    "paystubScalar": {
+      "correct": 40,
+      "eligible": 40
+    },
+    "deductions": {
+      "matched": 14,
+      "expected": 14
+    },
+    "reconciliations": {
+      "passed": 4,
+      "total": 4
+    },
+    "bankTransactions": {
+      "matched": 49,
+      "expected": 49
+    },
+    "incorrectAcceptedScalars": 0,
+    "shouldFailRejected": {
+      "rejected": 3,
+      "total": 3
+    },
+    "independentBank": null
+  },
+  "regressions": [
+    "Synthetic ambiguous employer probe accepted a value",
+    "Two-instance review test accepted duplicate revisions in 4 of 10 trials"
+  ],
+  "independentPaystub": null
+}

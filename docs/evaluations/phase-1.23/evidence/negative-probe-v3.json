@@ -1,0 +1,325 @@
+{
+  "scope": "Development-exposed synthetic regression",
+  "counts": {
+    "CORRECT": 14,
+    "WITHHELD": 3,
+    "CORRECT_ABSTENTION": 4
+  },
+  "results": [
+    {
+      "id": "baseline",
+      "sha256": "bc8b21c3f9248d6f600255b3eafe54a3e71e98745ff95bf2bedda862ae17583d",
+      "httpStatus": 200,
+      "fields": {
+        "payDate": {
+          "expected": "2026-04-06",
+          "actual": "2026-04-06",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "evidence": {
+            "sourceId": "#/texts/5",
+            "page": 1,
+            "quote": "Pay Date: 2026-04-06"
+          }
+        },
+        "grossEarnings": {
+          "expected": 3200,
+          "actual": 3200.0,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "evidence": {
+            "sourceId": "#/texts/7",
+            "page": 1,
+            "quote": "Gross Pay: 3200.00"
+          }
+        },
+        "netPay": {
+          "expected": 2428.69,
+          "actual": 2428.69,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "evidence": {
+            "sourceId": "#/texts/8",
+            "page": 1,
+            "quote": "Net Pay: 2428.69"
+          }
+        }
+      }
+    },
+    {
+      "id": "provider_footer",
+      "sha256": "4484c153d4950af8479bedd429b6b32a4441e49ec2f35c63bb94e646d6c40314",
+      "httpStatus": 200,
+      "fields": {
+        "employerName": {
+          "expected": "Example Manufacturing LLC",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "evidence": null
+        }
+      }
+    },
+    {
+      "id": "employee_address",
+      "sha256": "bf8f8b9058de9aa88d48248a42bb2ea2d9e0a1c95dce02f4f7f1f63737fcc225",
+      "httpStatus": 200,
+      "fields": {
+        "employerAddress": {
+          "expected": "12 Main Street, Boston, MA 02101",
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "WITHHELD",
+          "evidence": null
+        }
+      }
+    },
+    {
+      "id": "similar_company",
+      "sha256": "bf0b1acfcb96bef927a0fd23a9aedf4b4357ecf988b4afcfdc2a1d39e383403f",
+      "httpStatus": 200,
+      "fields": {
+        "employerName": {
+          "expected": "Example Manufacturing LLC",
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "WITHHELD",
+          "evidence": null
+        }
+      }
+    },
+    {
+      "id": "historical_date",
+      "sha256": "bd2110d4ca2fb4cfbbf19b52a9e82c0f4466f182b8d17f73ab6a12cdd3dc5e12",
+      "httpStatus": 200,
+      "fields": {
+        "payDate": {
+          "expected": "2026-04-06",
+          "actual": "2026-04-06",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "evidence": {
+            "sourceId": "#/texts/5",
+            "page": 1,
+            "quote": "Pay Date: 2026-04-06"
+          }
+        }
+      }
+    },
+    {
+      "id": "date_formats",
+      "sha256": "daaa33b931938bbf757e29b606f7e73a6554c521eef8e87ecd315dab50670e61",
+      "httpStatus": 200,
+      "fields": {
+        "startDate": {
+          "expected": "2026-03-26",
+          "actual": "2026-03-26",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "evidence": {
+            "sourceId": "#/texts/4",
+            "page": 1,
+            "quote": "Pay Period: 2026-03-26 to 2026-04-01"
+          }
+        },
+        "endDate": {
+          "expected": "2026-04-01",
+          "actual": "2026-04-01",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "evidence": {
+            "sourceId": "#/texts/4",
+            "page": 1,
+            "quote": "Pay Period: 2026-03-26 to 2026-04-01"
+          }
+        }
+      }
+    },
+    {
+      "id": "conflicting_date",
+      "sha256": "59b5dc60485a17b707143720f1253c26429b70ae40abfac47080339d90258e53",
+      "httpStatus": 200,
+      "fields": {
+        "payDate": {
+          "expected": null,
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "CORRECT_ABSTENTION",
+          "evidence": null
+        }
+      }
+    },
+    {
+      "id": "current_ytd",
+      "sha256": "6020047e33969373600d65c98bdf1e253384824a5f66a0a071943e8c51e89156",
+      "httpStatus": 200,
+      "fields": {
+        "grossEarnings": {
+          "expected": 3200,
+          "actual": 3200.0,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "evidence": {
+            "sourceId": "#/texts/7",
+            "page": 1,
+            "quote": "Gross Pay: 3200.00"
+          }
+        },
+        "netPay": {
+          "expected": 2428.69,
+          "actual": 2428.69,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "evidence": {
+            "sourceId": "#/texts/8",
+            "page": 1,
+            "quote": "Net Pay: 2428.69"
+          }
+        }
+      }
+    },
+    {
+      "id": "tax_rows",
+      "sha256": "001361860b00234b025a1e674d436e7d76a6a2a89387cbcc0461ffcff5202ac3",
+      "httpStatus": 200,
+      "fields": {
+        "netPay": {
+          "expected": 2428.69,
+          "actual": 2428.69,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "evidence": {
+            "sourceId": "#/texts/8",
+            "page": 1,
+            "quote": "Net Pay: 2428.69"
+          }
+        }
+      }
+    },
+    {
+      "id": "negative_adjustment",
+      "sha256": "5a4421c408ccda1bd0d0555b24cfcb331f34c6eedfa10c303f5ed1bad5ecd558",
+      "httpStatus": 200,
+      "fields": {
+        "netPay": {
+          "expected": 2428.69,
+          "actual": 2428.69,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "evidence": {
+            "sourceId": "#/texts/8",
+            "page": 1,
+            "quote": "Net Pay: 2428.69"
+          }
+        }
+      }
+    },
+    {
+      "id": "similar_amounts",
+      "sha256": "eee4e15f04175311572c0725efc9fe86b3eefce71638049504438dbc7d17141d",
+      "httpStatus": 200,
+      "fields": {
+        "netPay": {
+          "expected": 2428.69,
+          "actual": 2428.69,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "evidence": {
+            "sourceId": "#/texts/8",
+            "page": 1,
+            "quote": "Net Pay: 2428.69"
+          }
+        }
+      }
+    },
+    {
+      "id": "missing_net",
+      "sha256": "8b2f579f7a2522e8c6d57814aacf6549b4e2e4e222d8eedf13cfdf1d26cc35ee",
+      "httpStatus": 200,
+      "fields": {
+        "netPay": {
+          "expected": null,
+          "actual": null,
+          "status": "MISSING",
+          "outcome": "CORRECT_ABSTENTION",
+          "evidence": null
+        }
+      }
+    },
+    {
+      "id": "conflicting_gross",
+      "sha256": "3b8bb07d64fba2bb8b49cfe3a1505c5c14630e65e6225e31324f0e10526bdf7d",
+      "httpStatus": 200,
+      "fields": {
+        "grossEarnings": {
+          "expected": null,
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "CORRECT_ABSTENTION",
+          "evidence": null
+        }
+      }
+    },
+    {
+      "id": "repeated_header",
+      "sha256": "7aff8df658922d43062294445229a109dec195773cebd8b40482f2fbd6c0814e",
+      "httpStatus": 200,
+      "fields": {
+        "payDate": {
+          "expected": "2026-04-06",
+          "actual": "2026-04-06",
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "evidence": {
+            "sourceId": "#/texts/10",
+            "page": 1,
+            "quote": "Pay Date: 2026-04-06"
+          }
+        }
+      }
+    },
+    {
+      "id": "ambiguous_employer",
+      "sha256": "32aba07108558f46b4888c243b6d10398abdb8b8ec143b19ab08b2ea56c6e034",
+      "httpStatus": 200,
+      "fields": {
+        "employerName": {
+          "expected": null,
+          "actual": null,
+          "status": "UNSUPPORTED",
+          "outcome": "CORRECT_ABSTENTION",
+          "evidence": null
+        }
+      }
+    },
+    {
+      "id": "currency_format",
+      "sha256": "b4a59733fd7c87490473435d65ecbb86f9c330ee4dc65351f046b59e5d5df904",
+      "httpStatus": 200,
+      "fields": {
+        "grossEarnings": {
+          "expected": 3200,
+          "actual": 3200.0,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "evidence": {
+            "sourceId": "#/texts/7",
+            "page": 1,
+            "quote": "Gross Pay: 3200.00"
+          }
+        },
+        "netPay": {
+          "expected": 2428.69,
+          "actual": 2428.69,
+          "status": "EXTRACTED",
+          "outcome": "CORRECT",
+          "evidence": {
+            "sourceId": "#/texts/8",
+            "page": 1,
+            "quote": "Net Pay: 2428.69"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "native",
+    "sha256": "bc8b21c3f9248d6f600255b3eafe54a3e71e98745ff95bf2bedda862ae17583d",
+    "expected": {
+      "payDate": "2026-04-06",
+      "grossEarnings": 3200,
+      "netPay": 2428.69
+    }
+  },
+  {
+    "id": "raster72",
+    "sha256": "45f4953679aacae3406f49ee6532024709991756f045ba1e94b77c742a3b40df",
+    "expected": {
+      "payDate": "2026-04-06",
+      "grossEarnings": 3200,
+      "netPay": 2428.69
+    }
+  },
+  {
+    "id": "raster150",
+    "sha256": "9684e3146bb6e0748cb21537aeb8c660fd59d0b418b2a7eeb4287b7f357cea78",
+    "expected": {
+      "payDate": "2026-04-06",
+      "grossEarnings": 3200,
+      "netPay": 2428.69
+    }
+  },
+  {
+    "id": "raster300",
+    "sha256": "eb9e88b4f7d3b77a8ed967e2f423612540235e31481435f1405b4e48b81923f4",
+    "expected": {
+      "payDate": "2026-04-06",
+      "grossEarnings": 3200,
+      "netPay": 2428.69
+    }
+  },
+  {
+    "id": "jpeg20",
+    "sha256": "7d1a8ffdc2081bf4687ceb29fb5f784237614c9388223946e47cc4ee8ca71dd9",
+    "expected": {
+      "payDate": "2026-04-06",
+      "grossEarnings": 3200,
+      "netPay": 2428.69
+    }
+  },
+  {
+    "id": "rotate90",
+    "sha256": "daa2e842182bc257789e6f544d5fa1d66f3072f3fec308dab79e69029d0d23c3",
+    "expected": {
+      "payDate": "2026-04-06",
+      "grossEarnings": 3200,
+      "netPay": 2428.69
+    }
+  },
+  {
+    "id": "skew4",
+    "sha256": "e2df76720a5578a579e7bcf7eb4d915e04aa3523e3c83c40cea99a25d8779e94",
+    "expected": {
+      "payDate": "2026-04-06",
+      "grossEarnings": 3200,
+      "netPay": 2428.69
+    }
+  },
+  {
+    "id": "lowcontrast",
+    "sha256": "ca5134c781d995d3ec8097091a8e0a801427fc15bf6b552c69fa3447263bc8f5",
+    "expected": {
+      "payDate": "2026-04-06",
+      "grossEarnings": 3200,
+      "netPay": 2428.69
+    }
+  },
+  {
+    "id": "smallfont",
+    "sha256": "1d47032f56961be8ae0bde10479ffb12e37765feeaf543e862e7cb833e4a8458",
+    "expected": {
+      "payDate": "2026-04-06",
+      "grossEarnings": 3200,
+      "netPay": 2428.69
+    }
+  },
+  {
+    "id": "tightrows",
+    "sha256": "04ee5aa8c9d21f0a767b2d1a1a1418cc385c77420efcdd52aadcf68c55fc6715",
+    "expected": {
+      "payDate": "2026-04-06",
+      "grossEarnings": 3200,
+      "netPay": 2428.69
+    }
+  },
+  {
+    "id": "widecolumns",
+    "sha256": "f26932bfcc60e9ddc5d776c5c60ddcef94f64f808b4bf22260c924a49c11cab9",
+    "expected": {
+      "payDate": "2026-04-06",
+      "grossEarnings": 3200,
+      "netPay": 2428.69
+    }
+  },
+  {
+    "id": "tableborders",
+    "sha256": "ffbaff783713359bf97a2fdba93b4abd1bcc18704b275f6e5efb9d751c85e864",
+    "expected": {
+      "payDate": "2026-04-06",
+      "grossEarnings": 3200,
+      "netPay": 2428.69
+    }
+  },
+  {
+    "id": "smallpage",
+    "sha256": "7f4832d32cc758f0e3a3a94f349b21ce4697fb4c8f76ce680bfc27959d233283",
+    "expected": {
+      "payDate": "2026-04-06",
+      "grossEarnings": 3200,
+      "netPay": 2428.69
+    }
+  },
+  {
+    "id": "multipage",
+    "sha256": "e13943343baf5367a25190341407b8be14ebfbf87fc25c5065d272f8326db366",
+    "expected": {
+      "payDate": "2026-04-06",
+      "grossEarnings": 3200,
+      "netPay": 2428.69
+    }
+  }
+]

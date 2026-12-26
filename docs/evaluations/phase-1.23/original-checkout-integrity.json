@@ -1,0 +1,1375 @@
+{
+  "scope": "Original Phase 1.22 checkout compared with pre-change file fingerprints",
+  "passed": 342,
+  "total": 342,
+  "checks": [
+    {
+      "path": "docs/evaluations/phase-1.1/report.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.10/release-gate.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.11/execution.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.12/collections-after.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.12/execution.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.12/release-gate.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.13/baseline-manifest.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.13/collections-after.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.13/dependency-tree.txt",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.13/execution.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.13/fixture-manifest.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.13/independent-bank-evaluation.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.13/logs/20261225T215440Z-Dependency_resolution_and_compilation.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.13/logs/20261225T215440Z-Development_evaluation.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.13/logs/20261225T215440Z-Docker_Compose_services.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.13/logs/20261225T215440Z-Docker_engine_access.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.13/logs/20261225T215440Z-Git_whitespace_validation.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.13/logs/20261225T215440Z-Java_version.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.13/logs/20261225T215440Z-Live_API_suite.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.13/logs/20261225T215440Z-Maven_version.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.13/logs/20261225T215440Z-Offline_Java_suite.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.13/logs/20261225T215440Z-Phase_1.7_metrics_checks.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.13/logs/20261225T215440Z-Phase_1.8_evaluation_checks.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.13/logs/20261225T215440Z-Runner_shell_syntax.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.13/release-gate.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.13/security-review.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.13/verification-run-20261225T215440Z.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.14/collections-after.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.14/execution.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.14/independent-bank-evaluation.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.14/logs/20261225T221114Z-Dependency_resolution_and_compilation.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.14/logs/20261225T221114Z-Development_evaluation.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.14/logs/20261225T221114Z-Docker_Compose_services.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.14/logs/20261225T221114Z-Docker_engine_access.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.14/logs/20261225T221114Z-Git_whitespace_validation.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.14/logs/20261225T221114Z-Java_version.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.14/logs/20261225T221114Z-Live_API_suite.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.14/logs/20261225T221114Z-Maven_version.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.14/logs/20261225T221114Z-Offline_Java_suite.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.14/logs/20261225T221114Z-Phase_1.7_metrics_checks.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.14/logs/20261225T221114Z-Phase_1.8_evaluation_checks.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.14/logs/20261225T221114Z-Runner_shell_syntax.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.14/release-gate.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.14/security-review.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.14/verification-run-20261225T221114Z.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.15/bank-01-reconciliation.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.15/bank-02-reconciliation.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.15/collections-after.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.15/execution.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.15/independent-bank-evaluation.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.15/independent-corpus-manifest.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.15/logs/20261225T223142Z-diff-check.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.15/logs/20261225T223142Z-frozen-source.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.15/logs/20261225T223142Z-runtime.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.15/logs/20261225T223142Z-shell-syntax.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.15/release-gate.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.15/security-findings.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.15/security-review.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.15/verification-run-20261225T223142Z.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.16/bank-01-reconciliation.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.16/bank-02-reconciliation.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.16/blocker-register.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.16/collections-after.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.16/execution.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.16/independent-bank-evaluation.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.16/independent-corpus-manifest.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.16/logs/20261225T223945Z-frozen-source-diff.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.16/logs/20261225T223945Z-git-diff-check.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.16/logs/20261225T223945Z-repository-state.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.16/logs/20261225T223945Z-runtime.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.16/logs/20261225T223945Z-shell-syntax.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.16/release-gate.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.16/security-findings.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.16/security-review.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.16/verification-run-20261225T223945Z.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.17/bank-evaluation.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.17/dataset-manifest.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.17/evaluation-results.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.17/execution.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.17/logs/prerequisite-checks.txt",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.17/paystub-evaluation.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.17/release-gate.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.17/verification-run-20261225-231936Z.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.18/bank-evaluation.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.18/dataset-manifest.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.18/environment-readiness.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.18/evaluation-results.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.18/execution.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.18/logs/cleanup.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.18/logs/compose-port-conflict.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.18/logs/compose-start.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.18/logs/dataset-sha256-check.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.18/logs/environment-git-java.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.18/logs/frozen-api-container.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.18/logs/frozen-evaluation-report.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.18/logs/phase117-failsafe-evaluation.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.18/logs/phase117-maven-evaluation-first-attempt.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.18/logs/phase117-maven-evaluation-full-verify.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.18/logs/runtime-readiness-commands.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.18/paystub-evaluation.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.18/release-gate.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.18/verification-run-20261225-234047Z.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.19/bank-evaluation-analysis.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.19/execution.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.19/logs/full-maven-verify-command-record.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.19/logs/full-maven-verify-reproduction.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.19/logs/phase118-full-verify-review-failure.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.19/logs/phase118-verification-summary.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.19/logs/review-lifecycle-repeat-1.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.19/logs/review-lifecycle-repeat-2.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.19/logs/review-lifecycle-repeat-3.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.19/logs/review-lifecycle-repeat-4.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.19/logs/review-lifecycle-repeat-5.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.19/paystub-deduction-analysis.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.19/paystub-reconciliation-analysis.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.19/paystub-scalar-analysis.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.19/release-gate.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.19/review-lifecycle-analysis.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.19/root-cause-report.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.19/verification-run-20261225T235720Z.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.2/report.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.20/bank-baseline-preservation.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.20/execution.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.20/logs/bank_03.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.20/logs/bank_04.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.20/logs/bank_05.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.20/logs/bank_06.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.20/logs/baseline-checks.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.20/logs/frozen-evaluation-first-run.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.20/logs/frozen-evaluation-report.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.20/logs/frozen-failsafe-success.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.20/logs/maven-lock-blocked.log",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.20/logs/paystub_03.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.20/logs/paystub_04.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.20/logs/paystub_05.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.20/logs/paystub_06.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.20/paystub-deduction-analysis.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.20/paystub-field-root-causes.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.20/paystub-reconciliation-analysis.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.20/release-gate.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.20/remediation-plan.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.20/review-lifecycle-analysis.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.20/verification-run-20261226T003229Z.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.21/bank-independent-validation.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.21/deduction-ocr-analysis.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.21/evaluation-summary.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.21/execution.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.21/full-evaluation-report.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.21/logs/baseline-verify.txt",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.21/logs/complete-verify.txt",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.21/logs/first-verify-failed.txt",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.21/logs/focused-conflict-expectation-failed.txt",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.21/logs/focused-final.txt",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.21/logs/intermediate-verify.txt",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.21/paystub-remediation-results.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.21/remediation-summary.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.21/review-lifecycle-remediation.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.21/verification-final.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/bank-validation-analysis.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/baseline-manifest.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/development-evaluation-report.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/evidence/ambiguous_employer.pdf",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/evidence/historical_date.pdf",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/evidence/rotate90.pdf",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/evidence/sha256.txt",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/execution.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/failure-reproduction.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/false-positive-and-abstention-analysis.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/functional-findings.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/independent-bank-validation.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/independent-paystub-evaluation.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/layout-probe-manifest-v1.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/layout-probe-manifest.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/layout-probe-results.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/logs/complete-verify.exit",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/logs/complete-verify.txt",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/logs/environment.txt",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/logs/failure-reproduction.exit",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/logs/failure-reproduction.txt",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/logs/initial-verify.exit",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/logs/initial-verify.txt",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/logs/layout-probes.exit",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/logs/layout-probes.txt",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/logs/payslip-validation.exit",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/logs/payslip-validation.txt",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/logs/pre-final-verify.exit",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/logs/pre-final-verify.txt",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/logs/synthetic-probes.exit",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/logs/synthetic-probes.txt",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/ocr-layout-robustness.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/payslip-validation-initial-scoring.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/payslip-validation-manifest.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/payslip-validation-results.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/paystub-generalization-analysis.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/pre-final-development-evaluation-report.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/pre-final-reference-replay-results.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/production-readiness.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/reference-replay-literal-initial.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/reference-replay-results.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/regression-comparison.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/repeat-run-comparison.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/review-lifecycle-stress-test.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/review-replica-results.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/review-stress-first-run.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/review-stress-results.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/security-review.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/synthetic-failure-evidence.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/synthetic-probe-manifest.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/synthetic-probe-results.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.22/verification-final.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.3/report.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.4/collection-accuracy.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.4/collection-ground-truth.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.4/report.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.4/scalar-evaluation.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.4/scalar-status-transitions.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.5/collection-accuracy-phase14-reference.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.5/collection-accuracy.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.5/collection-ground-truth.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.5/phase-1.4-field-audit.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.5/phase-1.4-snapshot-ids.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.5/pre-change-collection-audit.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.5/report.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.5/run-summary.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.5/scalar-evaluation.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.6/development-calibration.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.6/development-original-reference.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.6/holdout-results.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.6/report.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/baseline-snapshots/hold_bank_a.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/baseline-snapshots/hold_bank_b.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/baseline-snapshots/hold_bank_c.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/baseline.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/confidence-baseline-classification.svg",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/confidence-baseline-collectionDiscovery.svg",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/confidence-baseline-scalar.svg",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/confidence-baseline-transactionField.svg",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/confidence-baseline-transactionRecord.svg",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/confidence-baseline.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/confidence-development-classification.svg",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/confidence-development-collectionDiscovery.svg",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/confidence-development-scalar.svg",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/confidence-development-transactionField.svg",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/confidence-development-transactionRecord.svg",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/confidence-development.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/confidence-payslips-holdout-classification.svg",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/confidence-payslips-holdout-scalar.svg",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/confidence-payslips-holdout.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/confidence-payslips-validation-classification.svg",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/confidence-payslips-validation-scalar.svg",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/confidence-payslips-validation.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/confidence-synthetic-regression-classification.svg",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/confidence-synthetic-regression-collectionDiscovery.svg",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/confidence-synthetic-regression-scalar.svg",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/confidence-synthetic-regression-transactionField.svg",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/confidence-synthetic-regression-transactionRecord.svg",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/confidence-synthetic-regression.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/development-results.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/payslips-holdout-fields.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/payslips-holdout-results.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/payslips-holdout-run.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/payslips-validation-fields.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/payslips-validation-results.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/payslips-validation-run.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/phase16-development-rescored.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/phase16-rescored.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/phase16-transaction-trace.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/reliability.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/report.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/synthetic-regression-results.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/synthetic-run.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.7/transaction-analysis.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.8/collections-after.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.8/collections-before.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.8/development-results.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.8/payroll-replay.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.8/real-bank-data.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.8/report.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.8/scalar-root-causes.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.9/collections-after.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.9/development-results.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/phase-1.9/report.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/starter-pack-ground-truth/evaluation-results.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/starter-pack-ground-truth/ground-truth-manifest.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/starter-pack-ground-truth/inventory.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/starter-pack-ground-truth/label-audit.json",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/starter-pack-ground-truth/limitations.md",
+      "match": true
+    },
+    {
+      "path": "docs/evaluations/starter-pack-ground-truth/verification-methodology.md",
+      "match": true
+    },
+    {
+      "path": "src/main/java/service/Application.java",
+      "match": true
+    },
+    {
+      "path": "src/main/java/service/Assessment.java",
+      "match": true
+    },
+    {
+      "path": "src/main/java/service/CollectionContinuity.java",
+      "match": true
+    },
+    {
+      "path": "src/main/java/service/CollectionExtractor.java",
+      "match": true
+    },
+    {
+      "path": "src/main/java/service/CollectionIntegrity.java",
+      "match": true
+    },
+    {
+      "path": "src/main/java/service/DiagnosticStore.java",
+      "match": true
+    },
+    {
+      "path": "src/main/java/service/DoclingClient.java",
+      "match": true
+    },
+    {
+      "path": "src/main/java/service/DocumentClassifier.java",
+      "match": true
+    },
+    {
+      "path": "src/main/java/service/DocumentController.java",
+      "match": true
+    },
+    {
+      "path": "src/main/java/service/Domain.java",
+      "match": true
+    },
+    {
+      "path": "src/main/java/service/EvidenceSupport.java",
+      "match": true
+    },
+    {
+      "path": "src/main/java/service/FailureLog.java",
+      "match": true
+    },
+    {
+      "path": "src/main/java/service/Grounding.java",
+      "match": true
+    },
+    {
+      "path": "src/main/java/service/JobStore.java",
+      "match": true
+    },
+    {
+      "path": "src/main/java/service/ModelClient.java",
+      "match": true
+    },
+    {
+      "path": "src/main/java/service/NumericVerifier.java",
+      "match": true
+    },
+    {
+      "path": "src/main/java/service/PageOcr.java",
+      "match": true
+    },
+    {
+      "path": "src/main/java/service/ProcessingFailure.java",
+      "match": true
+    },
+    {
+      "path": "src/main/java/service/RequestLogContext.java",
+      "match": true
+    },
+    {
+      "path": "src/main/java/service/RetryExecutor.java",
+      "match": true
+    },
+    {
+      "path": "src/main/java/service/ReviewController.java",
+      "match": true
+    },
+    {
+      "path": "src/main/java/service/Settings.java",
+      "match": true
+    },
+    {
+      "path": "src/main/java/service/TransactionDiscovery.java",
+      "match": true
+    },
+    {
+      "path": "src/main/resources/application.yml",
+      "match": true
+    },
+    {
+      "path": "src/main/resources/log4j2-spring.xml",
+      "match": true
+    },
+    {
+      "path": "src/main/resources/static/openapi.yaml",
+      "match": true
+    },
+    {
+      "path": "src/test/java/service/AssessmentTest.java",
+      "match": true
+    },
+    {
+      "path": "src/test/java/service/CollectionContinuityTest.java",
+      "match": true
+    },
+    {
+      "path": "src/test/java/service/DoclingClientTest.java",
+      "match": true
+    },
+    {
+      "path": "src/test/java/service/DocumentControllerTest.java",
+      "match": true
+    },
+    {
+      "path": "src/test/java/service/GroundingExtendedTest.java",
+      "match": true
+    },
+    {
+      "path": "src/test/java/service/GroundingTest.java",
+      "match": true
+    },
+    {
+      "path": "src/test/java/service/HoldoutFixtureGenerator.java",
+      "match": true
+    },
+    {
+      "path": "src/test/java/service/LocalStackIT.java",
+      "match": true
+    },
+    {
+      "path": "src/test/java/service/ModelClientTest.java",
+      "match": true
+    },
+    {
+      "path": "src/test/java/service/PhaseOnePointEightTest.java",
+      "match": true
+    },
+    {
+      "path": "src/test/java/service/PhaseOnePointFiveTest.java",
+      "match": true
+    },
+    {
+      "path": "src/test/java/service/PhaseOnePointFourTest.java",
+      "match": true
+    },
+    {
+      "path": "src/test/java/service/PhaseOnePointNineTest.java",
+      "match": true
+    },
+    {
+      "path": "src/test/java/service/PhaseOnePointOneTest.java",
+      "match": true
+    },
+    {
+      "path": "src/test/java/service/PhaseOnePointSixTest.java",
+      "match": true
+    },
+    {
+      "path": "src/test/java/service/PhaseOnePointThreeTest.java",
+      "match": true
+    },
+    {
+      "path": "src/test/java/service/PhaseOnePointTwentyOneTest.java",
+      "match": true
+    },
+    {
+      "path": "src/test/java/service/PhaseOnePointTwoTest.java",
+      "match": true
+    },
+    {
+      "path": "src/test/java/service/PhaseOneRegressionTest.java",
+      "match": true
+    },
+    {
+      "path": "src/test/java/service/RetryExecutorTest.java",
+      "match": true
+    },
+    {
+      "path": "src/test/java/service/ReviewLifecycleTest.java",
+      "match": true
+    },
+    {
+      "path": "src/test/java/service/SettingsTest.java",
+      "match": true
+    },
+    {
+      "path": "src/test/java/service/StarterPackEvaluationIT.java",
+      "match": true
+    },
+    {
+      "path": "src/test/java/service/TestData.java",
+      "match": true
+    },
+    {
+      "path": "src/test/java/service/TransactionDiscoveryTest.java",
+      "match": true
+    },
+    {
+      "path": "src/test/resources/classification-ocr-snapshots.json",
+      "match": true
+    },
+    {
+      "path": "src/test/resources/mockito-extensions/org.mockito.plugins.MockMaker",
+      "match": true
+    },
+    {
+      "path": "src/test/resources/phase11-failure-replay.json",
+      "match": true
+    }
+  ]
+}

@@ -1,0 +1,5706 @@
+{
+  "documentId" : "f99dcdf4-ca2b-416b-acb6-d2ceb9918edd",
+  "schemaVersion" : "phase-1.3",
+  "executionStartedAt" : "2026-12-26T02:49:30.717844025Z",
+  "model" : "qwen2.5:1.5b",
+  "requestedType" : null,
+  "fields" : {
+    "currencyCode" : {
+      "field" : "currencyCode",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "totalCredits" : {
+      "field" : "totalCredits",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "beginningBalance" : {
+      "field" : "beginningBalance",
+      "candidates" : [ {
+        "rawValue" : "$2,322.71",
+        "normalizedValue" : 2322.71,
+        "sourceId" : "#/tables/0/data/table_cells/2",
+        "page" : 1,
+        "sourceText" : "$2,322.71",
+        "labelSourceId" : "#/tables/0/data/table_cells/1",
+        "labelSourceText" : "Opening Balance",
+        "association" : "NUMERIC_ROW_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : {
+          "rawText" : "$2,322.71",
+          "normalizedValue" : 2322.71,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR" ],
+          "referenceText" : "$2,322.71",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/2"
+        }
+      } ],
+      "status" : "EXTRACTED",
+      "mappedValue" : 2322.71,
+      "reason" : null
+    },
+    "totalDebits" : {
+      "field" : "totalDebits",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "endDate" : {
+      "field" : "endDate",
+      "candidates" : [ {
+        "rawValue" : "2024-03-09",
+        "normalizedValue" : "2024-03-09",
+        "sourceId" : "#/texts/8",
+        "page" : 1,
+        "sourceText" : "Statement Period: 2024-02-09 to 2024-03-09 Statement Date: March 9, 2024 Account Type: Checking (USD) Account Number: 1994 Page 1 of 1",
+        "labelSourceId" : "#/texts/8",
+        "labelSourceText" : "Statement Period: 2024-02-09 to 2024-03-09 Statement Date: March 9, 2024 Account Type: Checking (USD) Account Number: 1994 Page 1 of 1",
+        "association" : "EXPLICIT_BOUNDED_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : null
+      } ],
+      "status" : "EXTRACTED",
+      "mappedValue" : "2024-03-09",
+      "reason" : null
+    },
+    "endingBalance" : {
+      "field" : "endingBalance",
+      "candidates" : [ {
+        "rawValue" : "$7,633.19",
+        "normalizedValue" : 7633.19,
+        "sourceId" : "#/tables/0/data/table_cells/8",
+        "page" : 1,
+        "sourceText" : "$7,633.19",
+        "labelSourceId" : "#/tables/0/data/table_cells/7",
+        "labelSourceText" : "Current Statement Balance",
+        "association" : "NUMERIC_ROW_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : {
+          "rawText" : "$7,633.19",
+          "normalizedValue" : 7633.19,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR" ],
+          "referenceText" : "$7,633.19",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/8"
+        }
+      } ],
+      "status" : "EXTRACTED",
+      "mappedValue" : 7633.19,
+      "reason" : null
+    },
+    "institutionName" : {
+      "field" : "institutionName",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "accountHolderName" : {
+      "field" : "accountHolderName",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "accountType" : {
+      "field" : "accountType",
+      "candidates" : [ {
+        "rawValue" : "Checking (USD)",
+        "normalizedValue" : "checking (usd)",
+        "sourceId" : "#/texts/0",
+        "page" : 1,
+        "sourceText" : "Atlantic Coast Savings eBanking",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking (USD)",
+        "normalizedValue" : "checking (usd)",
+        "sourceId" : "#/texts/1",
+        "page" : 1,
+        "sourceText" : "Jane Johnson",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking (USD)",
+        "normalizedValue" : "checking (usd)",
+        "sourceId" : "#/texts/2",
+        "page" : 1,
+        "sourceText" : "857 Munjoy St Biddeford, ME 04005",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking (USD)",
+        "normalizedValue" : "checking (usd)",
+        "sourceId" : "#/texts/3",
+        "page" : 1,
+        "sourceText" : "Effective April 30, 2024, the monthly service fee for this account changes to $5.00.",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking (USD)",
+        "normalizedValue" : "checking (usd)",
+        "sourceId" : "#/texts/4",
+        "page" : 1,
+        "sourceText" : "DepositslCredits",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking (USD)",
+        "normalizedValue" : "checking (usd)",
+        "sourceId" : "#/texts/5",
+        "page" : 1,
+        "sourceText" : "WithdrawalslDeductions",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking (USD)",
+        "normalizedValue" : "checking (usd)",
+        "sourceId" : "#/texts/6",
+        "page" : 1,
+        "sourceText" : "Questions about this statement? Call 1-800-555-0199 or visit a local branch. Atlantic Coast Savings is a Member FDIC institution. Equal Housing Lender.",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking (USD)",
+        "normalizedValue" : "checking (usd)",
+        "sourceId" : "#/texts/7",
+        "page" : 1,
+        "sourceText" : "Account Statement",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking (USD)",
+        "normalizedValue" : "checking (usd)",
+        "sourceId" : "#/texts/8",
+        "page" : 1,
+        "sourceText" : "Statement Period: 2024-02-09 to 2024-03-09 Statement Date: March 9, 2024 Account Type: Checking (USD) Account Number: 1994 Page 1 of 1",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking (USD)",
+        "normalizedValue" : "checking (usd)",
+        "sourceId" : "#/texts/8",
+        "page" : 1,
+        "sourceText" : "Statement Period: 2024-02-09 to 2024-03-09 Statement Date: March 9, 2024 Account Type: Checking (USD) Account Number: 1994 Page 1 of 1",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking",
+        "normalizedValue" : "checking",
+        "sourceId" : "#/texts/8",
+        "page" : 1,
+        "sourceText" : "Statement Period: 2024-02-09 to 2024-03-09 Statement Date: March 9, 2024 Account Type: Checking (USD) Account Number: 1994 Page 1 of 1",
+        "labelSourceId" : "#/texts/8",
+        "labelSourceText" : "Statement Period: 2024-02-09 to 2024-03-09 Statement Date: March 9, 2024 Account Type: Checking (USD) Account Number: 1994 Page 1 of 1",
+        "association" : "EXPLICIT_BOUNDED_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : null
+      } ],
+      "status" : "EXTRACTED",
+      "mappedValue" : "checking",
+      "reason" : null
+    },
+    "startDate" : {
+      "field" : "startDate",
+      "candidates" : [ {
+        "rawValue" : "2024-02-09",
+        "normalizedValue" : "2024-02-09",
+        "sourceId" : "#/texts/8",
+        "page" : 1,
+        "sourceText" : "Statement Period: 2024-02-09 to 2024-03-09 Statement Date: March 9, 2024 Account Type: Checking (USD) Account Number: 1994 Page 1 of 1",
+        "labelSourceId" : "#/texts/8",
+        "labelSourceText" : "Statement Period: 2024-02-09 to 2024-03-09 Statement Date: March 9, 2024 Account Type: Checking (USD) Account Number: 1994 Page 1 of 1",
+        "association" : "EXPLICIT_BOUNDED_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : null
+      } ],
+      "status" : "EXTRACTED",
+      "mappedValue" : "2024-02-09",
+      "reason" : null
+    }
+  },
+  "stageAttempts" : [ {
+    "attempt" : 1,
+    "stage" : "DOCLING",
+    "outcome" : "SUCCESS",
+    "elapsedMs" : 20032
+  }, {
+    "attempt" : 1,
+    "stage" : "MODEL",
+    "outcome" : "SUCCESS",
+    "elapsedMs" : 3846
+  }, {
+    "attempt" : 1,
+    "stage" : "OCR_PAGE_1",
+    "outcome" : "SUCCESS",
+    "elapsedMs" : 760
+  } ],
+  "doclingSourceElements" : [ {
+    "id" : "#/texts/0",
+    "page" : 1,
+    "text" : "Atlantic Coast Savings eBanking",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 54.0,
+      "top" : 747.3333333333334,
+      "right" : 292.3333333333333,
+      "bottom" : 723.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/1",
+    "page" : 1,
+    "text" : "Jane Johnson",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.0,
+      "top" : 709.3333333333334,
+      "right" : 100.66666666666667,
+      "bottom" : 700.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/2",
+    "page" : 1,
+    "text" : "857 Munjoy St Biddeford, ME 04005",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 47.666666666666664,
+      "top" : 701.6666666666666,
+      "right" : 120.66666666666667,
+      "bottom" : 682.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/3",
+    "page" : 1,
+    "text" : "Effective April 30, 2024, the monthly service fee for this account changes to $5.00.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 653.0,
+      "right" : 322.6666666666667,
+      "bottom" : 642.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/4",
+    "page" : 1,
+    "text" : "DepositslCredits",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.333333333333336,
+      "top" : 531.0,
+      "right" : 126.33333333333333,
+      "bottom" : 518.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/5",
+    "page" : 1,
+    "text" : "WithdrawalslDeductions",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 385.3333333333333,
+      "right" : 160.66666666666666,
+      "bottom" : 374.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/6",
+    "page" : 1,
+    "text" : "Questions about this statement? Call 1-800-555-0199 or visit a local branch. Atlantic Coast Savings is a Member FDIC institution. Equal Housing Lender.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 256.33333333333337,
+      "right" : 523.3333333333334,
+      "bottom" : 245.33333333333337
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/7",
+    "page" : 1,
+    "text" : "Account Statement",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 483.6666666666667,
+      "top" : 742.6666666666666,
+      "right" : 559.0,
+      "bottom" : 730.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/8",
+    "page" : 1,
+    "text" : "Statement Period: 2024-02-09 to 2024-03-09 Statement Date: March 9, 2024 Account Type: Checking (USD) Account Number: 1994 Page 1 of 1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 412.6666666666667,
+      "top" : 709.3333333333334,
+      "right" : 564.0,
+      "bottom" : 663.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/0",
+    "page" : 1,
+    "text" : "Account Summary",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 54.333333333333336,
+      "top" : 159.0,
+      "right" : 130.66666666666666,
+      "bottom" : 170.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/1",
+    "page" : 1,
+    "text" : "Opening Balance",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 53.666666666666664,
+      "top" : 177.0,
+      "right" : 121.66666666666667,
+      "bottom" : 189.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/2",
+    "page" : 1,
+    "text" : "$2,322.71",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 364.0,
+      "top" : 177.33333333333334,
+      "right" : 403.3333333333333,
+      "bottom" : 188.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/3",
+    "page" : 1,
+    "text" : "5 Deposits and Other Credits",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 54.333333333333336,
+      "top" : 194.66666666666666,
+      "right" : 167.0,
+      "bottom" : 207.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/4",
+    "page" : 1,
+    "text" : "+7,800.51",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 364.0,
+      "top" : 195.33333333333334,
+      "right" : 404.0,
+      "bottom" : 205.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/5",
+    "page" : 1,
+    "text" : "Withdrawals and Other Debits",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 62.0,
+      "top" : 213.33333333333334,
+      "right" : 176.66666666666666,
+      "bottom" : 223.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/6",
+    "page" : 1,
+    "text" : "-2,490.03",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 366.0,
+      "top" : 213.33333333333334,
+      "right" : 404.6666666666667,
+      "bottom" : 223.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/7",
+    "page" : 1,
+    "text" : "Current Statement Balance",
+    "row" : 4,
+    "column" : 0,
+    "box" : {
+      "left" : 54.666666666666664,
+      "top" : 231.33333333333334,
+      "right" : 166.0,
+      "bottom" : 241.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/8",
+    "page" : 1,
+    "text" : "$7,633.19",
+    "row" : 4,
+    "column" : 1,
+    "box" : {
+      "left" : 364.0,
+      "top" : 231.33333333333334,
+      "right" : 404.6666666666667,
+      "bottom" : 242.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/0",
+    "page" : 1,
+    "text" : "Date",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 278.6666666666667,
+      "right" : 67.33333333333333,
+      "bottom" : 287.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/1",
+    "page" : 1,
+    "text" : "Description",
+    "row" : 0,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 278.6666666666667,
+      "right" : 166.0,
+      "bottom" : 288.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/2",
+    "page" : 1,
+    "text" : "Amount",
+    "row" : 0,
+    "column" : 2,
+    "box" : {
+      "left" : 532.0,
+      "top" : 278.6666666666667,
+      "right" : 564.0,
+      "bottom" : 287.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/3",
+    "page" : 1,
+    "text" : "2024-02-09",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 295.3333333333333,
+      "right" : 90.66666666666667,
+      "bottom" : 304.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/4",
+    "page" : 1,
+    "text" : "ACH Credit US Treasury",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 120.33333333333333,
+      "top" : 294.3333333333333,
+      "right" : 210.0,
+      "bottom" : 306.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/5",
+    "page" : 1,
+    "text" : "2,273.00",
+    "row" : 1,
+    "column" : 2,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 295.3333333333333,
+      "right" : 564.0,
+      "bottom" : 304.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/6",
+    "page" : 1,
+    "text" : "2024-02-13",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 312.0,
+      "right" : 90.66666666666667,
+      "bottom" : 321.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/7",
+    "page" : 1,
+    "text" : "Deposit",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 312.6666666666667,
+      "right" : 150.0,
+      "bottom" : 322.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/8",
+    "page" : 1,
+    "text" : "1,328.70",
+    "row" : 2,
+    "column" : 2,
+    "box" : {
+      "left" : 530.0,
+      "top" : 310.6666666666667,
+      "right" : 565.0,
+      "bottom" : 322.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/9",
+    "page" : 1,
+    "text" : "2024-02-18",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 329.3333333333333,
+      "right" : 91.33333333333333,
+      "bottom" : 338.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/10",
+    "page" : 1,
+    "text" : "SSA Treas 310 Xxsoc Sec",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 329.3333333333333,
+      "right" : 216.66666666666666,
+      "bottom" : 338.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/11",
+    "page" : 1,
+    "text" : "63.55",
+    "row" : 3,
+    "column" : 2,
+    "box" : {
+      "left" : 542.0,
+      "top" : 329.3333333333333,
+      "right" : 564.6666666666666,
+      "bottom" : 338.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/12",
+    "page" : 1,
+    "text" : "2024-02-23",
+    "row" : 4,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 346.6666666666667,
+      "right" : 92.0,
+      "bottom" : 356.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/13",
+    "page" : 1,
+    "text" : "Payroll Direct Deposit",
+    "row" : 4,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 346.6666666666667,
+      "right" : 199.33333333333334,
+      "bottom" : 356.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/14",
+    "page" : 1,
+    "text" : "1,963.48",
+    "row" : 4,
+    "column" : 2,
+    "box" : {
+      "left" : 531.3333333333334,
+      "top" : 346.6666666666667,
+      "right" : 564.6666666666666,
+      "bottom" : 356.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/15",
+    "page" : 1,
+    "text" : "2024-03-01",
+    "row" : 5,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 363.3333333333333,
+      "right" : 90.0,
+      "bottom" : 372.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/16",
+    "page" : 1,
+    "text" : "Deposit",
+    "row" : 5,
+    "column" : 1,
+    "box" : {
+      "left" : 120.33333333333333,
+      "top" : 363.0,
+      "right" : 150.0,
+      "bottom" : 373.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/17",
+    "page" : 1,
+    "text" : "2,171.78",
+    "row" : 5,
+    "column" : 2,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 363.3333333333333,
+      "right" : 564.0,
+      "bottom" : 372.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/18",
+    "page" : 1,
+    "text" : "Total depositslcredits",
+    "row" : 6,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 380.0,
+      "right" : 132.66666666666666,
+      "bottom" : 390.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/19",
+    "page" : 1,
+    "text" : "7,800.51",
+    "row" : 6,
+    "column" : 2,
+    "box" : {
+      "left" : 530.3333333333334,
+      "top" : 379.3333333333333,
+      "right" : 563.3333333333334,
+      "bottom" : 390.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/0",
+    "page" : 1,
+    "text" : "Date",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 423.3333333333333,
+      "right" : 67.33333333333333,
+      "bottom" : 432.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/1",
+    "page" : 1,
+    "text" : "Description",
+    "row" : 0,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 423.3333333333333,
+      "right" : 166.0,
+      "bottom" : 433.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/2",
+    "page" : 1,
+    "text" : "Amount",
+    "row" : 0,
+    "column" : 2,
+    "box" : {
+      "left" : 532.3333333333334,
+      "top" : 423.0,
+      "right" : 564.0,
+      "bottom" : 433.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/3",
+    "page" : 1,
+    "text" : "2024-02-13",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 440.6666666666667,
+      "right" : 91.33333333333333,
+      "bottom" : 449.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/4",
+    "page" : 1,
+    "text" : "ACH Debit Verizon Wireless",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 440.6666666666667,
+      "right" : 222.0,
+      "bottom" : 450.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/5",
+    "page" : 1,
+    "text" : "628.69",
+    "row" : 1,
+    "column" : 2,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 440.6666666666667,
+      "right" : 564.0,
+      "bottom" : 449.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/6",
+    "page" : 1,
+    "text" : "2024-02-19",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 457.3333333333333,
+      "right" : 90.66666666666667,
+      "bottom" : 466.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/7",
+    "page" : 1,
+    "text" : "Bill State Farm Insurance On-Line 5161 on 02/18 Pay",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 456.7121866886316,
+      "right" : 317.3333333333333,
+      "bottom" : 469.2878133113684
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/8",
+    "page" : 1,
+    "text" : "1,164.15",
+    "row" : 2,
+    "column" : 2,
+    "box" : {
+      "left" : 530.3333333333334,
+      "top" : 456.6666666666667,
+      "right" : 564.0,
+      "bottom" : 467.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/9",
+    "page" : 1,
+    "text" : "2024-02-27",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 474.6666666666667,
+      "right" : 90.66666666666667,
+      "bottom" : 483.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/10",
+    "page" : 1,
+    "text" : "POS Purchase Grocery Outlet",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 474.3333333333333,
+      "right" : 230.0,
+      "bottom" : 484.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/11",
+    "page" : 1,
+    "text" : "214.31",
+    "row" : 3,
+    "column" : 2,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 474.6666666666667,
+      "right" : 562.6666666666666,
+      "bottom" : 483.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/12",
+    "page" : 1,
+    "text" : "2024-03-01",
+    "row" : 4,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 491.3333333333333,
+      "right" : 90.0,
+      "bottom" : 500.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/13",
+    "page" : 1,
+    "text" : "Online Bill Payment Electric Co",
+    "row" : 4,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 491.3333333333333,
+      "right" : 232.66666666666666,
+      "bottom" : 501.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/14",
+    "page" : 1,
+    "text" : "482.88",
+    "row" : 4,
+    "column" : 2,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 491.3333333333333,
+      "right" : 564.0,
+      "bottom" : 501.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/15",
+    "page" : 1,
+    "text" : "Total withdrawalsldeductions",
+    "row" : 5,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 508.6666666666667,
+      "right" : 162.0,
+      "bottom" : 517.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/16",
+    "page" : 1,
+    "text" : "2,490.03",
+    "row" : 5,
+    "column" : 2,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 508.6666666666667,
+      "right" : 564.0,
+      "bottom" : 518.0
+    },
+    "confidence" : null
+  } ],
+  "sourceElements" : [ {
+    "id" : "#/texts/0",
+    "page" : 1,
+    "text" : "Atlantic Coast Savings eBanking",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 54.0,
+      "top" : 747.3333333333334,
+      "right" : 292.3333333333333,
+      "bottom" : 723.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/1",
+    "page" : 1,
+    "text" : "Jane Johnson",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.0,
+      "top" : 709.3333333333334,
+      "right" : 100.66666666666667,
+      "bottom" : 700.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/2",
+    "page" : 1,
+    "text" : "857 Munjoy St Biddeford, ME 04005",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 47.666666666666664,
+      "top" : 701.6666666666666,
+      "right" : 120.66666666666667,
+      "bottom" : 682.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/3",
+    "page" : 1,
+    "text" : "Effective April 30, 2024, the monthly service fee for this account changes to $5.00.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 653.0,
+      "right" : 322.6666666666667,
+      "bottom" : 642.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/4",
+    "page" : 1,
+    "text" : "DepositslCredits",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.333333333333336,
+      "top" : 531.0,
+      "right" : 126.33333333333333,
+      "bottom" : 518.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/5",
+    "page" : 1,
+    "text" : "WithdrawalslDeductions",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 385.3333333333333,
+      "right" : 160.66666666666666,
+      "bottom" : 374.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/6",
+    "page" : 1,
+    "text" : "Questions about this statement? Call 1-800-555-0199 or visit a local branch. Atlantic Coast Savings is a Member FDIC institution. Equal Housing Lender.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 256.33333333333337,
+      "right" : 523.3333333333334,
+      "bottom" : 245.33333333333337
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/7",
+    "page" : 1,
+    "text" : "Account Statement",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 483.6666666666667,
+      "top" : 742.6666666666666,
+      "right" : 559.0,
+      "bottom" : 730.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/8",
+    "page" : 1,
+    "text" : "Statement Period: 2024-02-09 to 2024-03-09 Statement Date: March 9, 2024 Account Type: Checking (USD) Account Number: 1994 Page 1 of 1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 412.6666666666667,
+      "top" : 709.3333333333334,
+      "right" : 564.0,
+      "bottom" : 663.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/0",
+    "page" : 1,
+    "text" : "Account Summary",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 54.333333333333336,
+      "top" : 159.0,
+      "right" : 130.66666666666666,
+      "bottom" : 170.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/1",
+    "page" : 1,
+    "text" : "Opening Balance",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 53.666666666666664,
+      "top" : 177.0,
+      "right" : 121.66666666666667,
+      "bottom" : 189.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/2",
+    "page" : 1,
+    "text" : "$2,322.71",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 364.0,
+      "top" : 177.33333333333334,
+      "right" : 403.3333333333333,
+      "bottom" : 188.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/3",
+    "page" : 1,
+    "text" : "5 Deposits and Other Credits",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 54.333333333333336,
+      "top" : 194.66666666666666,
+      "right" : 167.0,
+      "bottom" : 207.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/4",
+    "page" : 1,
+    "text" : "+7,800.51",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 364.0,
+      "top" : 195.33333333333334,
+      "right" : 404.0,
+      "bottom" : 205.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/5",
+    "page" : 1,
+    "text" : "Withdrawals and Other Debits",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 62.0,
+      "top" : 213.33333333333334,
+      "right" : 176.66666666666666,
+      "bottom" : 223.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/6",
+    "page" : 1,
+    "text" : "-2,490.03",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 366.0,
+      "top" : 213.33333333333334,
+      "right" : 404.6666666666667,
+      "bottom" : 223.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/7",
+    "page" : 1,
+    "text" : "Current Statement Balance",
+    "row" : 4,
+    "column" : 0,
+    "box" : {
+      "left" : 54.666666666666664,
+      "top" : 231.33333333333334,
+      "right" : 166.0,
+      "bottom" : 241.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/8",
+    "page" : 1,
+    "text" : "$7,633.19",
+    "row" : 4,
+    "column" : 1,
+    "box" : {
+      "left" : 364.0,
+      "top" : 231.33333333333334,
+      "right" : 404.6666666666667,
+      "bottom" : 242.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/0",
+    "page" : 1,
+    "text" : "Date",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 278.6666666666667,
+      "right" : 67.33333333333333,
+      "bottom" : 287.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/1",
+    "page" : 1,
+    "text" : "Description",
+    "row" : 0,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 278.6666666666667,
+      "right" : 166.0,
+      "bottom" : 288.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/2",
+    "page" : 1,
+    "text" : "Amount",
+    "row" : 0,
+    "column" : 2,
+    "box" : {
+      "left" : 532.0,
+      "top" : 278.6666666666667,
+      "right" : 564.0,
+      "bottom" : 287.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/3",
+    "page" : 1,
+    "text" : "2024-02-09",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 295.3333333333333,
+      "right" : 90.66666666666667,
+      "bottom" : 304.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/4",
+    "page" : 1,
+    "text" : "ACH Credit US Treasury",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 120.33333333333333,
+      "top" : 294.3333333333333,
+      "right" : 210.0,
+      "bottom" : 306.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/5",
+    "page" : 1,
+    "text" : "2,273.00",
+    "row" : 1,
+    "column" : 2,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 295.3333333333333,
+      "right" : 564.0,
+      "bottom" : 304.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/6",
+    "page" : 1,
+    "text" : "2024-02-13",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 312.0,
+      "right" : 90.66666666666667,
+      "bottom" : 321.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/7",
+    "page" : 1,
+    "text" : "Deposit",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 312.6666666666667,
+      "right" : 150.0,
+      "bottom" : 322.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/8",
+    "page" : 1,
+    "text" : "1,328.70",
+    "row" : 2,
+    "column" : 2,
+    "box" : {
+      "left" : 530.0,
+      "top" : 310.6666666666667,
+      "right" : 565.0,
+      "bottom" : 322.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/9",
+    "page" : 1,
+    "text" : "2024-02-18",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 329.3333333333333,
+      "right" : 91.33333333333333,
+      "bottom" : 338.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/10",
+    "page" : 1,
+    "text" : "SSA Treas 310 Xxsoc Sec",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 329.3333333333333,
+      "right" : 216.66666666666666,
+      "bottom" : 338.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/11",
+    "page" : 1,
+    "text" : "63.55",
+    "row" : 3,
+    "column" : 2,
+    "box" : {
+      "left" : 542.0,
+      "top" : 329.3333333333333,
+      "right" : 564.6666666666666,
+      "bottom" : 338.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/12",
+    "page" : 1,
+    "text" : "2024-02-23",
+    "row" : 4,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 346.6666666666667,
+      "right" : 92.0,
+      "bottom" : 356.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/13",
+    "page" : 1,
+    "text" : "Payroll Direct Deposit",
+    "row" : 4,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 346.6666666666667,
+      "right" : 199.33333333333334,
+      "bottom" : 356.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/14",
+    "page" : 1,
+    "text" : "1,963.48",
+    "row" : 4,
+    "column" : 2,
+    "box" : {
+      "left" : 531.3333333333334,
+      "top" : 346.6666666666667,
+      "right" : 564.6666666666666,
+      "bottom" : 356.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/15",
+    "page" : 1,
+    "text" : "2024-03-01",
+    "row" : 5,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 363.3333333333333,
+      "right" : 90.0,
+      "bottom" : 372.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/16",
+    "page" : 1,
+    "text" : "Deposit",
+    "row" : 5,
+    "column" : 1,
+    "box" : {
+      "left" : 120.33333333333333,
+      "top" : 363.0,
+      "right" : 150.0,
+      "bottom" : 373.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/17",
+    "page" : 1,
+    "text" : "2,171.78",
+    "row" : 5,
+    "column" : 2,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 363.3333333333333,
+      "right" : 564.0,
+      "bottom" : 372.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/18",
+    "page" : 1,
+    "text" : "Total depositslcredits",
+    "row" : 6,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 380.0,
+      "right" : 132.66666666666666,
+      "bottom" : 390.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/19",
+    "page" : 1,
+    "text" : "7,800.51",
+    "row" : 6,
+    "column" : 2,
+    "box" : {
+      "left" : 530.3333333333334,
+      "top" : 379.3333333333333,
+      "right" : 563.3333333333334,
+      "bottom" : 390.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/0",
+    "page" : 1,
+    "text" : "Date",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 423.3333333333333,
+      "right" : 67.33333333333333,
+      "bottom" : 432.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/1",
+    "page" : 1,
+    "text" : "Description",
+    "row" : 0,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 423.3333333333333,
+      "right" : 166.0,
+      "bottom" : 433.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/2",
+    "page" : 1,
+    "text" : "Amount",
+    "row" : 0,
+    "column" : 2,
+    "box" : {
+      "left" : 532.3333333333334,
+      "top" : 423.0,
+      "right" : 564.0,
+      "bottom" : 433.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/3",
+    "page" : 1,
+    "text" : "2024-02-13",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 440.6666666666667,
+      "right" : 91.33333333333333,
+      "bottom" : 449.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/4",
+    "page" : 1,
+    "text" : "ACH Debit Verizon Wireless",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 440.6666666666667,
+      "right" : 222.0,
+      "bottom" : 450.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/5",
+    "page" : 1,
+    "text" : "628.69",
+    "row" : 1,
+    "column" : 2,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 440.6666666666667,
+      "right" : 564.0,
+      "bottom" : 449.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/6",
+    "page" : 1,
+    "text" : "2024-02-19",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 457.3333333333333,
+      "right" : 90.66666666666667,
+      "bottom" : 466.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/7",
+    "page" : 1,
+    "text" : "Bill State Farm Insurance On-Line 5161 on 02/18 Pay",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 456.7121866886316,
+      "right" : 317.3333333333333,
+      "bottom" : 469.2878133113684
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/8",
+    "page" : 1,
+    "text" : "1,164.15",
+    "row" : 2,
+    "column" : 2,
+    "box" : {
+      "left" : 530.3333333333334,
+      "top" : 456.6666666666667,
+      "right" : 564.0,
+      "bottom" : 467.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/9",
+    "page" : 1,
+    "text" : "2024-02-27",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 474.6666666666667,
+      "right" : 90.66666666666667,
+      "bottom" : 483.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/10",
+    "page" : 1,
+    "text" : "POS Purchase Grocery Outlet",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 474.3333333333333,
+      "right" : 230.0,
+      "bottom" : 484.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/11",
+    "page" : 1,
+    "text" : "214.31",
+    "row" : 3,
+    "column" : 2,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 474.6666666666667,
+      "right" : 562.6666666666666,
+      "bottom" : 483.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/12",
+    "page" : 1,
+    "text" : "2024-03-01",
+    "row" : 4,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 491.3333333333333,
+      "right" : 90.0,
+      "bottom" : 500.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/13",
+    "page" : 1,
+    "text" : "Online Bill Payment Electric Co",
+    "row" : 4,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 491.3333333333333,
+      "right" : 232.66666666666666,
+      "bottom" : 501.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/14",
+    "page" : 1,
+    "text" : "482.88",
+    "row" : 4,
+    "column" : 2,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 491.3333333333333,
+      "right" : 564.0,
+      "bottom" : 501.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/15",
+    "page" : 1,
+    "text" : "Total withdrawalsldeductions",
+    "row" : 5,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 508.6666666666667,
+      "right" : 162.0,
+      "bottom" : 517.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/16",
+    "page" : 1,
+    "text" : "2,490.03",
+    "row" : 5,
+    "column" : 2,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 508.6666666666667,
+      "right" : 564.0,
+      "bottom" : 518.0
+    },
+    "confidence" : null
+  } ],
+  "imageClassifications" : [ ],
+  "ocrPages" : [ {
+    "page" : 1,
+    "width" : 612.0,
+    "height" : 792.0,
+    "rawTsv" : "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t1699\t2200\t-1\t\n2\t1\t1\t0\t0\t0\t155\t140\t1391\t40\t-1\t\n3\t1\t1\t1\t0\t0\t155\t140\t1391\t40\t-1\t\n4\t1\t1\t1\t1\t0\t155\t140\t1391\t40\t-1\t\n5\t1\t1\t1\t1\t1\t155\t141\t150\t31\t96.031967\tAtlantic\n5\t1\t1\t1\t1\t2\t319\t140\t113\t32\t96.031967\tCoast\n5\t1\t1\t1\t1\t3\t446\t140\t157\t40\t96.227577\tSavings\n5\t1\t1\t1\t1\t4\t617\t141\t184\t39\t96.266533\teBanking\n5\t1\t1\t1\t1\t5\t1348\t144\t84\t17\t91.255890\tAccount\n5\t1\t1\t1\t1\t6\t1440\t144\t106\t17\t91.255890\tStatement\n2\t1\t2\t0\t0\t0\t116\t103\t1468\t102\t-1\t\n3\t1\t2\t1\t0\t0\t116\t103\t1468\t102\t-1\t\n4\t1\t2\t1\t1\t0\t116\t103\t1468\t102\t-1\t\n5\t1\t2\t1\t1\t1\t116\t103\t1468\t102\t95.000000\t \n2\t1\t3\t0\t0\t0\t137\t234\t1426\t121\t-1\t\n3\t1\t3\t1\t0\t0\t137\t234\t1426\t92\t-1\t\n4\t1\t3\t1\t1\t0\t137\t234\t1426\t17\t-1\t\n5\t1\t3\t1\t1\t1\t137\t235\t47\t16\t96.353218\tJane\n5\t1\t3\t1\t1\t2\t190\t235\t86\t16\t96.303009\tJohnson\n5\t1\t3\t1\t1\t3\t1150\t234\t93\t17\t96.967171\tStatement\n5\t1\t3\t1\t1\t4\t1251\t235\t63\t16\t96.871384\tPeriod:\n5\t1\t3\t1\t1\t5\t1322\t235\t105\t16\t96.757492\t2024-02-09\n5\t1\t3\t1\t1\t6\t1434\t236\t16\t15\t96.895782\tto\n5\t1\t3\t1\t1\t7\t1457\t235\t106\t16\t96.617073\t2024-03-09\n4\t1\t3\t1\t2\t0\t137\t259\t1426\t21\t-1\t\n5\t1\t3\t1\t2\t1\t137\t260\t34\t16\t93.247429\t857\n5\t1\t3\t1\t2\t2\t179\t260\t65\t20\t91.898506\tMunjoy\n5\t1\t3\t1\t2\t3\t251\t259\t18\t17\t96.786095\tSt\n5\t1\t3\t1\t2\t4\t1275\t259\t93\t17\t96.898552\tStatement\n5\t1\t3\t1\t2\t5\t1376\t260\t47\t16\t96.632347\tDate:\n5\t1\t3\t1\t2\t6\t1432\t260\t55\t16\t96.721970\tMarch\n5\t1\t3\t1\t2\t7\t1494\t260\t16\t18\t96.901459\t9,\n5\t1\t3\t1\t2\t8\t1518\t260\t45\t16\t96.770370\t2024\n4\t1\t3\t1\t3\t0\t138\t284\t1424\t21\t-1\t\n5\t1\t3\t1\t3\t1\t138\t285\t92\t18\t96.910118\tBiddeford,\n5\t1\t3\t1\t3\t2\t239\t285\t29\t15\t96.931854\tME\n5\t1\t3\t1\t3\t3\t275\t285\t57\t16\t96.614326\t04005\n5\t1\t3\t1\t3\t4\t1274\t285\t75\t16\t96.919434\tAccount\n5\t1\t3\t1\t3\t5\t1355\t285\t51\t20\t96.593605\tType:\n5\t1\t3\t1\t3\t6\t1414\t284\t84\t21\t96.542374\tChecking\n5\t1\t3\t1\t3\t7\t1507\t284\t55\t20\t96.093155\t(USD)\n4\t1\t3\t1\t4\t0\t1236\t310\t327\t16\t-1\t\n5\t1\t3\t1\t4\t1\t1236\t310\t75\t16\t96.733635\tAccount\n5\t1\t3\t1\t4\t2\t1318\t310\t77\t16\t92.601921\tNumber:\n5\t1\t3\t1\t4\t3\t1403\t310\t31\t6\t92.598892\t****\n5\t1\t3\t1\t4\t4\t1441\t310\t31\t6\t92.070305\t****\n5\t1\t3\t1\t4\t5\t1480\t310\t30\t6\t88.948738\t****\n5\t1\t3\t1\t4\t6\t1519\t310\t44\t16\t96.777756\t1994\n3\t1\t3\t2\t0\t0\t1458\t335\t101\t20\t-1\t\n4\t1\t3\t2\t1\t0\t1458\t335\t101\t20\t-1\t\n5\t1\t3\t2\t1\t1\t1458\t335\t47\t20\t96.347031\tPage\n5\t1\t3\t2\t1\t2\t1513\t335\t6\t15\t87.404831\t1\n5\t1\t3\t2\t1\t3\t1529\t335\t17\t16\t80.967354\tof\n5\t1\t3\t2\t1\t4\t1554\t335\t5\t15\t80.967354\t1\n2\t1\t4\t0\t0\t0\t139\t392\t755\t21\t-1\t\n3\t1\t4\t1\t0\t0\t139\t392\t755\t21\t-1\t\n4\t1\t4\t1\t1\t0\t139\t392\t755\t21\t-1\t\n5\t1\t4\t1\t1\t1\t139\t393\t78\t16\t96.806831\tEffective\n5\t1\t4\t1\t1\t2\t223\t393\t43\t20\t96.081161\tApril\n5\t1\t4\t1\t1\t3\t271\t393\t26\t18\t92.980843\t30,\n5\t1\t4\t1\t1\t4\t305\t393\t50\t18\t92.980843\t2024,\n5\t1\t4\t1\t1\t5\t364\t393\t28\t16\t96.765633\tthe\n5\t1\t4\t1\t1\t6\t399\t393\t73\t20\t96.991310\tmonthly\n5\t1\t4\t1\t1\t7\t477\t393\t65\t16\t96.630486\tservice\n5\t1\t4\t1\t1\t8\t550\t393\t27\t16\t96.786530\tfee\n5\t1\t4\t1\t1\t9\t584\t393\t25\t16\t96.917320\tfor\n5\t1\t4\t1\t1\t10\t614\t393\t31\t16\t96.637962\tthis\n5\t1\t4\t1\t1\t11\t652\t394\t74\t15\t96.353737\taccount\n5\t1\t4\t1\t1\t12\t731\t393\t78\t20\t96.544464\tchanges\n5\t1\t4\t1\t1\t13\t816\t394\t16\t15\t96.338913\tto\n5\t1\t4\t1\t1\t14\t839\t392\t55\t19\t96.760345\t$5.00.\n2\t1\t5\t0\t0\t0\t154\t447\t207\t22\t-1\t\n3\t1\t5\t1\t0\t0\t154\t447\t207\t22\t-1\t\n4\t1\t5\t1\t1\t0\t154\t447\t207\t22\t-1\t\n5\t1\t5\t1\t1\t1\t154\t447\t93\t17\t96.338318\tAccount\n5\t1\t5\t1\t1\t2\t255\t447\t106\t22\t96.404640\tSummary\n2\t1\t6\t0\t0\t0\t136\t630\t1001\t4\t-1\t\n3\t1\t6\t1\t0\t0\t136\t630\t1001\t4\t-1\t\n4\t1\t6\t1\t1\t0\t136\t630\t1001\t4\t-1\t\n5\t1\t6\t1\t1\t1\t136\t630\t1001\t4\t95.000000\t \n2\t1\t7\t0\t0\t0\t119\t809\t1462\t6\t-1\t\n3\t1\t7\t1\t0\t0\t119\t809\t1462\t6\t-1\t\n4\t1\t7\t1\t1\t0\t119\t809\t1462\t6\t-1\t\n5\t1\t7\t1\t1\t1\t119\t809\t1462\t6\t95.000000\t \n2\t1\t8\t0\t0\t0\t120\t1045\t1460\t6\t-1\t\n3\t1\t8\t1\t0\t0\t120\t1045\t1460\t6\t-1\t\n4\t1\t8\t1\t1\t0\t120\t1045\t1460\t6\t-1\t\n5\t1\t8\t1\t1\t1\t120\t1045\t1460\t6\t95.000000\t \n2\t1\t9\t0\t0\t0\t137\t496\t1426\t586\t-1\t\n3\t1\t9\t1\t0\t0\t154\t496\t961\t23\t-1\t\n4\t1\t9\t1\t1\t0\t154\t496\t961\t23\t-1\t\n5\t1\t9\t1\t1\t1\t154\t496\t87\t23\t96.515564\tOpening\n5\t1\t9\t1\t1\t2\t251\t497\t82\t18\t96.389763\tBalance\n5\t1\t9\t1\t1\t3\t1016\t496\t99\t21\t96.347366\t$2,322.71\n3\t1\t9\t2\t0\t0\t154\t546\t961\t23\t-1\t\n4\t1\t9\t2\t1\t0\t154\t546\t961\t23\t-1\t\n5\t1\t9\t2\t1\t1\t154\t547\t11\t18\t96.711800\t5\n5\t1\t9\t2\t1\t2\t175\t547\t89\t22\t96.807487\tDeposits\n5\t1\t9\t2\t1\t3\t272\t547\t38\t18\t96.893265\tand\n5\t1\t9\t2\t1\t4\t318\t546\t58\t19\t96.617691\tOther\n5\t1\t9\t2\t1\t5\t384\t546\t73\t19\t94.542030\tCredits\n5\t1\t9\t2\t1\t6\t1015\t547\t100\t20\t92.198868\t+7,800.51\n3\t1\t9\t3\t0\t0\t154\t596\t965\t21\t-1\t\n4\t1\t9\t3\t1\t0\t154\t596\t965\t21\t-1\t\n5\t1\t9\t3\t1\t1\t154\t597\t12\t17\t96.611717\t4\n5\t1\t9\t3\t1\t2\t174\t597\t127\t18\t96.587502\tWithdrawals\n5\t1\t9\t3\t1\t3\t309\t597\t37\t18\t97.012527\tand\n5\t1\t9\t3\t1\t4\t355\t596\t58\t19\t96.991875\tOther\n5\t1\t9\t3\t1\t5\t422\t597\t64\t18\t96.950424\tDebits\n5\t1\t9\t3\t1\t6\t1021\t597\t98\t20\t91.734207\t-2,490.03\n3\t1\t9\t4\t0\t0\t137\t646\t1426\t436\t-1\t\n4\t1\t9\t4\t1\t0\t154\t646\t965\t22\t-1\t\n5\t1\t9\t4\t1\t1\t154\t646\t84\t19\t96.037437\tCurrent\n5\t1\t9\t4\t1\t2\t246\t646\t113\t19\t96.721870\tStatement\n5\t1\t9\t4\t1\t3\t368\t647\t88\t18\t96.531784\tBalance\n5\t1\t9\t4\t1\t4\t1015\t646\t104\t22\t96.093742\t$7,633.19\n4\t1\t9\t4\t2\t0\t138\t729\t207\t26\t-1\t\n5\t1\t9\t4\t2\t1\t138\t729\t207\t26\t92.364799\tDeposits/Credits\n4\t1\t9\t4\t3\t0\t138\t774\t1425\t29\t-1\t\n5\t1\t9\t4\t3\t1\t138\t778\t46\t17\t96.722015\tDate\n5\t1\t9\t4\t3\t2\t338\t774\t120\t29\t96.880737\tDescription\n5\t1\t9\t4\t3\t3\t1480\t778\t83\t17\t96.589256\tAmount\n4\t1\t9\t4\t4\t0\t137\t824\t1425\t22\t-1\t\n5\t1\t9\t4\t4\t1\t137\t825\t112\t17\t95.853142\t2024-02-09\n5\t1\t9\t4\t4\t2\t337\t824\t45\t18\t97.013565\tACH\n5\t1\t9\t4\t4\t3\t391\t824\t58\t18\t96.468033\tCredit\n5\t1\t9\t4\t4\t4\t457\t824\t28\t18\t96.445992\tUS\n5\t1\t9\t4\t4\t5\t493\t825\t86\t21\t96.445992\tTreasury\n5\t1\t9\t4\t4\t6\t1477\t825\t85\t19\t96.056541\t2,273.00\n4\t1\t9\t4\t5\t0\t137\t868\t1425\t30\t-1\t\n5\t1\t9\t4\t5\t1\t137\t872\t112\t17\t90.335083\t2024-02-13\n5\t1\t9\t4\t5\t2\t339\t868\t73\t30\t96.717598\tDeposit\n5\t1\t9\t4\t5\t3\t1479\t872\t83\t19\t96.567879\t1,328.70\n4\t1\t9\t4\t6\t0\t137\t918\t1426\t18\t-1\t\n5\t1\t9\t4\t6\t1\t137\t919\t113\t17\t95.775024\t2024-02-18\n5\t1\t9\t4\t6\t2\t338\t918\t43\t18\t96.876228\tSSA\n5\t1\t9\t4\t6\t3\t388\t919\t55\t17\t96.817566\tTreas\n5\t1\t9\t4\t6\t4\t451\t919\t35\t17\t93.077324\t310\n5\t1\t9\t4\t6\t5\t494\t919\t60\t17\t91.174789\tXxsoc\n5\t1\t9\t4\t6\t6\t561\t918\t37\t18\t96.967766\tSec\n5\t1\t9\t4\t6\t7\t1509\t919\t54\t17\t89.587311\t63.55\n4\t1\t9\t4\t7\t0\t137\t967\t1426\t21\t-1\t\n5\t1\t9\t4\t7\t1\t137\t967\t112\t17\t91.518608\t2024-02-23\n5\t1\t9\t4\t7\t2\t339\t967\t64\t21\t96.758575\tPayroll\n5\t1\t9\t4\t7\t3\t413\t967\t55\t17\t96.995911\tDirect\n5\t1\t9\t4\t7\t4\t477\t967\t73\t21\t96.915565\tDeposit\n5\t1\t9\t4\t7\t5\t1479\t967\t84\t19\t96.716698\t1,963.48\n4\t1\t9\t4\t8\t0\t137\t1010\t1426\t29\t-1\t\n5\t1\t9\t4\t8\t1\t137\t1014\t109\t17\t95.962830\t2024-03-01\n5\t1\t9\t4\t8\t2\t339\t1010\t73\t29\t96.545303\tDeposit\n5\t1\t9\t4\t8\t3\t1477\t1014\t86\t19\t95.865730\t2,171.78\n4\t1\t9\t4\t9\t0\t137\t1061\t1423\t21\t-1\t\n5\t1\t9\t4\t9\t1\t137\t1061\t51\t17\t93.292992\tTotal\n5\t1\t9\t4\t9\t2\t197\t1061\t169\t21\t91.840317\tdeposits/credits\n5\t1\t9\t4\t9\t3\t1477\t1061\t83\t20\t96.724480\t7,800.51\n2\t1\t10\t0\t0\t0\t137\t1134\t305\t20\t-1\t\n3\t1\t10\t1\t0\t0\t137\t1134\t305\t20\t-1\t\n4\t1\t10\t1\t1\t0\t137\t1134\t305\t20\t-1\t\n5\t1\t10\t1\t1\t1\t137\t1134\t305\t20\t91.477364\tWithdrawals/Deductions\n2\t1\t11\t0\t0\t0\t119\t1212\t1462\t6\t-1\t\n3\t1\t11\t1\t0\t0\t119\t1212\t1462\t6\t-1\t\n4\t1\t11\t1\t1\t0\t119\t1212\t1462\t6\t-1\t\n5\t1\t11\t1\t1\t1\t119\t1212\t1462\t6\t95.000000\t \n2\t1\t12\t0\t0\t0\t120\t1401\t1460\t6\t-1\t\n3\t1\t12\t1\t0\t0\t120\t1401\t1460\t6\t-1\t\n4\t1\t12\t1\t1\t0\t120\t1401\t1460\t6\t-1\t\n5\t1\t12\t1\t1\t1\t120\t1401\t1460\t6\t95.000000\t \n2\t1\t13\t0\t0\t0\t137\t1177\t1426\t260\t-1\t\n3\t1\t13\t1\t0\t0\t137\t1177\t1426\t260\t-1\t\n4\t1\t13\t1\t1\t0\t138\t1177\t1425\t29\t-1\t\n5\t1\t13\t1\t1\t1\t138\t1181\t46\t17\t96.722015\tDate\n5\t1\t13\t1\t1\t2\t338\t1177\t120\t29\t96.880737\tDescription\n5\t1\t13\t1\t1\t3\t1480\t1181\t83\t17\t96.589256\tAmount\n4\t1\t13\t1\t2\t0\t137\t1227\t1425\t18\t-1\t\n5\t1\t13\t1\t2\t1\t137\t1228\t112\t17\t90.335083\t2024-02-13\n5\t1\t13\t1\t2\t2\t337\t1227\t45\t18\t96.989212\tACH\n5\t1\t13\t1\t2\t3\t392\t1228\t49\t17\t93.981781\tDebit\n5\t1\t13\t1\t2\t4\t448\t1228\t74\t17\t96.924751\tVerizon\n5\t1\t13\t1\t2\t5\t530\t1228\t84\t17\t96.802956\tWireless\n5\t1\t13\t1\t2\t6\t1496\t1228\t66\t17\t96.642578\t628.69\n4\t1\t13\t1\t3\t0\t137\t1275\t1426\t22\t-1\t\n5\t1\t13\t1\t3\t1\t137\t1276\t112\t17\t96.257271\t2024-02-19\n5\t1\t13\t1\t3\t2\t338\t1276\t27\t16\t96.653542\tBill\n5\t1\t13\t1\t3\t3\t374\t1276\t36\t21\t91.330612\tPay\n5\t1\t13\t1\t3\t4\t418\t1285\t5\t2\t91.330612\t-\n5\t1\t13\t1\t3\t5\t431\t1275\t51\t18\t96.571938\tState\n5\t1\t13\t1\t3\t6\t490\t1276\t49\t17\t96.571938\tFarm\n5\t1\t13\t1\t3\t7\t549\t1276\t94\t17\t96.861732\tInsurance\n5\t1\t13\t1\t3\t8\t651\t1275\t78\t18\t96.735283\tOn-Line\n5\t1\t13\t1\t3\t9\t736\t1276\t45\t17\t96.817520\t5161\n5\t1\t13\t1\t3\t10\t792\t1280\t23\t13\t96.870316\ton\n5\t1\t13\t1\t3\t11\t823\t1276\t54\t17\t96.870316\t02/18\n5\t1\t13\t1\t3\t12\t1479\t1276\t84\t19\t96.602898\t1,164.15\n4\t1\t13\t1\t4\t0\t137\t1322\t1422\t22\t-1\t\n5\t1\t13\t1\t4\t1\t137\t1323\t113\t17\t94.511208\t2024-02-27\n5\t1\t13\t1\t4\t2\t339\t1322\t44\t18\t96.435081\tPOS\n5\t1\t13\t1\t4\t3\t392\t1323\t91\t17\t96.216515\tPurchase\n5\t1\t13\t1\t4\t4\t491\t1322\t77\t22\t96.739700\tGrocery\n5\t1\t13\t1\t4\t5\t576\t1322\t58\t18\t92.153786\tOutlet\n5\t1\t13\t1\t4\t6\t1496\t1323\t63\t17\t96.423157\t214.31\n4\t1\t13\t1\t5\t0\t137\t1369\t1426\t22\t-1\t\n5\t1\t13\t1\t5\t1\t137\t1370\t109\t17\t96.365135\t2024-03-01\n5\t1\t13\t1\t5\t2\t337\t1369\t63\t18\t96.477699\tOnline\n5\t1\t13\t1\t5\t3\t409\t1370\t26\t16\t96.792709\tBill\n5\t1\t13\t1\t5\t4\t445\t1370\t85\t21\t96.361237\tPayment\n5\t1\t13\t1\t5\t5\t539\t1370\t70\t17\t96.380028\tElectric\n5\t1\t13\t1\t5\t6\t617\t1369\t26\t18\t96.867241\tCo\n5\t1\t13\t1\t5\t7\t1496\t1370\t67\t17\t96.599686\t482.88\n4\t1\t13\t1\t6\t0\t137\t1417\t1426\t20\t-1\t\n5\t1\t13\t1\t6\t1\t137\t1417\t51\t17\t93.281578\tTotal\n5\t1\t13\t1\t6\t2\t196\t1417\t251\t17\t92.373581\twithdrawals/deductions\n5\t1\t13\t1\t6\t3\t1477\t1417\t86\t20\t96.260910\t2,490.03\n2\t1\t14\t0\t0\t0\t139\t1496\t1310\t18\t-1\t\n3\t1\t14\t1\t0\t0\t139\t1496\t1310\t18\t-1\t\n4\t1\t14\t1\t1\t0\t139\t1496\t1310\t18\t-1\t\n5\t1\t14\t1\t1\t1\t139\t1496\t85\t15\t96.331749\tQuestions\n5\t1\t14\t1\t1\t2\t231\t1496\t49\t14\t96.876472\tabout\n5\t1\t14\t1\t1\t3\t286\t1496\t28\t14\t96.947701\tthis\n5\t1\t14\t1\t1\t4\t321\t1496\t96\t14\t96.650032\tstatement?\n5\t1\t14\t1\t1\t5\t423\t1496\t33\t14\t96.368805\tCall\n5\t1\t14\t1\t1\t6\t464\t1496\t135\t14\t96.343765\t1-800-555-0199\n5\t1\t14\t1\t1\t7\t605\t1500\t18\t10\t96.819199\tor\n5\t1\t14\t1\t1\t8\t629\t1496\t32\t14\t95.836456\tvisit\n5\t1\t14\t1\t1\t9\t667\t1500\t9\t10\t95.836456\ta\n5\t1\t14\t1\t1\t10\t683\t1496\t40\t14\t96.725616\tlocal\n5\t1\t14\t1\t1\t11\t728\t1496\t62\t14\t96.742424\tbranch.\n5\t1\t14\t1\t1\t12\t798\t1496\t64\t14\t96.184959\tAtlantic\n5\t1\t14\t1\t1\t13\t869\t1496\t49\t14\t96.593941\tCoast\n5\t1\t14\t1\t1\t14\t924\t1496\t68\t18\t96.929031\tSavings\n5\t1\t14\t1\t1\t15\t999\t1496\t12\t14\t96.672203\tis\n5\t1\t14\t1\t1\t16\t1023\t1500\t4\t10\t96.672203\ta\n5\t1\t14\t1\t1\t17\t1034\t1496\t72\t14\t96.587990\tMember\n5\t1\t14\t1\t1\t18\t1111\t1496\t44\t14\t96.428505\tFDIC\n5\t1\t14\t1\t1\t19\t1162\t1496\t84\t14\t96.366547\tinstitution.\n5\t1\t14\t1\t1\t20\t1255\t1496\t49\t18\t96.942184\tEqual\n5\t1\t14\t1\t1\t21\t1310\t1496\t70\t18\t96.982948\tHousing\n5\t1\t14\t1\t1\t22\t1387\t1496\t62\t14\t96.181671\tLender.\n",
+    "elements" : [ {
+      "id" : "#/local_ocr/1/0",
+      "page" : 1,
+      "text" : "Atlantic Coast Savings eBanking Account Statement",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 55.83284284873455,
+        "top" : 50.4,
+        "right" : 556.8875809299587,
+        "bottom" : 64.8
+      },
+      "confidence" : 91.25589
+    }, {
+      "id" : "#/local_ocr/1/1",
+      "page" : 1,
+      "text" : "Jane Johnson Statement Period: 2024-02-09 to 2024-03-09",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 84.24,
+        "right" : 563.0111830488522,
+        "bottom" : 90.36
+      },
+      "confidence" : 96.303009
+    }, {
+      "id" : "#/local_ocr/1/2",
+      "page" : 1,
+      "text" : "857 Munjoy St Statement Date: March 9, 2024",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 93.24,
+        "right" : 563.0111830488522,
+        "bottom" : 100.8
+      },
+      "confidence" : 91.898506
+    }, {
+      "id" : "#/local_ocr/1/3",
+      "page" : 1,
+      "text" : "Biddeford, ME 04005 Account Type: Checking (USD)",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 102.24,
+        "right" : 562.6509711595056,
+        "bottom" : 109.8
+      },
+      "confidence" : 96.093155
+    }, {
+      "id" : "#/local_ocr/1/4",
+      "page" : 1,
+      "text" : "Account Number: **** **** **** 1994",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 445.2218952324897,
+        "top" : 111.6,
+        "right" : 563.0111830488522,
+        "bottom" : 117.36
+      },
+      "confidence" : 88.948738
+    }, {
+      "id" : "#/local_ocr/1/5",
+      "page" : 1,
+      "text" : "Page 1 of 1",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 525.1889346674515,
+        "top" : 120.6,
+        "right" : 561.5703354914656,
+        "bottom" : 127.8
+      },
+      "confidence" : 80.967354
+    }, {
+      "id" : "#/local_ocr/1/6",
+      "page" : 1,
+      "text" : "Effective April 30, 2024, the monthly service fee for this account changes to $5.00.",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 50.06945261918776,
+        "top" : 141.12,
+        "right" : 322.029429075927,
+        "bottom" : 148.68
+      },
+      "confidence" : 96.760345
+    }, {
+      "id" : "#/local_ocr/1/7",
+      "page" : 1,
+      "text" : "Account Summary",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 55.47263095938788,
+        "top" : 160.92,
+        "right" : 130.0364920541495,
+        "bottom" : 168.84
+      },
+      "confidence" : 96.338318
+    }, {
+      "id" : "#/local_ocr/1/8",
+      "page" : 1,
+      "text" : "Opening Balance $2,322.71",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 55.47263095938788,
+        "top" : 178.56,
+        "right" : 401.6362566215421,
+        "bottom" : 186.84
+      },
+      "confidence" : 96.347366
+    }, {
+      "id" : "#/local_ocr/1/9",
+      "page" : 1,
+      "text" : "5 Deposits and Other Credits +7,800.51",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 55.47263095938788,
+        "top" : 196.56,
+        "right" : 401.6362566215421,
+        "bottom" : 204.84
+      },
+      "confidence" : 92.198868
+    }, {
+      "id" : "#/local_ocr/1/10",
+      "page" : 1,
+      "text" : "4 Withdrawals and Other Debits -2,490.03",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 55.47263095938788,
+        "top" : 214.56,
+        "right" : 403.0771041789288,
+        "bottom" : 222.12
+      },
+      "confidence" : 91.734207
+    }, {
+      "id" : "#/local_ocr/1/11",
+      "page" : 1,
+      "text" : "Current Statement Balance $7,633.19",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 55.47263095938788,
+        "top" : 232.56,
+        "right" : 403.0771041789288,
+        "bottom" : 240.48
+      },
+      "confidence" : 96.093742
+    }, {
+      "id" : "#/local_ocr/1/12",
+      "page" : 1,
+      "text" : "Deposits/Credits",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 262.44,
+        "right" : 124.2731018246027,
+        "bottom" : 271.8
+      },
+      "confidence" : 92.364799
+    }, {
+      "id" : "#/local_ocr/1/13",
+      "page" : 1,
+      "text" : "Date Description Amount",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 278.64,
+        "right" : 563.0111830488522,
+        "bottom" : 289.08
+      },
+      "confidence" : 96.589256
+    }, {
+      "id" : "#/local_ocr/1/14",
+      "page" : 1,
+      "text" : "2024-02-09 ACH Credit US Treasury 2,273.00",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 296.64,
+        "right" : 562.6509711595056,
+        "bottom" : 304.56
+      },
+      "confidence" : 96.056541
+    }, {
+      "id" : "#/local_ocr/1/15",
+      "page" : 1,
+      "text" : "2024-02-13 Deposit 1,328.70",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 312.48,
+        "right" : 562.6509711595056,
+        "bottom" : 323.28
+      },
+      "confidence" : 96.567879
+    }, {
+      "id" : "#/local_ocr/1/16",
+      "page" : 1,
+      "text" : "2024-02-18 SSA Treas 310 Xxsoc Sec 63.55",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 330.48,
+        "right" : 563.0111830488522,
+        "bottom" : 336.96
+      },
+      "confidence" : 89.587311
+    }, {
+      "id" : "#/local_ocr/1/17",
+      "page" : 1,
+      "text" : "2024-02-23 Payroll Direct Deposit 1,963.48",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 348.12,
+        "right" : 563.0111830488522,
+        "bottom" : 355.68
+      },
+      "confidence" : 96.716698
+    }, {
+      "id" : "#/local_ocr/1/18",
+      "page" : 1,
+      "text" : "2024-03-01 Deposit 2,171.78",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 363.6,
+        "right" : 563.0111830488522,
+        "bottom" : 374.04
+      },
+      "confidence" : 95.86573
+    }, {
+      "id" : "#/local_ocr/1/19",
+      "page" : 1,
+      "text" : "Total deposits/credits 7,800.51",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 381.96,
+        "right" : 561.9305473808122,
+        "bottom" : 389.52
+      },
+      "confidence" : 96.72448
+    }, {
+      "id" : "#/local_ocr/1/20",
+      "page" : 1,
+      "text" : "Withdrawals/Deductions",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 408.24,
+        "right" : 159.21365509123012,
+        "bottom" : 415.44
+      },
+      "confidence" : 91.477364
+    }, {
+      "id" : "#/local_ocr/1/21",
+      "page" : 1,
+      "text" : "Date Description Amount",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 423.72,
+        "right" : 563.0111830488522,
+        "bottom" : 434.16
+      },
+      "confidence" : 96.589256
+    }, {
+      "id" : "#/local_ocr/1/22",
+      "page" : 1,
+      "text" : "2024-02-13 ACH Debit Verizon Wireless 628.69",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 441.72,
+        "right" : 562.6509711595056,
+        "bottom" : 448.2
+      },
+      "confidence" : 96.642578
+    }, {
+      "id" : "#/local_ocr/1/23",
+      "page" : 1,
+      "text" : "2024-02-19 Bill Pay - State Farm Insurance On-Line 5161 on 02/18 1,164.15",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 459.0,
+        "right" : 563.0111830488522,
+        "bottom" : 466.92
+      },
+      "confidence" : 96.602898
+    }, {
+      "id" : "#/local_ocr/1/24",
+      "page" : 1,
+      "text" : "2024-02-27 POS Purchase Grocery Outlet 214.31",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 475.92,
+        "right" : 561.5703354914656,
+        "bottom" : 483.84
+      },
+      "confidence" : 96.423157
+    }, {
+      "id" : "#/local_ocr/1/25",
+      "page" : 1,
+      "text" : "2024-03-01 Online Bill Payment Electric Co 482.88",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 492.84,
+        "right" : 563.0111830488522,
+        "bottom" : 500.76
+      },
+      "confidence" : 96.599686
+    }, {
+      "id" : "#/local_ocr/1/26",
+      "page" : 1,
+      "text" : "Total withdrawals/deductions 2,490.03",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 510.12,
+        "right" : 563.0111830488522,
+        "bottom" : 517.32
+      },
+      "confidence" : 96.26091
+    }, {
+      "id" : "#/local_ocr/1/27",
+      "page" : 1,
+      "text" : "Questions about this statement? Call 1-800-555-0199 or visit a local branch. Atlantic Coast Savings is a Member FDIC institution. Equal Housing Lender.",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 50.06945261918776,
+        "top" : 538.56,
+        "right" : 521.9470276633314,
+        "bottom" : 545.04
+      },
+      "confidence" : 95.836456
+    } ],
+    "outcome" : "READ",
+    "clockwiseRotation" : 0,
+    "originalPageBoxes" : { },
+    "words" : [ {
+      "text" : "Atlantic",
+      "confidence" : 96.031967,
+      "box" : {
+        "left" : 55.83284284873455,
+        "top" : 50.76,
+        "right" : 109.86462625073572,
+        "bottom" : 61.92
+      }
+    }, {
+      "text" : "Coast",
+      "confidence" : 96.031967,
+      "box" : {
+        "left" : 114.90759270158917,
+        "top" : 50.4,
+        "right" : 155.6115361977634,
+        "bottom" : 61.92
+      }
+    }, {
+      "text" : "Savings",
+      "confidence" : 96.227577,
+      "box" : {
+        "left" : 160.65450264861684,
+        "top" : 50.4,
+        "right" : 217.20776927604473,
+        "bottom" : 64.8
+      }
+    }, {
+      "text" : "eBanking",
+      "confidence" : 96.266533,
+      "box" : {
+        "left" : 222.25073572689817,
+        "top" : 50.76,
+        "right" : 288.5297233666863,
+        "bottom" : 64.8
+      }
+    }, {
+      "text" : "Account",
+      "confidence" : 91.25589,
+      "box" : {
+        "left" : 485.56562683931725,
+        "top" : 51.84,
+        "right" : 515.8234255444379,
+        "bottom" : 57.96
+      }
+    }, {
+      "text" : "Statement",
+      "confidence" : 91.25589,
+      "box" : {
+        "left" : 518.7051206592113,
+        "top" : 51.84,
+        "right" : 556.8875809299587,
+        "bottom" : 57.96
+      }
+    }, {
+      "text" : "Jane",
+      "confidence" : 96.353218,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 84.6,
+        "right" : 66.27898763978811,
+        "bottom" : 90.36
+      }
+    }, {
+      "text" : "Johnson",
+      "confidence" : 96.303009,
+      "box" : {
+        "left" : 68.44025897586816,
+        "top" : 84.6,
+        "right" : 99.41848145968217,
+        "bottom" : 90.36
+      }
+    }, {
+      "text" : "Statement",
+      "confidence" : 96.967171,
+      "box" : {
+        "left" : 414.2436727486757,
+        "top" : 84.24,
+        "right" : 447.74337845791644,
+        "bottom" : 90.36
+      }
+    }, {
+      "text" : "Period:",
+      "confidence" : 96.871384,
+      "box" : {
+        "left" : 450.6250735726898,
+        "top" : 84.6,
+        "right" : 473.3184226015303,
+        "bottom" : 90.36
+      }
+    }, {
+      "text" : "2024-02-09",
+      "confidence" : 96.757492,
+      "box" : {
+        "left" : 476.2001177163037,
+        "top" : 84.6,
+        "right" : 514.0223660977045,
+        "bottom" : 90.36
+      }
+    }, {
+      "text" : "to",
+      "confidence" : 96.895782,
+      "box" : {
+        "left" : 516.5438493231312,
+        "top" : 84.96,
+        "right" : 522.3072395526781,
+        "bottom" : 90.36
+      }
+    }, {
+      "text" : "2024-03-09",
+      "confidence" : 96.617073,
+      "box" : {
+        "left" : 524.8287227781047,
+        "top" : 84.6,
+        "right" : 563.0111830488522,
+        "bottom" : 90.36
+      }
+    }, {
+      "text" : "857",
+      "confidence" : 93.247429,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 93.6,
+        "right" : 61.596233078281344,
+        "bottom" : 99.36
+      }
+    }, {
+      "text" : "Munjoy",
+      "confidence" : 91.898506,
+      "box" : {
+        "left" : 64.47792819305474,
+        "top" : 93.6,
+        "right" : 87.89170100058858,
+        "bottom" : 100.8
+      }
+    }, {
+      "text" : "St",
+      "confidence" : 96.786095,
+      "box" : {
+        "left" : 90.4131842260153,
+        "top" : 93.24,
+        "right" : 96.89699823425545,
+        "bottom" : 99.36
+      }
+    }, {
+      "text" : "Statement",
+      "confidence" : 96.898552,
+      "box" : {
+        "left" : 459.27015891701,
+        "top" : 93.24,
+        "right" : 492.76986462625075,
+        "bottom" : 99.36
+      }
+    }, {
+      "text" : "Date:",
+      "confidence" : 96.632347,
+      "box" : {
+        "left" : 495.65155974102413,
+        "top" : 93.6,
+        "right" : 512.5815185403178,
+        "bottom" : 99.36
+      }
+    }, {
+      "text" : "March",
+      "confidence" : 96.72197,
+      "box" : {
+        "left" : 515.8234255444379,
+        "top" : 93.6,
+        "right" : 535.635079458505,
+        "bottom" : 99.36
+      }
+    }, {
+      "text" : "9,",
+      "confidence" : 96.901459,
+      "box" : {
+        "left" : 538.1565626839317,
+        "top" : 93.6,
+        "right" : 543.9199529134785,
+        "bottom" : 100.08
+      }
+    }, {
+      "text" : "2024",
+      "confidence" : 96.77037,
+      "box" : {
+        "left" : 546.8016480282519,
+        "top" : 93.6,
+        "right" : 563.0111830488522,
+        "bottom" : 99.36
+      }
+    }, {
+      "text" : "Biddeford,",
+      "confidence" : 96.910118,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 102.6,
+        "right" : 82.84873454973514,
+        "bottom" : 109.08
+      }
+    }, {
+      "text" : "ME",
+      "confidence" : 96.931854,
+      "box" : {
+        "left" : 86.0906415538552,
+        "top" : 102.6,
+        "right" : 96.53678634490878,
+        "bottom" : 108.0
+      }
+    }, {
+      "text" : "04005",
+      "confidence" : 96.614326,
+      "box" : {
+        "left" : 99.0582695703355,
+        "top" : 102.6,
+        "right" : 119.59034726309594,
+        "bottom" : 108.36
+      }
+    }, {
+      "text" : "Account",
+      "confidence" : 96.919434,
+      "box" : {
+        "left" : 458.90994702766335,
+        "top" : 102.6,
+        "right" : 485.9258387286639,
+        "bottom" : 108.36
+      }
+    }, {
+      "text" : "Type:",
+      "confidence" : 96.593605,
+      "box" : {
+        "left" : 488.08711006474397,
+        "top" : 102.6,
+        "right" : 506.4579164214244,
+        "bottom" : 109.8
+      }
+    }, {
+      "text" : "Checking",
+      "confidence" : 96.542374,
+      "box" : {
+        "left" : 509.33961153619776,
+        "top" : 102.24,
+        "right" : 539.5974102413185,
+        "bottom" : 109.8
+      }
+    }, {
+      "text" : "(USD)",
+      "confidence" : 96.093155,
+      "box" : {
+        "left" : 542.8393172454385,
+        "top" : 102.24,
+        "right" : 562.6509711595056,
+        "bottom" : 109.44
+      }
+    }, {
+      "text" : "Account",
+      "confidence" : 96.733635,
+      "box" : {
+        "left" : 445.2218952324897,
+        "top" : 111.6,
+        "right" : 472.23778693349027,
+        "bottom" : 117.36
+      }
+    }, {
+      "text" : "Number:",
+      "confidence" : 92.601921,
+      "box" : {
+        "left" : 474.759270158917,
+        "top" : 111.6,
+        "right" : 502.495585638611,
+        "bottom" : 117.36
+      }
+    }, {
+      "text" : "****",
+      "confidence" : 92.598892,
+      "box" : {
+        "left" : 505.37728075338435,
+        "top" : 111.6,
+        "right" : 516.5438493231312,
+        "bottom" : 113.76
+      }
+    }, {
+      "text" : "****",
+      "confidence" : 92.070305,
+      "box" : {
+        "left" : 519.065332548558,
+        "top" : 111.6,
+        "right" : 530.2319011183049,
+        "bottom" : 113.76
+      }
+    }, {
+      "text" : "****",
+      "confidence" : 88.948738,
+      "box" : {
+        "left" : 533.1135962330783,
+        "top" : 111.6,
+        "right" : 543.9199529134785,
+        "bottom" : 113.76
+      }
+    }, {
+      "text" : "1994",
+      "confidence" : 96.777756,
+      "box" : {
+        "left" : 547.1618599175986,
+        "top" : 111.6,
+        "right" : 563.0111830488522,
+        "bottom" : 117.36
+      }
+    }, {
+      "text" : "Page",
+      "confidence" : 96.347031,
+      "box" : {
+        "left" : 525.1889346674515,
+        "top" : 120.6,
+        "right" : 542.1188934667451,
+        "bottom" : 127.8
+      }
+    }, {
+      "text" : "1",
+      "confidence" : 87.404831,
+      "box" : {
+        "left" : 545.0005885815185,
+        "top" : 120.6,
+        "right" : 547.1618599175986,
+        "bottom" : 126.0
+      }
+    }, {
+      "text" : "of",
+      "confidence" : 80.967354,
+      "box" : {
+        "left" : 550.7639788110654,
+        "top" : 120.6,
+        "right" : 556.8875809299587,
+        "bottom" : 126.36
+      }
+    }, {
+      "text" : "1",
+      "confidence" : 80.967354,
+      "box" : {
+        "left" : 559.7692760447322,
+        "top" : 120.6,
+        "right" : 561.5703354914656,
+        "bottom" : 126.0
+      }
+    }, {
+      "text" : "Effective",
+      "confidence" : 96.806831,
+      "box" : {
+        "left" : 50.06945261918776,
+        "top" : 141.48,
+        "right" : 78.16597998822837,
+        "bottom" : 147.24
+      }
+    }, {
+      "text" : "April",
+      "confidence" : 96.081161,
+      "box" : {
+        "left" : 80.32725132430842,
+        "top" : 141.48,
+        "right" : 95.81636256621542,
+        "bottom" : 148.68
+      }
+    }, {
+      "text" : "30,",
+      "confidence" : 92.980843,
+      "box" : {
+        "left" : 97.6174220129488,
+        "top" : 141.48,
+        "right" : 106.98293113596233,
+        "bottom" : 147.96
+      }
+    }, {
+      "text" : "2024,",
+      "confidence" : 92.980843,
+      "box" : {
+        "left" : 109.86462625073572,
+        "top" : 141.48,
+        "right" : 127.87522071806946,
+        "bottom" : 147.96
+      }
+    }, {
+      "text" : "the",
+      "confidence" : 96.765633,
+      "box" : {
+        "left" : 131.11712772218954,
+        "top" : 141.48,
+        "right" : 141.20306062389642,
+        "bottom" : 147.24
+      }
+    }, {
+      "text" : "monthly",
+      "confidence" : 96.99131,
+      "box" : {
+        "left" : 143.72454384932314,
+        "top" : 141.48,
+        "right" : 170.02001177163038,
+        "bottom" : 148.68
+      }
+    }, {
+      "text" : "service",
+      "confidence" : 96.630486,
+      "box" : {
+        "left" : 171.82107121836376,
+        "top" : 141.48,
+        "right" : 195.2348440258976,
+        "bottom" : 147.24
+      }
+    }, {
+      "text" : "fee",
+      "confidence" : 96.78653,
+      "box" : {
+        "left" : 198.116539140671,
+        "top" : 141.48,
+        "right" : 207.8422601530312,
+        "bottom" : 147.24
+      }
+    }, {
+      "text" : "for",
+      "confidence" : 96.91732,
+      "box" : {
+        "left" : 210.3637433784579,
+        "top" : 141.48,
+        "right" : 219.3690406121248,
+        "bottom" : 147.24
+      }
+    }, {
+      "text" : "this",
+      "confidence" : 96.637962,
+      "box" : {
+        "left" : 221.17010005885814,
+        "top" : 141.48,
+        "right" : 232.33666862860505,
+        "bottom" : 147.24
+      }
+    }, {
+      "text" : "account",
+      "confidence" : 96.353737,
+      "box" : {
+        "left" : 234.85815185403177,
+        "top" : 141.84,
+        "right" : 261.5138316656857,
+        "bottom" : 147.24
+      }
+    }, {
+      "text" : "changes",
+      "confidence" : 96.544464,
+      "box" : {
+        "left" : 263.31489111241905,
+        "top" : 141.48,
+        "right" : 291.4114184814597,
+        "bottom" : 148.68
+      }
+    }, {
+      "text" : "to",
+      "confidence" : 96.338913,
+      "box" : {
+        "left" : 293.9329017068864,
+        "top" : 141.84,
+        "right" : 299.69629193643317,
+        "bottom" : 147.24
+      }
+    }, {
+      "text" : "$5.00.",
+      "confidence" : 96.760345,
+      "box" : {
+        "left" : 302.2177751618599,
+        "top" : 141.12,
+        "right" : 322.029429075927,
+        "bottom" : 147.96
+      }
+    }, {
+      "text" : "Account",
+      "confidence" : 96.338318,
+      "box" : {
+        "left" : 55.47263095938788,
+        "top" : 160.92,
+        "right" : 88.9723366686286,
+        "bottom" : 167.04
+      }
+    }, {
+      "text" : "Summary",
+      "confidence" : 96.40464,
+      "box" : {
+        "left" : 91.85403178340201,
+        "top" : 160.92,
+        "right" : 130.0364920541495,
+        "bottom" : 168.84
+      }
+    }, {
+      "text" : "Opening",
+      "confidence" : 96.515564,
+      "box" : {
+        "left" : 55.47263095938788,
+        "top" : 178.56,
+        "right" : 86.81106533254855,
+        "bottom" : 186.84
+      }
+    }, {
+      "text" : "Balance",
+      "confidence" : 96.389763,
+      "box" : {
+        "left" : 90.4131842260153,
+        "top" : 178.92,
+        "right" : 119.95055915244261,
+        "bottom" : 185.4
+      }
+    }, {
+      "text" : "$2,322.71",
+      "confidence" : 96.347366,
+      "box" : {
+        "left" : 365.9752795762213,
+        "top" : 178.56,
+        "right" : 401.6362566215421,
+        "bottom" : 186.12
+      }
+    }, {
+      "text" : "5",
+      "confidence" : 96.7118,
+      "box" : {
+        "left" : 55.47263095938788,
+        "top" : 196.92,
+        "right" : 59.434961742201295,
+        "bottom" : 203.4
+      }
+    }, {
+      "text" : "Deposits",
+      "confidence" : 96.807487,
+      "box" : {
+        "left" : 63.03708063566804,
+        "top" : 196.92,
+        "right" : 95.09593878752207,
+        "bottom" : 204.84
+      }
+    }, {
+      "text" : "and",
+      "confidence" : 96.893265,
+      "box" : {
+        "left" : 97.97763390229547,
+        "top" : 196.92,
+        "right" : 111.6656856974691,
+        "bottom" : 203.4
+      }
+    }, {
+      "text" : "Other",
+      "confidence" : 96.617691,
+      "box" : {
+        "left" : 114.5473808122425,
+        "top" : 196.56,
+        "right" : 135.4396703943496,
+        "bottom" : 203.4
+      }
+    }, {
+      "text" : "Credits",
+      "confidence" : 94.54203,
+      "box" : {
+        "left" : 138.321365509123,
+        "top" : 196.56,
+        "right" : 164.61683343143025,
+        "bottom" : 203.4
+      }
+    }, {
+      "text" : "+7,800.51",
+      "confidence" : 92.198868,
+      "box" : {
+        "left" : 365.6150676868746,
+        "top" : 196.92,
+        "right" : 401.6362566215421,
+        "bottom" : 204.12
+      }
+    }, {
+      "text" : "4",
+      "confidence" : 96.611717,
+      "box" : {
+        "left" : 55.47263095938788,
+        "top" : 214.92,
+        "right" : 59.79517363154797,
+        "bottom" : 221.04
+      }
+    }, {
+      "text" : "Withdrawals",
+      "confidence" : 96.587502,
+      "box" : {
+        "left" : 62.67686874632137,
+        "top" : 214.92,
+        "right" : 108.42377869334904,
+        "bottom" : 221.4
+      }
+    }, {
+      "text" : "and",
+      "confidence" : 97.012527,
+      "box" : {
+        "left" : 111.30547380812243,
+        "top" : 214.92,
+        "right" : 124.63331371394938,
+        "bottom" : 221.4
+      }
+    }, {
+      "text" : "Other",
+      "confidence" : 96.991875,
+      "box" : {
+        "left" : 127.87522071806946,
+        "top" : 214.56,
+        "right" : 148.76751030017658,
+        "bottom" : 221.4
+      }
+    }, {
+      "text" : "Debits",
+      "confidence" : 96.950424,
+      "box" : {
+        "left" : 152.00941730429665,
+        "top" : 214.92,
+        "right" : 175.06297822248382,
+        "bottom" : 221.4
+      }
+    }, {
+      "text" : "-2,490.03",
+      "confidence" : 91.734207,
+      "box" : {
+        "left" : 367.7763390229547,
+        "top" : 214.92,
+        "right" : 403.0771041789288,
+        "bottom" : 222.12
+      }
+    }, {
+      "text" : "Current",
+      "confidence" : 96.037437,
+      "box" : {
+        "left" : 55.47263095938788,
+        "top" : 232.56,
+        "right" : 85.73042966450853,
+        "bottom" : 239.4
+      }
+    }, {
+      "text" : "Statement",
+      "confidence" : 96.72187,
+      "box" : {
+        "left" : 88.61212477928193,
+        "top" : 232.56,
+        "right" : 129.31606827545616,
+        "bottom" : 239.4
+      }
+    }, {
+      "text" : "Balance",
+      "confidence" : 96.531784,
+      "box" : {
+        "left" : 132.55797527957623,
+        "top" : 232.92,
+        "right" : 164.25662154208356,
+        "bottom" : 239.4
+      }
+    }, {
+      "text" : "$7,633.19",
+      "confidence" : 96.093742,
+      "box" : {
+        "left" : 365.6150676868746,
+        "top" : 232.56,
+        "right" : 403.0771041789288,
+        "bottom" : 240.48
+      }
+    }, {
+      "text" : "Deposits/Credits",
+      "confidence" : 92.364799,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 262.44,
+        "right" : 124.2731018246027,
+        "bottom" : 271.8
+      }
+    }, {
+      "text" : "Date",
+      "confidence" : 96.722015,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 280.08,
+        "right" : 66.27898763978811,
+        "bottom" : 286.2
+      }
+    }, {
+      "text" : "Description",
+      "confidence" : 96.880737,
+      "box" : {
+        "left" : 121.75161859917598,
+        "top" : 278.64,
+        "right" : 164.97704532077694,
+        "bottom" : 289.08
+      }
+    }, {
+      "text" : "Amount",
+      "confidence" : 96.589256,
+      "box" : {
+        "left" : 533.1135962330783,
+        "top" : 280.08,
+        "right" : 563.0111830488522,
+        "bottom" : 286.2
+      }
+    }, {
+      "text" : "2024-02-09",
+      "confidence" : 95.853142,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 297.0,
+        "right" : 89.69276044732196,
+        "bottom" : 303.12
+      }
+    }, {
+      "text" : "ACH",
+      "confidence" : 97.013565,
+      "box" : {
+        "left" : 121.39140670982931,
+        "top" : 296.64,
+        "right" : 137.60094173042967,
+        "bottom" : 303.12
+      }
+    }, {
+      "text" : "Credit",
+      "confidence" : 96.468033,
+      "box" : {
+        "left" : 140.84284873454973,
+        "top" : 296.64,
+        "right" : 161.73513831665684,
+        "bottom" : 303.12
+      }
+    }, {
+      "text" : "US",
+      "confidence" : 96.445992,
+      "box" : {
+        "left" : 164.61683343143025,
+        "top" : 296.64,
+        "right" : 174.70276633313713,
+        "bottom" : 303.12
+      }
+    }, {
+      "text" : "Treasury",
+      "confidence" : 96.445992,
+      "box" : {
+        "left" : 177.58446144791054,
+        "top" : 297.0,
+        "right" : 208.56268393172454,
+        "bottom" : 304.56
+      }
+    }, {
+      "text" : "2,273.00",
+      "confidence" : 96.056541,
+      "box" : {
+        "left" : 532.0329605650383,
+        "top" : 297.0,
+        "right" : 562.6509711595056,
+        "bottom" : 303.84
+      }
+    }, {
+      "text" : "2024-02-13",
+      "confidence" : 90.335083,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 313.92,
+        "right" : 89.69276044732196,
+        "bottom" : 320.04
+      }
+    }, {
+      "text" : "Deposit",
+      "confidence" : 96.717598,
+      "box" : {
+        "left" : 122.11183048852266,
+        "top" : 312.48,
+        "right" : 148.4072984108299,
+        "bottom" : 323.28
+      }
+    }, {
+      "text" : "1,328.70",
+      "confidence" : 96.567879,
+      "box" : {
+        "left" : 532.7533843437316,
+        "top" : 313.92,
+        "right" : 562.6509711595056,
+        "bottom" : 320.76
+      }
+    }, {
+      "text" : "2024-02-18",
+      "confidence" : 95.775024,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 330.84,
+        "right" : 90.05297233666863,
+        "bottom" : 336.96
+      }
+    }, {
+      "text" : "SSA",
+      "confidence" : 96.876228,
+      "box" : {
+        "left" : 121.75161859917598,
+        "top" : 330.48,
+        "right" : 137.24072984108298,
+        "bottom" : 336.96
+      }
+    }, {
+      "text" : "Treas",
+      "confidence" : 96.817566,
+      "box" : {
+        "left" : 139.7622130665097,
+        "top" : 330.84,
+        "right" : 159.5738669805768,
+        "bottom" : 336.96
+      }
+    }, {
+      "text" : "310",
+      "confidence" : 93.077324,
+      "box" : {
+        "left" : 162.45556209535022,
+        "top" : 330.84,
+        "right" : 175.06297822248382,
+        "bottom" : 336.96
+      }
+    }, {
+      "text" : "Xxsoc",
+      "confidence" : 91.174789,
+      "box" : {
+        "left" : 177.9446733372572,
+        "top" : 330.84,
+        "right" : 199.55738669805768,
+        "bottom" : 336.96
+      }
+    }, {
+      "text" : "Sec",
+      "confidence" : 96.967766,
+      "box" : {
+        "left" : 202.0788699234844,
+        "top" : 330.48,
+        "right" : 215.40670982931135,
+        "bottom" : 336.96
+      }
+    }, {
+      "text" : "63.55",
+      "confidence" : 89.587311,
+      "box" : {
+        "left" : 543.5597410241319,
+        "top" : 330.84,
+        "right" : 563.0111830488522,
+        "bottom" : 336.96
+      }
+    }, {
+      "text" : "2024-02-23",
+      "confidence" : 91.518608,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 348.12,
+        "right" : 89.69276044732196,
+        "bottom" : 354.24
+      }
+    }, {
+      "text" : "Payroll",
+      "confidence" : 96.758575,
+      "box" : {
+        "left" : 122.11183048852266,
+        "top" : 348.12,
+        "right" : 145.16539140670983,
+        "bottom" : 355.68
+      }
+    }, {
+      "text" : "Direct",
+      "confidence" : 96.995911,
+      "box" : {
+        "left" : 148.76751030017658,
+        "top" : 348.12,
+        "right" : 168.57916421424366,
+        "bottom" : 354.24
+      }
+    }, {
+      "text" : "Deposit",
+      "confidence" : 96.915565,
+      "box" : {
+        "left" : 171.82107121836376,
+        "top" : 348.12,
+        "right" : 198.116539140671,
+        "bottom" : 355.68
+      }
+    }, {
+      "text" : "1,963.48",
+      "confidence" : 96.716698,
+      "box" : {
+        "left" : 532.7533843437316,
+        "top" : 348.12,
+        "right" : 563.0111830488522,
+        "bottom" : 354.96
+      }
+    }, {
+      "text" : "2024-03-01",
+      "confidence" : 95.96283,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 365.04,
+        "right" : 88.61212477928193,
+        "bottom" : 371.16
+      }
+    }, {
+      "text" : "Deposit",
+      "confidence" : 96.545303,
+      "box" : {
+        "left" : 122.11183048852266,
+        "top" : 363.6,
+        "right" : 148.4072984108299,
+        "bottom" : 374.04
+      }
+    }, {
+      "text" : "2,171.78",
+      "confidence" : 95.86573,
+      "box" : {
+        "left" : 532.0329605650383,
+        "top" : 365.04,
+        "right" : 563.0111830488522,
+        "bottom" : 371.88
+      }
+    }, {
+      "text" : "Total",
+      "confidence" : 93.292992,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 381.96,
+        "right" : 67.7198351971748,
+        "bottom" : 388.08
+      }
+    }, {
+      "text" : "deposits/credits",
+      "confidence" : 91.840317,
+      "box" : {
+        "left" : 70.96174220129488,
+        "top" : 381.96,
+        "right" : 131.83755150088288,
+        "bottom" : 389.52
+      }
+    }, {
+      "text" : "7,800.51",
+      "confidence" : 96.72448,
+      "box" : {
+        "left" : 532.0329605650383,
+        "top" : 381.96,
+        "right" : 561.9305473808122,
+        "bottom" : 389.16
+      }
+    }, {
+      "text" : "Withdrawals/Deductions",
+      "confidence" : 91.477364,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 408.24,
+        "right" : 159.21365509123012,
+        "bottom" : 415.44
+      }
+    }, {
+      "text" : "Date",
+      "confidence" : 96.722015,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 425.16,
+        "right" : 66.27898763978811,
+        "bottom" : 431.28
+      }
+    }, {
+      "text" : "Description",
+      "confidence" : 96.880737,
+      "box" : {
+        "left" : 121.75161859917598,
+        "top" : 423.72,
+        "right" : 164.97704532077694,
+        "bottom" : 434.16
+      }
+    }, {
+      "text" : "Amount",
+      "confidence" : 96.589256,
+      "box" : {
+        "left" : 533.1135962330783,
+        "top" : 425.16,
+        "right" : 563.0111830488522,
+        "bottom" : 431.28
+      }
+    }, {
+      "text" : "2024-02-13",
+      "confidence" : 90.335083,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 442.08,
+        "right" : 89.69276044732196,
+        "bottom" : 448.2
+      }
+    }, {
+      "text" : "ACH",
+      "confidence" : 96.989212,
+      "box" : {
+        "left" : 121.39140670982931,
+        "top" : 441.72,
+        "right" : 137.60094173042967,
+        "bottom" : 448.2
+      }
+    }, {
+      "text" : "Debit",
+      "confidence" : 93.981781,
+      "box" : {
+        "left" : 141.20306062389642,
+        "top" : 442.08,
+        "right" : 158.85344320188347,
+        "bottom" : 448.2
+      }
+    }, {
+      "text" : "Verizon",
+      "confidence" : 96.924751,
+      "box" : {
+        "left" : 161.37492642731019,
+        "top" : 442.08,
+        "right" : 188.03060623896408,
+        "bottom" : 448.2
+      }
+    }, {
+      "text" : "Wireless",
+      "confidence" : 96.802956,
+      "box" : {
+        "left" : 190.9123013537375,
+        "top" : 442.08,
+        "right" : 221.17010005885814,
+        "bottom" : 448.2
+      }
+    }, {
+      "text" : "628.69",
+      "confidence" : 96.642578,
+      "box" : {
+        "left" : 538.876986462625,
+        "top" : 442.08,
+        "right" : 562.6509711595056,
+        "bottom" : 448.2
+      }
+    }, {
+      "text" : "2024-02-19",
+      "confidence" : 96.257271,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 459.36,
+        "right" : 89.69276044732196,
+        "bottom" : 465.48
+      }
+    }, {
+      "text" : "Bill",
+      "confidence" : 96.653542,
+      "box" : {
+        "left" : 121.75161859917598,
+        "top" : 459.36,
+        "right" : 131.4773396115362,
+        "bottom" : 465.12
+      }
+    }, {
+      "text" : "Pay",
+      "confidence" : 91.330612,
+      "box" : {
+        "left" : 134.71924661565626,
+        "top" : 459.36,
+        "right" : 147.68687463213655,
+        "bottom" : 466.92
+      }
+    }, {
+      "text" : "-",
+      "confidence" : 91.330612,
+      "box" : {
+        "left" : 150.56856974690996,
+        "top" : 462.6,
+        "right" : 152.3696291936433,
+        "bottom" : 463.32
+      }
+    }, {
+      "text" : "State",
+      "confidence" : 96.571938,
+      "box" : {
+        "left" : 155.2513243084167,
+        "top" : 459.0,
+        "right" : 173.6221306650971,
+        "bottom" : 465.48
+      }
+    }, {
+      "text" : "Farm",
+      "confidence" : 96.571938,
+      "box" : {
+        "left" : 176.5038257798705,
+        "top" : 459.36,
+        "right" : 194.15420835785756,
+        "bottom" : 465.48
+      }
+    }, {
+      "text" : "Insurance",
+      "confidence" : 96.861732,
+      "box" : {
+        "left" : 197.7563272513243,
+        "top" : 459.36,
+        "right" : 231.6162448499117,
+        "bottom" : 465.48
+      }
+    }, {
+      "text" : "On-Line",
+      "confidence" : 96.735283,
+      "box" : {
+        "left" : 234.49793996468512,
+        "top" : 459.0,
+        "right" : 262.59446733372573,
+        "bottom" : 465.48
+      }
+    }, {
+      "text" : "5161",
+      "confidence" : 96.81752,
+      "box" : {
+        "left" : 265.11595055915245,
+        "top" : 459.36,
+        "right" : 281.3254855797528,
+        "bottom" : 465.48
+      }
+    }, {
+      "text" : "on",
+      "confidence" : 96.870316,
+      "box" : {
+        "left" : 285.2878163625662,
+        "top" : 460.8,
+        "right" : 293.57268981753975,
+        "bottom" : 465.48
+      }
+    }, {
+      "text" : "02/18",
+      "confidence" : 96.870316,
+      "box" : {
+        "left" : 296.45438493231313,
+        "top" : 459.36,
+        "right" : 315.9058269570335,
+        "bottom" : 465.48
+      }
+    }, {
+      "text" : "1,164.15",
+      "confidence" : 96.602898,
+      "box" : {
+        "left" : 532.7533843437316,
+        "top" : 459.36,
+        "right" : 563.0111830488522,
+        "bottom" : 466.2
+      }
+    }, {
+      "text" : "2024-02-27",
+      "confidence" : 94.511208,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 476.28,
+        "right" : 90.05297233666863,
+        "bottom" : 482.4
+      }
+    }, {
+      "text" : "POS",
+      "confidence" : 96.435081,
+      "box" : {
+        "left" : 122.11183048852266,
+        "top" : 475.92,
+        "right" : 137.96115361977633,
+        "bottom" : 482.4
+      }
+    }, {
+      "text" : "Purchase",
+      "confidence" : 96.216515,
+      "box" : {
+        "left" : 141.20306062389642,
+        "top" : 476.28,
+        "right" : 173.9823425544438,
+        "bottom" : 482.4
+      }
+    }, {
+      "text" : "Grocery",
+      "confidence" : 96.7397,
+      "box" : {
+        "left" : 176.8640376692172,
+        "top" : 475.92,
+        "right" : 204.60035314891113,
+        "bottom" : 483.84
+      }
+    }, {
+      "text" : "Outlet",
+      "confidence" : 92.153786,
+      "box" : {
+        "left" : 207.48204826368453,
+        "top" : 475.92,
+        "right" : 228.37433784579164,
+        "bottom" : 482.4
+      }
+    }, {
+      "text" : "214.31",
+      "confidence" : 96.423157,
+      "box" : {
+        "left" : 538.876986462625,
+        "top" : 476.28,
+        "right" : 561.5703354914656,
+        "bottom" : 482.4
+      }
+    }, {
+      "text" : "2024-03-01",
+      "confidence" : 96.365135,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 493.2,
+        "right" : 88.61212477928193,
+        "bottom" : 499.32
+      }
+    }, {
+      "text" : "Online",
+      "confidence" : 96.477699,
+      "box" : {
+        "left" : 121.39140670982931,
+        "top" : 492.84,
+        "right" : 144.0847557386698,
+        "bottom" : 499.32
+      }
+    }, {
+      "text" : "Bill",
+      "confidence" : 96.792709,
+      "box" : {
+        "left" : 147.32666274278986,
+        "top" : 493.2,
+        "right" : 156.6921718658034,
+        "bottom" : 498.96
+      }
+    }, {
+      "text" : "Payment",
+      "confidence" : 96.361237,
+      "box" : {
+        "left" : 160.29429075927015,
+        "top" : 493.2,
+        "right" : 190.9123013537375,
+        "bottom" : 500.76
+      }
+    }, {
+      "text" : "Electric",
+      "confidence" : 96.380028,
+      "box" : {
+        "left" : 194.15420835785756,
+        "top" : 493.2,
+        "right" : 219.3690406121248,
+        "bottom" : 499.32
+      }
+    }, {
+      "text" : "Co",
+      "confidence" : 96.867241,
+      "box" : {
+        "left" : 222.25073572689817,
+        "top" : 492.84,
+        "right" : 231.6162448499117,
+        "bottom" : 499.32
+      }
+    }, {
+      "text" : "482.88",
+      "confidence" : 96.599686,
+      "box" : {
+        "left" : 538.876986462625,
+        "top" : 493.2,
+        "right" : 563.0111830488522,
+        "bottom" : 499.32
+      }
+    }, {
+      "text" : "Total",
+      "confidence" : 93.281578,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 510.12,
+        "right" : 67.7198351971748,
+        "bottom" : 516.24
+      }
+    }, {
+      "text" : "withdrawals/deductions",
+      "confidence" : 92.373581,
+      "box" : {
+        "left" : 70.60153031194821,
+        "top" : 510.12,
+        "right" : 161.0147145379635,
+        "bottom" : 516.24
+      }
+    }, {
+      "text" : "2,490.03",
+      "confidence" : 96.26091,
+      "box" : {
+        "left" : 532.0329605650383,
+        "top" : 510.12,
+        "right" : 563.0111830488522,
+        "bottom" : 517.32
+      }
+    }, {
+      "text" : "Questions",
+      "confidence" : 96.331749,
+      "box" : {
+        "left" : 50.06945261918776,
+        "top" : 538.56,
+        "right" : 80.68746321365509,
+        "bottom" : 543.96
+      }
+    }, {
+      "text" : "about",
+      "confidence" : 96.876472,
+      "box" : {
+        "left" : 83.20894643908181,
+        "top" : 538.56,
+        "right" : 100.85932901706886,
+        "bottom" : 543.6
+      }
+    }, {
+      "text" : "this",
+      "confidence" : 96.947701,
+      "box" : {
+        "left" : 103.02060035314891,
+        "top" : 538.56,
+        "right" : 113.10653325485579,
+        "bottom" : 543.6
+      }
+    }, {
+      "text" : "statement?",
+      "confidence" : 96.650032,
+      "box" : {
+        "left" : 115.62801648028253,
+        "top" : 538.56,
+        "right" : 150.20835785756327,
+        "bottom" : 543.6
+      }
+    }, {
+      "text" : "Call",
+      "confidence" : 96.368805,
+      "box" : {
+        "left" : 152.3696291936433,
+        "top" : 538.56,
+        "right" : 164.25662154208356,
+        "bottom" : 543.6
+      }
+    }, {
+      "text" : "1-800-555-0199",
+      "confidence" : 96.343765,
+      "box" : {
+        "left" : 167.13831665685697,
+        "top" : 538.56,
+        "right" : 215.76692171865804,
+        "bottom" : 543.6
+      }
+    }, {
+      "text" : "or",
+      "confidence" : 96.819199,
+      "box" : {
+        "left" : 217.92819305473807,
+        "top" : 540.0,
+        "right" : 224.41200706297823,
+        "bottom" : 543.6
+      }
+    }, {
+      "text" : "visit",
+      "confidence" : 95.836456,
+      "box" : {
+        "left" : 226.57327839905827,
+        "top" : 538.56,
+        "right" : 238.10005885815184,
+        "bottom" : 543.6
+      }
+    }, {
+      "text" : "a",
+      "confidence" : 95.836456,
+      "box" : {
+        "left" : 240.2613301942319,
+        "top" : 540.0,
+        "right" : 243.50323719835197,
+        "bottom" : 543.6
+      }
+    }, {
+      "text" : "local",
+      "confidence" : 96.725616,
+      "box" : {
+        "left" : 246.0247204237787,
+        "top" : 538.56,
+        "right" : 260.43319599764567,
+        "bottom" : 543.6
+      }
+    }, {
+      "text" : "branch.",
+      "confidence" : 96.742424,
+      "box" : {
+        "left" : 262.2342554443791,
+        "top" : 538.56,
+        "right" : 284.56739258387285,
+        "bottom" : 543.6
+      }
+    }, {
+      "text" : "Atlantic",
+      "confidence" : 96.184959,
+      "box" : {
+        "left" : 287.4490876986463,
+        "top" : 538.56,
+        "right" : 310.5026486168334,
+        "bottom" : 543.6
+      }
+    }, {
+      "text" : "Coast",
+      "confidence" : 96.593941,
+      "box" : {
+        "left" : 313.02413184226015,
+        "top" : 538.56,
+        "right" : 330.6745144202472,
+        "bottom" : 543.6
+      }
+    }, {
+      "text" : "Savings",
+      "confidence" : 96.929031,
+      "box" : {
+        "left" : 332.83578575632725,
+        "top" : 538.56,
+        "right" : 357.33019423190115,
+        "bottom" : 545.04
+      }
+    }, {
+      "text" : "is",
+      "confidence" : 96.672203,
+      "box" : {
+        "left" : 359.85167745732787,
+        "top" : 538.56,
+        "right" : 364.17422012948794,
+        "bottom" : 543.6
+      }
+    }, {
+      "text" : "a",
+      "confidence" : 96.672203,
+      "box" : {
+        "left" : 368.496762801648,
+        "top" : 540.0,
+        "right" : 369.93761035903475,
+        "bottom" : 543.6
+      }
+    }, {
+      "text" : "Member",
+      "confidence" : 96.58799,
+      "box" : {
+        "left" : 372.45909358446147,
+        "top" : 538.56,
+        "right" : 398.394349617422,
+        "bottom" : 543.6
+      }
+    }, {
+      "text" : "FDIC",
+      "confidence" : 96.428505,
+      "box" : {
+        "left" : 400.1954090641554,
+        "top" : 538.56,
+        "right" : 416.04473219540904,
+        "bottom" : 543.6
+      }
+    }, {
+      "text" : "institution.",
+      "confidence" : 96.366547,
+      "box" : {
+        "left" : 418.56621542083576,
+        "top" : 538.56,
+        "right" : 448.82401412595647,
+        "bottom" : 543.6
+      }
+    }, {
+      "text" : "Equal",
+      "confidence" : 96.942184,
+      "box" : {
+        "left" : 452.0659211300765,
+        "top" : 538.56,
+        "right" : 469.71630370806355,
+        "bottom" : 545.04
+      }
+    }, {
+      "text" : "Housing",
+      "confidence" : 96.982948,
+      "box" : {
+        "left" : 471.8775750441436,
+        "top" : 538.56,
+        "right" : 497.0924072984108,
+        "bottom" : 545.04
+      }
+    }, {
+      "text" : "Lender.",
+      "confidence" : 96.181671,
+      "box" : {
+        "left" : 499.61389052383754,
+        "top" : 538.56,
+        "right" : 521.9470276633314,
+        "bottom" : 543.6
+      }
+    } ]
+  } ],
+  "classification" : {
+    "outcome" : "SUPPORTED",
+    "type" : "BANK_STATEMENT",
+    "indicators" : [ "BANK_TITLE", "BANK_DETAILS" ]
+  },
+  "modelReply" : {
+    "documentType" : "BANK_STATEMENT",
+    "proposals" : [ {
+      "path" : "accountType",
+      "value" : "Checking (USD)",
+      "sourceId" : "#/texts/0"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking (USD)",
+      "sourceId" : "#/texts/1"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking (USD)",
+      "sourceId" : "#/texts/2"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking (USD)",
+      "sourceId" : "#/texts/3"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking (USD)",
+      "sourceId" : "#/texts/4"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking (USD)",
+      "sourceId" : "#/texts/5"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking (USD)",
+      "sourceId" : "#/texts/6"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking (USD)",
+      "sourceId" : "#/texts/7"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking (USD)",
+      "sourceId" : "#/texts/8"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking (USD)",
+      "sourceId" : "#/texts/8"
+    } ]
+  },
+  "collectionSourceElements" : [ {
+    "id" : "#/texts/0",
+    "page" : 1,
+    "text" : "Atlantic Coast Savings eBanking",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 54.0,
+      "top" : 747.3333333333334,
+      "right" : 292.3333333333333,
+      "bottom" : 723.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/1",
+    "page" : 1,
+    "text" : "Jane Johnson",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.0,
+      "top" : 709.3333333333334,
+      "right" : 100.66666666666667,
+      "bottom" : 700.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/2",
+    "page" : 1,
+    "text" : "857 Munjoy St Biddeford, ME 04005",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 47.666666666666664,
+      "top" : 701.6666666666666,
+      "right" : 120.66666666666667,
+      "bottom" : 682.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/3",
+    "page" : 1,
+    "text" : "Effective April 30, 2024, the monthly service fee for this account changes to $5.00.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 653.0,
+      "right" : 322.6666666666667,
+      "bottom" : 642.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/4",
+    "page" : 1,
+    "text" : "DepositslCredits",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.333333333333336,
+      "top" : 531.0,
+      "right" : 126.33333333333333,
+      "bottom" : 518.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/5",
+    "page" : 1,
+    "text" : "WithdrawalslDeductions",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 385.3333333333333,
+      "right" : 160.66666666666666,
+      "bottom" : 374.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/6",
+    "page" : 1,
+    "text" : "Questions about this statement? Call 1-800-555-0199 or visit a local branch. Atlantic Coast Savings is a Member FDIC institution. Equal Housing Lender.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 256.33333333333337,
+      "right" : 523.3333333333334,
+      "bottom" : 245.33333333333337
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/7",
+    "page" : 1,
+    "text" : "Account Statement",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 483.6666666666667,
+      "top" : 742.6666666666666,
+      "right" : 559.0,
+      "bottom" : 730.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/8",
+    "page" : 1,
+    "text" : "Statement Period: 2024-02-09 to 2024-03-09 Statement Date: March 9, 2024 Account Type: Checking (USD) Account Number: 1994 Page 1 of 1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 412.6666666666667,
+      "top" : 709.3333333333334,
+      "right" : 564.0,
+      "bottom" : 663.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/0",
+    "page" : 1,
+    "text" : "Account Summary",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 54.333333333333336,
+      "top" : 159.0,
+      "right" : 130.66666666666666,
+      "bottom" : 170.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/1",
+    "page" : 1,
+    "text" : "Opening Balance",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 53.666666666666664,
+      "top" : 177.0,
+      "right" : 121.66666666666667,
+      "bottom" : 189.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/2",
+    "page" : 1,
+    "text" : "$2,322.71",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 364.0,
+      "top" : 177.33333333333334,
+      "right" : 403.3333333333333,
+      "bottom" : 188.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/3",
+    "page" : 1,
+    "text" : "5 Deposits and Other Credits",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 54.333333333333336,
+      "top" : 194.66666666666666,
+      "right" : 167.0,
+      "bottom" : 207.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/4",
+    "page" : 1,
+    "text" : "+7,800.51",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 364.0,
+      "top" : 195.33333333333334,
+      "right" : 404.0,
+      "bottom" : 205.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/5",
+    "page" : 1,
+    "text" : "Withdrawals and Other Debits",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 62.0,
+      "top" : 213.33333333333334,
+      "right" : 176.66666666666666,
+      "bottom" : 223.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/6",
+    "page" : 1,
+    "text" : "-2,490.03",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 366.0,
+      "top" : 213.33333333333334,
+      "right" : 404.6666666666667,
+      "bottom" : 223.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/7",
+    "page" : 1,
+    "text" : "Current Statement Balance",
+    "row" : 4,
+    "column" : 0,
+    "box" : {
+      "left" : 54.666666666666664,
+      "top" : 231.33333333333334,
+      "right" : 166.0,
+      "bottom" : 241.33333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/8",
+    "page" : 1,
+    "text" : "$7,633.19",
+    "row" : 4,
+    "column" : 1,
+    "box" : {
+      "left" : 364.0,
+      "top" : 231.33333333333334,
+      "right" : 404.6666666666667,
+      "bottom" : 242.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/0",
+    "page" : 1,
+    "text" : "Date",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 278.6666666666667,
+      "right" : 67.33333333333333,
+      "bottom" : 287.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/1",
+    "page" : 1,
+    "text" : "Description",
+    "row" : 0,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 278.6666666666667,
+      "right" : 166.0,
+      "bottom" : 288.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/2",
+    "page" : 1,
+    "text" : "Amount",
+    "row" : 0,
+    "column" : 2,
+    "box" : {
+      "left" : 532.0,
+      "top" : 278.6666666666667,
+      "right" : 564.0,
+      "bottom" : 287.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/3",
+    "page" : 1,
+    "text" : "2024-02-09",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 295.3333333333333,
+      "right" : 90.66666666666667,
+      "bottom" : 304.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/4",
+    "page" : 1,
+    "text" : "ACH Credit US Treasury",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 120.33333333333333,
+      "top" : 294.3333333333333,
+      "right" : 210.0,
+      "bottom" : 306.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/5",
+    "page" : 1,
+    "text" : "2,273.00",
+    "row" : 1,
+    "column" : 2,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 295.3333333333333,
+      "right" : 564.0,
+      "bottom" : 304.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/6",
+    "page" : 1,
+    "text" : "2024-02-13",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 312.0,
+      "right" : 90.66666666666667,
+      "bottom" : 321.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/7",
+    "page" : 1,
+    "text" : "Deposit",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 312.6666666666667,
+      "right" : 150.0,
+      "bottom" : 322.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/8",
+    "page" : 1,
+    "text" : "1,328.70",
+    "row" : 2,
+    "column" : 2,
+    "box" : {
+      "left" : 530.0,
+      "top" : 310.6666666666667,
+      "right" : 565.0,
+      "bottom" : 322.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/9",
+    "page" : 1,
+    "text" : "2024-02-18",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 329.3333333333333,
+      "right" : 91.33333333333333,
+      "bottom" : 338.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/10",
+    "page" : 1,
+    "text" : "SSA Treas 310 Xxsoc Sec",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 329.3333333333333,
+      "right" : 216.66666666666666,
+      "bottom" : 338.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/11",
+    "page" : 1,
+    "text" : "63.55",
+    "row" : 3,
+    "column" : 2,
+    "box" : {
+      "left" : 542.0,
+      "top" : 329.3333333333333,
+      "right" : 564.6666666666666,
+      "bottom" : 338.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/12",
+    "page" : 1,
+    "text" : "2024-02-23",
+    "row" : 4,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 346.6666666666667,
+      "right" : 92.0,
+      "bottom" : 356.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/13",
+    "page" : 1,
+    "text" : "Payroll Direct Deposit",
+    "row" : 4,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 346.6666666666667,
+      "right" : 199.33333333333334,
+      "bottom" : 356.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/14",
+    "page" : 1,
+    "text" : "1,963.48",
+    "row" : 4,
+    "column" : 2,
+    "box" : {
+      "left" : 531.3333333333334,
+      "top" : 346.6666666666667,
+      "right" : 564.6666666666666,
+      "bottom" : 356.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/15",
+    "page" : 1,
+    "text" : "2024-03-01",
+    "row" : 5,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 363.3333333333333,
+      "right" : 90.0,
+      "bottom" : 372.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/16",
+    "page" : 1,
+    "text" : "Deposit",
+    "row" : 5,
+    "column" : 1,
+    "box" : {
+      "left" : 120.33333333333333,
+      "top" : 363.0,
+      "right" : 150.0,
+      "bottom" : 373.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/17",
+    "page" : 1,
+    "text" : "2,171.78",
+    "row" : 5,
+    "column" : 2,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 363.3333333333333,
+      "right" : 564.0,
+      "bottom" : 372.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/18",
+    "page" : 1,
+    "text" : "Total depositslcredits",
+    "row" : 6,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 380.0,
+      "right" : 132.66666666666666,
+      "bottom" : 390.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/19",
+    "page" : 1,
+    "text" : "7,800.51",
+    "row" : 6,
+    "column" : 2,
+    "box" : {
+      "left" : 530.3333333333334,
+      "top" : 379.3333333333333,
+      "right" : 563.3333333333334,
+      "bottom" : 390.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/0",
+    "page" : 1,
+    "text" : "Date",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 423.3333333333333,
+      "right" : 67.33333333333333,
+      "bottom" : 432.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/1",
+    "page" : 1,
+    "text" : "Description",
+    "row" : 0,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 423.3333333333333,
+      "right" : 166.0,
+      "bottom" : 433.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/2",
+    "page" : 1,
+    "text" : "Amount",
+    "row" : 0,
+    "column" : 2,
+    "box" : {
+      "left" : 532.3333333333334,
+      "top" : 423.0,
+      "right" : 564.0,
+      "bottom" : 433.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/3",
+    "page" : 1,
+    "text" : "2024-02-13",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 440.6666666666667,
+      "right" : 91.33333333333333,
+      "bottom" : 449.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/4",
+    "page" : 1,
+    "text" : "ACH Debit Verizon Wireless",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 440.6666666666667,
+      "right" : 222.0,
+      "bottom" : 450.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/5",
+    "page" : 1,
+    "text" : "628.69",
+    "row" : 1,
+    "column" : 2,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 440.6666666666667,
+      "right" : 564.0,
+      "bottom" : 449.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/6",
+    "page" : 1,
+    "text" : "2024-02-19",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 457.3333333333333,
+      "right" : 90.66666666666667,
+      "bottom" : 466.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/7",
+    "page" : 1,
+    "text" : "Bill State Farm Insurance On-Line 5161 on 02/18 Pay",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 456.7121866886316,
+      "right" : 317.3333333333333,
+      "bottom" : 469.2878133113684
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/8",
+    "page" : 1,
+    "text" : "1,164.15",
+    "row" : 2,
+    "column" : 2,
+    "box" : {
+      "left" : 530.3333333333334,
+      "top" : 456.6666666666667,
+      "right" : 564.0,
+      "bottom" : 467.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/9",
+    "page" : 1,
+    "text" : "2024-02-27",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 474.6666666666667,
+      "right" : 90.66666666666667,
+      "bottom" : 483.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/10",
+    "page" : 1,
+    "text" : "POS Purchase Grocery Outlet",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 474.3333333333333,
+      "right" : 230.0,
+      "bottom" : 484.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/11",
+    "page" : 1,
+    "text" : "214.31",
+    "row" : 3,
+    "column" : 2,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 474.6666666666667,
+      "right" : 562.6666666666666,
+      "bottom" : 483.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/12",
+    "page" : 1,
+    "text" : "2024-03-01",
+    "row" : 4,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 491.3333333333333,
+      "right" : 90.0,
+      "bottom" : 500.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/13",
+    "page" : 1,
+    "text" : "Online Bill Payment Electric Co",
+    "row" : 4,
+    "column" : 1,
+    "box" : {
+      "left" : 120.66666666666667,
+      "top" : 491.3333333333333,
+      "right" : 232.66666666666666,
+      "bottom" : 501.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/14",
+    "page" : 1,
+    "text" : "482.88",
+    "row" : 4,
+    "column" : 2,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 491.3333333333333,
+      "right" : 564.0,
+      "bottom" : 501.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/15",
+    "page" : 1,
+    "text" : "Total withdrawalsldeductions",
+    "row" : 5,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 508.6666666666667,
+      "right" : 162.0,
+      "bottom" : 517.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/2/data/table_cells/16",
+    "page" : 1,
+    "text" : "2,490.03",
+    "row" : 5,
+    "column" : 2,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 508.6666666666667,
+      "right" : 564.0,
+      "bottom" : 518.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/local_ocr/1/0",
+    "page" : 1,
+    "text" : "Atlantic Coast Savings eBanking Account Statement",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 55.83284284873455,
+      "top" : 50.4,
+      "right" : 556.8875809299587,
+      "bottom" : 64.8
+    },
+    "confidence" : 91.25589
+  }, {
+    "id" : "#/local_ocr/1/1",
+    "page" : 1,
+    "text" : "Jane Johnson Statement Period: 2024-02-09 to 2024-03-09",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 84.24,
+      "right" : 563.0111830488522,
+      "bottom" : 90.36
+    },
+    "confidence" : 96.303009
+  }, {
+    "id" : "#/local_ocr/1/2",
+    "page" : 1,
+    "text" : "857 Munjoy St Statement Date: March 9, 2024",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 93.24,
+      "right" : 563.0111830488522,
+      "bottom" : 100.8
+    },
+    "confidence" : 91.898506
+  }, {
+    "id" : "#/local_ocr/1/3",
+    "page" : 1,
+    "text" : "Biddeford, ME 04005 Account Type: Checking (USD)",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 102.24,
+      "right" : 562.6509711595056,
+      "bottom" : 109.8
+    },
+    "confidence" : 96.093155
+  }, {
+    "id" : "#/local_ocr/1/4",
+    "page" : 1,
+    "text" : "Account Number: **** **** **** 1994",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 445.2218952324897,
+      "top" : 111.6,
+      "right" : 563.0111830488522,
+      "bottom" : 117.36
+    },
+    "confidence" : 88.948738
+  }, {
+    "id" : "#/local_ocr/1/5",
+    "page" : 1,
+    "text" : "Page 1 of 1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 525.1889346674515,
+      "top" : 120.6,
+      "right" : 561.5703354914656,
+      "bottom" : 127.8
+    },
+    "confidence" : 80.967354
+  }, {
+    "id" : "#/local_ocr/1/6",
+    "page" : 1,
+    "text" : "Effective April 30, 2024, the monthly service fee for this account changes to $5.00.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 50.06945261918776,
+      "top" : 141.12,
+      "right" : 322.029429075927,
+      "bottom" : 148.68
+    },
+    "confidence" : 96.760345
+  }, {
+    "id" : "#/local_ocr/1/7",
+    "page" : 1,
+    "text" : "Account Summary",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 55.47263095938788,
+      "top" : 160.92,
+      "right" : 130.0364920541495,
+      "bottom" : 168.84
+    },
+    "confidence" : 96.338318
+  }, {
+    "id" : "#/local_ocr/1/8",
+    "page" : 1,
+    "text" : "Opening Balance $2,322.71",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 55.47263095938788,
+      "top" : 178.56,
+      "right" : 401.6362566215421,
+      "bottom" : 186.84
+    },
+    "confidence" : 96.347366
+  }, {
+    "id" : "#/local_ocr/1/9",
+    "page" : 1,
+    "text" : "5 Deposits and Other Credits +7,800.51",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 55.47263095938788,
+      "top" : 196.56,
+      "right" : 401.6362566215421,
+      "bottom" : 204.84
+    },
+    "confidence" : 92.198868
+  }, {
+    "id" : "#/local_ocr/1/10",
+    "page" : 1,
+    "text" : "4 Withdrawals and Other Debits -2,490.03",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 55.47263095938788,
+      "top" : 214.56,
+      "right" : 403.0771041789288,
+      "bottom" : 222.12
+    },
+    "confidence" : 91.734207
+  }, {
+    "id" : "#/local_ocr/1/11",
+    "page" : 1,
+    "text" : "Current Statement Balance $7,633.19",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 55.47263095938788,
+      "top" : 232.56,
+      "right" : 403.0771041789288,
+      "bottom" : 240.48
+    },
+    "confidence" : 96.093742
+  }, {
+    "id" : "#/local_ocr/1/12",
+    "page" : 1,
+    "text" : "Deposits/Credits",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 262.44,
+      "right" : 124.2731018246027,
+      "bottom" : 271.8
+    },
+    "confidence" : 92.364799
+  }, {
+    "id" : "#/local_ocr/1/13",
+    "page" : 1,
+    "text" : "Date Description Amount",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 278.64,
+      "right" : 563.0111830488522,
+      "bottom" : 289.08
+    },
+    "confidence" : 96.589256
+  }, {
+    "id" : "#/local_ocr/1/14",
+    "page" : 1,
+    "text" : "2024-02-09 ACH Credit US Treasury 2,273.00",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 296.64,
+      "right" : 562.6509711595056,
+      "bottom" : 304.56
+    },
+    "confidence" : 96.056541
+  }, {
+    "id" : "#/local_ocr/1/15",
+    "page" : 1,
+    "text" : "2024-02-13 Deposit 1,328.70",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 312.48,
+      "right" : 562.6509711595056,
+      "bottom" : 323.28
+    },
+    "confidence" : 96.567879
+  }, {
+    "id" : "#/local_ocr/1/16",
+    "page" : 1,
+    "text" : "2024-02-18 SSA Treas 310 Xxsoc Sec 63.55",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 330.48,
+      "right" : 563.0111830488522,
+      "bottom" : 336.96
+    },
+    "confidence" : 89.587311
+  }, {
+    "id" : "#/local_ocr/1/17",
+    "page" : 1,
+    "text" : "2024-02-23 Payroll Direct Deposit 1,963.48",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 348.12,
+      "right" : 563.0111830488522,
+      "bottom" : 355.68
+    },
+    "confidence" : 96.716698
+  }, {
+    "id" : "#/local_ocr/1/18",
+    "page" : 1,
+    "text" : "2024-03-01 Deposit 2,171.78",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 363.6,
+      "right" : 563.0111830488522,
+      "bottom" : 374.04
+    },
+    "confidence" : 95.86573
+  }, {
+    "id" : "#/local_ocr/1/19",
+    "page" : 1,
+    "text" : "Total deposits/credits 7,800.51",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 381.96,
+      "right" : 561.9305473808122,
+      "bottom" : 389.52
+    },
+    "confidence" : 96.72448
+  }, {
+    "id" : "#/local_ocr/1/20",
+    "page" : 1,
+    "text" : "Withdrawals/Deductions",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 408.24,
+      "right" : 159.21365509123012,
+      "bottom" : 415.44
+    },
+    "confidence" : 91.477364
+  }, {
+    "id" : "#/local_ocr/1/21",
+    "page" : 1,
+    "text" : "Date Description Amount",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 423.72,
+      "right" : 563.0111830488522,
+      "bottom" : 434.16
+    },
+    "confidence" : 96.589256
+  }, {
+    "id" : "#/local_ocr/1/22",
+    "page" : 1,
+    "text" : "2024-02-13 ACH Debit Verizon Wireless 628.69",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 441.72,
+      "right" : 562.6509711595056,
+      "bottom" : 448.2
+    },
+    "confidence" : 96.642578
+  }, {
+    "id" : "#/local_ocr/1/23",
+    "page" : 1,
+    "text" : "2024-02-19 Bill Pay - State Farm Insurance On-Line 5161 on 02/18 1,164.15",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 459.0,
+      "right" : 563.0111830488522,
+      "bottom" : 466.92
+    },
+    "confidence" : 96.602898
+  }, {
+    "id" : "#/local_ocr/1/24",
+    "page" : 1,
+    "text" : "2024-02-27 POS Purchase Grocery Outlet 214.31",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 475.92,
+      "right" : 561.5703354914656,
+      "bottom" : 483.84
+    },
+    "confidence" : 96.423157
+  }, {
+    "id" : "#/local_ocr/1/25",
+    "page" : 1,
+    "text" : "2024-03-01 Online Bill Payment Electric Co 482.88",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 492.84,
+      "right" : 563.0111830488522,
+      "bottom" : 500.76
+    },
+    "confidence" : 96.599686
+  }, {
+    "id" : "#/local_ocr/1/26",
+    "page" : 1,
+    "text" : "Total withdrawals/deductions 2,490.03",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 510.12,
+      "right" : 563.0111830488522,
+      "bottom" : 517.32
+    },
+    "confidence" : 96.26091
+  }, {
+    "id" : "#/local_ocr/1/27",
+    "page" : 1,
+    "text" : "Questions about this statement? Call 1-800-555-0199 or visit a local branch. Atlantic Coast Savings is a Member FDIC institution. Equal Housing Lender.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 50.06945261918776,
+      "top" : 538.56,
+      "right" : 521.9470276633314,
+      "bottom" : 545.04
+    },
+    "confidence" : 95.836456
+  } ],
+  "collectionAssessment" : {
+    "status" : "COMPLETE",
+    "recognizedTables" : 2,
+    "extractionStatus" : "ROWS_EXTRACTED",
+    "malformedAmounts" : 0,
+    "unresolvedRows" : 0,
+    "ocrUncertainRows" : 0,
+    "transactionCount" : 9,
+    "otherEarningsCount" : 0,
+    "deductionCount" : 0,
+    "employerContributionCount" : 0,
+    "tables" : [ {
+      "kind" : "TRANSACTIONS",
+      "rowsExtracted" : 5,
+      "tableId" : "#/tables/1",
+      "status" : "ASSESSED"
+    }, {
+      "kind" : "TRANSACTIONS",
+      "rowsExtracted" : 4,
+      "tableId" : "#/tables/2",
+      "status" : "ASSESSED"
+    } ],
+    "completenessVerified" : true,
+    "runningBalanceChecks" : [ ],
+    "supplementalEvidence" : [ ],
+    "runningBalanceConflicts" : 0,
+    "runningBalanceDiscrepancies" : [ ],
+    "coverage" : {
+      "status" : "COMPLETE",
+      "expectedCredits" : 5,
+      "expectedDebits" : 4,
+      "observedCredits" : 5,
+      "observedDebits" : 4,
+      "expectedCreditAmount" : 7800.51,
+      "expectedDebitAmount" : 2490.03,
+      "observedCreditAmount" : 7800.51,
+      "observedDebitAmount" : 2490.03
+    },
+    "possibleUnrepresentedRows" : [ ],
+    "transactionDiscovery" : {
+      "discovered" : true,
+      "headers" : 2,
+      "boundaries" : [ {
+        "startSourceId" : "#/local_ocr/1/13",
+        "page" : 1,
+        "kind" : "HEADER"
+      }, {
+        "page" : 1,
+        "endSourceId" : "#/local_ocr/1/19",
+        "kind" : "SECTION_END"
+      }, {
+        "startSourceId" : "#/local_ocr/1/21",
+        "page" : 1,
+        "kind" : "HEADER"
+      }, {
+        "page" : 1,
+        "endSourceId" : "#/local_ocr/1/26",
+        "kind" : "SECTION_END"
+      } ],
+      "pagesWithOcr" : [ 1 ],
+      "acceptedAdditionalRows" : 0,
+      "rejectedCandidates" : 2,
+      "alreadyRepresentedRows" : 7,
+      "rowEvidence" : [ {
+        "page" : 1,
+        "sourceIds" : [ "#/local_ocr/1/16" ],
+        "reason" : "AMBIGUOUS_AMOUNT_COLUMN"
+      }, {
+        "page" : 1,
+        "sourceIds" : [ "#/local_ocr/1/23" ],
+        "reason" : "AMBIGUOUS_ROW"
+      } ]
+    },
+    "discoveryIntegrity" : {
+      "summaryCandidates" : 0,
+      "representedCandidates" : 2,
+      "unresolvedCandidates" : 0,
+      "findings" : [ {
+        "transactionIndex" : 3,
+        "sourceIds" : [ "#/local_ocr/1/16" ],
+        "result" : "REPRESENTED"
+      }, {
+        "transactionIndex" : 4,
+        "sourceIds" : [ "#/local_ocr/1/23" ],
+        "result" : "REPRESENTED"
+      } ]
+    },
+    "completenessLimit" : "Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts."
+  },
+  "processingMetrics" : {
+    "elapsedMs" : 24652,
+    "httpStatus" : 200
+  },
+  "httpStatus" : 200,
+  "response" : {
+    "documentType" : "BANK_STATEMENT",
+    "schemaVersion" : "1.0",
+    "trustAssessment" : {
+      "assessmentScope" : "EXTRACTION_RELIABILITY_ONLY",
+      "limitations" : [ "DOCUMENT_AUTHENTICITY_NOT_VERIFIED", "ELIGIBILITY_NOT_ASSESSED" ],
+      "overallScore" : 14.285714285714286,
+      "applicableWeightCoverage" : 25,
+      "acceptanceEligible" : false,
+      "scoringPolicyVersion" : "partial-1",
+      "signals" : {
+        "sourceQuality" : {
+          "effectiveWeight" : 10,
+          "configuredWeight" : 10,
+          "mandatoryForAcceptance" : true,
+          "score" : 0.0,
+          "status" : "UNKNOWN"
+        },
+        "evidenceGrounding" : {
+          "effectiveWeight" : 25,
+          "configuredWeight" : 25,
+          "mandatoryForAcceptance" : true,
+          "score" : 57.142857142857146,
+          "status" : "ASSESSED"
+        },
+        "extractionConfidence" : {
+          "effectiveWeight" : 10,
+          "configuredWeight" : 10,
+          "mandatoryForAcceptance" : true,
+          "score" : 0.0,
+          "status" : "UNKNOWN"
+        },
+        "documentValidity" : {
+          "effectiveWeight" : 10,
+          "configuredWeight" : 10,
+          "mandatoryForAcceptance" : true,
+          "score" : 0.0,
+          "status" : "UNKNOWN"
+        },
+        "ambiguityResolution" : {
+          "effectiveWeight" : 15,
+          "configuredWeight" : 15,
+          "mandatoryForAcceptance" : true,
+          "score" : 0.0,
+          "status" : "UNKNOWN"
+        },
+        "crossFieldConsistency" : {
+          "effectiveWeight" : 30,
+          "configuredWeight" : 30,
+          "mandatoryForAcceptance" : true,
+          "score" : 0.0,
+          "status" : "UNKNOWN"
+        },
+        "collectionCompleteness" : {
+          "effectiveWeight" : 0,
+          "configuredWeight" : 0,
+          "mandatoryForAcceptance" : true,
+          "score" : 100,
+          "status" : "ASSESSED"
+        }
+      },
+      "fieldAssessments" : [ {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : "2024-02-09",
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/texts/8",
+          "page" : 1,
+          "quote" : "Statement Period: 2024-02-09 to 2024-03-09 Statement Date: March 9, 2024 Account Type: Checking (USD) Account Number: 1994 Page 1 of 1"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : "2024-03-09",
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/texts/8",
+          "page" : 1,
+          "quote" : "Statement Period: 2024-02-09 to 2024-03-09 Statement Date: March 9, 2024 Account Type: Checking (USD) Account Number: 1994 Page 1 of 1"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : 2322.71,
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/tables/0/data/table_cells/2",
+          "page" : 1,
+          "quote" : "$2,322.71"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : {
+          "rawText" : "$2,322.71",
+          "normalizedValue" : 2322.71,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR" ],
+          "referenceText" : "$2,322.71",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/2"
+        }
+      }, {
+        "value" : 7633.19,
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/tables/0/data/table_cells/8",
+          "page" : 1,
+          "quote" : "$7,633.19"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : {
+          "rawText" : "$7,633.19",
+          "normalizedValue" : 7633.19,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR" ],
+          "referenceText" : "$7,633.19",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/8"
+        }
+      } ],
+      "validations" : [ {
+        "status" : "UNKNOWN",
+        "rule" : "balanceOrNetReconciliation"
+      }, {
+        "details" : {
+          "status" : "COMPLETE",
+          "recognizedTables" : 2,
+          "extractionStatus" : "ROWS_EXTRACTED",
+          "malformedAmounts" : 0,
+          "unresolvedRows" : 0,
+          "ocrUncertainRows" : 0,
+          "transactionCount" : 9,
+          "otherEarningsCount" : 0,
+          "deductionCount" : 0,
+          "employerContributionCount" : 0,
+          "tables" : [ {
+            "kind" : "TRANSACTIONS",
+            "rowsExtracted" : 5,
+            "tableId" : "#/tables/1",
+            "status" : "ASSESSED"
+          }, {
+            "kind" : "TRANSACTIONS",
+            "rowsExtracted" : 4,
+            "tableId" : "#/tables/2",
+            "status" : "ASSESSED"
+          } ],
+          "completenessVerified" : true,
+          "runningBalanceChecks" : [ ],
+          "supplementalEvidence" : [ ],
+          "runningBalanceConflicts" : 0,
+          "runningBalanceDiscrepancies" : [ ],
+          "coverage" : {
+            "status" : "COMPLETE",
+            "expectedCredits" : 5,
+            "expectedDebits" : 4,
+            "observedCredits" : 5,
+            "observedDebits" : 4,
+            "expectedCreditAmount" : 7800.51,
+            "expectedDebitAmount" : 2490.03,
+            "observedCreditAmount" : 7800.51,
+            "observedDebitAmount" : 2490.03
+          },
+          "possibleUnrepresentedRows" : [ ],
+          "transactionDiscovery" : {
+            "discovered" : true,
+            "headers" : 2,
+            "boundaries" : [ {
+              "startSourceId" : "#/local_ocr/1/13",
+              "page" : 1,
+              "kind" : "HEADER"
+            }, {
+              "page" : 1,
+              "endSourceId" : "#/local_ocr/1/19",
+              "kind" : "SECTION_END"
+            }, {
+              "startSourceId" : "#/local_ocr/1/21",
+              "page" : 1,
+              "kind" : "HEADER"
+            }, {
+              "page" : 1,
+              "endSourceId" : "#/local_ocr/1/26",
+              "kind" : "SECTION_END"
+            } ],
+            "pagesWithOcr" : [ 1 ],
+            "acceptedAdditionalRows" : 0,
+            "rejectedCandidates" : 2,
+            "alreadyRepresentedRows" : 7,
+            "rowEvidence" : [ {
+              "page" : 1,
+              "sourceIds" : [ "#/local_ocr/1/16" ],
+              "reason" : "AMBIGUOUS_AMOUNT_COLUMN"
+            }, {
+              "page" : 1,
+              "sourceIds" : [ "#/local_ocr/1/23" ],
+              "reason" : "AMBIGUOUS_ROW"
+            } ]
+          },
+          "discoveryIntegrity" : {
+            "summaryCandidates" : 0,
+            "representedCandidates" : 2,
+            "unresolvedCandidates" : 0,
+            "findings" : [ {
+              "transactionIndex" : 3,
+              "sourceIds" : [ "#/local_ocr/1/16" ],
+              "result" : "REPRESENTED"
+            }, {
+              "transactionIndex" : 4,
+              "sourceIds" : [ "#/local_ocr/1/23" ],
+              "result" : "REPRESENTED"
+            } ]
+          },
+          "completenessLimit" : "Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts."
+        },
+        "status" : "COMPLETE",
+        "rule" : "collectionCompleteness"
+      }, {
+        "details" : {
+          "delta" : "0.00",
+          "signedTransactionTotal" : 5310.48,
+          "beginningBalance" : "2322.71",
+          "collectionCompleteness" : "COMPLETE",
+          "endingBalance" : "7633.19",
+          "usableTransactionRows" : 9,
+          "reason" : "Computed from complete signed transaction rows"
+        },
+        "status" : "PASS",
+        "rule" : "transactionMovementReconciliation"
+      } ],
+      "dataIntegrity" : {
+        "scope" : "SOURCE_AND_RECONCILIATION",
+        "collectionStatus" : "COMPLETE",
+        "collectionVerification" : "VERIFIED",
+        "financialFields" : {
+          "beginningBalance" : {
+            "verificationStatus" : "UNVERIFIED",
+            "extractionStatus" : "EXTRACTED"
+          },
+          "endingBalance" : {
+            "verificationStatus" : "UNVERIFIED",
+            "extractionStatus" : "EXTRACTED"
+          },
+          "totalCredits" : {
+            "verificationStatus" : "UNVERIFIED",
+            "extractionStatus" : "MISSING"
+          },
+          "totalDebits" : {
+            "verificationStatus" : "UNVERIFIED",
+            "extractionStatus" : "MISSING"
+          }
+        }
+      }
+    },
+    "extractedDocument" : {
+      "accountHolderName" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "institutionName" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "accountType" : {
+        "value" : "checking",
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/texts/8",
+          "page" : 1,
+          "quote" : "Statement Period: 2024-02-09 to 2024-03-09 Statement Date: March 9, 2024 Account Type: Checking (USD) Account Number: 1994 Page 1 of 1"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : null
+      },
+      "currencyCode" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "startDate" : {
+        "value" : "2024-02-09",
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/texts/8",
+          "page" : 1,
+          "quote" : "Statement Period: 2024-02-09 to 2024-03-09 Statement Date: March 9, 2024 Account Type: Checking (USD) Account Number: 1994 Page 1 of 1"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : null
+      },
+      "endDate" : {
+        "value" : "2024-03-09",
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/texts/8",
+          "page" : 1,
+          "quote" : "Statement Period: 2024-02-09 to 2024-03-09 Statement Date: March 9, 2024 Account Type: Checking (USD) Account Number: 1994 Page 1 of 1"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : null
+      },
+      "beginningBalance" : {
+        "value" : 2322.71,
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/tables/0/data/table_cells/2",
+          "page" : 1,
+          "quote" : "$2,322.71"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : {
+          "rawText" : "$2,322.71",
+          "normalizedValue" : 2322.71,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR" ],
+          "referenceText" : "$2,322.71",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/2"
+        }
+      },
+      "endingBalance" : {
+        "value" : 7633.19,
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/tables/0/data/table_cells/8",
+          "page" : 1,
+          "quote" : "$7,633.19"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : {
+          "rawText" : "$7,633.19",
+          "normalizedValue" : 7633.19,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR" ],
+          "referenceText" : "$7,633.19",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/8"
+        }
+      },
+      "totalCredits" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "totalDebits" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "transactions" : [ {
+        "transactionDate" : {
+          "value" : "2024-02-09",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/3",
+            "page" : 1,
+            "quote" : "2024-02-09"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "ACH Credit US Treasury",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/4",
+            "page" : 1,
+            "quote" : "ACH Credit US Treasury"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 2273.00,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/5",
+            "page" : 1,
+            "quote" : "2,273.00"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "CREDIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/5",
+            "page" : 1,
+            "quote" : "2,273.00"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2024-02-13",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/6",
+            "page" : 1,
+            "quote" : "2024-02-13"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "Deposit",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/7",
+            "page" : 1,
+            "quote" : "Deposit"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 1328.70,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/8",
+            "page" : 1,
+            "quote" : "1,328.70"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "CREDIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/8",
+            "page" : 1,
+            "quote" : "1,328.70"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2024-02-13",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/3",
+            "page" : 1,
+            "quote" : "2024-02-13"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "ACH Debit Verizon Wireless",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/4",
+            "page" : 1,
+            "quote" : "ACH Debit Verizon Wireless"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 628.69,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/5",
+            "page" : 1,
+            "quote" : "628.69"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/5",
+            "page" : 1,
+            "quote" : "628.69"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2024-02-18",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/9",
+            "page" : 1,
+            "quote" : "2024-02-18"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "SSA Treas 310 Xxsoc Sec",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/10",
+            "page" : 1,
+            "quote" : "SSA Treas 310 Xxsoc Sec"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 63.55,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/11",
+            "page" : 1,
+            "quote" : "63.55"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "CREDIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/12",
+            "page" : 1,
+            "quote" : "Deposits/Credits"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2024-02-19",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/6",
+            "page" : 1,
+            "quote" : "2024-02-19"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "Bill Pay - State Farm Insurance On-Line 5161 on 02/18",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/23",
+            "page" : 1,
+            "quote" : "2024-02-19 Bill Pay - State Farm Insurance On-Line 5161 on 02/18 1,164.15"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 1164.15,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/8",
+            "page" : 1,
+            "quote" : "1,164.15"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/8",
+            "page" : 1,
+            "quote" : "1,164.15"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2024-02-23",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/12",
+            "page" : 1,
+            "quote" : "2024-02-23"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "Payroll Direct Deposit",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/13",
+            "page" : 1,
+            "quote" : "Payroll Direct Deposit"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 1963.48,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/14",
+            "page" : 1,
+            "quote" : "1,963.48"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "CREDIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/14",
+            "page" : 1,
+            "quote" : "1,963.48"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2024-02-27",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/9",
+            "page" : 1,
+            "quote" : "2024-02-27"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "POS Purchase Grocery Outlet",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/10",
+            "page" : 1,
+            "quote" : "POS Purchase Grocery Outlet"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 214.31,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/11",
+            "page" : 1,
+            "quote" : "214.31"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/11",
+            "page" : 1,
+            "quote" : "214.31"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2024-03-01",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/15",
+            "page" : 1,
+            "quote" : "2024-03-01"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "Deposit",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/16",
+            "page" : 1,
+            "quote" : "Deposit"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 2171.78,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/17",
+            "page" : 1,
+            "quote" : "2,171.78"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "CREDIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/17",
+            "page" : 1,
+            "quote" : "2,171.78"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2024-03-01",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/12",
+            "page" : 1,
+            "quote" : "2024-03-01"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "Online Bill Payment Electric Co",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/13",
+            "page" : 1,
+            "quote" : "Online Bill Payment Electric Co"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 482.88,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/14",
+            "page" : 1,
+            "quote" : "482.88"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/2/data/table_cells/14",
+            "page" : 1,
+            "quote" : "482.88"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      } ]
+    },
+    "decision" : {
+      "affectedFields" : [ ],
+      "reasonCodes" : [ "ASSESSMENT_INCOMPLETE" ],
+      "explanation" : "Collection completeness and mandatory signals require review.",
+      "action" : "HUMAN_REVIEW",
+      "nextStep" : "Review the source and extracted values."
+    },
+    "processingMetadata" : {
+      "model" : "qwen2.5:1.5b",
+      "buildVersion" : "1.0.0",
+      "gitCommit" : "unknown",
+      "executionStartedAt" : "2026-12-26T02:49:30.717844025Z",
+      "parser" : "Docling",
+      "provider" : "Ollama",
+      "chunkCount" : 1,
+      "executionId" : "f99dcdf4-ca2b-416b-acb6-d2ceb9918edd"
+    },
+    "processingStatus" : "COMPLETED",
+    "documentId" : "f99dcdf4-ca2b-416b-acb6-d2ceb9918edd"
+  }
+}

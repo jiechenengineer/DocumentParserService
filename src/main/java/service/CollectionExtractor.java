@@ -211,7 +211,10 @@ class CollectionExtractor {
             if(fees>0) tableResults.add(Map.of("kind","OCR_FEE_CONTINUATIONS","rowsExtracted",fees,"status","ASSESSED"));
         }
         if(type==Type.PAYSTUB) {
-            int added=extractOcrPayroll(source,earnings,deductions,contributions,seenItems);
+            int added=extractOcrPayroll(source,earnings,deductions,contributions,seenItems,supplementalEvidence);
+            enrichSeparatedPayrollColumns(source,earnings,supplementalEvidence);
+            enrichSeparatedPayrollColumns(source,deductions,supplementalEvidence);
+            enrichSeparatedPayrollColumns(source,contributions,supplementalEvidence);
             if(added>0) {
                 recognized++;
                 tableResults.add(Map.of("kind","OCR_TEXT_PAYROLL","rowsExtracted",added,"status","ASSESSED"));
@@ -645,8 +648,95 @@ class CollectionExtractor {
         details.put("status",match?"COMPLETE":"INCOMPLETE");
         return details;
     }
+    // Enrich only a unique, same-page row with an exact normalized description.
+    // Existing amounts are never replaced, even when OCR disagrees.
+    static void enrichDeduction(List<Map<String,Field<?>>> rows,String description,BigDecimal current,
+            BigDecimal ytd,Element ocr,List<Map<String,Object>> evidence) {
+        String key=headerKey(description);
+        var matches=rows.stream().filter(row->{
+            Field<?> label=row.get("description");
+            return label!=null && label.value() instanceof String text && headerKey(text).equals(key)
+                && label.evidence()!=null && label.evidence().page()==ocr.page();
+        }).toList();
+        if(matches.size()!=1) return;
+        var row=matches.get(0);
+        Field<?> amount=row.get("amount"), year=row.get("yearToDateAmount");
+        boolean currentConflict=amount!=null && amount.value() instanceof BigDecimal n && current!=null && n.compareTo(current)!=0;
+        boolean ytdConflict=year!=null && year.value() instanceof BigDecimal n && ytd!=null && n.compareTo(ytd)!=0;
+        if(currentConflict || ytdConflict) {
+            evidence.add(Map.of("kind","PAYROLL_OCR_CONFLICT","ocrSourceId",ocr.id(),"description",description));
+            // Conflicting OCR readings cannot establish a value. Keep a table
+            // value intact, but withdraw an earlier OCR-only enrichment.
+            if(currentConflict && ocrOnly(amount)) row.put("amount",uncertain(amount));
+            if(ytdConflict && ocrOnly(year)) row.put("yearToDateAmount",uncertain(year));
+            return;
+        }
+        if((amount==null || (amount.value()==null && amount.status()==Status.MISSING)) && current!=null) {
+            row.put("amount",field(current,Status.EXTRACTED,ocr,"OCR_CURRENT_AMOUNT"));
+            evidence.add(Map.of("kind","PAYROLL_CURRENT_OCR","ocrSourceId",ocr.id(),"description",description));
+        }
+        if((year==null || (year.value()==null && year.status()==Status.MISSING)) && ytd!=null) {
+            row.put("yearToDateAmount",field(ytd,Status.EXTRACTED,ocr,"OCR_YTD_AMOUNT"));
+            evidence.add(Map.of("kind","PAYROLL_YTD_OCR","ocrSourceId",ocr.id(),"description",description));
+        }
+    }
+    // Vision may return each table cell as a separate OCR element. Fill only a
+    // missing YTD value when the table's label and current amount agree with a
+    // unique OCR row under explicit Current and YTD headers.
+    static void enrichSeparatedPayrollColumns(Source source,List<Map<String,Field<?>>> rows,
+            List<Map<String,Object>> evidence) {
+        var cells=source.collectionElements().stream().filter(Objects::nonNull)
+            .filter(e->e.id()!=null && e.id().startsWith("#/local_ocr/") && e.box()!=null
+                && e.text()!=null && e.confidence()!=null && e.confidence()>=90).toList();
+        for(var row:rows) {
+            Field<?> label=row.get("description"), current=row.get("amount"), year=row.get("yearToDateAmount");
+            if(label==null || !(label.value() instanceof String name) || label.evidence()==null
+                || current==null || !(current.value() instanceof BigDecimal amount)
+                || year==null || year.status()!=Status.MISSING || year.value()!=null) continue;
+            int page=label.evidence().page();
+            var labels=cells.stream().filter(e->e.page()==page && headerKey(e.text()).equals(headerKey(name))).toList();
+            if(labels.size()!=1) continue;
+            Element anchor=labels.get(0);
+            var headers=cells.stream().filter(e->e.page()==page && e.box().bottom()<anchor.box().top()
+                && anchor.box().top()-e.box().bottom()<=100
+                && headerKey(e.text()).matches("current|this period|ytd|year to date")).toList();
+            var pairs=new ArrayList<List<Element>>();
+            for(Element c:headers) if(headerKey(c.text()).matches("current|this period"))
+                for(Element y:headers) if(headerKey(y.text()).matches("ytd|year to date")
+                    && sameOcrRow(c,y) && centerX(y)>centerX(c)) pairs.add(List.of(c,y));
+            if(pairs.isEmpty()) continue;
+            double nearest=pairs.stream().mapToDouble(p->anchor.box().top()-p.get(0).box().bottom()).min().orElseThrow();
+            var nearestPairs=pairs.stream().filter(p->Math.abs(anchor.box().top()-p.get(0).box().bottom()-nearest)<2).toList();
+            if(nearestPairs.size()!=1) continue;
+            var pair=nearestPairs.get(0);
+            var currentCells=cells.stream().filter(e->e.page()==page && sameOcrRow(anchor,e)
+                && Math.abs(centerX(e)-centerX(pair.get(0)))<=22 && isMoney(e.text())).toList();
+            var yearCells=cells.stream().filter(e->e.page()==page && sameOcrRow(anchor,e)
+                && Math.abs(centerX(e)-centerX(pair.get(1)))<=22 && isMoney(e.text())).toList();
+            if(currentCells.size()!=1 || yearCells.size()!=1
+                || parseMoney(currentCells.get(0).text()).compareTo(amount)!=0) continue;
+            Element y=yearCells.get(0);
+            row.put("yearToDateAmount",field(parseMoney(y.text()),Status.EXTRACTED,y,"OCR_ALIGNED_YTD_AMOUNT"));
+            evidence.add(Map.of("kind","PAYROLL_ALIGNED_YTD_OCR","description",name,
+                "labelSourceId",anchor.id(),"currentSourceId",currentCells.get(0).id(),
+                "headerSourceId",pair.get(1).id(),"ocrSourceId",y.id()));
+        }
+    }
+    private static double centerX(Element e) { return (e.box().left()+e.box().right())/2; }
+    private static boolean sameOcrRow(Element a,Element b) {
+        return a.box()!=null && b.box()!=null && a.page()==b.page()
+            && Math.abs((a.box().top()+a.box().bottom())/2-(b.box().top()+b.box().bottom())/2)<=3;
+    }
+    private static boolean ocrOnly(Field<?> field) {
+        return field!=null && field.evidence()!=null && field.evidence().sourceId()!=null
+            && field.evidence().sourceId().startsWith("#/local_ocr/");
+    }
+    private static Field<?> uncertain(Field<?> field) {
+        return new Field<>(null,Status.UNSUPPORTED,null,field.evidence(),0.0,0);
+    }
     private static int extractOcrPayroll(Source source,List<Map<String,Field<?>>> earnings,
-            List<Map<String,Field<?>>> deductions,List<Map<String,Field<?>>> contributions,Set<String> seen) {
+            List<Map<String,Field<?>>> deductions,List<Map<String,Field<?>>> contributions,Set<String> seen,
+            List<Map<String,Object>> evidence) {
         String section=""; boolean earningsHeader=false, rateHours=false; int added=0;
         boolean needEarnings=earnings.isEmpty(), needDeductions=deductions.isEmpty(), needContributions=contributions.isEmpty();
         Pattern number=Pattern.compile("(?<![\\p{Alnum}])-?\\$?(?:\\d{1,3}(?:,\\d{3})+|\\d+)\\.\\d{2,4}-?(?!\\d)");
@@ -679,7 +769,7 @@ class CollectionExtractor {
             }
             if(key.matches(".*other benefits and information.*")) { section=""; continue; }
             if(section.isBlank() || key.matches(".*(gross pay|net pay|total deductions|total earnings|total taxes|paycheck summary|ytd:|current:).*")) continue;
-            if(section.equals("EARNINGS")&&!needEarnings || section.equals("DEDUCTIONS")&&!needDeductions
+            if(section.equals("EARNINGS")&&!needEarnings
                 || section.equals("CONTRIBUTIONS")&&!needContributions) continue;
             var matches=new ArrayList<MatchResult>(); var matcher=number.matcher(raw);
             while(matcher.find()) matches.add(matcher.toMatchResult());
@@ -697,6 +787,10 @@ class CollectionExtractor {
                 } else { current=parseMoney(prior.group()); ytd=parseMoney(last.group()); }
             } else current=parseMoney(matches.get(0).group());
             if(current==null && ytd==null) continue;
+            if(section.equals("DEDUCTIONS") && !needDeductions) {
+                enrichDeduction(deductions,description,current,ytd,e,evidence);
+                continue;
+            }
             String signature=section+"|"+description+"|"+Objects.toString(current,"")+"|"+Objects.toString(ytd,"");
             if(!seen.add(signature)) continue;
             Map<String,Field<?>> item=new LinkedHashMap<>();

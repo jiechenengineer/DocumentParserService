@@ -1,0 +1,41 @@
+{
+  "legacyImport": {
+    "status": "PASS",
+    "revision": 2,
+    "replay": 200
+  },
+  "conflictingLegacy": {
+    "status": "PASS",
+    "httpStatus": 409
+  },
+  "reviewReadLatencyMs": {
+    "samples": 100,
+    "p50": 3.129,
+    "p95": 3.945,
+    "p99": 4.156,
+    "max": 4.815,
+    "scope": "Sequential local reads, not a production capacity benchmark"
+  },
+  "rollback": {
+    "status": "PASS",
+    "httpStatus": 500,
+    "head": 0,
+    "events": 0
+  },
+  "retry": {
+    "status": "PASS",
+    "first": 201,
+    "replay": 200
+  },
+  "databaseRestart": {
+    "status": "PASS",
+    "revision": 2,
+    "state": "APPROVED"
+  },
+  "applicationRestart": {
+    "status": "PASS",
+    "restarts": 2,
+    "revision": 2
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,6109 @@
+{
+  "documentId" : "187494d1-01fa-44f5-a88a-cd143d5f734d",
+  "schemaVersion" : "phase-1.3",
+  "executionStartedAt" : "2026-12-26T02:48:40.848874045Z",
+  "model" : "qwen2.5:1.5b",
+  "requestedType" : null,
+  "fields" : {
+    "currencyCode" : {
+      "field" : "currencyCode",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "totalCredits" : {
+      "field" : "totalCredits",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "beginningBalance" : {
+      "field" : "beginningBalance",
+      "candidates" : [ {
+        "rawValue" : "$4,594.13",
+        "normalizedValue" : 4594.13,
+        "sourceId" : "#/tables/0/data/table_cells/2",
+        "page" : 1,
+        "sourceText" : "$4,594.13",
+        "labelSourceId" : "#/tables/0/data/table_cells/1",
+        "labelSourceText" : "Opening Balance",
+        "association" : "NUMERIC_ROW_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : {
+          "rawText" : "$4,594.13",
+          "normalizedValue" : 4594.13,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR" ],
+          "referenceText" : "$4,594.13",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/2"
+        }
+      }, {
+        "rawValue" : "4,594.13",
+        "normalizedValue" : 4594.13,
+        "sourceId" : "#/tables/1/data/table_cells/6",
+        "page" : 1,
+        "sourceText" : "4,594.13",
+        "labelSourceId" : "#/tables/1/data/table_cells/5",
+        "labelSourceText" : "Beginning Balance",
+        "association" : "NUMERIC_ROW_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : {
+          "rawText" : "4,594.13",
+          "normalizedValue" : 4594.13,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR" ],
+          "referenceText" : "$4,594.13",
+          "page" : 1,
+          "sourceId" : "#/tables/1/data/table_cells/6"
+        }
+      } ],
+      "status" : "EXTRACTED",
+      "mappedValue" : 4594.13,
+      "reason" : null
+    },
+    "totalDebits" : {
+      "field" : "totalDebits",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "endDate" : {
+      "field" : "endDate",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "endingBalance" : {
+      "field" : "endingBalance",
+      "candidates" : [ {
+        "rawValue" : "$1,893.98",
+        "normalizedValue" : 1893.98,
+        "sourceId" : "#/tables/0/data/table_cells/8",
+        "page" : 1,
+        "sourceText" : "$1,893.98",
+        "labelSourceId" : "#/tables/0/data/table_cells/7",
+        "labelSourceText" : "Ending Balance",
+        "association" : "NUMERIC_ROW_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : {
+          "rawText" : "$1,893.98",
+          "normalizedValue" : 1893.98,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR" ],
+          "referenceText" : "$1,893.98",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/8"
+        }
+      } ],
+      "status" : "EXTRACTED",
+      "mappedValue" : 1893.98,
+      "reason" : null
+    },
+    "institutionName" : {
+      "field" : "institutionName",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "accountHolderName" : {
+      "field" : "accountHolderName",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "accountType" : {
+      "field" : "accountType",
+      "candidates" : [ {
+        "rawValue" : "Checking",
+        "normalizedValue" : "checking",
+        "sourceId" : "#/texts/0",
+        "page" : 1,
+        "sourceText" : "Atlantic Coast Savings",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "VALUE_NOT_IN_SOURCE",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "VALUE_NOT_IN_SOURCE",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking",
+        "normalizedValue" : "checking",
+        "sourceId" : "#/texts/1",
+        "page" : 1,
+        "sourceText" : "Patricia Brown",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "VALUE_NOT_IN_SOURCE",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "VALUE_NOT_IN_SOURCE",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking",
+        "normalizedValue" : "checking",
+        "sourceId" : "#/texts/2",
+        "page" : 1,
+        "sourceText" : "Account Statement",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "VALUE_NOT_IN_SOURCE",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "VALUE_NOT_IN_SOURCE",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking",
+        "normalizedValue" : "checking",
+        "sourceId" : "#/texts/3",
+        "page" : 1,
+        "sourceText" : "Statement Dates: September 7, 2020 October 7,2020 Account Type: Checking (USD) Account Number: ++++ 7959 Page of",
+        "labelSourceId" : "#/texts/3",
+        "labelSourceText" : "Statement Dates: September 7, 2020 October 7,2020 Account Type: Checking (USD) Account Number: ++++ 7959 Page of",
+        "association" : "EXPLICIT_BOUNDED_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking",
+        "normalizedValue" : "checking",
+        "sourceId" : "#/texts/4",
+        "page" : 1,
+        "sourceText" : "402 Munjoy St Portland, ME 04101",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "VALUE_NOT_IN_SOURCE",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "VALUE_NOT_IN_SOURCE",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking",
+        "normalizedValue" : "checking",
+        "sourceId" : "#/texts/5",
+        "page" : 1,
+        "sourceText" : "Account Activity",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "VALUE_NOT_IN_SOURCE",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "VALUE_NOT_IN_SOURCE",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking",
+        "normalizedValue" : "checking",
+        "sourceId" : "#/texts/6",
+        "page" : 1,
+        "sourceText" : "Questions about this statement? Call 1-800-555-0199 or visit a local branch. Atlantic Coast Savings is a Member FDIC institution. Equal Housing Lender.",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "VALUE_NOT_IN_SOURCE",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "VALUE_NOT_IN_SOURCE",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking",
+        "normalizedValue" : "checking",
+        "sourceId" : "#/texts/1",
+        "page" : 1,
+        "sourceText" : "Patricia Brown",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "VALUE_NOT_IN_SOURCE",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "VALUE_NOT_IN_SOURCE",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking",
+        "normalizedValue" : "checking",
+        "sourceId" : "#/texts/2",
+        "page" : 1,
+        "sourceText" : "Account Statement",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "VALUE_NOT_IN_SOURCE",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "VALUE_NOT_IN_SOURCE",
+        "ocr" : null
+      }, {
+        "rawValue" : "Checking",
+        "normalizedValue" : "checking",
+        "sourceId" : "#/texts/3",
+        "page" : 1,
+        "sourceText" : "Statement Dates: September 7, 2020 October 7,2020 Account Type: Checking (USD) Account Number: ++++ 7959 Page of",
+        "labelSourceId" : "#/texts/3",
+        "labelSourceText" : "Statement Dates: September 7, 2020 October 7,2020 Account Type: Checking (USD) Account Number: ++++ 7959 Page of",
+        "association" : "EXPLICIT_BOUNDED_LABEL",
+        "semanticResult" : "SUPPORTED",
+        "rejectionReason" : null,
+        "ocr" : null
+      } ],
+      "status" : "EXTRACTED",
+      "mappedValue" : "checking",
+      "reason" : null
+    },
+    "startDate" : {
+      "field" : "startDate",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    }
+  },
+  "stageAttempts" : [ {
+    "attempt" : 1,
+    "stage" : "DOCLING",
+    "outcome" : "SUCCESS",
+    "elapsedMs" : 20040
+  }, {
+    "attempt" : 1,
+    "stage" : "MODEL",
+    "outcome" : "SUCCESS",
+    "elapsedMs" : 5120
+  }, {
+    "attempt" : 1,
+    "stage" : "OCR_PAGE_1",
+    "outcome" : "SUCCESS",
+    "elapsedMs" : 648
+  } ],
+  "doclingSourceElements" : [ {
+    "id" : "#/texts/0",
+    "page" : 1,
+    "text" : "Atlantic Coast Savings",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 54.333333333333336,
+      "top" : 744.6666666666666,
+      "right" : 220.33333333333334,
+      "bottom" : 724.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/1",
+    "page" : 1,
+    "text" : "Patricia Brown",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 709.3333333333334,
+      "right" : 102.66666666666667,
+      "bottom" : 700.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/2",
+    "page" : 1,
+    "text" : "Account Statement",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 483.6666666666667,
+      "top" : 742.6666666666666,
+      "right" : 559.0,
+      "bottom" : 730.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/3",
+    "page" : 1,
+    "text" : "Statement Dates: September 7, 2020 October 7,2020 Account Type: Checking (USD) Account Number: ++++ 7959 Page of",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 377.3333333333333,
+      "top" : 709.6666666666666,
+      "right" : 564.3333333333334,
+      "bottom" : 672.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/4",
+    "page" : 1,
+    "text" : "402 Munjoy St Portland, ME 04101",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 47.666666666666664,
+      "top" : 701.6666666666666,
+      "right" : 116.0,
+      "bottom" : 682.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/5",
+    "page" : 1,
+    "text" : "Account Activity",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.333333333333336,
+      "top" : 558.0,
+      "right" : 126.0,
+      "bottom" : 543.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/6",
+    "page" : 1,
+    "text" : "Questions about this statement? Call 1-800-555-0199 or visit a local branch. Atlantic Coast Savings is a Member FDIC institution. Equal Housing Lender.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.333333333333336,
+      "top" : 332.0,
+      "right" : 523.3333333333334,
+      "bottom" : 321.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/0",
+    "page" : 1,
+    "text" : "Account Summary",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 208.0,
+      "top" : 133.66666666666666,
+      "right" : 284.6666666666667,
+      "bottom" : 144.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/1",
+    "page" : 1,
+    "text" : "Opening Balance",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 207.66666666666666,
+      "top" : 151.66666666666666,
+      "right" : 275.6666666666667,
+      "bottom" : 163.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/2",
+    "page" : 1,
+    "text" : "$4,594.13",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 518.0,
+      "top" : 152.0,
+      "right" : 558.6666666666666,
+      "bottom" : 162.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/3",
+    "page" : 1,
+    "text" : "2 Deposits and Other Credits",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 209.0,
+      "top" : 169.33333333333334,
+      "right" : 320.3333333333333,
+      "bottom" : 182.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/4",
+    "page" : 1,
+    "text" : "+1,919.20",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 517.3333333333334,
+      "top" : 170.0,
+      "right" : 558.0,
+      "bottom" : 180.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/5",
+    "page" : 1,
+    "text" : "8 Withdrawals and Other Debits",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 208.0,
+      "top" : 188.0,
+      "right" : 330.6666666666667,
+      "bottom" : 198.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/6",
+    "page" : 1,
+    "text" : "4,619.35",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 520.0,
+      "top" : 188.0,
+      "right" : 558.6666666666666,
+      "bottom" : 198.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/7",
+    "page" : 1,
+    "text" : "Ending Balance",
+    "row" : 4,
+    "column" : 0,
+    "box" : {
+      "left" : 207.0,
+      "top" : 204.33333333333334,
+      "right" : 274.0,
+      "bottom" : 217.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/8",
+    "page" : 1,
+    "text" : "$1,893.98",
+    "row" : 4,
+    "column" : 1,
+    "box" : {
+      "left" : 518.0,
+      "top" : 206.0,
+      "right" : 558.0,
+      "bottom" : 216.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/0",
+    "page" : 1,
+    "text" : "Date",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 253.33333333333334,
+      "right" : 67.33333333333333,
+      "bottom" : 262.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/1",
+    "page" : 1,
+    "text" : "Description",
+    "row" : 0,
+    "column" : 1,
+    "box" : {
+      "left" : 160.0,
+      "top" : 253.33333333333334,
+      "right" : 205.33333333333334,
+      "bottom" : 263.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/2",
+    "page" : 1,
+    "text" : "Amount",
+    "row" : 0,
+    "column" : 2,
+    "box" : {
+      "left" : 456.6666666666667,
+      "top" : 253.33333333333334,
+      "right" : 488.6666666666667,
+      "bottom" : 262.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/3",
+    "page" : 1,
+    "text" : "Balance",
+    "row" : 0,
+    "column" : 3,
+    "box" : {
+      "left" : 531.3333333333334,
+      "top" : 253.33333333333334,
+      "right" : 564.0,
+      "bottom" : 262.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/4",
+    "page" : 1,
+    "text" : "Sep 07",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 47.0,
+      "top" : 269.0,
+      "right" : 75.66666666666667,
+      "bottom" : 281.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/5",
+    "page" : 1,
+    "text" : "Beginning Balance",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 159.33333333333334,
+      "top" : 268.6666666666667,
+      "right" : 228.66666666666666,
+      "bottom" : 281.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/6",
+    "page" : 1,
+    "text" : "4,594.13",
+    "row" : 1,
+    "column" : 3,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 270.0,
+      "right" : 564.0,
+      "bottom" : 280.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/7",
+    "page" : 1,
+    "text" : "Sep 08",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 47.0,
+      "top" : 286.3333333333333,
+      "right" : 76.33333333333333,
+      "bottom" : 298.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/8",
+    "page" : 1,
+    "text" : "POS Purchase Grocery Outlet",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 160.0,
+      "top" : 286.6666666666667,
+      "right" : 269.3333333333333,
+      "bottom" : 297.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/9",
+    "page" : 1,
+    "text" : "444.15-",
+    "row" : 2,
+    "column" : 2,
+    "box" : {
+      "left" : 459.3333333333333,
+      "top" : 287.3333333333333,
+      "right" : 488.0,
+      "bottom" : 296.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/10",
+    "page" : 1,
+    "text" : "4,149.98",
+    "row" : 2,
+    "column" : 3,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 286.6666666666667,
+      "right" : 564.0,
+      "bottom" : 296.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/11",
+    "page" : 1,
+    "text" : "09 Sep",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 49.04332593805046,
+      "top" : 302.7096422622332,
+      "right" : 76.0,
+      "bottom" : 315.62369107110015
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/12",
+    "page" : 1,
+    "text" : "Withdrawal",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 159.66666666666666,
+      "top" : 303.3333333333333,
+      "right" : 201.33333333333334,
+      "bottom" : 313.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/13",
+    "page" : 1,
+    "text" : "287.55-",
+    "row" : 3,
+    "column" : 2,
+    "box" : {
+      "left" : 458.6666666666667,
+      "top" : 304.0,
+      "right" : 488.0,
+      "bottom" : 312.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/14",
+    "page" : 1,
+    "text" : "3,862.43",
+    "row" : 3,
+    "column" : 3,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 304.0,
+      "right" : 564.6666666666666,
+      "bottom" : 314.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/15",
+    "page" : 1,
+    "text" : "09 Sep",
+    "row" : 4,
+    "column" : 0,
+    "box" : {
+      "left" : 49.04332593805046,
+      "top" : 320.04297559556653,
+      "right" : 76.0,
+      "bottom" : 332.95702440443347
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/16",
+    "page" : 1,
+    "text" : "857.96-",
+    "row" : 4,
+    "column" : 2,
+    "box" : {
+      "left" : 458.6666666666667,
+      "top" : 321.3333333333333,
+      "right" : 488.0,
+      "bottom" : 330.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/17",
+    "page" : 1,
+    "text" : "3,004.47",
+    "row" : 4,
+    "column" : 3,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 321.3333333333333,
+      "right" : 564.0,
+      "bottom" : 330.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/18",
+    "page" : 1,
+    "text" : "Sep 14",
+    "row" : 5,
+    "column" : 0,
+    "box" : {
+      "left" : 47.0,
+      "top" : 337.0,
+      "right" : 75.66666666666667,
+      "bottom" : 349.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/19",
+    "page" : 1,
+    "text" : "SSA Treas 310 Xxsoc Sec",
+    "row" : 5,
+    "column" : 1,
+    "box" : {
+      "left" : 160.0,
+      "top" : 337.6666666666667,
+      "right" : 256.0,
+      "bottom" : 348.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/20",
+    "page" : 1,
+    "text" : "890.81",
+    "row" : 5,
+    "column" : 2,
+    "box" : {
+      "left" : 462.0,
+      "top" : 338.0,
+      "right" : 487.3333333333333,
+      "bottom" : 347.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/21",
+    "page" : 1,
+    "text" : "3,895.28",
+    "row" : 5,
+    "column" : 3,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 338.0,
+      "right" : 564.6666666666666,
+      "bottom" : 348.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/22",
+    "page" : 1,
+    "text" : "Sep 20",
+    "row" : 6,
+    "column" : 0,
+    "box" : {
+      "left" : 47.0,
+      "top" : 354.3333333333333,
+      "right" : 76.33333333333333,
+      "bottom" : 366.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/23",
+    "page" : 1,
+    "text" : "Withdrawal",
+    "row" : 6,
+    "column" : 1,
+    "box" : {
+      "left" : 160.0,
+      "top" : 355.3333333333333,
+      "right" : 201.33333333333334,
+      "bottom" : 364.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/24",
+    "page" : 1,
+    "text" : "523.50 -",
+    "row" : 6,
+    "column" : 2,
+    "box" : {
+      "left" : 459.3333333333333,
+      "top" : 355.3333333333333,
+      "right" : 488.0,
+      "bottom" : 364.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/25",
+    "page" : 1,
+    "text" : "3,371.78",
+    "row" : 6,
+    "column" : 3,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 355.3333333333333,
+      "right" : 564.0,
+      "bottom" : 364.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/26",
+    "page" : 1,
+    "text" : "22 Sep",
+    "row" : 7,
+    "column" : 0,
+    "box" : {
+      "left" : 49.007342650013925,
+      "top" : 371.05462701837376,
+      "right" : 76.0,
+      "bottom" : 382.6120396482929
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/27",
+    "page" : 1,
+    "text" : "Bill Natural Gas Company Pay",
+    "row" : 7,
+    "column" : 1,
+    "box" : {
+      "left" : 160.0,
+      "top" : 371.05462701837376,
+      "right" : 270.0,
+      "bottom" : 382.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/28",
+    "page" : 1,
+    "text" : "1,005.26 -",
+    "row" : 7,
+    "column" : 2,
+    "box" : {
+      "left" : 453.3333333333333,
+      "top" : 372.0,
+      "right" : 488.0,
+      "bottom" : 381.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/29",
+    "page" : 1,
+    "text" : "2,366.52",
+    "row" : 7,
+    "column" : 3,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 372.0,
+      "right" : 564.0,
+      "bottom" : 381.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/30",
+    "page" : 1,
+    "text" : "24",
+    "row" : 8,
+    "column" : 0,
+    "box" : {
+      "left" : 64.66666666666667,
+      "top" : 389.3333333333333,
+      "right" : 76.0,
+      "bottom" : 398.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/31",
+    "page" : 1,
+    "text" : "ACH Debit Verizon Wireless",
+    "row" : 8,
+    "column" : 1,
+    "box" : {
+      "left" : 160.0,
+      "top" : 388.6666666666667,
+      "right" : 262.0,
+      "bottom" : 398.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/32",
+    "page" : 1,
+    "text" : "403.75-",
+    "row" : 8,
+    "column" : 2,
+    "box" : {
+      "left" : 459.3333333333333,
+      "top" : 389.3333333333333,
+      "right" : 488.0,
+      "bottom" : 398.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/33",
+    "page" : 1,
+    "text" : "1,962.77",
+    "row" : 8,
+    "column" : 3,
+    "box" : {
+      "left" : 531.3333333333334,
+      "top" : 389.3333333333333,
+      "right" : 563.3333333333334,
+      "bottom" : 398.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/34",
+    "page" : 1,
+    "text" : "Sep 26",
+    "row" : 9,
+    "column" : 0,
+    "box" : {
+      "left" : 47.666666666666664,
+      "top" : 405.0,
+      "right" : 76.33333333333333,
+      "bottom" : 417.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/35",
+    "page" : 1,
+    "text" : "Transfer to Savings",
+    "row" : 9,
+    "column" : 1,
+    "box" : {
+      "left" : 159.33333333333334,
+      "top" : 405.3333333333333,
+      "right" : 232.0,
+      "bottom" : 417.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/36",
+    "page" : 1,
+    "text" : "545.33 -",
+    "row" : 9,
+    "column" : 2,
+    "box" : {
+      "left" : 459.3333333333333,
+      "top" : 406.0,
+      "right" : 488.0,
+      "bottom" : 415.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/37",
+    "page" : 1,
+    "text" : "1,417.44",
+    "row" : 9,
+    "column" : 3,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 406.0,
+      "right" : 564.0,
+      "bottom" : 415.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/38",
+    "page" : 1,
+    "text" : "Sep 29",
+    "row" : 10,
+    "column" : 0,
+    "box" : {
+      "left" : 47.0,
+      "top" : 422.3333333333333,
+      "right" : 76.33333333333333,
+      "bottom" : 434.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/39",
+    "page" : 1,
+    "text" : "ACH Debit Verizon Wireless",
+    "row" : 10,
+    "column" : 1,
+    "box" : {
+      "left" : 160.0,
+      "top" : 423.3333333333333,
+      "right" : 262.0,
+      "bottom" : 432.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/40",
+    "page" : 1,
+    "text" : "551.85-",
+    "row" : 10,
+    "column" : 2,
+    "box" : {
+      "left" : 459.3333333333333,
+      "top" : 423.3333333333333,
+      "right" : 488.0,
+      "bottom" : 432.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/41",
+    "page" : 1,
+    "text" : "865.59",
+    "row" : 10,
+    "column" : 3,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 423.3333333333333,
+      "right" : 564.6666666666666,
+      "bottom" : 432.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/42",
+    "page" : 1,
+    "text" : "Oct 03",
+    "row" : 11,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 440.0,
+      "right" : 74.66666666666667,
+      "bottom" : 449.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/43",
+    "page" : 1,
+    "text" : "ACH Credit US Treasury",
+    "row" : 11,
+    "column" : 1,
+    "box" : {
+      "left" : 160.0,
+      "top" : 439.6666666666667,
+      "right" : 249.33333333333334,
+      "bottom" : 450.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/44",
+    "page" : 1,
+    "text" : "1,028.39",
+    "row" : 11,
+    "column" : 2,
+    "box" : {
+      "left" : 456.0,
+      "top" : 440.0,
+      "right" : 488.6666666666667,
+      "bottom" : 450.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/45",
+    "page" : 1,
+    "text" : "1,893.98",
+    "row" : 11,
+    "column" : 3,
+    "box" : {
+      "left" : 531.3333333333334,
+      "top" : 440.0,
+      "right" : 564.0,
+      "bottom" : 450.0
+    },
+    "confidence" : null
+  } ],
+  "sourceElements" : [ {
+    "id" : "#/texts/0",
+    "page" : 1,
+    "text" : "Atlantic Coast Savings",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 54.333333333333336,
+      "top" : 744.6666666666666,
+      "right" : 220.33333333333334,
+      "bottom" : 724.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/1",
+    "page" : 1,
+    "text" : "Patricia Brown",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 709.3333333333334,
+      "right" : 102.66666666666667,
+      "bottom" : 700.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/2",
+    "page" : 1,
+    "text" : "Account Statement",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 483.6666666666667,
+      "top" : 742.6666666666666,
+      "right" : 559.0,
+      "bottom" : 730.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/3",
+    "page" : 1,
+    "text" : "Statement Dates: September 7, 2020 October 7,2020 Account Type: Checking (USD) Account Number: ++++ 7959 Page of",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 377.3333333333333,
+      "top" : 709.6666666666666,
+      "right" : 564.3333333333334,
+      "bottom" : 672.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/4",
+    "page" : 1,
+    "text" : "402 Munjoy St Portland, ME 04101",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 47.666666666666664,
+      "top" : 701.6666666666666,
+      "right" : 116.0,
+      "bottom" : 682.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/5",
+    "page" : 1,
+    "text" : "Account Activity",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.333333333333336,
+      "top" : 558.0,
+      "right" : 126.0,
+      "bottom" : 543.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/6",
+    "page" : 1,
+    "text" : "Questions about this statement? Call 1-800-555-0199 or visit a local branch. Atlantic Coast Savings is a Member FDIC institution. Equal Housing Lender.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.333333333333336,
+      "top" : 332.0,
+      "right" : 523.3333333333334,
+      "bottom" : 321.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/0",
+    "page" : 1,
+    "text" : "Account Summary",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 208.0,
+      "top" : 133.66666666666666,
+      "right" : 284.6666666666667,
+      "bottom" : 144.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/1",
+    "page" : 1,
+    "text" : "Opening Balance",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 207.66666666666666,
+      "top" : 151.66666666666666,
+      "right" : 275.6666666666667,
+      "bottom" : 163.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/2",
+    "page" : 1,
+    "text" : "$4,594.13",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 518.0,
+      "top" : 152.0,
+      "right" : 558.6666666666666,
+      "bottom" : 162.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/3",
+    "page" : 1,
+    "text" : "2 Deposits and Other Credits",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 209.0,
+      "top" : 169.33333333333334,
+      "right" : 320.3333333333333,
+      "bottom" : 182.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/4",
+    "page" : 1,
+    "text" : "+1,919.20",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 517.3333333333334,
+      "top" : 170.0,
+      "right" : 558.0,
+      "bottom" : 180.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/5",
+    "page" : 1,
+    "text" : "8 Withdrawals and Other Debits",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 208.0,
+      "top" : 188.0,
+      "right" : 330.6666666666667,
+      "bottom" : 198.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/6",
+    "page" : 1,
+    "text" : "4,619.35",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 520.0,
+      "top" : 188.0,
+      "right" : 558.6666666666666,
+      "bottom" : 198.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/7",
+    "page" : 1,
+    "text" : "Ending Balance",
+    "row" : 4,
+    "column" : 0,
+    "box" : {
+      "left" : 207.0,
+      "top" : 204.33333333333334,
+      "right" : 274.0,
+      "bottom" : 217.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/8",
+    "page" : 1,
+    "text" : "$1,893.98",
+    "row" : 4,
+    "column" : 1,
+    "box" : {
+      "left" : 518.0,
+      "top" : 206.0,
+      "right" : 558.0,
+      "bottom" : 216.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/0",
+    "page" : 1,
+    "text" : "Date",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 253.33333333333334,
+      "right" : 67.33333333333333,
+      "bottom" : 262.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/1",
+    "page" : 1,
+    "text" : "Description",
+    "row" : 0,
+    "column" : 1,
+    "box" : {
+      "left" : 160.0,
+      "top" : 253.33333333333334,
+      "right" : 205.33333333333334,
+      "bottom" : 263.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/2",
+    "page" : 1,
+    "text" : "Amount",
+    "row" : 0,
+    "column" : 2,
+    "box" : {
+      "left" : 456.6666666666667,
+      "top" : 253.33333333333334,
+      "right" : 488.6666666666667,
+      "bottom" : 262.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/3",
+    "page" : 1,
+    "text" : "Balance",
+    "row" : 0,
+    "column" : 3,
+    "box" : {
+      "left" : 531.3333333333334,
+      "top" : 253.33333333333334,
+      "right" : 564.0,
+      "bottom" : 262.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/4",
+    "page" : 1,
+    "text" : "Sep 07",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 47.0,
+      "top" : 269.0,
+      "right" : 75.66666666666667,
+      "bottom" : 281.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/5",
+    "page" : 1,
+    "text" : "Beginning Balance",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 159.33333333333334,
+      "top" : 268.6666666666667,
+      "right" : 228.66666666666666,
+      "bottom" : 281.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/6",
+    "page" : 1,
+    "text" : "4,594.13",
+    "row" : 1,
+    "column" : 3,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 270.0,
+      "right" : 564.0,
+      "bottom" : 280.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/7",
+    "page" : 1,
+    "text" : "Sep 08",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 47.0,
+      "top" : 286.3333333333333,
+      "right" : 76.33333333333333,
+      "bottom" : 298.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/8",
+    "page" : 1,
+    "text" : "POS Purchase Grocery Outlet",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 160.0,
+      "top" : 286.6666666666667,
+      "right" : 269.3333333333333,
+      "bottom" : 297.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/9",
+    "page" : 1,
+    "text" : "444.15-",
+    "row" : 2,
+    "column" : 2,
+    "box" : {
+      "left" : 459.3333333333333,
+      "top" : 287.3333333333333,
+      "right" : 488.0,
+      "bottom" : 296.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/10",
+    "page" : 1,
+    "text" : "4,149.98",
+    "row" : 2,
+    "column" : 3,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 286.6666666666667,
+      "right" : 564.0,
+      "bottom" : 296.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/11",
+    "page" : 1,
+    "text" : "09 Sep",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 49.04332593805046,
+      "top" : 302.7096422622332,
+      "right" : 76.0,
+      "bottom" : 315.62369107110015
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/12",
+    "page" : 1,
+    "text" : "Withdrawal",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 159.66666666666666,
+      "top" : 303.3333333333333,
+      "right" : 201.33333333333334,
+      "bottom" : 313.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/13",
+    "page" : 1,
+    "text" : "287.55-",
+    "row" : 3,
+    "column" : 2,
+    "box" : {
+      "left" : 458.6666666666667,
+      "top" : 304.0,
+      "right" : 488.0,
+      "bottom" : 312.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/14",
+    "page" : 1,
+    "text" : "3,862.43",
+    "row" : 3,
+    "column" : 3,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 304.0,
+      "right" : 564.6666666666666,
+      "bottom" : 314.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/15",
+    "page" : 1,
+    "text" : "09 Sep",
+    "row" : 4,
+    "column" : 0,
+    "box" : {
+      "left" : 49.04332593805046,
+      "top" : 320.04297559556653,
+      "right" : 76.0,
+      "bottom" : 332.95702440443347
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/16",
+    "page" : 1,
+    "text" : "857.96-",
+    "row" : 4,
+    "column" : 2,
+    "box" : {
+      "left" : 458.6666666666667,
+      "top" : 321.3333333333333,
+      "right" : 488.0,
+      "bottom" : 330.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/17",
+    "page" : 1,
+    "text" : "3,004.47",
+    "row" : 4,
+    "column" : 3,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 321.3333333333333,
+      "right" : 564.0,
+      "bottom" : 330.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/18",
+    "page" : 1,
+    "text" : "Sep 14",
+    "row" : 5,
+    "column" : 0,
+    "box" : {
+      "left" : 47.0,
+      "top" : 337.0,
+      "right" : 75.66666666666667,
+      "bottom" : 349.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/19",
+    "page" : 1,
+    "text" : "SSA Treas 310 Xxsoc Sec",
+    "row" : 5,
+    "column" : 1,
+    "box" : {
+      "left" : 160.0,
+      "top" : 337.6666666666667,
+      "right" : 256.0,
+      "bottom" : 348.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/20",
+    "page" : 1,
+    "text" : "890.81",
+    "row" : 5,
+    "column" : 2,
+    "box" : {
+      "left" : 462.0,
+      "top" : 338.0,
+      "right" : 487.3333333333333,
+      "bottom" : 347.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/21",
+    "page" : 1,
+    "text" : "3,895.28",
+    "row" : 5,
+    "column" : 3,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 338.0,
+      "right" : 564.6666666666666,
+      "bottom" : 348.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/22",
+    "page" : 1,
+    "text" : "Sep 20",
+    "row" : 6,
+    "column" : 0,
+    "box" : {
+      "left" : 47.0,
+      "top" : 354.3333333333333,
+      "right" : 76.33333333333333,
+      "bottom" : 366.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/23",
+    "page" : 1,
+    "text" : "Withdrawal",
+    "row" : 6,
+    "column" : 1,
+    "box" : {
+      "left" : 160.0,
+      "top" : 355.3333333333333,
+      "right" : 201.33333333333334,
+      "bottom" : 364.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/24",
+    "page" : 1,
+    "text" : "523.50 -",
+    "row" : 6,
+    "column" : 2,
+    "box" : {
+      "left" : 459.3333333333333,
+      "top" : 355.3333333333333,
+      "right" : 488.0,
+      "bottom" : 364.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/25",
+    "page" : 1,
+    "text" : "3,371.78",
+    "row" : 6,
+    "column" : 3,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 355.3333333333333,
+      "right" : 564.0,
+      "bottom" : 364.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/26",
+    "page" : 1,
+    "text" : "22 Sep",
+    "row" : 7,
+    "column" : 0,
+    "box" : {
+      "left" : 49.007342650013925,
+      "top" : 371.05462701837376,
+      "right" : 76.0,
+      "bottom" : 382.6120396482929
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/27",
+    "page" : 1,
+    "text" : "Bill Natural Gas Company Pay",
+    "row" : 7,
+    "column" : 1,
+    "box" : {
+      "left" : 160.0,
+      "top" : 371.05462701837376,
+      "right" : 270.0,
+      "bottom" : 382.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/28",
+    "page" : 1,
+    "text" : "1,005.26 -",
+    "row" : 7,
+    "column" : 2,
+    "box" : {
+      "left" : 453.3333333333333,
+      "top" : 372.0,
+      "right" : 488.0,
+      "bottom" : 381.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/29",
+    "page" : 1,
+    "text" : "2,366.52",
+    "row" : 7,
+    "column" : 3,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 372.0,
+      "right" : 564.0,
+      "bottom" : 381.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/30",
+    "page" : 1,
+    "text" : "24",
+    "row" : 8,
+    "column" : 0,
+    "box" : {
+      "left" : 64.66666666666667,
+      "top" : 389.3333333333333,
+      "right" : 76.0,
+      "bottom" : 398.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/31",
+    "page" : 1,
+    "text" : "ACH Debit Verizon Wireless",
+    "row" : 8,
+    "column" : 1,
+    "box" : {
+      "left" : 160.0,
+      "top" : 388.6666666666667,
+      "right" : 262.0,
+      "bottom" : 398.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/32",
+    "page" : 1,
+    "text" : "403.75-",
+    "row" : 8,
+    "column" : 2,
+    "box" : {
+      "left" : 459.3333333333333,
+      "top" : 389.3333333333333,
+      "right" : 488.0,
+      "bottom" : 398.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/33",
+    "page" : 1,
+    "text" : "1,962.77",
+    "row" : 8,
+    "column" : 3,
+    "box" : {
+      "left" : 531.3333333333334,
+      "top" : 389.3333333333333,
+      "right" : 563.3333333333334,
+      "bottom" : 398.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/34",
+    "page" : 1,
+    "text" : "Sep 26",
+    "row" : 9,
+    "column" : 0,
+    "box" : {
+      "left" : 47.666666666666664,
+      "top" : 405.0,
+      "right" : 76.33333333333333,
+      "bottom" : 417.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/35",
+    "page" : 1,
+    "text" : "Transfer to Savings",
+    "row" : 9,
+    "column" : 1,
+    "box" : {
+      "left" : 159.33333333333334,
+      "top" : 405.3333333333333,
+      "right" : 232.0,
+      "bottom" : 417.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/36",
+    "page" : 1,
+    "text" : "545.33 -",
+    "row" : 9,
+    "column" : 2,
+    "box" : {
+      "left" : 459.3333333333333,
+      "top" : 406.0,
+      "right" : 488.0,
+      "bottom" : 415.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/37",
+    "page" : 1,
+    "text" : "1,417.44",
+    "row" : 9,
+    "column" : 3,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 406.0,
+      "right" : 564.0,
+      "bottom" : 415.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/38",
+    "page" : 1,
+    "text" : "Sep 29",
+    "row" : 10,
+    "column" : 0,
+    "box" : {
+      "left" : 47.0,
+      "top" : 422.3333333333333,
+      "right" : 76.33333333333333,
+      "bottom" : 434.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/39",
+    "page" : 1,
+    "text" : "ACH Debit Verizon Wireless",
+    "row" : 10,
+    "column" : 1,
+    "box" : {
+      "left" : 160.0,
+      "top" : 423.3333333333333,
+      "right" : 262.0,
+      "bottom" : 432.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/40",
+    "page" : 1,
+    "text" : "551.85-",
+    "row" : 10,
+    "column" : 2,
+    "box" : {
+      "left" : 459.3333333333333,
+      "top" : 423.3333333333333,
+      "right" : 488.0,
+      "bottom" : 432.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/41",
+    "page" : 1,
+    "text" : "865.59",
+    "row" : 10,
+    "column" : 3,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 423.3333333333333,
+      "right" : 564.6666666666666,
+      "bottom" : 432.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/42",
+    "page" : 1,
+    "text" : "Oct 03",
+    "row" : 11,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 440.0,
+      "right" : 74.66666666666667,
+      "bottom" : 449.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/43",
+    "page" : 1,
+    "text" : "ACH Credit US Treasury",
+    "row" : 11,
+    "column" : 1,
+    "box" : {
+      "left" : 160.0,
+      "top" : 439.6666666666667,
+      "right" : 249.33333333333334,
+      "bottom" : 450.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/44",
+    "page" : 1,
+    "text" : "1,028.39",
+    "row" : 11,
+    "column" : 2,
+    "box" : {
+      "left" : 456.0,
+      "top" : 440.0,
+      "right" : 488.6666666666667,
+      "bottom" : 450.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/45",
+    "page" : 1,
+    "text" : "1,893.98",
+    "row" : 11,
+    "column" : 3,
+    "box" : {
+      "left" : 531.3333333333334,
+      "top" : 440.0,
+      "right" : 564.0,
+      "bottom" : 450.0
+    },
+    "confidence" : null
+  } ],
+  "imageClassifications" : [ ],
+  "ocrPages" : [ {
+    "page" : 1,
+    "width" : 612.0,
+    "height" : 792.0,
+    "rawTsv" : "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t1699\t2200\t-1\t\n2\t1\t1\t0\t0\t0\t155\t140\t1391\t40\t-1\t\n3\t1\t1\t1\t0\t0\t155\t140\t1391\t40\t-1\t\n4\t1\t1\t1\t1\t0\t155\t140\t1391\t40\t-1\t\n5\t1\t1\t1\t1\t1\t155\t141\t150\t31\t96.360817\tAtlantic\n5\t1\t1\t1\t1\t2\t319\t140\t113\t32\t96.270439\tCoast\n5\t1\t1\t1\t1\t3\t446\t140\t157\t40\t96.136002\tSavings\n5\t1\t1\t1\t1\t4\t1348\t144\t84\t18\t87.904877\tAccount\n5\t1\t1\t1\t1\t5\t1440\t144\t106\t18\t96.591301\tStatement\n2\t1\t2\t0\t0\t0\t116\t103\t1468\t102\t-1\t\n3\t1\t2\t1\t0\t0\t116\t103\t1468\t102\t-1\t\n4\t1\t2\t1\t1\t0\t116\t103\t1468\t102\t-1\t\n5\t1\t2\t1\t1\t1\t116\t103\t1468\t102\t95.000000\t \n2\t1\t3\t0\t0\t0\t137\t234\t1426\t96\t-1\t\n3\t1\t3\t1\t0\t0\t137\t234\t1426\t69\t-1\t\n4\t1\t3\t1\t1\t0\t138\t234\t1424\t21\t-1\t\n5\t1\t3\t1\t1\t1\t138\t235\t73\t16\t95.840965\tPatricia\n5\t1\t3\t1\t1\t2\t219\t235\t62\t16\t96.698700\tBrown\n5\t1\t3\t1\t1\t3\t1052\t234\t94\t17\t96.419189\tStatement\n5\t1\t3\t1\t1\t4\t1154\t235\t57\t16\t96.487976\tDates:\n5\t1\t3\t1\t1\t5\t1219\t234\t101\t21\t96.526505\tSeptember\n5\t1\t3\t1\t1\t6\t1327\t235\t15\t18\t96.005623\t7,\n5\t1\t3\t1\t1\t7\t1350\t235\t44\t16\t91.934586\t2020\n5\t1\t3\t1\t1\t8\t1402\t243\t5\t2\t91.934586\t-\n5\t1\t3\t1\t1\t9\t1415\t234\t73\t17\t96.839211\tOctober\n5\t1\t3\t1\t1\t10\t1495\t235\t15\t18\t96.489014\t7,\n5\t1\t3\t1\t1\t11\t1518\t235\t44\t16\t96.733299\t2020\n4\t1\t3\t1\t2\t0\t137\t259\t1425\t21\t-1\t\n5\t1\t3\t1\t2\t1\t137\t260\t34\t16\t93.217133\t402\n5\t1\t3\t1\t2\t2\t179\t260\t65\t20\t92.048721\tMunjoy\n5\t1\t3\t1\t2\t3\t251\t259\t18\t17\t96.672348\tSt\n5\t1\t3\t1\t2\t4\t1274\t260\t75\t16\t96.919434\tAccount\n5\t1\t3\t1\t2\t5\t1355\t260\t51\t20\t96.593605\tType:\n5\t1\t3\t1\t2\t6\t1414\t259\t84\t21\t96.542374\tChecking\n5\t1\t3\t1\t2\t7\t1507\t259\t55\t20\t96.093155\t(USD)\n4\t1\t3\t1\t3\t0\t138\t285\t1425\t18\t-1\t\n5\t1\t3\t1\t3\t1\t138\t285\t80\t18\t96.843109\tPortland,\n5\t1\t3\t1\t3\t2\t227\t285\t29\t15\t96.421761\tME\n5\t1\t3\t1\t3\t3\t264\t285\t53\t16\t96.663658\t04101\n5\t1\t3\t1\t3\t4\t1236\t285\t75\t16\t96.512810\tAccount\n5\t1\t3\t1\t3\t5\t1318\t285\t77\t16\t92.466759\tNumber:\n5\t1\t3\t1\t3\t6\t1403\t285\t31\t6\t92.466759\t****\n5\t1\t3\t1\t3\t7\t1441\t285\t31\t6\t92.146812\t****\n5\t1\t3\t1\t3\t8\t1480\t285\t30\t6\t91.391815\t****\n5\t1\t3\t1\t3\t9\t1518\t285\t45\t16\t96.552086\t7959\n3\t1\t3\t2\t0\t0\t1458\t310\t101\t20\t-1\t\n4\t1\t3\t2\t1\t0\t1458\t310\t101\t20\t-1\t\n5\t1\t3\t2\t1\t1\t1458\t310\t47\t20\t96.347031\tPage\n5\t1\t3\t2\t1\t2\t1513\t310\t6\t15\t87.404831\t1\n5\t1\t3\t2\t1\t3\t1529\t310\t17\t16\t80.967354\tof\n5\t1\t3\t2\t1\t4\t1554\t310\t5\t15\t80.967354\t1\n2\t1\t4\t0\t0\t0\t581\t377\t207\t22\t-1\t\n3\t1\t4\t1\t0\t0\t581\t377\t207\t22\t-1\t\n4\t1\t4\t1\t1\t0\t581\t377\t207\t22\t-1\t\n5\t1\t4\t1\t1\t1\t581\t377\t93\t18\t96.574799\tAccount\n5\t1\t4\t1\t1\t2\t682\t377\t106\t22\t96.767029\tSummary\n2\t1\t5\t0\t0\t0\t563\t560\t1001\t4\t-1\t\n3\t1\t5\t1\t0\t0\t563\t560\t1001\t4\t-1\t\n4\t1\t5\t1\t1\t0\t563\t560\t1001\t4\t-1\t\n5\t1\t5\t1\t1\t1\t563\t560\t1001\t4\t95.000000\t \n2\t1\t6\t0\t0\t0\t119\t739\t1462\t6\t-1\t\n3\t1\t6\t1\t0\t0\t119\t739\t1462\t6\t-1\t\n4\t1\t6\t1\t1\t0\t119\t739\t1462\t6\t-1\t\n5\t1\t6\t1\t1\t1\t119\t739\t1462\t6\t95.000000\t \n2\t1\t7\t0\t0\t0\t137\t426\t1426\t822\t-1\t\n3\t1\t7\t1\t0\t0\t137\t426\t1426\t822\t-1\t\n4\t1\t7\t1\t1\t0\t581\t426\t965\t23\t-1\t\n5\t1\t7\t1\t1\t1\t581\t426\t87\t23\t96.872231\tOpening\n5\t1\t7\t1\t1\t2\t677\t427\t83\t18\t96.496880\tBalance\n5\t1\t7\t1\t1\t3\t1443\t426\t103\t22\t89.928474\t$4,594.13\n4\t1\t7\t1\t2\t0\t581\t476\t965\t23\t-1\t\n5\t1\t7\t1\t2\t1\t581\t477\t11\t17\t96.929062\t2\n5\t1\t7\t1\t2\t2\t602\t477\t89\t22\t96.701691\tDeposits\n5\t1\t7\t1\t2\t3\t699\t477\t37\t18\t96.942474\tand\n5\t1\t7\t1\t2\t4\t745\t476\t58\t19\t96.251541\tOther\n5\t1\t7\t1\t2\t5\t811\t476\t73\t19\t96.558998\tCredits\n5\t1\t7\t1\t2\t6\t1442\t477\t104\t21\t90.692451\t+1,919.20\n4\t1\t7\t1\t3\t0\t581\t526\t965\t22\t-1\t\n5\t1\t7\t1\t3\t1\t581\t527\t11\t18\t95.268883\t8\n5\t1\t7\t1\t3\t2\t600\t527\t127\t18\t95.268883\tWithdrawals\n5\t1\t7\t1\t3\t3\t736\t527\t37\t18\t97.010979\tand\n5\t1\t7\t1\t3\t4\t781\t526\t59\t19\t96.997978\tOther\n5\t1\t7\t1\t3\t5\t848\t527\t64\t18\t96.988426\tDebits\n5\t1\t7\t1\t3\t6\t1448\t527\t98\t21\t88.966682\t-4,619.35\n4\t1\t7\t1\t4\t0\t582\t576\t964\t23\t-1\t\n5\t1\t7\t1\t4\t1\t582\t577\t76\t22\t96.872910\tEnding\n5\t1\t7\t1\t4\t2\t668\t577\t89\t18\t96.506493\tBalance\n5\t1\t7\t1\t4\t3\t1442\t576\t104\t22\t96.285690\t$1,893.98\n4\t1\t7\t1\t5\t0\t137\t660\t207\t25\t-1\t\n5\t1\t7\t1\t5\t1\t137\t660\t105\t20\t96.546875\tAccount\n5\t1\t7\t1\t5\t2\t250\t660\t94\t25\t96.134422\tActivity\n4\t1\t7\t1\t6\t0\t138\t704\t1425\t29\t-1\t\n5\t1\t7\t1\t6\t1\t138\t708\t46\t17\t96.722015\tDate\n5\t1\t7\t1\t6\t2\t308\t707\t65\t18\t91.695290\tCheck\n5\t1\t7\t1\t6\t3\t381\t708\t33\t17\t89.384369\tNo.\n5\t1\t7\t1\t6\t4\t448\t708\t120\t21\t88.334579\tDescription\n5\t1\t7\t1\t6\t5\t1270\t704\t83\t29\t96.589256\tAmount\n5\t1\t7\t1\t6\t6\t1480\t708\t83\t17\t96.392212\tBalance\n4\t1\t7\t1\t7\t0\t138\t754\t1424\t22\t-1\t\n5\t1\t7\t1\t7\t1\t138\t754\t38\t22\t96.562164\tSep\n5\t1\t7\t1\t7\t2\t183\t755\t23\t17\t96.025002\t07\n5\t1\t7\t1\t7\t3\t448\t755\t96\t21\t96.212494\tBeginning\n5\t1\t7\t1\t7\t4\t553\t755\t78\t17\t96.907669\tBalance\n5\t1\t7\t1\t7\t5\t1477\t755\t85\t19\t95.370514\t4,594.13\n4\t1\t7\t1\t8\t0\t138\t801\t1425\t22\t-1\t\n5\t1\t7\t1\t8\t1\t138\t801\t38\t22\t96.833008\tSep\n5\t1\t7\t1\t8\t2\t183\t802\t23\t17\t96.571960\t08\n5\t1\t7\t1\t8\t3\t449\t801\t44\t18\t95.858131\tPOS\n5\t1\t7\t1\t8\t4\t502\t802\t91\t17\t96.323944\tPurchase\n5\t1\t7\t1\t8\t5\t601\t801\t77\t22\t96.517372\tGrocery\n5\t1\t7\t1\t8\t6\t686\t801\t58\t18\t93.549065\tOutlet\n5\t1\t7\t1\t8\t7\t1278\t802\t74\t17\t72.544403\t444.15-\n5\t1\t7\t1\t8\t8\t1477\t802\t86\t19\t96.546745\t4,149.98\n4\t1\t7\t1\t9\t0\t138\t845\t1424\t30\t-1\t\n5\t1\t7\t1\t9\t1\t138\t848\t38\t22\t94.998245\tSep\n5\t1\t7\t1\t9\t2\t183\t849\t23\t17\t94.998245\t09\n5\t1\t7\t1\t9\t3\t447\t845\t108\t30\t96.116692\tWithdrawal\n5\t1\t7\t1\t9\t4\t1279\t849\t73\t17\t92.696510\t287.55-\n5\t1\t7\t1\t9\t5\t1477\t849\t85\t19\t95.064529\t3,862.43\n4\t1\t7\t1\t10\t0\t138\t896\t1425\t22\t-1\t\n5\t1\t7\t1\t10\t1\t138\t896\t38\t22\t94.920288\tSep\n5\t1\t7\t1\t10\t2\t183\t897\t23\t17\t94.920288\t09\n5\t1\t7\t1\t10\t3\t308\t897\t47\t17\t96.949661\t6092\n5\t1\t7\t1\t10\t4\t1279\t897\t73\t17\t91.094742\t857.96-\n5\t1\t7\t1\t10\t5\t1477\t897\t86\t19\t94.645035\t3,004.47\n4\t1\t7\t1\t11\t0\t138\t943\t1425\t22\t-1\t\n5\t1\t7\t1\t11\t1\t138\t943\t38\t22\t95.632721\tSep\n5\t1\t7\t1\t11\t2\t185\t944\t21\t16\t95.632721\t14\n5\t1\t7\t1\t11\t3\t448\t943\t43\t18\t94.747879\tSSA\n5\t1\t7\t1\t11\t4\t498\t944\t55\t17\t94.747879\tTreas\n5\t1\t7\t1\t11\t5\t561\t944\t35\t17\t93.186256\t310\n5\t1\t7\t1\t11\t6\t604\t944\t60\t17\t91.998154\tXxsoc\n5\t1\t7\t1\t11\t7\t671\t943\t37\t18\t95.827843\tSec\n5\t1\t7\t1\t11\t8\t1286\t944\t63\t17\t96.222687\t890.81\n5\t1\t7\t1\t11\t9\t1477\t944\t86\t19\t95.816261\t3,895.28\n4\t1\t7\t1\t12\t0\t138\t987\t1425\t30\t-1\t\n5\t1\t7\t1\t12\t1\t138\t990\t38\t22\t95.527985\tSep\n5\t1\t7\t1\t12\t2\t183\t991\t23\t17\t95.527985\t20\n5\t1\t7\t1\t12\t3\t447\t987\t108\t30\t96.333176\tWithdrawal\n5\t1\t7\t1\t12\t4\t1279\t991\t73\t17\t92.792015\t523.50-\n5\t1\t7\t1\t12\t5\t1477\t991\t86\t19\t95.602104\t3,371.78\n4\t1\t7\t1\t13\t0\t138\t1037\t1424\t22\t-1\t\n5\t1\t7\t1\t13\t1\t138\t1037\t38\t22\t96.759773\tSep\n5\t1\t7\t1\t13\t2\t183\t1038\t23\t16\t96.275887\t22\n5\t1\t7\t1\t13\t3\t448\t1038\t27\t16\t96.192261\tBill\n5\t1\t7\t1\t13\t4\t484\t1038\t36\t21\t96.950699\tPay\n5\t1\t7\t1\t13\t5\t529\t1038\t68\t17\t96.537033\tNatural\n5\t1\t7\t1\t13\t6\t606\t1037\t39\t18\t96.917183\tGas\n5\t1\t7\t1\t13\t7\t653\t1037\t93\t22\t96.190407\tCompany\n5\t1\t7\t1\t13\t8\t1262\t1038\t90\t19\t90.752998\t1,005.26-\n5\t1\t7\t1\t13\t9\t1477\t1038\t85\t19\t95.604416\t2,366.52\n4\t1\t7\t1\t14\t0\t138\t1085\t1425\t22\t-1\t\n5\t1\t7\t1\t14\t1\t138\t1085\t38\t22\t95.612907\tSep\n5\t1\t7\t1\t14\t2\t183\t1086\t23\t16\t95.612907\t24\n5\t1\t7\t1\t14\t3\t447\t1085\t45\t18\t97.004234\tACH\n5\t1\t7\t1\t14\t4\t502\t1086\t49\t17\t95.318977\tDebit\n5\t1\t7\t1\t14\t5\t558\t1086\t74\t17\t96.900696\tVerizon\n5\t1\t7\t1\t14\t6\t640\t1086\t84\t17\t88.517471\tWireless\n5\t1\t7\t1\t14\t7\t1278\t1086\t74\t17\t92.690224\t403.75-\n5\t1\t7\t1\t14\t8\t1479\t1086\t84\t19\t96.215660\t1,962.77\n4\t1\t7\t1\t15\t0\t138\t1132\t1425\t22\t-1\t\n5\t1\t7\t1\t15\t1\t138\t1132\t38\t22\t96.639542\tSep\n5\t1\t7\t1\t15\t2\t183\t1133\t23\t17\t96.537407\t26\n5\t1\t7\t1\t15\t3\t447\t1133\t82\t17\t95.883385\tTransfer\n5\t1\t7\t1\t15\t4\t536\t1134\t17\t16\t96.504753\tto\n5\t1\t7\t1\t15\t5\t561\t1132\t78\t22\t91.501320\tSavings\n5\t1\t7\t1\t15\t6\t1279\t1133\t73\t17\t92.671371\t545.33-\n5\t1\t7\t1\t15\t7\t1479\t1133\t84\t19\t95.960098\t1,417.44\n4\t1\t7\t1\t16\t0\t138\t1179\t1424\t22\t-1\t\n5\t1\t7\t1\t16\t1\t138\t1179\t38\t22\t96.748314\tSep\n5\t1\t7\t1\t16\t2\t183\t1180\t23\t17\t96.358841\t29\n5\t1\t7\t1\t16\t3\t447\t1179\t45\t18\t97.004234\tACH\n5\t1\t7\t1\t16\t4\t502\t1180\t49\t17\t95.318977\tDebit\n5\t1\t7\t1\t16\t5\t558\t1180\t74\t17\t96.900696\tVerizon\n5\t1\t7\t1\t16\t6\t640\t1180\t84\t17\t88.517471\tWireless\n5\t1\t7\t1\t16\t7\t1279\t1180\t73\t17\t91.424698\t551.85-\n5\t1\t7\t1\t16\t8\t1496\t1180\t66\t17\t96.867798\t865.59\n4\t1\t7\t1\t17\t0\t137\t1226\t1426\t22\t-1\t\n5\t1\t7\t1\t17\t1\t137\t1226\t34\t18\t96.700195\tOct\n5\t1\t7\t1\t17\t2\t178\t1227\t23\t17\t96.700195\t03\n5\t1\t7\t1\t17\t3\t447\t1226\t45\t18\t96.893738\tACH\n5\t1\t7\t1\t17\t4\t501\t1226\t58\t18\t96.196136\tCredit\n5\t1\t7\t1\t17\t5\t567\t1226\t28\t18\t96.624428\tUS\n5\t1\t7\t1\t17\t6\t603\t1227\t86\t21\t96.844704\tTreasury\n5\t1\t7\t1\t17\t7\t1269\t1227\t83\t19\t96.795029\t1,028.39\n5\t1\t7\t1\t17\t8\t1479\t1227\t84\t19\t96.720924\t1,893.98\n2\t1\t8\t0\t0\t0\t139\t1286\t1310\t18\t-1\t\n3\t1\t8\t1\t0\t0\t139\t1286\t1310\t18\t-1\t\n4\t1\t8\t1\t1\t0\t139\t1286\t1310\t18\t-1\t\n5\t1\t8\t1\t1\t1\t139\t1286\t85\t15\t96.331749\tQuestions\n5\t1\t8\t1\t1\t2\t231\t1286\t49\t14\t96.876472\tabout\n5\t1\t8\t1\t1\t3\t286\t1286\t28\t14\t96.947701\tthis\n5\t1\t8\t1\t1\t4\t321\t1286\t96\t14\t96.650032\tstatement?\n5\t1\t8\t1\t1\t5\t423\t1286\t33\t14\t96.368805\tCall\n5\t1\t8\t1\t1\t6\t464\t1286\t135\t14\t96.343765\t1-800-555-0199\n5\t1\t8\t1\t1\t7\t605\t1290\t18\t10\t96.819199\tor\n5\t1\t8\t1\t1\t8\t629\t1286\t32\t14\t95.836456\tvisit\n5\t1\t8\t1\t1\t9\t667\t1290\t9\t10\t95.836456\ta\n5\t1\t8\t1\t1\t10\t683\t1286\t40\t14\t96.725616\tlocal\n5\t1\t8\t1\t1\t11\t728\t1286\t62\t14\t96.742424\tbranch.\n5\t1\t8\t1\t1\t12\t798\t1286\t64\t14\t96.184959\tAtlantic\n5\t1\t8\t1\t1\t13\t869\t1286\t49\t14\t96.593941\tCoast\n5\t1\t8\t1\t1\t14\t924\t1286\t68\t18\t96.929031\tSavings\n5\t1\t8\t1\t1\t15\t999\t1286\t12\t14\t96.672203\tis\n5\t1\t8\t1\t1\t16\t1023\t1290\t4\t10\t96.672203\ta\n5\t1\t8\t1\t1\t17\t1034\t1286\t72\t14\t96.587990\tMember\n5\t1\t8\t1\t1\t18\t1111\t1286\t44\t14\t96.428505\tFDIC\n5\t1\t8\t1\t1\t19\t1162\t1286\t84\t14\t96.366547\tinstitution.\n5\t1\t8\t1\t1\t20\t1255\t1286\t49\t18\t96.942184\tEqual\n5\t1\t8\t1\t1\t21\t1310\t1286\t70\t18\t96.982948\tHousing\n5\t1\t8\t1\t1\t22\t1387\t1286\t62\t14\t96.181671\tLender.\n",
+    "elements" : [ {
+      "id" : "#/local_ocr/1/0",
+      "page" : 1,
+      "text" : "Atlantic Coast Savings Account Statement",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 55.83284284873455,
+        "top" : 50.4,
+        "right" : 556.8875809299587,
+        "bottom" : 64.8
+      },
+      "confidence" : 87.904877
+    }, {
+      "id" : "#/local_ocr/1/1",
+      "page" : 1,
+      "text" : "Patricia Brown Statement Dates: September 7, 2020 - October 7, 2020",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 84.24,
+        "right" : 562.6509711595056,
+        "bottom" : 91.8
+      },
+      "confidence" : 91.934586
+    }, {
+      "id" : "#/local_ocr/1/2",
+      "page" : 1,
+      "text" : "402 Munjoy St Account Type: Checking (USD)",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 93.24,
+        "right" : 562.6509711595056,
+        "bottom" : 100.8
+      },
+      "confidence" : 92.048721
+    }, {
+      "id" : "#/local_ocr/1/3",
+      "page" : 1,
+      "text" : "Portland, ME 04101 Account Number: **** **** **** 7959",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 102.6,
+        "right" : 563.0111830488522,
+        "bottom" : 109.08
+      },
+      "confidence" : 91.391815
+    }, {
+      "id" : "#/local_ocr/1/4",
+      "page" : 1,
+      "text" : "Page 1 of 1",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 525.1889346674515,
+        "top" : 111.6,
+        "right" : 561.5703354914656,
+        "bottom" : 118.8
+      },
+      "confidence" : 80.967354
+    }, {
+      "id" : "#/local_ocr/1/5",
+      "page" : 1,
+      "text" : "Account Summary",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 209.28310771041788,
+        "top" : 135.72,
+        "right" : 283.84696880517953,
+        "bottom" : 143.64
+      },
+      "confidence" : 96.574799
+    }, {
+      "id" : "#/local_ocr/1/6",
+      "page" : 1,
+      "text" : "Opening Balance $4,594.13",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 209.28310771041788,
+        "top" : 153.36,
+        "right" : 556.8875809299587,
+        "bottom" : 161.64
+      },
+      "confidence" : 89.928474
+    }, {
+      "id" : "#/local_ocr/1/7",
+      "page" : 1,
+      "text" : "2 Deposits and Other Credits +1,919.20",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 209.28310771041788,
+        "top" : 171.36,
+        "right" : 556.8875809299587,
+        "bottom" : 179.64
+      },
+      "confidence" : 90.692451
+    }, {
+      "id" : "#/local_ocr/1/8",
+      "page" : 1,
+      "text" : "8 Withdrawals and Other Debits -4,619.35",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 209.28310771041788,
+        "top" : 189.36,
+        "right" : 556.8875809299587,
+        "bottom" : 197.28
+      },
+      "confidence" : 88.966682
+    }, {
+      "id" : "#/local_ocr/1/9",
+      "page" : 1,
+      "text" : "Ending Balance $1,893.98",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 209.64331959976457,
+        "top" : 207.36,
+        "right" : 556.8875809299587,
+        "bottom" : 215.64
+      },
+      "confidence" : 96.28569
+    }, {
+      "id" : "#/local_ocr/1/10",
+      "page" : 1,
+      "text" : "Account Activity",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 237.6,
+        "right" : 123.91288993525603,
+        "bottom" : 246.6
+      },
+      "confidence" : 96.134422
+    }, {
+      "id" : "#/local_ocr/1/11",
+      "page" : 1,
+      "text" : "Date Check No. Description Amount Balance",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 253.44,
+        "right" : 563.0111830488522,
+        "bottom" : 263.88
+      },
+      "confidence" : 88.334579
+    }, {
+      "id" : "#/local_ocr/1/12",
+      "page" : 1,
+      "text" : "Sep 07 Beginning Balance 4,594.13",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 271.44,
+        "right" : 562.6509711595056,
+        "bottom" : 279.36
+      },
+      "confidence" : 95.370514
+    }, {
+      "id" : "#/local_ocr/1/13",
+      "page" : 1,
+      "text" : "Sep 08 POS Purchase Grocery Outlet 444.15- 4,149.98",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 288.36,
+        "right" : 563.0111830488522,
+        "bottom" : 296.28
+      },
+      "confidence" : 72.544403
+    }, {
+      "id" : "#/local_ocr/1/14",
+      "page" : 1,
+      "text" : "Sep 09 Withdrawal 287.55- 3,862.43",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 304.2,
+        "right" : 562.6509711595056,
+        "bottom" : 315.0
+      },
+      "confidence" : 92.69651
+    }, {
+      "id" : "#/local_ocr/1/15",
+      "page" : 1,
+      "text" : "Sep 09 6092 857.96- 3,004.47",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 322.56,
+        "right" : 563.0111830488522,
+        "bottom" : 330.48
+      },
+      "confidence" : 91.094742
+    }, {
+      "id" : "#/local_ocr/1/16",
+      "page" : 1,
+      "text" : "Sep 14 SSA Treas 310 Xxsoc Sec 890.81 3,895.28",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 339.48,
+        "right" : 563.0111830488522,
+        "bottom" : 347.4
+      },
+      "confidence" : 95.816261
+    }, {
+      "id" : "#/local_ocr/1/17",
+      "page" : 1,
+      "text" : "Sep 20 Withdrawal 523.50- 3,371.78",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 355.32,
+        "right" : 563.0111830488522,
+        "bottom" : 366.12
+      },
+      "confidence" : 92.792015
+    }, {
+      "id" : "#/local_ocr/1/18",
+      "page" : 1,
+      "text" : "Sep 22 Bill Pay Natural Gas Company 1,005.26- 2,366.52",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 373.32,
+        "right" : 562.6509711595056,
+        "bottom" : 381.24
+      },
+      "confidence" : 90.752998
+    }, {
+      "id" : "#/local_ocr/1/19",
+      "page" : 1,
+      "text" : "Sep 24 ACH Debit Verizon Wireless 403.75- 1,962.77",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 390.6,
+        "right" : 563.0111830488522,
+        "bottom" : 398.52
+      },
+      "confidence" : 92.690224
+    }, {
+      "id" : "#/local_ocr/1/20",
+      "page" : 1,
+      "text" : "Sep 26 Transfer to Savings 545.33- 1,417.44",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 407.52,
+        "right" : 563.0111830488522,
+        "bottom" : 415.44
+      },
+      "confidence" : 92.671371
+    }, {
+      "id" : "#/local_ocr/1/21",
+      "page" : 1,
+      "text" : "Sep 29 ACH Debit Verizon Wireless 551.85- 865.59",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 424.44,
+        "right" : 562.6509711595056,
+        "bottom" : 432.36
+      },
+      "confidence" : 91.424698
+    }, {
+      "id" : "#/local_ocr/1/22",
+      "page" : 1,
+      "text" : "Oct 03 ACH Credit US Treasury 1,028.39 1,893.98",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 441.36,
+        "right" : 563.0111830488522,
+        "bottom" : 449.28
+      },
+      "confidence" : 96.720924
+    }, {
+      "id" : "#/local_ocr/1/23",
+      "page" : 1,
+      "text" : "Questions about this statement? Call 1-800-555-0199 or visit a local branch. Atlantic Coast Savings is a Member FDIC institution. Equal Housing Lender.",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 50.06945261918776,
+        "top" : 462.96,
+        "right" : 521.9470276633314,
+        "bottom" : 469.44
+      },
+      "confidence" : 95.836456
+    } ],
+    "outcome" : "READ",
+    "clockwiseRotation" : 0,
+    "originalPageBoxes" : { },
+    "words" : [ {
+      "text" : "Atlantic",
+      "confidence" : 96.360817,
+      "box" : {
+        "left" : 55.83284284873455,
+        "top" : 50.76,
+        "right" : 109.86462625073572,
+        "bottom" : 61.92
+      }
+    }, {
+      "text" : "Coast",
+      "confidence" : 96.270439,
+      "box" : {
+        "left" : 114.90759270158917,
+        "top" : 50.4,
+        "right" : 155.6115361977634,
+        "bottom" : 61.92
+      }
+    }, {
+      "text" : "Savings",
+      "confidence" : 96.136002,
+      "box" : {
+        "left" : 160.65450264861684,
+        "top" : 50.4,
+        "right" : 217.20776927604473,
+        "bottom" : 64.8
+      }
+    }, {
+      "text" : "Account",
+      "confidence" : 87.904877,
+      "box" : {
+        "left" : 485.56562683931725,
+        "top" : 51.84,
+        "right" : 515.8234255444379,
+        "bottom" : 58.32
+      }
+    }, {
+      "text" : "Statement",
+      "confidence" : 96.591301,
+      "box" : {
+        "left" : 518.7051206592113,
+        "top" : 51.84,
+        "right" : 556.8875809299587,
+        "bottom" : 58.32
+      }
+    }, {
+      "text" : "Patricia",
+      "confidence" : 95.840965,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 84.6,
+        "right" : 76.00470865214832,
+        "bottom" : 90.36
+      }
+    }, {
+      "text" : "Brown",
+      "confidence" : 96.6987,
+      "box" : {
+        "left" : 78.88640376692172,
+        "top" : 84.6,
+        "right" : 101.21954090641555,
+        "bottom" : 90.36
+      }
+    }, {
+      "text" : "Statement",
+      "confidence" : 96.419189,
+      "box" : {
+        "left" : 378.9429075927016,
+        "top" : 84.24,
+        "right" : 412.802825191289,
+        "bottom" : 90.36
+      }
+    }, {
+      "text" : "Dates:",
+      "confidence" : 96.487976,
+      "box" : {
+        "left" : 415.6845203060624,
+        "top" : 84.6,
+        "right" : 436.21659799882286,
+        "bottom" : 90.36
+      }
+    }, {
+      "text" : "September",
+      "confidence" : 96.526505,
+      "box" : {
+        "left" : 439.09829311359624,
+        "top" : 84.24,
+        "right" : 475.47969393761036,
+        "bottom" : 91.8
+      }
+    }, {
+      "text" : "7,",
+      "confidence" : 96.005623,
+      "box" : {
+        "left" : 478.0011771630371,
+        "top" : 84.6,
+        "right" : 483.4043555032372,
+        "bottom" : 91.08
+      }
+    }, {
+      "text" : "2020",
+      "confidence" : 91.934586,
+      "box" : {
+        "left" : 486.2860506180106,
+        "top" : 84.6,
+        "right" : 502.13537374926426,
+        "bottom" : 90.36
+      }
+    }, {
+      "text" : "-",
+      "confidence" : 91.934586,
+      "box" : {
+        "left" : 505.0170688640377,
+        "top" : 87.48,
+        "right" : 506.81812831077104,
+        "bottom" : 88.2
+      }
+    }, {
+      "text" : "October",
+      "confidence" : 96.839211,
+      "box" : {
+        "left" : 509.6998234255444,
+        "top" : 84.24,
+        "right" : 535.9952913478517,
+        "bottom" : 90.36
+      }
+    }, {
+      "text" : "7,",
+      "confidence" : 96.489014,
+      "box" : {
+        "left" : 538.5167745732784,
+        "top" : 84.6,
+        "right" : 543.9199529134785,
+        "bottom" : 91.08
+      }
+    }, {
+      "text" : "2020",
+      "confidence" : 96.733299,
+      "box" : {
+        "left" : 546.8016480282519,
+        "top" : 84.6,
+        "right" : 562.6509711595056,
+        "bottom" : 90.36
+      }
+    }, {
+      "text" : "402",
+      "confidence" : 93.217133,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 93.6,
+        "right" : 61.596233078281344,
+        "bottom" : 99.36
+      }
+    }, {
+      "text" : "Munjoy",
+      "confidence" : 92.048721,
+      "box" : {
+        "left" : 64.47792819305474,
+        "top" : 93.6,
+        "right" : 87.89170100058858,
+        "bottom" : 100.8
+      }
+    }, {
+      "text" : "St",
+      "confidence" : 96.672348,
+      "box" : {
+        "left" : 90.4131842260153,
+        "top" : 93.24,
+        "right" : 96.89699823425545,
+        "bottom" : 99.36
+      }
+    }, {
+      "text" : "Account",
+      "confidence" : 96.919434,
+      "box" : {
+        "left" : 458.90994702766335,
+        "top" : 93.6,
+        "right" : 485.9258387286639,
+        "bottom" : 99.36
+      }
+    }, {
+      "text" : "Type:",
+      "confidence" : 96.593605,
+      "box" : {
+        "left" : 488.08711006474397,
+        "top" : 93.6,
+        "right" : 506.4579164214244,
+        "bottom" : 100.8
+      }
+    }, {
+      "text" : "Checking",
+      "confidence" : 96.542374,
+      "box" : {
+        "left" : 509.33961153619776,
+        "top" : 93.24,
+        "right" : 539.5974102413185,
+        "bottom" : 100.8
+      }
+    }, {
+      "text" : "(USD)",
+      "confidence" : 96.093155,
+      "box" : {
+        "left" : 542.8393172454385,
+        "top" : 93.24,
+        "right" : 562.6509711595056,
+        "bottom" : 100.44
+      }
+    }, {
+      "text" : "Portland,",
+      "confidence" : 96.843109,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 102.6,
+        "right" : 78.52619187757504,
+        "bottom" : 109.08
+      }
+    }, {
+      "text" : "ME",
+      "confidence" : 96.421761,
+      "box" : {
+        "left" : 81.76809888169511,
+        "top" : 102.6,
+        "right" : 92.21424367274868,
+        "bottom" : 108.0
+      }
+    }, {
+      "text" : "04101",
+      "confidence" : 96.663658,
+      "box" : {
+        "left" : 95.09593878752207,
+        "top" : 102.6,
+        "right" : 114.18716892289582,
+        "bottom" : 108.36
+      }
+    }, {
+      "text" : "Account",
+      "confidence" : 96.51281,
+      "box" : {
+        "left" : 445.2218952324897,
+        "top" : 102.6,
+        "right" : 472.23778693349027,
+        "bottom" : 108.36
+      }
+    }, {
+      "text" : "Number:",
+      "confidence" : 92.466759,
+      "box" : {
+        "left" : 474.759270158917,
+        "top" : 102.6,
+        "right" : 502.495585638611,
+        "bottom" : 108.36
+      }
+    }, {
+      "text" : "****",
+      "confidence" : 92.466759,
+      "box" : {
+        "left" : 505.37728075338435,
+        "top" : 102.6,
+        "right" : 516.5438493231312,
+        "bottom" : 104.76
+      }
+    }, {
+      "text" : "****",
+      "confidence" : 92.146812,
+      "box" : {
+        "left" : 519.065332548558,
+        "top" : 102.6,
+        "right" : 530.2319011183049,
+        "bottom" : 104.76
+      }
+    }, {
+      "text" : "****",
+      "confidence" : 91.391815,
+      "box" : {
+        "left" : 533.1135962330783,
+        "top" : 102.6,
+        "right" : 543.9199529134785,
+        "bottom" : 104.76
+      }
+    }, {
+      "text" : "7959",
+      "confidence" : 96.552086,
+      "box" : {
+        "left" : 546.8016480282519,
+        "top" : 102.6,
+        "right" : 563.0111830488522,
+        "bottom" : 108.36
+      }
+    }, {
+      "text" : "Page",
+      "confidence" : 96.347031,
+      "box" : {
+        "left" : 525.1889346674515,
+        "top" : 111.6,
+        "right" : 542.1188934667451,
+        "bottom" : 118.8
+      }
+    }, {
+      "text" : "1",
+      "confidence" : 87.404831,
+      "box" : {
+        "left" : 545.0005885815185,
+        "top" : 111.6,
+        "right" : 547.1618599175986,
+        "bottom" : 117.0
+      }
+    }, {
+      "text" : "of",
+      "confidence" : 80.967354,
+      "box" : {
+        "left" : 550.7639788110654,
+        "top" : 111.6,
+        "right" : 556.8875809299587,
+        "bottom" : 117.36
+      }
+    }, {
+      "text" : "1",
+      "confidence" : 80.967354,
+      "box" : {
+        "left" : 559.7692760447322,
+        "top" : 111.6,
+        "right" : 561.5703354914656,
+        "bottom" : 117.0
+      }
+    }, {
+      "text" : "Account",
+      "confidence" : 96.574799,
+      "box" : {
+        "left" : 209.28310771041788,
+        "top" : 135.72,
+        "right" : 242.78281341965862,
+        "bottom" : 142.2
+      }
+    }, {
+      "text" : "Summary",
+      "confidence" : 96.767029,
+      "box" : {
+        "left" : 245.66450853443203,
+        "top" : 135.72,
+        "right" : 283.84696880517953,
+        "bottom" : 143.64
+      }
+    }, {
+      "text" : "Opening",
+      "confidence" : 96.872231,
+      "box" : {
+        "left" : 209.28310771041788,
+        "top" : 153.36,
+        "right" : 240.6215420835786,
+        "bottom" : 161.64
+      }
+    }, {
+      "text" : "Balance",
+      "confidence" : 96.49688,
+      "box" : {
+        "left" : 243.86344908769865,
+        "top" : 153.72,
+        "right" : 273.76103590347265,
+        "bottom" : 160.2
+      }
+    }, {
+      "text" : "$4,594.13",
+      "confidence" : 89.928474,
+      "box" : {
+        "left" : 519.7857563272513,
+        "top" : 153.36,
+        "right" : 556.8875809299587,
+        "bottom" : 161.28
+      }
+    }, {
+      "text" : "2",
+      "confidence" : 96.929062,
+      "box" : {
+        "left" : 209.28310771041788,
+        "top" : 171.72,
+        "right" : 213.24543849323132,
+        "bottom" : 177.84
+      }
+    }, {
+      "text" : "Deposits",
+      "confidence" : 96.701691,
+      "box" : {
+        "left" : 216.84755738669807,
+        "top" : 171.72,
+        "right" : 248.9064155385521,
+        "bottom" : 179.64
+      }
+    }, {
+      "text" : "and",
+      "confidence" : 96.942474,
+      "box" : {
+        "left" : 251.78811065332548,
+        "top" : 171.72,
+        "right" : 265.11595055915245,
+        "bottom" : 178.2
+      }
+    }, {
+      "text" : "Other",
+      "confidence" : 96.251541,
+      "box" : {
+        "left" : 268.3578575632725,
+        "top" : 171.36,
+        "right" : 289.25014714537963,
+        "bottom" : 178.2
+      }
+    }, {
+      "text" : "Credits",
+      "confidence" : 96.558998,
+      "box" : {
+        "left" : 292.131842260153,
+        "top" : 171.36,
+        "right" : 318.42731018246025,
+        "bottom" : 178.2
+      }
+    }, {
+      "text" : "+1,919.20",
+      "confidence" : 90.692451,
+      "box" : {
+        "left" : 519.4255444379047,
+        "top" : 171.72,
+        "right" : 556.8875809299587,
+        "bottom" : 179.28
+      }
+    }, {
+      "text" : "8",
+      "confidence" : 95.268883,
+      "box" : {
+        "left" : 209.28310771041788,
+        "top" : 189.72,
+        "right" : 213.24543849323132,
+        "bottom" : 196.2
+      }
+    }, {
+      "text" : "Withdrawals",
+      "confidence" : 95.268883,
+      "box" : {
+        "left" : 216.1271336080047,
+        "top" : 189.72,
+        "right" : 261.87404355503236,
+        "bottom" : 196.2
+      }
+    }, {
+      "text" : "and",
+      "confidence" : 97.010979,
+      "box" : {
+        "left" : 265.11595055915245,
+        "top" : 189.72,
+        "right" : 278.4437904649794,
+        "bottom" : 196.2
+      }
+    }, {
+      "text" : "Other",
+      "confidence" : 96.997978,
+      "box" : {
+        "left" : 281.3254855797528,
+        "top" : 189.36,
+        "right" : 302.5779870512066,
+        "bottom" : 196.2
+      }
+    }, {
+      "text" : "Debits",
+      "confidence" : 96.988426,
+      "box" : {
+        "left" : 305.45968216598,
+        "top" : 189.72,
+        "right" : 328.51324308416713,
+        "bottom" : 196.2
+      }
+    }, {
+      "text" : "-4,619.35",
+      "confidence" : 88.966682,
+      "box" : {
+        "left" : 521.5868157739847,
+        "top" : 189.72,
+        "right" : 556.8875809299587,
+        "bottom" : 197.28
+      }
+    }, {
+      "text" : "Ending",
+      "confidence" : 96.87291,
+      "box" : {
+        "left" : 209.64331959976457,
+        "top" : 207.72,
+        "right" : 237.01942319011184,
+        "bottom" : 215.64
+      }
+    }, {
+      "text" : "Balance",
+      "confidence" : 96.506493,
+      "box" : {
+        "left" : 240.6215420835786,
+        "top" : 207.72,
+        "right" : 272.6804002354326,
+        "bottom" : 214.2
+      }
+    }, {
+      "text" : "$1,893.98",
+      "confidence" : 96.28569,
+      "box" : {
+        "left" : 519.4255444379047,
+        "top" : 207.36,
+        "right" : 556.8875809299587,
+        "bottom" : 215.28
+      }
+    }, {
+      "text" : "Account",
+      "confidence" : 96.546875,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 237.6,
+        "right" : 87.17127722189524,
+        "bottom" : 244.8
+      }
+    }, {
+      "text" : "Activity",
+      "confidence" : 96.134422,
+      "box" : {
+        "left" : 90.05297233666863,
+        "top" : 237.6,
+        "right" : 123.91288993525603,
+        "bottom" : 246.6
+      }
+    }, {
+      "text" : "Date",
+      "confidence" : 96.722015,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 254.88,
+        "right" : 66.27898763978811,
+        "bottom" : 261.0
+      }
+    }, {
+      "text" : "Check",
+      "confidence" : 91.69529,
+      "box" : {
+        "left" : 110.94526191877576,
+        "top" : 254.52,
+        "right" : 134.3590347263096,
+        "bottom" : 261.0
+      }
+    }, {
+      "text" : "No.",
+      "confidence" : 89.384369,
+      "box" : {
+        "left" : 137.24072984108298,
+        "top" : 254.88,
+        "right" : 149.12772218952324,
+        "bottom" : 261.0
+      }
+    }, {
+      "text" : "Description",
+      "confidence" : 88.334579,
+      "box" : {
+        "left" : 161.37492642731019,
+        "top" : 254.88,
+        "right" : 204.60035314891113,
+        "bottom" : 262.44
+      }
+    }, {
+      "text" : "Amount",
+      "confidence" : 96.589256,
+      "box" : {
+        "left" : 457.46909947027666,
+        "top" : 253.44,
+        "right" : 487.3666862860506,
+        "bottom" : 263.88
+      }
+    }, {
+      "text" : "Balance",
+      "confidence" : 96.392212,
+      "box" : {
+        "left" : 533.1135962330783,
+        "top" : 254.88,
+        "right" : 563.0111830488522,
+        "bottom" : 261.0
+      }
+    }, {
+      "text" : "Sep",
+      "confidence" : 96.562164,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 271.44,
+        "right" : 63.39729252501471,
+        "bottom" : 279.36
+      }
+    }, {
+      "text" : "07",
+      "confidence" : 96.025002,
+      "box" : {
+        "left" : 65.91877575044144,
+        "top" : 271.8,
+        "right" : 74.20364920541495,
+        "bottom" : 277.92
+      }
+    }, {
+      "text" : "Beginning",
+      "confidence" : 96.212494,
+      "box" : {
+        "left" : 161.37492642731019,
+        "top" : 271.8,
+        "right" : 195.95526780459093,
+        "bottom" : 279.36
+      }
+    }, {
+      "text" : "Balance",
+      "confidence" : 96.907669,
+      "box" : {
+        "left" : 199.197174808711,
+        "top" : 271.8,
+        "right" : 227.2937021777516,
+        "bottom" : 277.92
+      }
+    }, {
+      "text" : "4,594.13",
+      "confidence" : 95.370514,
+      "box" : {
+        "left" : 532.0329605650383,
+        "top" : 271.8,
+        "right" : 562.6509711595056,
+        "bottom" : 278.64
+      }
+    }, {
+      "text" : "Sep",
+      "confidence" : 96.833008,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 288.36,
+        "right" : 63.39729252501471,
+        "bottom" : 296.28
+      }
+    }, {
+      "text" : "08",
+      "confidence" : 96.57196,
+      "box" : {
+        "left" : 65.91877575044144,
+        "top" : 288.72,
+        "right" : 74.20364920541495,
+        "bottom" : 294.84
+      }
+    }, {
+      "text" : "POS",
+      "confidence" : 95.858131,
+      "box" : {
+        "left" : 161.73513831665684,
+        "top" : 288.36,
+        "right" : 177.58446144791054,
+        "bottom" : 294.84
+      }
+    }, {
+      "text" : "Purchase",
+      "confidence" : 96.323944,
+      "box" : {
+        "left" : 180.8263684520306,
+        "top" : 288.72,
+        "right" : 213.60565038257798,
+        "bottom" : 294.84
+      }
+    }, {
+      "text" : "Grocery",
+      "confidence" : 96.517372,
+      "box" : {
+        "left" : 216.48734549735138,
+        "top" : 288.36,
+        "right" : 244.2236609770453,
+        "bottom" : 296.28
+      }
+    }, {
+      "text" : "Outlet",
+      "confidence" : 93.549065,
+      "box" : {
+        "left" : 247.10535609181872,
+        "top" : 288.36,
+        "right" : 267.99764567392583,
+        "bottom" : 294.84
+      }
+    }, {
+      "text" : "444.15-",
+      "confidence" : 72.544403,
+      "box" : {
+        "left" : 460.35079458505004,
+        "top" : 288.72,
+        "right" : 487.00647439670394,
+        "bottom" : 294.84
+      }
+    }, {
+      "text" : "4,149.98",
+      "confidence" : 96.546745,
+      "box" : {
+        "left" : 532.0329605650383,
+        "top" : 288.72,
+        "right" : 563.0111830488522,
+        "bottom" : 295.56
+      }
+    }, {
+      "text" : "Sep",
+      "confidence" : 94.998245,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 305.28,
+        "right" : 63.39729252501471,
+        "bottom" : 313.2
+      }
+    }, {
+      "text" : "09",
+      "confidence" : 94.998245,
+      "box" : {
+        "left" : 65.91877575044144,
+        "top" : 305.64,
+        "right" : 74.20364920541495,
+        "bottom" : 311.76
+      }
+    }, {
+      "text" : "Withdrawal",
+      "confidence" : 96.116692,
+      "box" : {
+        "left" : 161.0147145379635,
+        "top" : 304.2,
+        "right" : 199.91759858740434,
+        "bottom" : 315.0
+      }
+    }, {
+      "text" : "287.55-",
+      "confidence" : 92.69651,
+      "box" : {
+        "left" : 460.7110064743967,
+        "top" : 305.64,
+        "right" : 487.00647439670394,
+        "bottom" : 311.76
+      }
+    }, {
+      "text" : "3,862.43",
+      "confidence" : 95.064529,
+      "box" : {
+        "left" : 532.0329605650383,
+        "top" : 305.64,
+        "right" : 562.6509711595056,
+        "bottom" : 312.48
+      }
+    }, {
+      "text" : "Sep",
+      "confidence" : 94.920288,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 322.56,
+        "right" : 63.39729252501471,
+        "bottom" : 330.48
+      }
+    }, {
+      "text" : "09",
+      "confidence" : 94.920288,
+      "box" : {
+        "left" : 65.91877575044144,
+        "top" : 322.92,
+        "right" : 74.20364920541495,
+        "bottom" : 329.04
+      }
+    }, {
+      "text" : "6092",
+      "confidence" : 96.949661,
+      "box" : {
+        "left" : 110.94526191877576,
+        "top" : 322.92,
+        "right" : 127.87522071806946,
+        "bottom" : 329.04
+      }
+    }, {
+      "text" : "857.96-",
+      "confidence" : 91.094742,
+      "box" : {
+        "left" : 460.7110064743967,
+        "top" : 322.92,
+        "right" : 487.00647439670394,
+        "bottom" : 329.04
+      }
+    }, {
+      "text" : "3,004.47",
+      "confidence" : 94.645035,
+      "box" : {
+        "left" : 532.0329605650383,
+        "top" : 322.92,
+        "right" : 563.0111830488522,
+        "bottom" : 329.76
+      }
+    }, {
+      "text" : "Sep",
+      "confidence" : 95.632721,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 339.48,
+        "right" : 63.39729252501471,
+        "bottom" : 347.4
+      }
+    }, {
+      "text" : "14",
+      "confidence" : 95.632721,
+      "box" : {
+        "left" : 66.63919952913479,
+        "top" : 339.84,
+        "right" : 74.20364920541495,
+        "bottom" : 345.6
+      }
+    }, {
+      "text" : "SSA",
+      "confidence" : 94.747879,
+      "box" : {
+        "left" : 161.37492642731019,
+        "top" : 339.48,
+        "right" : 176.8640376692172,
+        "bottom" : 345.96
+      }
+    }, {
+      "text" : "Treas",
+      "confidence" : 94.747879,
+      "box" : {
+        "left" : 179.38552089464392,
+        "top" : 339.84,
+        "right" : 199.197174808711,
+        "bottom" : 345.96
+      }
+    }, {
+      "text" : "310",
+      "confidence" : 93.186256,
+      "box" : {
+        "left" : 202.0788699234844,
+        "top" : 339.84,
+        "right" : 214.686286050618,
+        "bottom" : 345.96
+      }
+    }, {
+      "text" : "Xxsoc",
+      "confidence" : 91.998154,
+      "box" : {
+        "left" : 217.56798116539142,
+        "top" : 339.84,
+        "right" : 239.18069452619187,
+        "bottom" : 345.96
+      }
+    }, {
+      "text" : "Sec",
+      "confidence" : 95.827843,
+      "box" : {
+        "left" : 241.7021777516186,
+        "top" : 339.48,
+        "right" : 255.03001765744557,
+        "bottom" : 345.96
+      }
+    }, {
+      "text" : "890.81",
+      "confidence" : 96.222687,
+      "box" : {
+        "left" : 463.2324896998234,
+        "top" : 339.84,
+        "right" : 485.9258387286639,
+        "bottom" : 345.96
+      }
+    }, {
+      "text" : "3,895.28",
+      "confidence" : 95.816261,
+      "box" : {
+        "left" : 532.0329605650383,
+        "top" : 339.84,
+        "right" : 563.0111830488522,
+        "bottom" : 346.68
+      }
+    }, {
+      "text" : "Sep",
+      "confidence" : 95.527985,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 356.4,
+        "right" : 63.39729252501471,
+        "bottom" : 364.32
+      }
+    }, {
+      "text" : "20",
+      "confidence" : 95.527985,
+      "box" : {
+        "left" : 65.91877575044144,
+        "top" : 356.76,
+        "right" : 74.20364920541495,
+        "bottom" : 362.88
+      }
+    }, {
+      "text" : "Withdrawal",
+      "confidence" : 96.333176,
+      "box" : {
+        "left" : 161.0147145379635,
+        "top" : 355.32,
+        "right" : 199.91759858740434,
+        "bottom" : 366.12
+      }
+    }, {
+      "text" : "523.50-",
+      "confidence" : 92.792015,
+      "box" : {
+        "left" : 460.7110064743967,
+        "top" : 356.76,
+        "right" : 487.00647439670394,
+        "bottom" : 362.88
+      }
+    }, {
+      "text" : "3,371.78",
+      "confidence" : 95.602104,
+      "box" : {
+        "left" : 532.0329605650383,
+        "top" : 356.76,
+        "right" : 563.0111830488522,
+        "bottom" : 363.6
+      }
+    }, {
+      "text" : "Sep",
+      "confidence" : 96.759773,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 373.32,
+        "right" : 63.39729252501471,
+        "bottom" : 381.24
+      }
+    }, {
+      "text" : "22",
+      "confidence" : 96.275887,
+      "box" : {
+        "left" : 65.91877575044144,
+        "top" : 373.68,
+        "right" : 74.20364920541495,
+        "bottom" : 379.44
+      }
+    }, {
+      "text" : "Bill",
+      "confidence" : 96.192261,
+      "box" : {
+        "left" : 161.37492642731019,
+        "top" : 373.68,
+        "right" : 171.10064743967038,
+        "bottom" : 379.44
+      }
+    }, {
+      "text" : "Pay",
+      "confidence" : 96.950699,
+      "box" : {
+        "left" : 174.34255444379048,
+        "top" : 373.68,
+        "right" : 187.31018246027074,
+        "bottom" : 381.24
+      }
+    }, {
+      "text" : "Natural",
+      "confidence" : 96.537033,
+      "box" : {
+        "left" : 190.55208946439083,
+        "top" : 373.68,
+        "right" : 215.0464979399647,
+        "bottom" : 379.8
+      }
+    }, {
+      "text" : "Gas",
+      "confidence" : 96.917183,
+      "box" : {
+        "left" : 218.28840494408476,
+        "top" : 373.32,
+        "right" : 232.33666862860505,
+        "bottom" : 379.8
+      }
+    }, {
+      "text" : "Company",
+      "confidence" : 96.190407,
+      "box" : {
+        "left" : 235.21836374337846,
+        "top" : 373.32,
+        "right" : 268.7180694526192,
+        "bottom" : 381.24
+      }
+    }, {
+      "text" : "1,005.26-",
+      "confidence" : 90.752998,
+      "box" : {
+        "left" : 454.5874043555032,
+        "top" : 373.68,
+        "right" : 487.00647439670394,
+        "bottom" : 380.52
+      }
+    }, {
+      "text" : "2,366.52",
+      "confidence" : 95.604416,
+      "box" : {
+        "left" : 532.0329605650383,
+        "top" : 373.68,
+        "right" : 562.6509711595056,
+        "bottom" : 380.52
+      }
+    }, {
+      "text" : "Sep",
+      "confidence" : 95.612907,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 390.6,
+        "right" : 63.39729252501471,
+        "bottom" : 398.52
+      }
+    }, {
+      "text" : "24",
+      "confidence" : 95.612907,
+      "box" : {
+        "left" : 65.91877575044144,
+        "top" : 390.96,
+        "right" : 74.20364920541495,
+        "bottom" : 396.72
+      }
+    }, {
+      "text" : "ACH",
+      "confidence" : 97.004234,
+      "box" : {
+        "left" : 161.0147145379635,
+        "top" : 390.6,
+        "right" : 177.22424955856386,
+        "bottom" : 397.08
+      }
+    }, {
+      "text" : "Debit",
+      "confidence" : 95.318977,
+      "box" : {
+        "left" : 180.8263684520306,
+        "top" : 390.96,
+        "right" : 198.47675103001765,
+        "bottom" : 397.08
+      }
+    }, {
+      "text" : "Verizon",
+      "confidence" : 96.900696,
+      "box" : {
+        "left" : 200.99823425544437,
+        "top" : 390.96,
+        "right" : 227.6539140670983,
+        "bottom" : 397.08
+      }
+    }, {
+      "text" : "Wireless",
+      "confidence" : 88.517471,
+      "box" : {
+        "left" : 230.53560918187168,
+        "top" : 390.96,
+        "right" : 260.7934078869923,
+        "bottom" : 397.08
+      }
+    }, {
+      "text" : "403.75-",
+      "confidence" : 92.690224,
+      "box" : {
+        "left" : 460.35079458505004,
+        "top" : 390.96,
+        "right" : 487.00647439670394,
+        "bottom" : 397.08
+      }
+    }, {
+      "text" : "1,962.77",
+      "confidence" : 96.21566,
+      "box" : {
+        "left" : 532.7533843437316,
+        "top" : 390.96,
+        "right" : 563.0111830488522,
+        "bottom" : 397.8
+      }
+    }, {
+      "text" : "Sep",
+      "confidence" : 96.639542,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 407.52,
+        "right" : 63.39729252501471,
+        "bottom" : 415.44
+      }
+    }, {
+      "text" : "26",
+      "confidence" : 96.537407,
+      "box" : {
+        "left" : 65.91877575044144,
+        "top" : 407.88,
+        "right" : 74.20364920541495,
+        "bottom" : 414.0
+      }
+    }, {
+      "text" : "Transfer",
+      "confidence" : 95.883385,
+      "box" : {
+        "left" : 161.0147145379635,
+        "top" : 407.88,
+        "right" : 190.55208946439083,
+        "bottom" : 414.0
+      }
+    }, {
+      "text" : "to",
+      "confidence" : 96.504753,
+      "box" : {
+        "left" : 193.07357268981755,
+        "top" : 408.24,
+        "right" : 199.197174808711,
+        "bottom" : 414.0
+      }
+    }, {
+      "text" : "Savings",
+      "confidence" : 91.50132,
+      "box" : {
+        "left" : 202.0788699234844,
+        "top" : 407.52,
+        "right" : 230.17539729252502,
+        "bottom" : 415.44
+      }
+    }, {
+      "text" : "545.33-",
+      "confidence" : 92.671371,
+      "box" : {
+        "left" : 460.7110064743967,
+        "top" : 407.88,
+        "right" : 487.00647439670394,
+        "bottom" : 414.0
+      }
+    }, {
+      "text" : "1,417.44",
+      "confidence" : 95.960098,
+      "box" : {
+        "left" : 532.7533843437316,
+        "top" : 407.88,
+        "right" : 563.0111830488522,
+        "bottom" : 414.72
+      }
+    }, {
+      "text" : "Sep",
+      "confidence" : 96.748314,
+      "box" : {
+        "left" : 49.709240729841085,
+        "top" : 424.44,
+        "right" : 63.39729252501471,
+        "bottom" : 432.36
+      }
+    }, {
+      "text" : "29",
+      "confidence" : 96.358841,
+      "box" : {
+        "left" : 65.91877575044144,
+        "top" : 424.8,
+        "right" : 74.20364920541495,
+        "bottom" : 430.92
+      }
+    }, {
+      "text" : "ACH",
+      "confidence" : 97.004234,
+      "box" : {
+        "left" : 161.0147145379635,
+        "top" : 424.44,
+        "right" : 177.22424955856386,
+        "bottom" : 430.92
+      }
+    }, {
+      "text" : "Debit",
+      "confidence" : 95.318977,
+      "box" : {
+        "left" : 180.8263684520306,
+        "top" : 424.8,
+        "right" : 198.47675103001765,
+        "bottom" : 430.92
+      }
+    }, {
+      "text" : "Verizon",
+      "confidence" : 96.900696,
+      "box" : {
+        "left" : 200.99823425544437,
+        "top" : 424.8,
+        "right" : 227.6539140670983,
+        "bottom" : 430.92
+      }
+    }, {
+      "text" : "Wireless",
+      "confidence" : 88.517471,
+      "box" : {
+        "left" : 230.53560918187168,
+        "top" : 424.8,
+        "right" : 260.7934078869923,
+        "bottom" : 430.92
+      }
+    }, {
+      "text" : "551.85-",
+      "confidence" : 91.424698,
+      "box" : {
+        "left" : 460.7110064743967,
+        "top" : 424.8,
+        "right" : 487.00647439670394,
+        "bottom" : 430.92
+      }
+    }, {
+      "text" : "865.59",
+      "confidence" : 96.867798,
+      "box" : {
+        "left" : 538.876986462625,
+        "top" : 424.8,
+        "right" : 562.6509711595056,
+        "bottom" : 430.92
+      }
+    }, {
+      "text" : "Oct",
+      "confidence" : 96.700195,
+      "box" : {
+        "left" : 49.349028840494405,
+        "top" : 441.36,
+        "right" : 61.596233078281344,
+        "bottom" : 447.84
+      }
+    }, {
+      "text" : "03",
+      "confidence" : 96.700195,
+      "box" : {
+        "left" : 64.11771630370806,
+        "top" : 441.72,
+        "right" : 72.40258975868157,
+        "bottom" : 447.84
+      }
+    }, {
+      "text" : "ACH",
+      "confidence" : 96.893738,
+      "box" : {
+        "left" : 161.0147145379635,
+        "top" : 441.36,
+        "right" : 177.22424955856386,
+        "bottom" : 447.84
+      }
+    }, {
+      "text" : "Credit",
+      "confidence" : 96.196136,
+      "box" : {
+        "left" : 180.46615656268392,
+        "top" : 441.36,
+        "right" : 201.35844614479106,
+        "bottom" : 447.84
+      }
+    }, {
+      "text" : "US",
+      "confidence" : 96.624428,
+      "box" : {
+        "left" : 204.24014125956444,
+        "top" : 441.36,
+        "right" : 214.32607416127135,
+        "bottom" : 447.84
+      }
+    }, {
+      "text" : "Treasury",
+      "confidence" : 96.844704,
+      "box" : {
+        "left" : 217.20776927604473,
+        "top" : 441.72,
+        "right" : 248.18599175985875,
+        "bottom" : 449.28
+      }
+    }, {
+      "text" : "1,028.39",
+      "confidence" : 96.795029,
+      "box" : {
+        "left" : 457.10888758092995,
+        "top" : 441.72,
+        "right" : 487.00647439670394,
+        "bottom" : 448.56
+      }
+    }, {
+      "text" : "1,893.98",
+      "confidence" : 96.720924,
+      "box" : {
+        "left" : 532.7533843437316,
+        "top" : 441.72,
+        "right" : 563.0111830488522,
+        "bottom" : 448.56
+      }
+    }, {
+      "text" : "Questions",
+      "confidence" : 96.331749,
+      "box" : {
+        "left" : 50.06945261918776,
+        "top" : 462.96,
+        "right" : 80.68746321365509,
+        "bottom" : 468.36
+      }
+    }, {
+      "text" : "about",
+      "confidence" : 96.876472,
+      "box" : {
+        "left" : 83.20894643908181,
+        "top" : 462.96,
+        "right" : 100.85932901706886,
+        "bottom" : 468.0
+      }
+    }, {
+      "text" : "this",
+      "confidence" : 96.947701,
+      "box" : {
+        "left" : 103.02060035314891,
+        "top" : 462.96,
+        "right" : 113.10653325485579,
+        "bottom" : 468.0
+      }
+    }, {
+      "text" : "statement?",
+      "confidence" : 96.650032,
+      "box" : {
+        "left" : 115.62801648028253,
+        "top" : 462.96,
+        "right" : 150.20835785756327,
+        "bottom" : 468.0
+      }
+    }, {
+      "text" : "Call",
+      "confidence" : 96.368805,
+      "box" : {
+        "left" : 152.3696291936433,
+        "top" : 462.96,
+        "right" : 164.25662154208356,
+        "bottom" : 468.0
+      }
+    }, {
+      "text" : "1-800-555-0199",
+      "confidence" : 96.343765,
+      "box" : {
+        "left" : 167.13831665685697,
+        "top" : 462.96,
+        "right" : 215.76692171865804,
+        "bottom" : 468.0
+      }
+    }, {
+      "text" : "or",
+      "confidence" : 96.819199,
+      "box" : {
+        "left" : 217.92819305473807,
+        "top" : 464.4,
+        "right" : 224.41200706297823,
+        "bottom" : 468.0
+      }
+    }, {
+      "text" : "visit",
+      "confidence" : 95.836456,
+      "box" : {
+        "left" : 226.57327839905827,
+        "top" : 462.96,
+        "right" : 238.10005885815184,
+        "bottom" : 468.0
+      }
+    }, {
+      "text" : "a",
+      "confidence" : 95.836456,
+      "box" : {
+        "left" : 240.2613301942319,
+        "top" : 464.4,
+        "right" : 243.50323719835197,
+        "bottom" : 468.0
+      }
+    }, {
+      "text" : "local",
+      "confidence" : 96.725616,
+      "box" : {
+        "left" : 246.0247204237787,
+        "top" : 462.96,
+        "right" : 260.43319599764567,
+        "bottom" : 468.0
+      }
+    }, {
+      "text" : "branch.",
+      "confidence" : 96.742424,
+      "box" : {
+        "left" : 262.2342554443791,
+        "top" : 462.96,
+        "right" : 284.56739258387285,
+        "bottom" : 468.0
+      }
+    }, {
+      "text" : "Atlantic",
+      "confidence" : 96.184959,
+      "box" : {
+        "left" : 287.4490876986463,
+        "top" : 462.96,
+        "right" : 310.5026486168334,
+        "bottom" : 468.0
+      }
+    }, {
+      "text" : "Coast",
+      "confidence" : 96.593941,
+      "box" : {
+        "left" : 313.02413184226015,
+        "top" : 462.96,
+        "right" : 330.6745144202472,
+        "bottom" : 468.0
+      }
+    }, {
+      "text" : "Savings",
+      "confidence" : 96.929031,
+      "box" : {
+        "left" : 332.83578575632725,
+        "top" : 462.96,
+        "right" : 357.33019423190115,
+        "bottom" : 469.44
+      }
+    }, {
+      "text" : "is",
+      "confidence" : 96.672203,
+      "box" : {
+        "left" : 359.85167745732787,
+        "top" : 462.96,
+        "right" : 364.17422012948794,
+        "bottom" : 468.0
+      }
+    }, {
+      "text" : "a",
+      "confidence" : 96.672203,
+      "box" : {
+        "left" : 368.496762801648,
+        "top" : 464.4,
+        "right" : 369.93761035903475,
+        "bottom" : 468.0
+      }
+    }, {
+      "text" : "Member",
+      "confidence" : 96.58799,
+      "box" : {
+        "left" : 372.45909358446147,
+        "top" : 462.96,
+        "right" : 398.394349617422,
+        "bottom" : 468.0
+      }
+    }, {
+      "text" : "FDIC",
+      "confidence" : 96.428505,
+      "box" : {
+        "left" : 400.1954090641554,
+        "top" : 462.96,
+        "right" : 416.04473219540904,
+        "bottom" : 468.0
+      }
+    }, {
+      "text" : "institution.",
+      "confidence" : 96.366547,
+      "box" : {
+        "left" : 418.56621542083576,
+        "top" : 462.96,
+        "right" : 448.82401412595647,
+        "bottom" : 468.0
+      }
+    }, {
+      "text" : "Equal",
+      "confidence" : 96.942184,
+      "box" : {
+        "left" : 452.0659211300765,
+        "top" : 462.96,
+        "right" : 469.71630370806355,
+        "bottom" : 469.44
+      }
+    }, {
+      "text" : "Housing",
+      "confidence" : 96.982948,
+      "box" : {
+        "left" : 471.8775750441436,
+        "top" : 462.96,
+        "right" : 497.0924072984108,
+        "bottom" : 469.44
+      }
+    }, {
+      "text" : "Lender.",
+      "confidence" : 96.181671,
+      "box" : {
+        "left" : 499.61389052383754,
+        "top" : 462.96,
+        "right" : 521.9470276633314,
+        "bottom" : 468.0
+      }
+    } ]
+  } ],
+  "classification" : {
+    "outcome" : "SUPPORTED",
+    "type" : "BANK_STATEMENT",
+    "indicators" : [ "BANK_TITLE", "BANK_DETAILS" ]
+  },
+  "modelReply" : {
+    "documentType" : "BANK_STATEMENT",
+    "proposals" : [ {
+      "path" : "accountType",
+      "value" : "Checking",
+      "sourceId" : "#/texts/0"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking",
+      "sourceId" : "#/texts/1"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking",
+      "sourceId" : "#/texts/2"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking",
+      "sourceId" : "#/texts/3"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking",
+      "sourceId" : "#/texts/4"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking",
+      "sourceId" : "#/texts/5"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking",
+      "sourceId" : "#/texts/6"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking",
+      "sourceId" : "#/texts/1"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking",
+      "sourceId" : "#/texts/2"
+    }, {
+      "path" : "accountType",
+      "value" : "Checking",
+      "sourceId" : "#/texts/3"
+    } ]
+  },
+  "collectionSourceElements" : [ {
+    "id" : "#/texts/0",
+    "page" : 1,
+    "text" : "Atlantic Coast Savings",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 54.333333333333336,
+      "top" : 744.6666666666666,
+      "right" : 220.33333333333334,
+      "bottom" : 724.3333333333334
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/1",
+    "page" : 1,
+    "text" : "Patricia Brown",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 709.3333333333334,
+      "right" : 102.66666666666667,
+      "bottom" : 700.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/2",
+    "page" : 1,
+    "text" : "Account Statement",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 483.6666666666667,
+      "top" : 742.6666666666666,
+      "right" : 559.0,
+      "bottom" : 730.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/3",
+    "page" : 1,
+    "text" : "Statement Dates: September 7, 2020 October 7,2020 Account Type: Checking (USD) Account Number: ++++ 7959 Page of",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 377.3333333333333,
+      "top" : 709.6666666666666,
+      "right" : 564.3333333333334,
+      "bottom" : 672.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/4",
+    "page" : 1,
+    "text" : "402 Munjoy St Portland, ME 04101",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 47.666666666666664,
+      "top" : 701.6666666666666,
+      "right" : 116.0,
+      "bottom" : 682.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/5",
+    "page" : 1,
+    "text" : "Account Activity",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.333333333333336,
+      "top" : 558.0,
+      "right" : 126.0,
+      "bottom" : 543.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/6",
+    "page" : 1,
+    "text" : "Questions about this statement? Call 1-800-555-0199 or visit a local branch. Atlantic Coast Savings is a Member FDIC institution. Equal Housing Lender.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 48.333333333333336,
+      "top" : 332.0,
+      "right" : 523.3333333333334,
+      "bottom" : 321.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/0",
+    "page" : 1,
+    "text" : "Account Summary",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 208.0,
+      "top" : 133.66666666666666,
+      "right" : 284.6666666666667,
+      "bottom" : 144.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/1",
+    "page" : 1,
+    "text" : "Opening Balance",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 207.66666666666666,
+      "top" : 151.66666666666666,
+      "right" : 275.6666666666667,
+      "bottom" : 163.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/2",
+    "page" : 1,
+    "text" : "$4,594.13",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 518.0,
+      "top" : 152.0,
+      "right" : 558.6666666666666,
+      "bottom" : 162.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/3",
+    "page" : 1,
+    "text" : "2 Deposits and Other Credits",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 209.0,
+      "top" : 169.33333333333334,
+      "right" : 320.3333333333333,
+      "bottom" : 182.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/4",
+    "page" : 1,
+    "text" : "+1,919.20",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 517.3333333333334,
+      "top" : 170.0,
+      "right" : 558.0,
+      "bottom" : 180.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/5",
+    "page" : 1,
+    "text" : "8 Withdrawals and Other Debits",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 208.0,
+      "top" : 188.0,
+      "right" : 330.6666666666667,
+      "bottom" : 198.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/6",
+    "page" : 1,
+    "text" : "4,619.35",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 520.0,
+      "top" : 188.0,
+      "right" : 558.6666666666666,
+      "bottom" : 198.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/7",
+    "page" : 1,
+    "text" : "Ending Balance",
+    "row" : 4,
+    "column" : 0,
+    "box" : {
+      "left" : 207.0,
+      "top" : 204.33333333333334,
+      "right" : 274.0,
+      "bottom" : 217.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/8",
+    "page" : 1,
+    "text" : "$1,893.98",
+    "row" : 4,
+    "column" : 1,
+    "box" : {
+      "left" : 518.0,
+      "top" : 206.0,
+      "right" : 558.0,
+      "bottom" : 216.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/0",
+    "page" : 1,
+    "text" : "Date",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 48.666666666666664,
+      "top" : 253.33333333333334,
+      "right" : 67.33333333333333,
+      "bottom" : 262.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/1",
+    "page" : 1,
+    "text" : "Description",
+    "row" : 0,
+    "column" : 1,
+    "box" : {
+      "left" : 160.0,
+      "top" : 253.33333333333334,
+      "right" : 205.33333333333334,
+      "bottom" : 263.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/2",
+    "page" : 1,
+    "text" : "Amount",
+    "row" : 0,
+    "column" : 2,
+    "box" : {
+      "left" : 456.6666666666667,
+      "top" : 253.33333333333334,
+      "right" : 488.6666666666667,
+      "bottom" : 262.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/3",
+    "page" : 1,
+    "text" : "Balance",
+    "row" : 0,
+    "column" : 3,
+    "box" : {
+      "left" : 531.3333333333334,
+      "top" : 253.33333333333334,
+      "right" : 564.0,
+      "bottom" : 262.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/4",
+    "page" : 1,
+    "text" : "Sep 07",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 47.0,
+      "top" : 269.0,
+      "right" : 75.66666666666667,
+      "bottom" : 281.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/5",
+    "page" : 1,
+    "text" : "Beginning Balance",
+    "row" : 1,
+    "column" : 1,
+    "box" : {
+      "left" : 159.33333333333334,
+      "top" : 268.6666666666667,
+      "right" : 228.66666666666666,
+      "bottom" : 281.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/6",
+    "page" : 1,
+    "text" : "4,594.13",
+    "row" : 1,
+    "column" : 3,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 270.0,
+      "right" : 564.0,
+      "bottom" : 280.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/7",
+    "page" : 1,
+    "text" : "Sep 08",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 47.0,
+      "top" : 286.3333333333333,
+      "right" : 76.33333333333333,
+      "bottom" : 298.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/8",
+    "page" : 1,
+    "text" : "POS Purchase Grocery Outlet",
+    "row" : 2,
+    "column" : 1,
+    "box" : {
+      "left" : 160.0,
+      "top" : 286.6666666666667,
+      "right" : 269.3333333333333,
+      "bottom" : 297.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/9",
+    "page" : 1,
+    "text" : "444.15-",
+    "row" : 2,
+    "column" : 2,
+    "box" : {
+      "left" : 459.3333333333333,
+      "top" : 287.3333333333333,
+      "right" : 488.0,
+      "bottom" : 296.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/10",
+    "page" : 1,
+    "text" : "4,149.98",
+    "row" : 2,
+    "column" : 3,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 286.6666666666667,
+      "right" : 564.0,
+      "bottom" : 296.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/11",
+    "page" : 1,
+    "text" : "09 Sep",
+    "row" : 3,
+    "column" : 0,
+    "box" : {
+      "left" : 49.04332593805046,
+      "top" : 302.7096422622332,
+      "right" : 76.0,
+      "bottom" : 315.62369107110015
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/12",
+    "page" : 1,
+    "text" : "Withdrawal",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 159.66666666666666,
+      "top" : 303.3333333333333,
+      "right" : 201.33333333333334,
+      "bottom" : 313.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/13",
+    "page" : 1,
+    "text" : "287.55-",
+    "row" : 3,
+    "column" : 2,
+    "box" : {
+      "left" : 458.6666666666667,
+      "top" : 304.0,
+      "right" : 488.0,
+      "bottom" : 312.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/14",
+    "page" : 1,
+    "text" : "3,862.43",
+    "row" : 3,
+    "column" : 3,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 304.0,
+      "right" : 564.6666666666666,
+      "bottom" : 314.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/15",
+    "page" : 1,
+    "text" : "09 Sep",
+    "row" : 4,
+    "column" : 0,
+    "box" : {
+      "left" : 49.04332593805046,
+      "top" : 320.04297559556653,
+      "right" : 76.0,
+      "bottom" : 332.95702440443347
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/16",
+    "page" : 1,
+    "text" : "857.96-",
+    "row" : 4,
+    "column" : 2,
+    "box" : {
+      "left" : 458.6666666666667,
+      "top" : 321.3333333333333,
+      "right" : 488.0,
+      "bottom" : 330.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/17",
+    "page" : 1,
+    "text" : "3,004.47",
+    "row" : 4,
+    "column" : 3,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 321.3333333333333,
+      "right" : 564.0,
+      "bottom" : 330.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/18",
+    "page" : 1,
+    "text" : "Sep 14",
+    "row" : 5,
+    "column" : 0,
+    "box" : {
+      "left" : 47.0,
+      "top" : 337.0,
+      "right" : 75.66666666666667,
+      "bottom" : 349.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/19",
+    "page" : 1,
+    "text" : "SSA Treas 310 Xxsoc Sec",
+    "row" : 5,
+    "column" : 1,
+    "box" : {
+      "left" : 160.0,
+      "top" : 337.6666666666667,
+      "right" : 256.0,
+      "bottom" : 348.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/20",
+    "page" : 1,
+    "text" : "890.81",
+    "row" : 5,
+    "column" : 2,
+    "box" : {
+      "left" : 462.0,
+      "top" : 338.0,
+      "right" : 487.3333333333333,
+      "bottom" : 347.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/21",
+    "page" : 1,
+    "text" : "3,895.28",
+    "row" : 5,
+    "column" : 3,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 338.0,
+      "right" : 564.6666666666666,
+      "bottom" : 348.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/22",
+    "page" : 1,
+    "text" : "Sep 20",
+    "row" : 6,
+    "column" : 0,
+    "box" : {
+      "left" : 47.0,
+      "top" : 354.3333333333333,
+      "right" : 76.33333333333333,
+      "bottom" : 366.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/23",
+    "page" : 1,
+    "text" : "Withdrawal",
+    "row" : 6,
+    "column" : 1,
+    "box" : {
+      "left" : 160.0,
+      "top" : 355.3333333333333,
+      "right" : 201.33333333333334,
+      "bottom" : 364.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/24",
+    "page" : 1,
+    "text" : "523.50 -",
+    "row" : 6,
+    "column" : 2,
+    "box" : {
+      "left" : 459.3333333333333,
+      "top" : 355.3333333333333,
+      "right" : 488.0,
+      "bottom" : 364.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/25",
+    "page" : 1,
+    "text" : "3,371.78",
+    "row" : 6,
+    "column" : 3,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 355.3333333333333,
+      "right" : 564.0,
+      "bottom" : 364.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/26",
+    "page" : 1,
+    "text" : "22 Sep",
+    "row" : 7,
+    "column" : 0,
+    "box" : {
+      "left" : 49.007342650013925,
+      "top" : 371.05462701837376,
+      "right" : 76.0,
+      "bottom" : 382.6120396482929
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/27",
+    "page" : 1,
+    "text" : "Bill Natural Gas Company Pay",
+    "row" : 7,
+    "column" : 1,
+    "box" : {
+      "left" : 160.0,
+      "top" : 371.05462701837376,
+      "right" : 270.0,
+      "bottom" : 382.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/28",
+    "page" : 1,
+    "text" : "1,005.26 -",
+    "row" : 7,
+    "column" : 2,
+    "box" : {
+      "left" : 453.3333333333333,
+      "top" : 372.0,
+      "right" : 488.0,
+      "bottom" : 381.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/29",
+    "page" : 1,
+    "text" : "2,366.52",
+    "row" : 7,
+    "column" : 3,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 372.0,
+      "right" : 564.0,
+      "bottom" : 381.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/30",
+    "page" : 1,
+    "text" : "24",
+    "row" : 8,
+    "column" : 0,
+    "box" : {
+      "left" : 64.66666666666667,
+      "top" : 389.3333333333333,
+      "right" : 76.0,
+      "bottom" : 398.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/31",
+    "page" : 1,
+    "text" : "ACH Debit Verizon Wireless",
+    "row" : 8,
+    "column" : 1,
+    "box" : {
+      "left" : 160.0,
+      "top" : 388.6666666666667,
+      "right" : 262.0,
+      "bottom" : 398.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/32",
+    "page" : 1,
+    "text" : "403.75-",
+    "row" : 8,
+    "column" : 2,
+    "box" : {
+      "left" : 459.3333333333333,
+      "top" : 389.3333333333333,
+      "right" : 488.0,
+      "bottom" : 398.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/33",
+    "page" : 1,
+    "text" : "1,962.77",
+    "row" : 8,
+    "column" : 3,
+    "box" : {
+      "left" : 531.3333333333334,
+      "top" : 389.3333333333333,
+      "right" : 563.3333333333334,
+      "bottom" : 398.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/34",
+    "page" : 1,
+    "text" : "Sep 26",
+    "row" : 9,
+    "column" : 0,
+    "box" : {
+      "left" : 47.666666666666664,
+      "top" : 405.0,
+      "right" : 76.33333333333333,
+      "bottom" : 417.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/35",
+    "page" : 1,
+    "text" : "Transfer to Savings",
+    "row" : 9,
+    "column" : 1,
+    "box" : {
+      "left" : 159.33333333333334,
+      "top" : 405.3333333333333,
+      "right" : 232.0,
+      "bottom" : 417.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/36",
+    "page" : 1,
+    "text" : "545.33 -",
+    "row" : 9,
+    "column" : 2,
+    "box" : {
+      "left" : 459.3333333333333,
+      "top" : 406.0,
+      "right" : 488.0,
+      "bottom" : 415.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/37",
+    "page" : 1,
+    "text" : "1,417.44",
+    "row" : 9,
+    "column" : 3,
+    "box" : {
+      "left" : 530.6666666666666,
+      "top" : 406.0,
+      "right" : 564.0,
+      "bottom" : 415.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/38",
+    "page" : 1,
+    "text" : "Sep 29",
+    "row" : 10,
+    "column" : 0,
+    "box" : {
+      "left" : 47.0,
+      "top" : 422.3333333333333,
+      "right" : 76.33333333333333,
+      "bottom" : 434.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/39",
+    "page" : 1,
+    "text" : "ACH Debit Verizon Wireless",
+    "row" : 10,
+    "column" : 1,
+    "box" : {
+      "left" : 160.0,
+      "top" : 423.3333333333333,
+      "right" : 262.0,
+      "bottom" : 432.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/40",
+    "page" : 1,
+    "text" : "551.85-",
+    "row" : 10,
+    "column" : 2,
+    "box" : {
+      "left" : 459.3333333333333,
+      "top" : 423.3333333333333,
+      "right" : 488.0,
+      "bottom" : 432.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/41",
+    "page" : 1,
+    "text" : "865.59",
+    "row" : 10,
+    "column" : 3,
+    "box" : {
+      "left" : 537.3333333333334,
+      "top" : 423.3333333333333,
+      "right" : 564.6666666666666,
+      "bottom" : 432.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/42",
+    "page" : 1,
+    "text" : "Oct 03",
+    "row" : 11,
+    "column" : 0,
+    "box" : {
+      "left" : 48.0,
+      "top" : 440.0,
+      "right" : 74.66666666666667,
+      "bottom" : 449.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/43",
+    "page" : 1,
+    "text" : "ACH Credit US Treasury",
+    "row" : 11,
+    "column" : 1,
+    "box" : {
+      "left" : 160.0,
+      "top" : 439.6666666666667,
+      "right" : 249.33333333333334,
+      "bottom" : 450.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/44",
+    "page" : 1,
+    "text" : "1,028.39",
+    "row" : 11,
+    "column" : 2,
+    "box" : {
+      "left" : 456.0,
+      "top" : 440.0,
+      "right" : 488.6666666666667,
+      "bottom" : 450.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/1/data/table_cells/45",
+    "page" : 1,
+    "text" : "1,893.98",
+    "row" : 11,
+    "column" : 3,
+    "box" : {
+      "left" : 531.3333333333334,
+      "top" : 440.0,
+      "right" : 564.0,
+      "bottom" : 450.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/local_ocr/1/0",
+    "page" : 1,
+    "text" : "Atlantic Coast Savings Account Statement",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 55.83284284873455,
+      "top" : 50.4,
+      "right" : 556.8875809299587,
+      "bottom" : 64.8
+    },
+    "confidence" : 87.904877
+  }, {
+    "id" : "#/local_ocr/1/1",
+    "page" : 1,
+    "text" : "Patricia Brown Statement Dates: September 7, 2020 - October 7, 2020",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 84.24,
+      "right" : 562.6509711595056,
+      "bottom" : 91.8
+    },
+    "confidence" : 91.934586
+  }, {
+    "id" : "#/local_ocr/1/2",
+    "page" : 1,
+    "text" : "402 Munjoy St Account Type: Checking (USD)",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 93.24,
+      "right" : 562.6509711595056,
+      "bottom" : 100.8
+    },
+    "confidence" : 92.048721
+  }, {
+    "id" : "#/local_ocr/1/3",
+    "page" : 1,
+    "text" : "Portland, ME 04101 Account Number: **** **** **** 7959",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 102.6,
+      "right" : 563.0111830488522,
+      "bottom" : 109.08
+    },
+    "confidence" : 91.391815
+  }, {
+    "id" : "#/local_ocr/1/4",
+    "page" : 1,
+    "text" : "Page 1 of 1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 525.1889346674515,
+      "top" : 111.6,
+      "right" : 561.5703354914656,
+      "bottom" : 118.8
+    },
+    "confidence" : 80.967354
+  }, {
+    "id" : "#/local_ocr/1/5",
+    "page" : 1,
+    "text" : "Account Summary",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 209.28310771041788,
+      "top" : 135.72,
+      "right" : 283.84696880517953,
+      "bottom" : 143.64
+    },
+    "confidence" : 96.574799
+  }, {
+    "id" : "#/local_ocr/1/6",
+    "page" : 1,
+    "text" : "Opening Balance $4,594.13",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 209.28310771041788,
+      "top" : 153.36,
+      "right" : 556.8875809299587,
+      "bottom" : 161.64
+    },
+    "confidence" : 89.928474
+  }, {
+    "id" : "#/local_ocr/1/7",
+    "page" : 1,
+    "text" : "2 Deposits and Other Credits +1,919.20",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 209.28310771041788,
+      "top" : 171.36,
+      "right" : 556.8875809299587,
+      "bottom" : 179.64
+    },
+    "confidence" : 90.692451
+  }, {
+    "id" : "#/local_ocr/1/8",
+    "page" : 1,
+    "text" : "8 Withdrawals and Other Debits -4,619.35",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 209.28310771041788,
+      "top" : 189.36,
+      "right" : 556.8875809299587,
+      "bottom" : 197.28
+    },
+    "confidence" : 88.966682
+  }, {
+    "id" : "#/local_ocr/1/9",
+    "page" : 1,
+    "text" : "Ending Balance $1,893.98",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 209.64331959976457,
+      "top" : 207.36,
+      "right" : 556.8875809299587,
+      "bottom" : 215.64
+    },
+    "confidence" : 96.28569
+  }, {
+    "id" : "#/local_ocr/1/10",
+    "page" : 1,
+    "text" : "Account Activity",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 237.6,
+      "right" : 123.91288993525603,
+      "bottom" : 246.6
+    },
+    "confidence" : 96.134422
+  }, {
+    "id" : "#/local_ocr/1/11",
+    "page" : 1,
+    "text" : "Date Check No. Description Amount Balance",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 253.44,
+      "right" : 563.0111830488522,
+      "bottom" : 263.88
+    },
+    "confidence" : 88.334579
+  }, {
+    "id" : "#/local_ocr/1/12",
+    "page" : 1,
+    "text" : "Sep 07 Beginning Balance 4,594.13",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 271.44,
+      "right" : 562.6509711595056,
+      "bottom" : 279.36
+    },
+    "confidence" : 95.370514
+  }, {
+    "id" : "#/local_ocr/1/13",
+    "page" : 1,
+    "text" : "Sep 08 POS Purchase Grocery Outlet 444.15- 4,149.98",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 288.36,
+      "right" : 563.0111830488522,
+      "bottom" : 296.28
+    },
+    "confidence" : 72.544403
+  }, {
+    "id" : "#/local_ocr/1/14",
+    "page" : 1,
+    "text" : "Sep 09 Withdrawal 287.55- 3,862.43",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 304.2,
+      "right" : 562.6509711595056,
+      "bottom" : 315.0
+    },
+    "confidence" : 92.69651
+  }, {
+    "id" : "#/local_ocr/1/15",
+    "page" : 1,
+    "text" : "Sep 09 6092 857.96- 3,004.47",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 322.56,
+      "right" : 563.0111830488522,
+      "bottom" : 330.48
+    },
+    "confidence" : 91.094742
+  }, {
+    "id" : "#/local_ocr/1/16",
+    "page" : 1,
+    "text" : "Sep 14 SSA Treas 310 Xxsoc Sec 890.81 3,895.28",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 339.48,
+      "right" : 563.0111830488522,
+      "bottom" : 347.4
+    },
+    "confidence" : 95.816261
+  }, {
+    "id" : "#/local_ocr/1/17",
+    "page" : 1,
+    "text" : "Sep 20 Withdrawal 523.50- 3,371.78",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 355.32,
+      "right" : 563.0111830488522,
+      "bottom" : 366.12
+    },
+    "confidence" : 92.792015
+  }, {
+    "id" : "#/local_ocr/1/18",
+    "page" : 1,
+    "text" : "Sep 22 Bill Pay Natural Gas Company 1,005.26- 2,366.52",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 373.32,
+      "right" : 562.6509711595056,
+      "bottom" : 381.24
+    },
+    "confidence" : 90.752998
+  }, {
+    "id" : "#/local_ocr/1/19",
+    "page" : 1,
+    "text" : "Sep 24 ACH Debit Verizon Wireless 403.75- 1,962.77",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 390.6,
+      "right" : 563.0111830488522,
+      "bottom" : 398.52
+    },
+    "confidence" : 92.690224
+  }, {
+    "id" : "#/local_ocr/1/20",
+    "page" : 1,
+    "text" : "Sep 26 Transfer to Savings 545.33- 1,417.44",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 407.52,
+      "right" : 563.0111830488522,
+      "bottom" : 415.44
+    },
+    "confidence" : 92.671371
+  }, {
+    "id" : "#/local_ocr/1/21",
+    "page" : 1,
+    "text" : "Sep 29 ACH Debit Verizon Wireless 551.85- 865.59",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.709240729841085,
+      "top" : 424.44,
+      "right" : 562.6509711595056,
+      "bottom" : 432.36
+    },
+    "confidence" : 91.424698
+  }, {
+    "id" : "#/local_ocr/1/22",
+    "page" : 1,
+    "text" : "Oct 03 ACH Credit US Treasury 1,028.39 1,893.98",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 49.349028840494405,
+      "top" : 441.36,
+      "right" : 563.0111830488522,
+      "bottom" : 449.28
+    },
+    "confidence" : 96.720924
+  }, {
+    "id" : "#/local_ocr/1/23",
+    "page" : 1,
+    "text" : "Questions about this statement? Call 1-800-555-0199 or visit a local branch. Atlantic Coast Savings is a Member FDIC institution. Equal Housing Lender.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 50.06945261918776,
+      "top" : 462.96,
+      "right" : 521.9470276633314,
+      "bottom" : 469.44
+    },
+    "confidence" : 95.836456
+  } ],
+  "collectionAssessment" : {
+    "status" : "COMPLETE",
+    "recognizedTables" : 1,
+    "extractionStatus" : "ROWS_EXTRACTED",
+    "malformedAmounts" : 0,
+    "unresolvedRows" : 0,
+    "ocrUncertainRows" : 0,
+    "transactionCount" : 10,
+    "otherEarningsCount" : 0,
+    "deductionCount" : 0,
+    "employerContributionCount" : 0,
+    "tables" : [ {
+      "kind" : "TRANSACTIONS",
+      "rowsExtracted" : 10,
+      "tableId" : "#/tables/1",
+      "status" : "ASSESSED"
+    } ],
+    "completenessVerified" : true,
+    "runningBalanceChecks" : [ {
+      "previousSourceId" : "#/tables/1/data/table_cells/6",
+      "amountSourceId" : "#/tables/1/data/table_cells/9",
+      "currentSourceId" : "#/tables/1/data/table_cells/10",
+      "status" : "PASS",
+      "delta" : -444.15
+    }, {
+      "previousSourceId" : "#/tables/1/data/table_cells/10",
+      "amountSourceId" : "#/tables/1/data/table_cells/13",
+      "currentSourceId" : "#/tables/1/data/table_cells/14",
+      "status" : "PASS",
+      "delta" : -287.55
+    }, {
+      "previousSourceId" : "#/tables/1/data/table_cells/14",
+      "amountSourceId" : "#/tables/1/data/table_cells/16",
+      "currentSourceId" : "#/tables/1/data/table_cells/17",
+      "status" : "PASS",
+      "delta" : -857.96
+    }, {
+      "previousSourceId" : "#/tables/1/data/table_cells/17",
+      "amountSourceId" : "#/tables/1/data/table_cells/20",
+      "currentSourceId" : "#/tables/1/data/table_cells/21",
+      "status" : "PASS",
+      "delta" : 890.81
+    }, {
+      "previousSourceId" : "#/tables/1/data/table_cells/21",
+      "amountSourceId" : "#/tables/1/data/table_cells/24",
+      "currentSourceId" : "#/tables/1/data/table_cells/25",
+      "status" : "PASS",
+      "delta" : -523.50
+    }, {
+      "previousSourceId" : "#/tables/1/data/table_cells/25",
+      "amountSourceId" : "#/tables/1/data/table_cells/28",
+      "currentSourceId" : "#/tables/1/data/table_cells/29",
+      "status" : "PASS",
+      "delta" : -1005.26
+    }, {
+      "previousSourceId" : "#/tables/1/data/table_cells/29",
+      "amountSourceId" : "#/tables/1/data/table_cells/32",
+      "currentSourceId" : "#/tables/1/data/table_cells/33",
+      "status" : "PASS",
+      "delta" : -403.75
+    }, {
+      "previousSourceId" : "#/tables/1/data/table_cells/33",
+      "amountSourceId" : "#/tables/1/data/table_cells/36",
+      "currentSourceId" : "#/tables/1/data/table_cells/37",
+      "status" : "PASS",
+      "delta" : -545.33
+    }, {
+      "previousSourceId" : "#/tables/1/data/table_cells/37",
+      "amountSourceId" : "#/tables/1/data/table_cells/40",
+      "currentSourceId" : "#/tables/1/data/table_cells/41",
+      "status" : "PASS",
+      "delta" : -551.85
+    }, {
+      "previousSourceId" : "#/tables/1/data/table_cells/41",
+      "amountSourceId" : "#/tables/1/data/table_cells/44",
+      "currentSourceId" : "#/tables/1/data/table_cells/45",
+      "status" : "PASS",
+      "delta" : 1028.39
+    } ],
+    "supplementalEvidence" : [ {
+      "kind" : "TRANSACTION_DATE",
+      "tableSourceId" : "#/tables/1/data/table_cells/30",
+      "sourceId" : "#/local_ocr/1/19",
+      "date" : "2020-09-24"
+    } ],
+    "runningBalanceConflicts" : 0,
+    "runningBalanceDiscrepancies" : [ ],
+    "coverage" : {
+      "status" : "COMPLETE",
+      "expectedCredits" : 2,
+      "expectedDebits" : 8,
+      "observedCredits" : 2,
+      "observedDebits" : 8,
+      "expectedCreditAmount" : 1919.20,
+      "expectedDebitAmount" : 4619.35,
+      "observedCreditAmount" : 1919.20,
+      "observedDebitAmount" : 4619.35
+    },
+    "possibleUnrepresentedRows" : [ ],
+    "transactionDiscovery" : {
+      "discovered" : true,
+      "headers" : 1,
+      "boundaries" : [ {
+        "startSourceId" : "#/local_ocr/1/11",
+        "page" : 1,
+        "kind" : "HEADER"
+      } ],
+      "pagesWithOcr" : [ 1 ],
+      "acceptedAdditionalRows" : 0,
+      "rejectedCandidates" : 10,
+      "alreadyRepresentedRows" : 0,
+      "rowEvidence" : [ {
+        "page" : 1,
+        "sourceIds" : [ "#/local_ocr/1/12" ],
+        "reason" : "AMBIGUOUS_ROW"
+      }, {
+        "page" : 1,
+        "sourceIds" : [ "#/local_ocr/1/14" ],
+        "reason" : "AMBIGUOUS_ROW"
+      }, {
+        "page" : 1,
+        "sourceIds" : [ "#/local_ocr/1/15" ],
+        "reason" : "AMBIGUOUS_ROW"
+      }, {
+        "page" : 1,
+        "sourceIds" : [ "#/local_ocr/1/16" ],
+        "reason" : "AMBIGUOUS_ROW"
+      }, {
+        "page" : 1,
+        "sourceIds" : [ "#/local_ocr/1/17" ],
+        "reason" : "AMBIGUOUS_ROW"
+      }, {
+        "page" : 1,
+        "sourceIds" : [ "#/local_ocr/1/18" ],
+        "reason" : "AMBIGUOUS_ROW"
+      }, {
+        "page" : 1,
+        "sourceIds" : [ "#/local_ocr/1/19" ],
+        "reason" : "AMBIGUOUS_ROW"
+      }, {
+        "page" : 1,
+        "sourceIds" : [ "#/local_ocr/1/20" ],
+        "reason" : "AMBIGUOUS_ROW"
+      }, {
+        "page" : 1,
+        "sourceIds" : [ "#/local_ocr/1/21" ],
+        "reason" : "AMBIGUOUS_ROW"
+      }, {
+        "page" : 1,
+        "sourceIds" : [ "#/local_ocr/1/22" ],
+        "reason" : "AMBIGUOUS_ROW"
+      } ]
+    },
+    "discoveryIntegrity" : {
+      "summaryCandidates" : 1,
+      "representedCandidates" : 9,
+      "unresolvedCandidates" : 0,
+      "findings" : [ {
+        "result" : "SUMMARY",
+        "sourceIds" : [ "#/local_ocr/1/12" ]
+      }, {
+        "transactionIndex" : 1,
+        "sourceIds" : [ "#/local_ocr/1/14" ],
+        "result" : "REPRESENTED"
+      }, {
+        "transactionIndex" : 2,
+        "sourceIds" : [ "#/local_ocr/1/15" ],
+        "result" : "REPRESENTED"
+      }, {
+        "transactionIndex" : 3,
+        "sourceIds" : [ "#/local_ocr/1/16" ],
+        "result" : "REPRESENTED"
+      }, {
+        "transactionIndex" : 4,
+        "sourceIds" : [ "#/local_ocr/1/17" ],
+        "result" : "REPRESENTED"
+      }, {
+        "transactionIndex" : 5,
+        "sourceIds" : [ "#/local_ocr/1/18" ],
+        "result" : "REPRESENTED"
+      }, {
+        "transactionIndex" : 6,
+        "sourceIds" : [ "#/local_ocr/1/19" ],
+        "result" : "REPRESENTED"
+      }, {
+        "transactionIndex" : 7,
+        "sourceIds" : [ "#/local_ocr/1/20" ],
+        "result" : "REPRESENTED"
+      }, {
+        "transactionIndex" : 8,
+        "sourceIds" : [ "#/local_ocr/1/21" ],
+        "result" : "REPRESENTED"
+      }, {
+        "transactionIndex" : 9,
+        "sourceIds" : [ "#/local_ocr/1/22" ],
+        "result" : "REPRESENTED"
+      } ]
+    },
+    "completenessLimit" : "Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts."
+  },
+  "processingMetrics" : {
+    "elapsedMs" : 25830,
+    "httpStatus" : 200
+  },
+  "httpStatus" : 200,
+  "response" : {
+    "documentType" : "BANK_STATEMENT",
+    "schemaVersion" : "1.0",
+    "trustAssessment" : {
+      "assessmentScope" : "EXTRACTION_RELIABILITY_ONLY",
+      "limitations" : [ "DOCUMENT_AUTHENTICITY_NOT_VERIFIED", "ELIGIBILITY_NOT_ASSESSED" ],
+      "overallScore" : 7.142857142857143,
+      "applicableWeightCoverage" : 25,
+      "acceptanceEligible" : false,
+      "scoringPolicyVersion" : "partial-1",
+      "signals" : {
+        "sourceQuality" : {
+          "effectiveWeight" : 10,
+          "configuredWeight" : 10,
+          "mandatoryForAcceptance" : true,
+          "score" : 0.0,
+          "status" : "UNKNOWN"
+        },
+        "evidenceGrounding" : {
+          "effectiveWeight" : 25,
+          "configuredWeight" : 25,
+          "mandatoryForAcceptance" : true,
+          "score" : 28.571428571428573,
+          "status" : "ASSESSED"
+        },
+        "extractionConfidence" : {
+          "effectiveWeight" : 10,
+          "configuredWeight" : 10,
+          "mandatoryForAcceptance" : true,
+          "score" : 0.0,
+          "status" : "UNKNOWN"
+        },
+        "documentValidity" : {
+          "effectiveWeight" : 10,
+          "configuredWeight" : 10,
+          "mandatoryForAcceptance" : true,
+          "score" : 0.0,
+          "status" : "UNKNOWN"
+        },
+        "ambiguityResolution" : {
+          "effectiveWeight" : 15,
+          "configuredWeight" : 15,
+          "mandatoryForAcceptance" : true,
+          "score" : 0.0,
+          "status" : "UNKNOWN"
+        },
+        "crossFieldConsistency" : {
+          "effectiveWeight" : 30,
+          "configuredWeight" : 30,
+          "mandatoryForAcceptance" : true,
+          "score" : 0.0,
+          "status" : "UNKNOWN"
+        },
+        "collectionCompleteness" : {
+          "effectiveWeight" : 0,
+          "configuredWeight" : 0,
+          "mandatoryForAcceptance" : true,
+          "score" : 100,
+          "status" : "ASSESSED"
+        }
+      },
+      "fieldAssessments" : [ {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : 4594.13,
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/tables/0/data/table_cells/2",
+          "page" : 1,
+          "quote" : "$4,594.13"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : {
+          "rawText" : "$4,594.13",
+          "normalizedValue" : 4594.13,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR" ],
+          "referenceText" : "$4,594.13",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/2"
+        }
+      }, {
+        "value" : 1893.98,
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/tables/0/data/table_cells/8",
+          "page" : 1,
+          "quote" : "$1,893.98"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : {
+          "rawText" : "$1,893.98",
+          "normalizedValue" : 1893.98,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR" ],
+          "referenceText" : "$1,893.98",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/8"
+        }
+      } ],
+      "validations" : [ {
+        "status" : "UNKNOWN",
+        "rule" : "balanceOrNetReconciliation"
+      }, {
+        "details" : {
+          "status" : "COMPLETE",
+          "recognizedTables" : 1,
+          "extractionStatus" : "ROWS_EXTRACTED",
+          "malformedAmounts" : 0,
+          "unresolvedRows" : 0,
+          "ocrUncertainRows" : 0,
+          "transactionCount" : 10,
+          "otherEarningsCount" : 0,
+          "deductionCount" : 0,
+          "employerContributionCount" : 0,
+          "tables" : [ {
+            "kind" : "TRANSACTIONS",
+            "rowsExtracted" : 10,
+            "tableId" : "#/tables/1",
+            "status" : "ASSESSED"
+          } ],
+          "completenessVerified" : true,
+          "runningBalanceChecks" : [ {
+            "previousSourceId" : "#/tables/1/data/table_cells/6",
+            "amountSourceId" : "#/tables/1/data/table_cells/9",
+            "currentSourceId" : "#/tables/1/data/table_cells/10",
+            "status" : "PASS",
+            "delta" : -444.15
+          }, {
+            "previousSourceId" : "#/tables/1/data/table_cells/10",
+            "amountSourceId" : "#/tables/1/data/table_cells/13",
+            "currentSourceId" : "#/tables/1/data/table_cells/14",
+            "status" : "PASS",
+            "delta" : -287.55
+          }, {
+            "previousSourceId" : "#/tables/1/data/table_cells/14",
+            "amountSourceId" : "#/tables/1/data/table_cells/16",
+            "currentSourceId" : "#/tables/1/data/table_cells/17",
+            "status" : "PASS",
+            "delta" : -857.96
+          }, {
+            "previousSourceId" : "#/tables/1/data/table_cells/17",
+            "amountSourceId" : "#/tables/1/data/table_cells/20",
+            "currentSourceId" : "#/tables/1/data/table_cells/21",
+            "status" : "PASS",
+            "delta" : 890.81
+          }, {
+            "previousSourceId" : "#/tables/1/data/table_cells/21",
+            "amountSourceId" : "#/tables/1/data/table_cells/24",
+            "currentSourceId" : "#/tables/1/data/table_cells/25",
+            "status" : "PASS",
+            "delta" : -523.50
+          }, {
+            "previousSourceId" : "#/tables/1/data/table_cells/25",
+            "amountSourceId" : "#/tables/1/data/table_cells/28",
+            "currentSourceId" : "#/tables/1/data/table_cells/29",
+            "status" : "PASS",
+            "delta" : -1005.26
+          }, {
+            "previousSourceId" : "#/tables/1/data/table_cells/29",
+            "amountSourceId" : "#/tables/1/data/table_cells/32",
+            "currentSourceId" : "#/tables/1/data/table_cells/33",
+            "status" : "PASS",
+            "delta" : -403.75
+          }, {
+            "previousSourceId" : "#/tables/1/data/table_cells/33",
+            "amountSourceId" : "#/tables/1/data/table_cells/36",
+            "currentSourceId" : "#/tables/1/data/table_cells/37",
+            "status" : "PASS",
+            "delta" : -545.33
+          }, {
+            "previousSourceId" : "#/tables/1/data/table_cells/37",
+            "amountSourceId" : "#/tables/1/data/table_cells/40",
+            "currentSourceId" : "#/tables/1/data/table_cells/41",
+            "status" : "PASS",
+            "delta" : -551.85
+          }, {
+            "previousSourceId" : "#/tables/1/data/table_cells/41",
+            "amountSourceId" : "#/tables/1/data/table_cells/44",
+            "currentSourceId" : "#/tables/1/data/table_cells/45",
+            "status" : "PASS",
+            "delta" : 1028.39
+          } ],
+          "supplementalEvidence" : [ {
+            "kind" : "TRANSACTION_DATE",
+            "tableSourceId" : "#/tables/1/data/table_cells/30",
+            "sourceId" : "#/local_ocr/1/19",
+            "date" : "2020-09-24"
+          } ],
+          "runningBalanceConflicts" : 0,
+          "runningBalanceDiscrepancies" : [ ],
+          "coverage" : {
+            "status" : "COMPLETE",
+            "expectedCredits" : 2,
+            "expectedDebits" : 8,
+            "observedCredits" : 2,
+            "observedDebits" : 8,
+            "expectedCreditAmount" : 1919.20,
+            "expectedDebitAmount" : 4619.35,
+            "observedCreditAmount" : 1919.20,
+            "observedDebitAmount" : 4619.35
+          },
+          "possibleUnrepresentedRows" : [ ],
+          "transactionDiscovery" : {
+            "discovered" : true,
+            "headers" : 1,
+            "boundaries" : [ {
+              "startSourceId" : "#/local_ocr/1/11",
+              "page" : 1,
+              "kind" : "HEADER"
+            } ],
+            "pagesWithOcr" : [ 1 ],
+            "acceptedAdditionalRows" : 0,
+            "rejectedCandidates" : 10,
+            "alreadyRepresentedRows" : 0,
+            "rowEvidence" : [ {
+              "page" : 1,
+              "sourceIds" : [ "#/local_ocr/1/12" ],
+              "reason" : "AMBIGUOUS_ROW"
+            }, {
+              "page" : 1,
+              "sourceIds" : [ "#/local_ocr/1/14" ],
+              "reason" : "AMBIGUOUS_ROW"
+            }, {
+              "page" : 1,
+              "sourceIds" : [ "#/local_ocr/1/15" ],
+              "reason" : "AMBIGUOUS_ROW"
+            }, {
+              "page" : 1,
+              "sourceIds" : [ "#/local_ocr/1/16" ],
+              "reason" : "AMBIGUOUS_ROW"
+            }, {
+              "page" : 1,
+              "sourceIds" : [ "#/local_ocr/1/17" ],
+              "reason" : "AMBIGUOUS_ROW"
+            }, {
+              "page" : 1,
+              "sourceIds" : [ "#/local_ocr/1/18" ],
+              "reason" : "AMBIGUOUS_ROW"
+            }, {
+              "page" : 1,
+              "sourceIds" : [ "#/local_ocr/1/19" ],
+              "reason" : "AMBIGUOUS_ROW"
+            }, {
+              "page" : 1,
+              "sourceIds" : [ "#/local_ocr/1/20" ],
+              "reason" : "AMBIGUOUS_ROW"
+            }, {
+              "page" : 1,
+              "sourceIds" : [ "#/local_ocr/1/21" ],
+              "reason" : "AMBIGUOUS_ROW"
+            }, {
+              "page" : 1,
+              "sourceIds" : [ "#/local_ocr/1/22" ],
+              "reason" : "AMBIGUOUS_ROW"
+            } ]
+          },
+          "discoveryIntegrity" : {
+            "summaryCandidates" : 1,
+            "representedCandidates" : 9,
+            "unresolvedCandidates" : 0,
+            "findings" : [ {
+              "result" : "SUMMARY",
+              "sourceIds" : [ "#/local_ocr/1/12" ]
+            }, {
+              "transactionIndex" : 1,
+              "sourceIds" : [ "#/local_ocr/1/14" ],
+              "result" : "REPRESENTED"
+            }, {
+              "transactionIndex" : 2,
+              "sourceIds" : [ "#/local_ocr/1/15" ],
+              "result" : "REPRESENTED"
+            }, {
+              "transactionIndex" : 3,
+              "sourceIds" : [ "#/local_ocr/1/16" ],
+              "result" : "REPRESENTED"
+            }, {
+              "transactionIndex" : 4,
+              "sourceIds" : [ "#/local_ocr/1/17" ],
+              "result" : "REPRESENTED"
+            }, {
+              "transactionIndex" : 5,
+              "sourceIds" : [ "#/local_ocr/1/18" ],
+              "result" : "REPRESENTED"
+            }, {
+              "transactionIndex" : 6,
+              "sourceIds" : [ "#/local_ocr/1/19" ],
+              "result" : "REPRESENTED"
+            }, {
+              "transactionIndex" : 7,
+              "sourceIds" : [ "#/local_ocr/1/20" ],
+              "result" : "REPRESENTED"
+            }, {
+              "transactionIndex" : 8,
+              "sourceIds" : [ "#/local_ocr/1/21" ],
+              "result" : "REPRESENTED"
+            }, {
+              "transactionIndex" : 9,
+              "sourceIds" : [ "#/local_ocr/1/22" ],
+              "result" : "REPRESENTED"
+            } ]
+          },
+          "completenessLimit" : "Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts."
+        },
+        "status" : "COMPLETE",
+        "rule" : "collectionCompleteness"
+      }, {
+        "details" : {
+          "delta" : "0.00",
+          "signedTransactionTotal" : -2700.15,
+          "beginningBalance" : "4594.13",
+          "collectionCompleteness" : "COMPLETE",
+          "endingBalance" : "1893.98",
+          "usableTransactionRows" : 10,
+          "reason" : "Computed from complete signed transaction rows"
+        },
+        "status" : "PASS",
+        "rule" : "transactionMovementReconciliation"
+      } ],
+      "dataIntegrity" : {
+        "scope" : "SOURCE_AND_RECONCILIATION",
+        "collectionStatus" : "COMPLETE",
+        "collectionVerification" : "VERIFIED",
+        "financialFields" : {
+          "beginningBalance" : {
+            "verificationStatus" : "UNVERIFIED",
+            "extractionStatus" : "EXTRACTED"
+          },
+          "endingBalance" : {
+            "verificationStatus" : "UNVERIFIED",
+            "extractionStatus" : "EXTRACTED"
+          },
+          "totalCredits" : {
+            "verificationStatus" : "UNVERIFIED",
+            "extractionStatus" : "MISSING"
+          },
+          "totalDebits" : {
+            "verificationStatus" : "UNVERIFIED",
+            "extractionStatus" : "MISSING"
+          }
+        }
+      }
+    },
+    "extractedDocument" : {
+      "accountHolderName" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "institutionName" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "accountType" : {
+        "value" : "checking",
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/texts/3",
+          "page" : 1,
+          "quote" : "Statement Dates: September 7, 2020 October 7,2020 Account Type: Checking (USD) Account Number: ++++ 7959 Page of"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : null
+      },
+      "currencyCode" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "startDate" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "endDate" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "beginningBalance" : {
+        "value" : 4594.13,
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/tables/0/data/table_cells/2",
+          "page" : 1,
+          "quote" : "$4,594.13"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : {
+          "rawText" : "$4,594.13",
+          "normalizedValue" : 4594.13,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR" ],
+          "referenceText" : "$4,594.13",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/2"
+        }
+      },
+      "endingBalance" : {
+        "value" : 1893.98,
+        "status" : "EXTRACTED",
+        "origin" : "NORMALIZED",
+        "evidence" : {
+          "sourceId" : "#/tables/0/data/table_cells/8",
+          "page" : 1,
+          "quote" : "$1,893.98"
+        },
+        "trustScore" : null,
+        "grounding" : 100.0,
+        "ocrAssessment" : {
+          "rawText" : "$1,893.98",
+          "normalizedValue" : 1893.98,
+          "verification" : "VERIFIED",
+          "indicators" : [ "LOCAL_IMAGE_OCR" ],
+          "referenceText" : "$1,893.98",
+          "page" : 1,
+          "sourceId" : "#/tables/0/data/table_cells/8"
+        }
+      },
+      "totalCredits" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "totalDebits" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "transactions" : [ {
+        "transactionDate" : {
+          "value" : "2020-09-08",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/7",
+            "page" : 1,
+            "quote" : "Sep 08"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "POS Purchase Grocery Outlet",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/8",
+            "page" : 1,
+            "quote" : "POS Purchase Grocery Outlet"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : -444.15,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/9",
+            "page" : 1,
+            "quote" : "444.15-"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/10",
+            "page" : 1,
+            "quote" : "4,149.98"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2020-09-09",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/11",
+            "page" : 1,
+            "quote" : "09 Sep"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "Withdrawal",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/12",
+            "page" : 1,
+            "quote" : "Withdrawal"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : -287.55,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/13",
+            "page" : 1,
+            "quote" : "287.55-"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/14",
+            "page" : 1,
+            "quote" : "3,862.43"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2020-09-09",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/15",
+            "page" : 1,
+            "quote" : "09 Sep"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "Check #6092",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/15",
+            "page" : 1,
+            "quote" : "Sep 09 6092 857.96- 3,004.47"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : -857.96,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/16",
+            "page" : 1,
+            "quote" : "857.96-"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/17",
+            "page" : 1,
+            "quote" : "3,004.47"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2020-09-14",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/18",
+            "page" : 1,
+            "quote" : "Sep 14"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "SSA Treas 310 Xxsoc Sec",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/19",
+            "page" : 1,
+            "quote" : "SSA Treas 310 Xxsoc Sec"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 890.81,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/20",
+            "page" : 1,
+            "quote" : "890.81"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "CREDIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/21",
+            "page" : 1,
+            "quote" : "3,895.28"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2020-09-20",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/22",
+            "page" : 1,
+            "quote" : "Sep 20"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "Withdrawal",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/23",
+            "page" : 1,
+            "quote" : "Withdrawal"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : -523.50,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/24",
+            "page" : 1,
+            "quote" : "523.50 -"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/25",
+            "page" : 1,
+            "quote" : "3,371.78"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2020-09-22",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/26",
+            "page" : 1,
+            "quote" : "22 Sep"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "Bill Pay Natural Gas Company",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/18",
+            "page" : 1,
+            "quote" : "Sep 22 Bill Pay Natural Gas Company 1,005.26- 2,366.52"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : -1005.26,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/28",
+            "page" : 1,
+            "quote" : "1,005.26 -"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/29",
+            "page" : 1,
+            "quote" : "2,366.52"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2020-09-24",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/19",
+            "page" : 1,
+            "quote" : "Sep 24 ACH Debit Verizon Wireless 403.75- 1,962.77"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "ACH Debit Verizon Wireless",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/31",
+            "page" : 1,
+            "quote" : "ACH Debit Verizon Wireless"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : -403.75,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/32",
+            "page" : 1,
+            "quote" : "403.75-"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/33",
+            "page" : 1,
+            "quote" : "1,962.77"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2020-09-26",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/34",
+            "page" : 1,
+            "quote" : "Sep 26"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "Transfer to Savings",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/35",
+            "page" : 1,
+            "quote" : "Transfer to Savings"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : -545.33,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/36",
+            "page" : 1,
+            "quote" : "545.33 -"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/37",
+            "page" : 1,
+            "quote" : "1,417.44"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2020-09-29",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/38",
+            "page" : 1,
+            "quote" : "Sep 29"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "ACH Debit Verizon Wireless",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/39",
+            "page" : 1,
+            "quote" : "ACH Debit Verizon Wireless"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : -551.85,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/40",
+            "page" : 1,
+            "quote" : "551.85-"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/41",
+            "page" : 1,
+            "quote" : "865.59"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2020-10-03",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/42",
+            "page" : 1,
+            "quote" : "Oct 03"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "ACH Credit US Treasury",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/43",
+            "page" : 1,
+            "quote" : "ACH Credit US Treasury"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 1028.39,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/44",
+            "page" : 1,
+            "quote" : "1,028.39"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "CREDIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/tables/1/data/table_cells/45",
+            "page" : 1,
+            "quote" : "1,893.98"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      } ]
+    },
+    "decision" : {
+      "affectedFields" : [ ],
+      "reasonCodes" : [ "ASSESSMENT_INCOMPLETE" ],
+      "explanation" : "Collection completeness and mandatory signals require review.",
+      "action" : "HUMAN_REVIEW",
+      "nextStep" : "Review the source and extracted values."
+    },
+    "processingMetadata" : {
+      "model" : "qwen2.5:1.5b",
+      "buildVersion" : "1.0.0",
+      "gitCommit" : "unknown",
+      "executionStartedAt" : "2026-12-26T02:48:40.848874045Z",
+      "parser" : "Docling",
+      "provider" : "Ollama",
+      "chunkCount" : 1,
+      "executionId" : "187494d1-01fa-44f5-a88a-cd143d5f734d"
+    },
+    "processingStatus" : "COMPLETED",
+    "documentId" : "187494d1-01fa-44f5-a88a-cd143d5f734d"
+  }
+}

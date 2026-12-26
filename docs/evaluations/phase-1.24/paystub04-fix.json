@@ -1,0 +1,169 @@
+{
+  "httpStatus": 200,
+  "deductions": [
+    {
+      "description": {
+        "value": "401K",
+        "status": "EXTRACTED",
+        "origin": "EXPLICIT",
+        "evidence": {
+          "sourceId": "#/tables/0/data/table_cells/17",
+          "page": 1,
+          "quote": "401K"
+        },
+        "trustScore": null,
+        "grounding": 100.0,
+        "ocrAssessment": null
+      },
+      "amount": {
+        "value": 99.55,
+        "status": "EXTRACTED",
+        "origin": "EXPLICIT",
+        "evidence": {
+          "sourceId": "#/tables/0/data/table_cells/18",
+          "page": 1,
+          "quote": "99.55"
+        },
+        "trustScore": null,
+        "grounding": 100.0,
+        "ocrAssessment": null
+      },
+      "yearToDateAmount": {
+        "value": 1294.15,
+        "status": "EXTRACTED",
+        "origin": "EXPLICIT",
+        "evidence": {
+          "sourceId": "#/tables/0/data/table_cells/19",
+          "page": 1,
+          "quote": "1294.15"
+        },
+        "trustScore": null,
+        "grounding": 100.0,
+        "ocrAssessment": null
+      }
+    },
+    {
+      "description": {
+        "value": "Pre Tax Health",
+        "status": "EXTRACTED",
+        "origin": "EXPLICIT",
+        "evidence": {
+          "sourceId": "#/tables/0/data/table_cells/20",
+          "page": 1,
+          "quote": "Pre Tax Health"
+        },
+        "trustScore": null,
+        "grounding": 100.0,
+        "ocrAssessment": null
+      },
+      "amount": {
+        "value": 26.55,
+        "status": "EXTRACTED",
+        "origin": "EXPLICIT",
+        "evidence": {
+          "sourceId": "#/tables/0/data/table_cells/21",
+          "page": 1,
+          "quote": "26.55"
+        },
+        "trustScore": null,
+        "grounding": 100.0,
+        "ocrAssessment": null
+      },
+      "yearToDateAmount": {
+        "value": 345.15,
+        "status": "EXTRACTED",
+        "origin": "EXPLICIT",
+        "evidence": {
+          "sourceId": "#/tables/0/data/table_cells/22",
+          "page": 1,
+          "quote": "345.15"
+        },
+        "trustScore": null,
+        "grounding": 100.0,
+        "ocrAssessment": null
+      }
+    },
+    {
+      "description": {
+        "value": "State Tax",
+        "status": "EXTRACTED",
+        "origin": "EXPLICIT",
+        "evidence": {
+          "sourceId": "#/tables/0/data/table_cells/27",
+          "page": 1,
+          "quote": "State Tax"
+        },
+        "trustScore": null,
+        "grounding": 100.0,
+        "ocrAssessment": null
+      },
+      "amount": {
+        "value": 59.95,
+        "status": "EXTRACTED",
+        "origin": "EXPLICIT",
+        "evidence": {
+          "sourceId": "#/tables/0/data/table_cells/28",
+          "page": 1,
+          "quote": "59.95"
+        },
+        "trustScore": null,
+        "grounding": 100.0,
+        "ocrAssessment": null
+      },
+      "yearToDateAmount": {
+        "value": 779.35,
+        "status": "EXTRACTED",
+        "origin": "EXPLICIT",
+        "evidence": {
+          "sourceId": "#/local_ocr/1/44",
+          "page": 1,
+          "quote": "779.35"
+        },
+        "trustScore": null,
+        "grounding": 100.0,
+        "ocrAssessment": null
+      }
+    },
+    {
+      "description": {
+        "value": "Federal Tax",
+        "status": "EXTRACTED",
+        "origin": "EXPLICIT",
+        "evidence": {
+          "sourceId": "#/tables/0/data/table_cells/29",
+          "page": 1,
+          "quote": "Federal Tax"
+        },
+        "trustScore": null,
+        "grounding": 100.0,
+        "ocrAssessment": null
+      },
+      "amount": {
+        "value": 161.08,
+        "status": "EXTRACTED",
+        "origin": "EXPLICIT",
+        "evidence": {
+          "sourceId": "#/tables/0/data/table_cells/30",
+          "page": 1,
+          "quote": "161.08"
+        },
+        "trustScore": null,
+        "grounding": 100.0,
+        "ocrAssessment": null
+      },
+      "yearToDateAmount": {
+        "value": 2094.04,
+        "status": "EXTRACTED",
+        "origin": "EXPLICIT",
+        "evidence": {
+          "sourceId": "#/tables/0/data/table_cells/31",
+          "page": 1,
+          "quote": "2094.04"
+        },
+        "trustScore": null,
+        "grounding": 100.0,
+        "ocrAssessment": null
+      }
+    }
+  ]
+}

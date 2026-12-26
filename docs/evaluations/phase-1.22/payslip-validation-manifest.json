@@ -1,0 +1,298 @@
+[
+  {
+    "id": "validation-0000",
+    "sha256": "3a79f9fe25cb85aa0a16a692a12c5f1eb12fd0855e014883506cff019402ac5d",
+    "customerGroup": "3",
+    "expected": {
+      "startDate": "2020-12-26",
+      "grossEarnings": 4722.8,
+      "netPay": 3452.8
+    }
+  },
+  {
+    "id": "validation-0001",
+    "sha256": "ebe7610ef01e89c498ae07e636717c349baff7fb69fb78f3499d77f8f704dc17",
+    "customerGroup": "3",
+    "expected": {
+      "endDate": "2021-01-22",
+      "grossEarnings": 432.5,
+      "netPay": 3208.8,
+      "payDate": "2021-01-22"
+    }
+  },
+  {
+    "id": "validation-0002",
+    "sha256": "599e79b79a1ec54680cf7042595f5db585b20a4816e29175746a84048780f643",
+    "customerGroup": "3",
+    "expected": {
+      "startDate": "2021-01-23",
+      "netPay": 3208.8,
+      "payDate": "2021-02-05"
+    }
+  },
+  {
+    "id": "validation-0003",
+    "sha256": "7721eae1ddc6d809dc3d8fe97535a2743eb48c904334b8ee0f61a3eadb195f30",
+    "customerGroup": "3",
+    "expected": {
+      "startDate": "2021-02-06",
+      "netPay": 3208.2,
+      "payDate": "2021-02-19",
+      "endDate": "2021-02-19"
+    }
+  },
+  {
+    "id": "validation-0004",
+    "sha256": "80880299be7d31df680e10254fb727e45807b8e3f6d10ed863a299c0d093991c",
+    "customerGroup": "6",
+    "expected": {
+      "netPay": 3532.8
+    }
+  },
+  {
+    "id": "validation-0005",
+    "sha256": "d027ba39a43d734a8e3b83a31fceb40c8b74d0519b5145ed9fea395942d41acb",
+    "customerGroup": "6",
+    "expected": {
+      "netPay": 3532.9,
+      "grossEarnings": 6332.6
+    }
+  },
+  {
+    "id": "validation-0006",
+    "sha256": "166634c10ce44684d201ce21977981439249e646dbefdcd17f1b36f571ae6743",
+    "customerGroup": "6",
+    "expected": {
+      "grossEarnings": 6332.6,
+      "netPay": 3532.84
+    }
+  },
+  {
+    "id": "validation-0007",
+    "sha256": "f8a1ca69050696e6bd2e626a285f71eeecc08c403a4bffdb94448053e846cc15",
+    "customerGroup": "8",
+    "expected": {
+      "startDate": "2022-05-14",
+      "endDate": "2022-05-27",
+      "payDate": "2022-05-27",
+      "grossEarnings": 1605.68,
+      "netPay": 1175.68
+    }
+  },
+  {
+    "id": "validation-0008",
+    "sha256": "2c19723d24ed5bbb430c6dcd8adbce24e550d9db8d3b16a89ef1bcfb4979a528",
+    "customerGroup": "8",
+    "expected": {
+      "startDate": "2022-04-30",
+      "endDate": "2022-05-13",
+      "payDate": "2022-05-13",
+      "grossEarnings": 707.1,
+      "netPay": 549.1
+    }
+  },
+  {
+    "id": "validation-0009",
+    "sha256": "1371d705c274ff98a34393e6b13cf62e99be7311f9851ca10c789e6d032166e6",
+    "customerGroup": "28",
+    "expected": {}
+  },
+  {
+    "id": "validation-0010",
+    "sha256": "0dce4f52c37b3cd9f88248d9ffef06099cab0a419b3c5de7158251b3428830b2",
+    "customerGroup": "28",
+    "expected": {}
+  },
+  {
+    "id": "validation-0011",
+    "sha256": "d2d23f0e799bd5a9bc75ce6dcc353368656a6659b2f7f374b833b9bed4ae054a",
+    "customerGroup": "50",
+    "expected": {
+      "grossEarnings": 14597.85,
+      "netPay": 10147.85
+    }
+  },
+  {
+    "id": "validation-0012",
+    "sha256": "53dad46afacf0aa64baa55a63182008ce1fdde3aadc3cb9c624610cfd64b3b13",
+    "customerGroup": "50",
+    "expected": {
+      "grossEarnings": 14597.85,
+      "netPay": 10147.85
+    }
+  },
+  {
+    "id": "validation-0013",
+    "sha256": "ac1a47fe8a77bc3ca6e15ba39f4c73888b1b17b85ac2b6ce9a697d150c53c8a6",
+    "customerGroup": "51",
+    "expected": {
+      "payDate": "2022-06-16",
+      "endDate": "2022-06-17",
+      "grossEarnings": 16010.58,
+      "netPay": 8938.28
+    }
+  },
+  {
+    "id": "validation-0014",
+    "sha256": "a24fbea8a80818a96b3ea25bd072223129342883053e86829f9c0447eb706fde",
+    "customerGroup": "55",
+    "expected": {
+      "startDate": "2022-02-16",
+      "endDate": "2022-02-28",
+      "payDate": "2022-02-28",
+      "grossEarnings": 13750.5,
+      "netPay": 6507.5
+    }
+  },
+  {
+    "id": "validation-0015",
+    "sha256": "9b214993f156082c71a7239920bd18de3b2e7f53e1623eb0250549ecf8f2dd37",
+    "customerGroup": "55",
+    "expected": {
+      "endDate": "2022-03-15",
+      "payDate": "2022-03-15",
+      "grossEarnings": 13750.5,
+      "netPay": 6507.5
+    }
+  },
+  {
+    "id": "validation-0016",
+    "sha256": "4e7e906041434357172926c5825437e11abcd5f50b3ca2af40f902fd20cbf265",
+    "customerGroup": "69",
+    "expected": {
+      "endDate": "2022-05-15",
+      "payDate": "2022-05-13",
+      "grossEarnings": 1407.43
+    }
+  },
+  {
+    "id": "validation-0017",
+    "sha256": "de6f56813a279a342545335a100d7b97311e9f2a3dd4fc5742b6d666b61659b8",
+    "customerGroup": "69",
+    "expected": {
+      "endDate": "2022-05-15",
+      "payDate": "2022-05-13",
+      "netPay": 965.04
+    }
+  },
+  {
+    "id": "validation-0018",
+    "sha256": "abc738aff26cb647a49bde4bed66a610d44103ff0fe3164f2920618c1eab180a",
+    "customerGroup": "69",
+    "expected": {
+      "startDate": "2022-05-16",
+      "endDate": "2022-05-29",
+      "payDate": "2022-05-27"
+    }
+  },
+  {
+    "id": "validation-0019",
+    "sha256": "d4da88dca28fe4e0fb04bb49952748eea07ed2c31e2a16d3703fd2cf44933028",
+    "customerGroup": "69",
+    "expected": {
+      "startDate": "2022-05-16",
+      "endDate": "2022-05-29",
+      "payDate": "2022-05-27",
+      "netPay": 588.48
+    }
+  },
+  {
+    "id": "validation-0020",
+    "sha256": "0ddc2dfe3525bdcfe435b43dd96a799889065bfd6160cc54b7c20ed7d7c9e467",
+    "customerGroup": "75",
+    "expected": {
+      "endDate": "2022-06-26",
+      "payDate": "2022-06-28",
+      "netPay": 1273.2,
+      "grossEarnings": 1520.0
+    }
+  },
+  {
+    "id": "validation-0021",
+    "sha256": "bb281d8ce405d30ab485d233a797af2b581fa3b223e4982a5adc21e84350a71d",
+    "customerGroup": "75",
+    "expected": {}
+  },
+  {
+    "id": "validation-0022",
+    "sha256": "31f900ac1f396f40fc720e6919203d152993c3627025b431ee5969aba17c96ee",
+    "customerGroup": "75",
+    "expected": {
+      "netPay": 5146.52,
+      "payDate": "2022-06-29"
+    }
+  },
+  {
+    "id": "validation-0023",
+    "sha256": "32303ecb67805f490999e09fd93e411029d0b04166e284494b4c39b115fbfab8",
+    "customerGroup": "92",
+    "expected": {
+      "endDate": "2022-07-17",
+      "payDate": "2022-07-20",
+      "grossEarnings": 18659.55,
+      "netPay": 11063.5
+    }
+  },
+  {
+    "id": "validation-0024",
+    "sha256": "a43addcaa82afd6710e86e85ddda198360cdd07c8d43433d14c8c8a6411ce2ce",
+    "customerGroup": "92",
+    "expected": {
+      "endDate": "2022-07-18",
+      "netPay": 11063.5
+    }
+  },
+  {
+    "id": "validation-0025",
+    "sha256": "3ad78ab4ef1f303022e5ce8f8a278b145605c0b5a54279d142469cad0c7cc100",
+    "customerGroup": "92",
+    "expected": {
+      "endDate": "2022-07-31",
+      "grossEarnings": 18659.55,
+      "netPay": 11063.5
+    }
+  },
+  {
+    "id": "validation-0026",
+    "sha256": "afea8ca8bd2a0eac1fc29b310b2530b32688d5b35883f9821c565877cad99296",
+    "customerGroup": "94",
+    "expected": {
+      "payDate": "2022-07-19",
+      "endDate": "2022-07-17",
+      "grossEarnings": 6063.45,
+      "netPay": 4311.45
+    }
+  },
+  {
+    "id": "validation-0027",
+    "sha256": "95549ca977f9cb35d3e2829db731e6c2de26e1eaea96892332b082bad68bf71f",
+    "customerGroup": "94",
+    "expected": {
+      "payDate": "2022-07-19",
+      "grossEarnings": 6063.45,
+      "netPay": 4311.45
+    }
+  },
+  {
+    "id": "validation-0028",
+    "sha256": "95549ca977f9cb35d3e2829db731e6c2de26e1eaea96892332b082bad68bf71f",
+    "customerGroup": "94",
+    "expected": {
+      "payDate": "2022-07-19",
+      "endDate": "2022-07-17",
+      "grossEarnings": 6063.45,
+      "netPay": 4311.45
+    }
+  },
+  {
+    "id": "validation-0029",
+    "sha256": "95549ca977f9cb35d3e2829db731e6c2de26e1eaea96892332b082bad68bf71f",
+    "customerGroup": "94",
+    "expected": {
+      "payDate": "2022-07-19",
+      "endDate": "2022-07-17",
+      "grossEarnings": 6063.45,
+      "netPay": 4311.45
+    }
+  }
+]

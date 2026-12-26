@@ -1,148 +1,186 @@
 # DocumentParserService
 
-A Java 21 and Spring Boot prototype for extracting income fields from PDF bank statements and pay stubs. Docling converts PDFs into text and table elements. Local Ollama proposes values with source references. Java checks that each quoted value occurs in its cited element and performs limited validation.
+DocumentParserService is a Java 21 and Spring Boot prototype that extracts
+structured information from one bank statement or paystub PDF per request. It
+returns source evidence and a next action so an operator can review uncertain
+results.
 
-**This prototype is not ready for automatic acceptance.** Completed requests currently return `HUMAN_REVIEW`. Collection extraction, field association and the full trust policy remain incomplete. See the results and production sections below.
+> **Prototype:** do not use this service to make eligibility, lending, fraud,
+> or authenticity decisions. HTTP 200 means processing completed; it does not
+> mean the values are approved. The current development corpus routes every
+> document to `HUMAN_REVIEW`.
+
+## What it does
+
+- Converts PDF text and tables with Docling; uses local page OCR when enabled.
+- Uses Ollama to propose scalar fields; deterministic Java code discovers and
+  validates collection rows.
+- Checks field proposals against source IDs, labels, page/layout evidence and
+  numeric corroboration before returning values.
+- Keeps ambiguous, conflicting or unreadable values null and reviewable.
+- Extracts bank transactions and selected paystub earnings/deduction rows.
+- Records review decisions separately from the original machine result.
+
+Supported document types are `BANK_STATEMENT` and `PAYSTUB`. Input must be a
+PDF, at most 100 pages and 20 MB with the default settings. The application
+does not offer a review UI.
 
 ## Requirements
 
-- JDK 21 and Maven 3.9 or newer for local builds
-- Docker with Compose for Docling and the API container
-- On macOS, Homebrew and native Ollama for the default Compose configuration
-- Enough memory for the model and Docling. The default `qwen2.5:1.5b` download is approximately 1 GB.
+- Java 21 and Maven 3.9 or newer for the Java build and tests.
+- Docker Desktop or OrbStack with a reachable Docker daemon for the simple
+  full-stack run.
+- About 1 GB for the default `qwen2.5:1.5b` Ollama model, plus the Docling and
+  application images. The initial startup downloads these when not cached.
 
-Run commands from the directory containing `pom.xml` and `compose.yml`. From the workspace root, run `cd DocumentParserService`.
+Check the Java selected by both tools:
 
-## Compile and run
-
-Check the tool versions and build the executable JAR.
-
-```sh
+```bash
 java -version
 mvn -version
-mvn clean package
 ```
 
-The JAR is written to `target/document-parser-1.0.0.jar`. Packaging also runs the offline tests.
+Both must report Java 21. On Apple Silicon with Homebrew:
 
-### Repeat this workflow after a phase change
-
-Run commands from this directory after changing Java code, prompts, schemas, OCR handling, classification, or evaluation logic. The forced recreation step replaces a running API container that may still use an older image.
-
-```sh
-# Compile and run all offline tests
-mvn clean test
-
-# macOS: enable the independent rendered-page OCR regression
-mkdir -p target
-swiftc scripts/verify-ocr.swift -o target/verify-ocr
-export PARSER_OCR_EXECUTABLE="$PWD/target/verify-ocr"
-mvn test
-
-# Build and replace the API container with the current source
-docker compose build api
-docker compose up -d --no-deps --force-recreate api
-docker compose ps
-curl -i http://127.0.0.1:8080/actuator/health
-docker compose logs --tail=100 api docling
-
-# Run live API checks against the running stack
-mvn -Pintegration verify
-
-# Run all 12 development documents and 3 should-fail fixtures
-export PARSER_BASE_URL=http://127.0.0.1:8080
-export PARSER_DIAGNOSTICS_DIR="$PWD/diagnostics"
-mvn -Pevaluation verify
-python3 scripts/analyze-evaluation.py target
+```bash
+export JAVA_HOME=/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home
+export PATH="$JAVA_HOME/bin:$PATH"
 ```
 
-The OCR executable setting is needed for the macOS Vision regression when testing the JAR locally. The Docker image includes Tesseract for API requests. Keep the same model and evaluation denominator when comparing phase results. Review `target/evaluation-report.json`, generated `diagnostics/` snapshots and `target/field-audit.json` after each evaluation. The report may be written even if Maven exits nonzero because a document did not complete or a should-fail assertion failed.
+## Start on macOS
 
-To apply a changed model or Compose environment setting, recreate the API with `docker compose up -d --no-deps --force-recreate api`. If the model name changed, pull it in native Ollama first with `ollama pull "$OLLAMA_MODEL"` (or use the model name configured in `.env`).
+This setup runs Java and Ollama on the host and uses Docker for PostgreSQL and
+Docling. It avoids the CPU-only Ollama container and uses the native Mac model
+runtime.
 
-### macOS with Docker Compose
+1. Install and start Ollama and Tesseract, then pull the default model:
 
-Install and start Ollama if it is not already installed and running.
+   ```bash
+   brew install ollama tesseract
+   brew services start ollama
+   ollama pull qwen2.5:1.5b
+   ```
 
-```sh
-brew install ollama
-brew services start ollama
-ollama pull qwen2.5:1.5b
-ollama list
-```
+2. Create a local database password file. `.env` is ignored by Git:
 
-Build and start the API and Docling. The default `compose.override.yml` points the API to native Ollama through `host.docker.internal:11434`. This lets Ollama use the Mac GPU.
+   ```bash
+   printf 'REVIEW_DB_PASSWORD=%s\n' "$(openssl rand -hex 24)" > .env
+   ```
 
-```sh
-docker compose up -d --build api
-docker compose ps
-curl http://127.0.0.1:8080/actuator/health
-docker compose logs -f api docling
-```
+3. Start PostgreSQL and Docling:
 
-The first build downloads container images and Maven dependencies. The health endpoint reports application health only. It does not check the model or Docling.
+   ```bash
+   docker compose up -d review-db docling
+   docker compose ps
+   ```
 
-### Run the JAR directly
+4. In a terminal that stays open while the API runs, configure the host
+   dependencies, build, and start the application:
 
-Start native Ollama and pull the model as above. Start Docling, then run the JAR in another terminal.
+   ```bash
+   set -a
+   source .env
+   set +a
+   export DOCLING_URL=http://127.0.0.1:5001
+   export OLLAMA_URL=http://127.0.0.1:11434
+   export OLLAMA_MODEL=qwen2.5:1.5b
+   export REVIEW_JDBC_PASSWORD="$REVIEW_DB_PASSWORD"
+   export PARSER_OCR_EXECUTABLE=tesseract
+   mvn -B package
+   java -jar target/document-parser-1.0.0.jar
+   ```
 
-```sh
-docker compose up -d docling
-mvn package
-export DOCLING_URL=http://127.0.0.1:5001
-export OLLAMA_URL=http://127.0.0.1:11434
-export OLLAMA_MODEL=qwen2.5:1.5b
-java -jar target/document-parser-1.0.0.jar
-```
+5. In another terminal, check health and submit a sample document as shown
+   below. Stop the application with Ctrl+C, then stop its dependencies with
+   `docker compose down`. Stopping containers preserves the database volume.
 
-Stop the JAR with Ctrl+C. Stop Docling with `docker compose down`.
+## Start the all-container stack
 
-### Containerized Ollama
+The base Compose file runs the API, PostgreSQL, Docling and Ollama containers.
+It is a convenient Linux or CPU-only setup; first startup downloads images and
+the model. Java and Maven are not needed on the host for this option.
 
-To run Ollama in Docker instead, explicitly select the base Compose file. The initialization service downloads the model to the `ollama-models` volume before starting the API.
-
-```sh
+```bash
+printf 'REVIEW_DB_PASSWORD=%s\n' "$(openssl rand -hex 24)" > .env
 docker compose -f compose.yml up -d --build api
-docker compose -f compose.yml logs -f ollama-model
+docker compose -f compose.yml ps
+docker compose -f compose.yml logs -f api docling ollama
 ```
 
-On macOS, this runner may use CPU and be much slower than native Ollama. The 7B model and the 1.5B model both timed out during earlier CPU runs. Stop this variant with `docker compose -f compose.yml down`.
+The API is on `127.0.0.1:8080`. Health checks only Spring Boot; the sample
+parse requests below check the full processing path. Stop with
+`docker compose -f compose.yml down`. To also remove local review history and
+the downloaded model, use `docker compose -f compose.yml down -v`. Keep `.env`
+private.
 
-### Stop and restart
+## Try the API
 
-Press Ctrl+C to stop following logs. To stop the default containers and the native Ollama service, run
+Submit a bank statement or paystub. The optional `documentType` helps select
+the expected schema but does not override contradictory document evidence.
 
-```sh
-docker compose down
-brew services stop ollama
+```bash
+curl -i -F 'file=@starter-pack/pdf/bank_04.pdf' \
+  -F 'documentType=BANK_STATEMENT' \
+  http://127.0.0.1:8080/api/v1/documents/parse
+
+curl -i -F 'file=@starter-pack/pdf/paystub_04.pdf' \
+  -F 'documentType=PAYSTUB' \
+  http://127.0.0.1:8080/api/v1/documents/parse
 ```
 
-Start them again with `brew services start ollama` and `docker compose up -d api`. After changing Java code, use the phase workflow above so the image is rebuilt and the container is forcibly recreated. `docker compose down` preserves the Ollama model volume. The Homebrew service is configured to start at login until stopped.
+A successful response contains `documentId`, `documentType`,
+`extractedDocument`, `trustAssessment`, `decision` and `processingMetadata`.
+Check each field's status and evidence. A null value with `MISSING`,
+`UNSUPPORTED` or `UNREADABLE` was not verified.
 
-## Use the API
-
-Submit one PDF per request. The optional `documentType` is `BANK_STATEMENT` or `PAYSTUB`. Omit it to use model classification.
-
-```sh
-curl -i -F 'file=@starter-pack/pdf/bank_01_p1.pdf' \
-  -F 'documentType=BANK_STATEMENT' http://127.0.0.1:8080/api/v1/documents/parse
-
-curl -i -F 'file=@starter-pack/pdf/paystub_01.pdf' \
-  -F 'documentType=PAYSTUB' http://127.0.0.1:8080/api/v1/documents/parse
-```
-
-A completed response includes `extractedDocument`, `trustAssessment`, `decision` and `processingMetadata`. A field contains its value, status, origin and evidence when available. Missing and unsupported values are null. A request can return HTTP 415 for a non-PDF, 422 for an invalid PDF or undetermined type, 413 for a page limit, or 503 for a processing or capacity failure. Spring may return its standard 400 response for missing or invalid request parameters.
-
-```sh
+```bash
 curl -i -F 'file=@README.md' http://127.0.0.1:8080/api/v1/documents/parse
-curl http://127.0.0.1:8080/openapi.yaml
+curl -fsS http://127.0.0.1:8080/openapi.yaml
 ```
 
-The first command should return 415. The OpenAPI description covers the main endpoint and is partial.
+The first example should return HTTP 415. More response and review examples
+are in [API examples](docs/api-examples.md); the contract is
+[`openapi.yaml`](src/main/resources/static/openapi.yaml).
 
-## Configuration and troubleshooting
+## Build and test
 
-Defaults are in `src/main/resources/application.yml`. Compose reads `.env` for variable substitution. Copy `.env.example` only if you do not already have an environment file.
+Run from this checkout with Java 21:
+
+```bash
+mvn -B test
+```
+
+This compiles the application and runs offline unit tests. The Maven test
+configuration uses headless AWT for PDF rendering. Two tests that need a
+separately configured native OCR executable are skipped when
+`PARSER_OCR_EXECUTABLE` is unset. The container image includes Tesseract and
+the end-to-end evaluation exercises the running service's OCR behavior.
+
+To run the three live API integration checks, start the stack first:
+
+```bash
+mvn -B -Pintegration verify
+```
+
+To run the full 12-document development evaluation (also starts the Maven
+unit-test phase), keep the API, Docling and Ollama services running:
+
+```bash
+mvn -B -Pevaluation verify
+cat target/evaluation-report.json
+```
+
+`PARSER_BASE_URL` can point Maven tests at another local API URL. The
+evaluation report keeps the same 104-field denominator and includes
+classification, field status, evidence-reference and should-fail outcomes.
+See [test coverage and latest verification](docs/test-cases.md) and the
+[Phase 1.25 execution record](docs/evaluations/phase-1.25/execution.md).
+
+## Configuration
+
+The application defaults are in
+[`application.yml`](src/main/resources/application.yml). Compose settings can
+be supplied in the ignored `.env` file.
 
 | Setting | Default | Purpose |
 | --- | --- | --- |
@@ -940,3 +978,85 @@ fresh environment and baseline checks were run. Full suite results from Phase
 unchanged blockers. Independent metrics remain `UNMEASURED`, `bank_01` remains
 `INCOMPLETE`, `bank_02` remains `UNKNOWN`, security remains `UNASSIGNED`, and
 production remains **NO-GO**.
+| `OLLAMA_MODEL` | `qwen2.5:1.5b` | Ollama model name; pull it before use. |
+| `OLLAMA_URL` | `http://localhost:11434` in a direct Java run | Ollama server URL. Compose sets its own URL. |
+| `OLLAMA_TIMEOUT_SECONDS` | `600` | Model request timeout. |
+| `DOCLING_URL` | `http://localhost:5001` in a direct Java run | Docling service URL. |
+| `PARSER_DIAGNOSTICS_DIR` | `./diagnostics` | Directory for source PDFs and detailed diagnostic snapshots. |
+| `REVIEW_JDBC_URL` | `jdbc:postgresql://localhost:5432/document_parser` | PostgreSQL review history. |
+| `REVIEW_JDBC_USER` | `document_parser` | Database user. |
+| `REVIEW_JDBC_PASSWORD` | empty | Database password; set through local environment or `.env`. |
+
+For an Ollama connection failure, check `docker compose logs api ollama`,
+`docker compose -f compose.yml logs ollama-model`, and the configured model
+name. For Docling failures, inspect `docker compose logs api docling`. A 503
+means processing did not produce a completed assessment; it is not a document
+decision.
+
+## Architecture
+
+The pipeline is `INGEST → EXTRACT → VALIDATE → DECIDE`. The Java controller
+validates and bounds requests, Docling converts the PDF, classification selects
+a schema, Ollama proposes fields, and deterministic Java checks validate
+evidence and values before an assessment and next action are returned. Review
+events are stored separately in PostgreSQL. The model cannot change the
+grounding checks or the decision.
+
+See [architecture and design decisions](docs/architecture.md) for the request
+and review paths, boundaries and trade-offs.
+
+## Current results and limitations
+
+The Phase 1.25 verification completed 12/12 starter-pack documents and
+classified 12/12 correctly. It matched 60/104 scalar values exactly (57.69%),
+with zero incorrect accepted scalar values; all 12 returned `HUMAN_REVIEW`.
+All 187 Java unit cases passed with OCR enabled, the 3 live API checks passed,
+and both development-evaluation Failsafe checks passed. On the verified starter
+subset, 49/49 bank transactions and 14/14 paystub deductions matched; these are
+development-exposed fixtures, not independent real-world results. `bank_01`
+remains `INCOMPLETE`; `bank_02` remains `UNKNOWN`. See the
+[Phase 1.24 comparison](docs/evaluations/phase-1.24/accuracy-comparison.json)
+and the Phase 1.25 [verification record](docs/evaluations/phase-1.25/execution.md)
+for the actual denominators and status counts.
+
+Known limits:
+
+- The default small model misses many labeled fields; the 57.69% exact-match
+  result is not production accuracy.
+- Classification, OCR and semantic field associations are tuned to the
+  available starter and regression fixtures. Layouts outside those fixtures
+  may remain missing, ambiguous or unsupported.
+- Collection rows can be extracted without proving collection completeness.
+  Do not treat `UNKNOWN` or `INCOMPLETE` as complete.
+- All completed development documents route to human review. There is no
+  automatic acceptance workflow or review user interface.
+- The sample stack has no user authentication or tenant isolation. Keep it on
+  loopback and do not expose it to a shared network.
+- Original PDFs and diagnostic snapshots are stored locally for review and
+  contain sensitive document text. Restrict access, keep `diagnostics/` out of
+  source control, and delete local records when no longer needed. Some
+  dependency-error logs may contain provider response details.
+- No independent bank corpus or independent security sign-off is included in
+  this project-quality phase.
+
+## Scope cuts
+
+The prototype does not provide a review UI, applicant eligibility decision,
+authenticity or fraud detection, non-PDF support, asynchronous batch jobs,
+multi-tenant access controls, production deployment, high-availability
+failover or independently calibrated real-world accuracy. The default model
+and development fixtures are for demonstration and regression testing only.
+
+## Project guide
+
+- [`Codex.md`](Codex.md): authoritative requirements and implementation
+  contract.
+- [`docs/architecture.md`](docs/architecture.md): architecture and design
+  decisions.
+- [`docs/api-examples.md`](docs/api-examples.md): parsing and review requests.
+- [`docs/test-cases.md`](docs/test-cases.md): test profiles and coverage.
+- [`docs/evaluations/phase-1.24/`](docs/evaluations/phase-1.24/): frozen
+  baseline and its evidence.
+- [`docs/evaluations/phase-1.25/`](docs/evaluations/phase-1.25/): current
+  submission-readiness work and test logs.
+

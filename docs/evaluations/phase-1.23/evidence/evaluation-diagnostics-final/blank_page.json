@@ -1,0 +1,160 @@
+{
+  "documentId" : "659d0880-234c-47c8-b662-08fbcf04401a",
+  "schemaVersion" : "phase-1.3",
+  "executionStartedAt" : "2026-12-26T03:10:47.743442943Z",
+  "model" : "qwen2.5:1.5b",
+  "requestedType" : null,
+  "fields" : {
+    "accountHolderName" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "accountHolderName",
+      "candidates" : [ ]
+    },
+    "accountType" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "accountType",
+      "candidates" : [ ]
+    },
+    "beginningBalance" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "beginningBalance",
+      "candidates" : [ ]
+    },
+    "currencyCode" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "currencyCode",
+      "candidates" : [ ]
+    },
+    "employeeName" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "employeeName",
+      "candidates" : [ ]
+    },
+    "employerAddress" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "employerAddress",
+      "candidates" : [ ]
+    },
+    "employerName" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "employerName",
+      "candidates" : [ ]
+    },
+    "endDate" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "endDate",
+      "candidates" : [ ]
+    },
+    "endingBalance" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "endingBalance",
+      "candidates" : [ ]
+    },
+    "grossEarnings" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "grossEarnings",
+      "candidates" : [ ]
+    },
+    "grossEarningsYtd" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "grossEarningsYtd",
+      "candidates" : [ ]
+    },
+    "institutionName" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "institutionName",
+      "candidates" : [ ]
+    },
+    "netPay" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "netPay",
+      "candidates" : [ ]
+    },
+    "netPayYtd" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "netPayYtd",
+      "candidates" : [ ]
+    },
+    "payDate" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "payDate",
+      "candidates" : [ ]
+    },
+    "payFrequency" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "payFrequency",
+      "candidates" : [ ]
+    },
+    "startDate" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "startDate",
+      "candidates" : [ ]
+    },
+    "totalCredits" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "totalCredits",
+      "candidates" : [ ]
+    },
+    "totalDebits" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "totalDebits",
+      "candidates" : [ ]
+    }
+  },
+  "stageAttempts" : [ {
+    "attempt" : 1,
+    "elapsedMs" : 15017,
+    "outcome" : "SUCCESS",
+    "stage" : "DOCLING"
+  }, {
+    "attempt" : 1,
+    "elapsedMs" : 260,
+    "outcome" : "SUCCESS",
+    "stage" : "OCR_PAGE_1"
+  } ],
+  "doclingSourceElements" : [ ],
+  "sourceElements" : [ ],
+  "imageClassifications" : [ {
+    "outcome" : "AMBIGUOUS",
+    "type" : null,
+    "indicators" : [ "IMAGE_OCR_UNAVAILABLE" ]
+  } ],
+  "ocrPages" : [ {
+    "page" : 1,
+    "width" : 612.0,
+    "height" : 792.0,
+    "rawTsv" : "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t1699\t2200\t-1\t\n",
+    "elements" : [ ],
+    "outcome" : "NO_TEXT",
+    "clockwiseRotation" : 0,
+    "originalPageBoxes" : { },
+    "words" : [ ]
+  } ],
+  "processingMetrics" : {
+    "elapsedMs" : 15282,
+    "httpStatus" : 422
+  },
+  "httpStatus" : 422,
+  "response" : {
+    "error" : "NO_USABLE_SOURCE_ELEMENTS"
+  }
+}

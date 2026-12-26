@@ -1,0 +1,36 @@
+{
+  "documents": 12,
+  "completed": 12,
+  "correctClassifications": 12,
+  "labeledMappedFields": 104,
+  "exactMatchFields": 60,
+  "exactMatchAccuracy": 0.5769230769230769,
+  "incorrectExtractedValues": 0,
+  "classificationFailures": 0,
+  "ocrRelatedFieldFailures": 1,
+  "semanticAssociationFieldFailures": 9,
+  "fieldStatuses": {
+    "EXTRACTED": 60,
+    "MISSING": 33,
+    "UNREADABLE": 1,
+    "UNSUPPORTED": 10
+  },
+  "decisions": {
+    "HUMAN_REVIEW": 12
+  },
+  "collectionStatuses": {
+    "COMPLETE": 4,
+    "INCOMPLETE": 1,
+    "UNKNOWN": 7
+  },
+  "collectionRecordCounts": {
+    "deductions": 27,
+    "employerContributions": 4,
+    "otherEarnings": 6,
+    "transactions": 67
+  },
+  "shouldFailDocuments": 3,
+  "shouldFailAccepted": 0,
+  "shouldFailHttpErrors": 3,
+  "regressionFailures": []
+}

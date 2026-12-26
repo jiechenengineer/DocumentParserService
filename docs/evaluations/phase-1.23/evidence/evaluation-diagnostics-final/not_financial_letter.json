@@ -1,0 +1,380 @@
+{
+  "documentId" : "ad8697bb-c9b0-4854-b1f5-4e88b43be9c5",
+  "schemaVersion" : "phase-1.3",
+  "executionStartedAt" : "2026-12-26T03:11:03.153548171Z",
+  "model" : "qwen2.5:1.5b",
+  "requestedType" : null,
+  "fields" : {
+    "accountHolderName" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "accountHolderName",
+      "candidates" : [ ]
+    },
+    "accountType" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "accountType",
+      "candidates" : [ ]
+    },
+    "beginningBalance" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "beginningBalance",
+      "candidates" : [ ]
+    },
+    "currencyCode" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "currencyCode",
+      "candidates" : [ ]
+    },
+    "employeeName" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "employeeName",
+      "candidates" : [ ]
+    },
+    "employerAddress" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "employerAddress",
+      "candidates" : [ ]
+    },
+    "employerName" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "employerName",
+      "candidates" : [ ]
+    },
+    "endDate" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "endDate",
+      "candidates" : [ ]
+    },
+    "endingBalance" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "endingBalance",
+      "candidates" : [ ]
+    },
+    "grossEarnings" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "grossEarnings",
+      "candidates" : [ ]
+    },
+    "grossEarningsYtd" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "grossEarningsYtd",
+      "candidates" : [ ]
+    },
+    "institutionName" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "institutionName",
+      "candidates" : [ ]
+    },
+    "netPay" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "netPay",
+      "candidates" : [ ]
+    },
+    "netPayYtd" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "netPayYtd",
+      "candidates" : [ ]
+    },
+    "payDate" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "payDate",
+      "candidates" : [ ]
+    },
+    "payFrequency" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "payFrequency",
+      "candidates" : [ ]
+    },
+    "startDate" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "startDate",
+      "candidates" : [ ]
+    },
+    "totalCredits" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "totalCredits",
+      "candidates" : [ ]
+    },
+    "totalDebits" : {
+      "reason" : "PROCESSING_INCOMPLETE",
+      "status" : "NOT_EVALUATED",
+      "field" : "totalDebits",
+      "candidates" : [ ]
+    }
+  },
+  "stageAttempts" : [ {
+    "attempt" : 1,
+    "elapsedMs" : 15023,
+    "outcome" : "SUCCESS",
+    "stage" : "DOCLING"
+  } ],
+  "doclingSourceElements" : [ {
+    "id" : "#/texts/0",
+    "page" : 1,
+    "text" : "Maple Grove Community Library",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 56.666666666666664,
+      "top" : 726.3333333333334,
+      "right" : 355.3333333333333,
+      "bottom" : 699.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/1",
+    "page" : 1,
+    "text" : "214 Elm Street; Springfield; OR 97477",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 55.333333333333336,
+      "top" : 697.0,
+      "right" : 267.6666666666667,
+      "bottom" : 679.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/2",
+    "page" : 1,
+    "text" : "October 3 2026",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 56.333333333333336,
+      "top" : 637.6666666666666,
+      "right" : 157.66666666666666,
+      "bottom" : 623.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/3",
+    "page" : 1,
+    "text" : "Dear Jordan Rivera,",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 56.666666666666664,
+      "top" : 595.0,
+      "right" : 186.66666666666666,
+      "bottom" : 578.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/4",
+    "page" : 1,
+    "text" : "Thank you for volunteering at our autumn book sale. With your help we raised enough to add forty new titles to the children's section.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 55.0,
+      "top" : 550.6666666666666,
+      "right" : 513.6666666666666,
+      "bottom" : 506.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/5",
+    "page" : 1,
+    "text" : "We hope to see you at the winter reading night on December 12.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 56.333333333333336,
+      "top" : 482.3333333333333,
+      "right" : 473.0,
+      "bottom" : 460.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/6",
+    "page" : 1,
+    "text" : "Warm regards,",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 56.333333333333336,
+      "top" : 434.6666666666667,
+      "right" : 155.0,
+      "bottom" : 414.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/7",
+    "page" : 1,
+    "text" : "Pat Lee",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 56.333333333333336,
+      "top" : 387.0,
+      "right" : 109.0,
+      "bottom" : 372.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/8",
+    "page" : 1,
+    "text" : "Volunteer Coordinator",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 55.666666666666664,
+      "top" : 365.0,
+      "right" : 202.33333333333334,
+      "bottom" : 347.6666666666667
+    },
+    "confidence" : null
+  } ],
+  "sourceElements" : [ {
+    "id" : "#/texts/0",
+    "page" : 1,
+    "text" : "Maple Grove Community Library",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 56.666666666666664,
+      "top" : 726.3333333333334,
+      "right" : 355.3333333333333,
+      "bottom" : 699.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/1",
+    "page" : 1,
+    "text" : "214 Elm Street; Springfield; OR 97477",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 55.333333333333336,
+      "top" : 697.0,
+      "right" : 267.6666666666667,
+      "bottom" : 679.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/2",
+    "page" : 1,
+    "text" : "October 3 2026",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 56.333333333333336,
+      "top" : 637.6666666666666,
+      "right" : 157.66666666666666,
+      "bottom" : 623.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/3",
+    "page" : 1,
+    "text" : "Dear Jordan Rivera,",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 56.666666666666664,
+      "top" : 595.0,
+      "right" : 186.66666666666666,
+      "bottom" : 578.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/4",
+    "page" : 1,
+    "text" : "Thank you for volunteering at our autumn book sale. With your help we raised enough to add forty new titles to the children's section.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 55.0,
+      "top" : 550.6666666666666,
+      "right" : 513.6666666666666,
+      "bottom" : 506.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/5",
+    "page" : 1,
+    "text" : "We hope to see you at the winter reading night on December 12.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 56.333333333333336,
+      "top" : 482.3333333333333,
+      "right" : 473.0,
+      "bottom" : 460.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/6",
+    "page" : 1,
+    "text" : "Warm regards,",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 56.333333333333336,
+      "top" : 434.6666666666667,
+      "right" : 155.0,
+      "bottom" : 414.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/7",
+    "page" : 1,
+    "text" : "Pat Lee",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 56.333333333333336,
+      "top" : 387.0,
+      "right" : 109.0,
+      "bottom" : 372.3333333333333
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/8",
+    "page" : 1,
+    "text" : "Volunteer Coordinator",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 55.666666666666664,
+      "top" : 365.0,
+      "right" : 202.33333333333334,
+      "bottom" : 347.6666666666667
+    },
+    "confidence" : null
+  } ],
+  "imageClassifications" : [ ],
+  "ocrPages" : [ ],
+  "classification" : {
+    "outcome" : "AMBIGUOUS",
+    "type" : null,
+    "indicators" : [ ]
+  },
+  "processingMetrics" : {
+    "elapsedMs" : 15025,
+    "httpStatus" : 422
+  },
+  "httpStatus" : 422,
+  "response" : {
+    "error" : "DOCUMENT_TYPE_UNDETERMINED"
+  }
+}

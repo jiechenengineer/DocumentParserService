@@ -1,0 +1,43 @@
+Recorded UTC 2026-12-26T01:52:33Z
+phase-1.22-validation
+0670b8cd5e17142f44ecd447e3674b831edf3dd9
+ M src/main/java/service/CollectionExtractor.java
+ M src/main/java/service/DocumentController.java
+ M src/main/java/service/EvidenceSupport.java
+ M src/main/java/service/ReviewController.java
+ M src/test/java/service/StarterPackEvaluationIT.java
+?? docs/evaluations/phase-1.13/
+?? docs/evaluations/phase-1.14/
+?? docs/evaluations/phase-1.15/
+?? docs/evaluations/phase-1.16/
+?? docs/evaluations/phase-1.17/
+?? docs/evaluations/phase-1.18/
+?? docs/evaluations/phase-1.19/
+?? docs/evaluations/phase-1.20/
+?? docs/evaluations/phase-1.21/
+?? docs/evaluations/phase-1.22/
+?? docs/evaluations/starter-pack-ground-truth/
+?? scripts/Phase122ImageTransform.java
+?? scripts/phase122_evaluation.py
+?? scripts/phase122_integrity.py
+?? scripts/phase122_layout.py
+?? scripts/phase122_payslips.py
+?? scripts/phase122_reference_score.py
+?? scripts/phase122_review_replicas.py
+?? scripts/phase122_review_stress.py
+?? src/test/java/service/PhaseOnePointTwentyOneTest.java
+0670b8c Phase 1.12 — Close External Dependencies and Complete Release Verification
+40fa89a Phase 1.11 adds a repeatable verification runner and updates the release record.
+1191ca9 Phase 1.10 a Production Evidence and Release-Governance Phase.
+d9befe3 Phase 1.9 a focused release-validation phase, not another broad extraction-development phase.
+5168515 Phase 1.8 a dedicated Data Integrity, Real-World Validation & Security Gate.
+openjdk version "21.0.13.1" 2026-11-17
+OpenJDK Runtime Environment Homebrew (build 21.0.13.1)
+OpenJDK 64-Bit Server VM Homebrew (build 21.0.13.1, mixed mode, sharing)
+Apache Maven 3.10.2 (61b8bc355f4c4325463c22aa9afe4e7811a290f8)
+Maven home: /opt/homebrew/Cellar/maven/3.10.2/libexec
+Java version: 21.0.13.1, vendor: Homebrew, runtime: /opt/homebrew/Cellar/openjdk@21/21.0.13.1/libexec/openjdk.jdk/Contents/Home
+Default locale: en_US, platform encoding: UTF-8, time zone: America/Los_Angeles
+OS name: "mac os x", version: "15.7.3", arch: "aarch64", family: "mac"
+8163f60531ea948116e7197895ee30672a2ba45ce46987d3dc158642d8b61468  target/phase122-app.jar
+f53d2c8d0d0534ae6c0455f87d6e43746c03a18aaec31a835adfdf99d7d9e8b3  docs/evaluations/phase-1.22/baseline-manifest.json

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ambiguous_employer",
+    "sha256": "32aba07108558f46b4888c243b6d10398abdb8b8ec143b19ab08b2ea56c6e034",
+    "attempt": 1,
+    "httpStatus": 200,
+    "documentType": "PAYSTUB",
+    "field": "employerName",
+    "value": "Example Manufacturing LLC",
+    "status": "EXTRACTED",
+    "evidence": {
+      "sourceId": "#/texts/0",
+      "page": 1,
+      "quote": "Example Manufacturing LLC"
+    },
+    "error": null
+  },
+  {
+    "id": "ambiguous_employer",
+    "sha256": "32aba07108558f46b4888c243b6d10398abdb8b8ec143b19ab08b2ea56c6e034",
+    "attempt": 2,
+    "httpStatus": 200,
+    "documentType": "PAYSTUB",
+    "field": "employerName",
+    "value": "Example Manufacturing LLC",
+    "status": "EXTRACTED",
+    "evidence": {
+      "sourceId": "#/texts/0",
+      "page": 1,
+      "quote": "Example Manufacturing LLC"
+    },
+    "error": null
+  },
+  {
+    "id": "ambiguous_employer",
+    "sha256": "32aba07108558f46b4888c243b6d10398abdb8b8ec143b19ab08b2ea56c6e034",
+    "attempt": 3,
+    "httpStatus": 200,
+    "documentType": "PAYSTUB",
+    "field": "employerName",
+    "value": "Example Manufacturing LLC",
+    "status": "EXTRACTED",
+    "evidence": {
+      "sourceId": "#/texts/0",
+      "page": 1,
+      "quote": "Example Manufacturing LLC"
+    },
+    "error": null
+  },
+  {
+    "id": "historical_date",
+    "sha256": "bd2110d4ca2fb4cfbbf19b52a9e82c0f4466f182b8d17f73ab6a12cdd3dc5e12",
+    "attempt": 1,
+    "httpStatus": 200,
+    "documentType": "PAYSTUB",
+    "field": "payDate",
+    "value": null,
+    "status": "UNSUPPORTED",
+    "evidence": null,
+    "error": null
+  },
+  {
+    "id": "historical_date",
+    "sha256": "bd2110d4ca2fb4cfbbf19b52a9e82c0f4466f182b8d17f73ab6a12cdd3dc5e12",
+    "attempt": 2,
+    "httpStatus": 200,
+    "documentType": "PAYSTUB",
+    "field": "payDate",
+    "value": null,
+    "status": "UNSUPPORTED",
+    "evidence": null,
+    "error": null
+  },
+  {
+    "id": "historical_date",
+    "sha256": "bd2110d4ca2fb4cfbbf19b52a9e82c0f4466f182b8d17f73ab6a12cdd3dc5e12",
+    "attempt": 3,
+    "httpStatus": 200,
+    "documentType": "PAYSTUB",
+    "field": "payDate",
+    "value": null,
+    "status": "UNSUPPORTED",
+    "evidence": null,
+    "error": null
+  },
+  {
+    "id": "rotate90",
+    "sha256": "daa2e842182bc257789e6f544d5fa1d66f3072f3fec308dab79e69029d0d23c3",
+    "attempt": 1,
+    "httpStatus": 422,
+    "documentType": null,
+    "field": "payDate",
+    "value": null,
+    "status": null,
+    "evidence": null,
+    "error": "DOCUMENT_TYPE_UNDETERMINED"
+  },
+  {
+    "id": "rotate90",
+    "sha256": "daa2e842182bc257789e6f544d5fa1d66f3072f3fec308dab79e69029d0d23c3",
+    "attempt": 2,
+    "httpStatus": 422,
+    "documentType": null,
+    "field": "payDate",
+    "value": null,
+    "status": null,
+    "evidence": null,
+    "error": "DOCUMENT_TYPE_UNDETERMINED"
+  },
+  {
+    "id": "rotate90",
+    "sha256": "daa2e842182bc257789e6f544d5fa1d66f3072f3fec308dab79e69029d0d23c3",
+    "attempt": 3,
+    "httpStatus": 422,
+    "documentType": null,
+    "field": "payDate",
+    "value": null,
+    "status": null,
+    "evidence": null,
+    "error": "DOCUMENT_TYPE_UNDETERMINED"
+  }
+]

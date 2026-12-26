@@ -1,0 +1,4096 @@
+{
+  "documentId" : "87ad3e03-b4ec-4033-bda0-4e0e62cb27bc",
+  "schemaVersion" : "phase-1.3",
+  "executionStartedAt" : "2026-12-26T06:04:53.415879385Z",
+  "model" : "qwen2.5:1.5b",
+  "requestedType" : null,
+  "fields" : {
+    "endingBalance" : {
+      "field" : "endingBalance",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "institutionName" : {
+      "field" : "institutionName",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "accountHolderName" : {
+      "field" : "accountHolderName",
+      "candidates" : [ {
+        "rawValue" : "1",
+        "normalizedValue" : "1",
+        "sourceId" : "#/texts/1",
+        "page" : 1,
+        "sourceText" : "1",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "1",
+        "normalizedValue" : "1",
+        "sourceId" : "#/texts/2",
+        "page" : 1,
+        "sourceText" : "1 5",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "1",
+        "normalizedValue" : "1",
+        "sourceId" : "#/texts/3",
+        "page" : 1,
+        "sourceText" : "1",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      } ],
+      "status" : "UNSUPPORTED",
+      "mappedValue" : null,
+      "reason" : "NO_SUPPORTED_CANDIDATE"
+    },
+    "accountType" : {
+      "field" : "accountType",
+      "candidates" : [ {
+        "rawValue" : "8",
+        "normalizedValue" : "8",
+        "sourceId" : "#/texts/4",
+        "page" : 1,
+        "sourceText" : "8",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "1",
+        "normalizedValue" : "1",
+        "sourceId" : "#/texts/5",
+        "page" : 1,
+        "sourceText" : "1",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "1",
+        "normalizedValue" : "1",
+        "sourceId" : "#/texts/4",
+        "page" : 1,
+        "sourceText" : "8",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "1",
+        "normalizedValue" : "1",
+        "sourceId" : "#/texts/5",
+        "page" : 1,
+        "sourceText" : "1",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "1 71 8",
+        "normalizedValue" : "1 71 8",
+        "sourceId" : "#/texts/5",
+        "page" : 1,
+        "sourceText" : "1",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      }, {
+        "rawValue" : "1 1",
+        "normalizedValue" : "1 1",
+        "sourceId" : "#/texts/5",
+        "page" : 1,
+        "sourceText" : "1",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : null
+      } ],
+      "status" : "UNSUPPORTED",
+      "mappedValue" : null,
+      "reason" : "NO_SUPPORTED_CANDIDATE"
+    },
+    "startDate" : {
+      "field" : "startDate",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "currencyCode" : {
+      "field" : "currencyCode",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "totalCredits" : {
+      "field" : "totalCredits",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "beginningBalance" : {
+      "field" : "beginningBalance",
+      "candidates" : [ {
+        "rawValue" : "1 5",
+        "normalizedValue" : null,
+        "sourceId" : "#/texts/0",
+        "page" : 1,
+        "sourceText" : "1 5",
+        "labelSourceId" : null,
+        "labelSourceText" : null,
+        "association" : "INVALID_FIELD_VALUE_FORMAT",
+        "semanticResult" : "REJECTED",
+        "rejectionReason" : "INVALID_FIELD_VALUE_FORMAT",
+        "ocr" : {
+          "rawText" : "1 5",
+          "normalizedValue" : null,
+          "verification" : "NOT_CHECKED",
+          "indicators" : [ "SEMANTIC_VALIDATION_FAILED" ],
+          "referenceText" : null,
+          "page" : 1,
+          "sourceId" : "#/texts/0"
+        }
+      } ],
+      "status" : "UNSUPPORTED",
+      "mappedValue" : null,
+      "reason" : "NO_SUPPORTED_CANDIDATE"
+    },
+    "totalDebits" : {
+      "field" : "totalDebits",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    },
+    "endDate" : {
+      "field" : "endDate",
+      "candidates" : [ ],
+      "status" : "MISSING",
+      "mappedValue" : null,
+      "reason" : "NO_CANDIDATE"
+    }
+  },
+  "stageAttempts" : [ {
+    "outcome" : "SUCCESS",
+    "elapsedMs" : 15026,
+    "attempt" : 1,
+    "stage" : "DOCLING"
+  }, {
+    "outcome" : "SUCCESS",
+    "elapsedMs" : 1040,
+    "attempt" : 1,
+    "stage" : "OCR_PAGE_1"
+  }, {
+    "outcome" : "SUCCESS",
+    "elapsedMs" : 7288,
+    "attempt" : 1,
+    "stage" : "MODEL"
+  } ],
+  "doclingSourceElements" : [ {
+    "id" : "#/texts/0",
+    "page" : 1,
+    "text" : "1 5",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 14.0,
+      "top" : 507.3333333333333,
+      "right" : 32.333333333333336,
+      "bottom" : 287.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/1",
+    "page" : 1,
+    "text" : "1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 231.33333333333334,
+      "top" : 187.33333333333337,
+      "right" : 244.33333333333334,
+      "bottom" : 130.33333333333337
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/2",
+    "page" : 1,
+    "text" : "1 5",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 281.6666666666667,
+      "top" : 454.6666666666667,
+      "right" : 294.3333333333333,
+      "bottom" : 372.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/3",
+    "page" : 1,
+    "text" : "1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 281.0,
+      "top" : 208.0,
+      "right" : 293.6666666666667,
+      "bottom" : 171.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/4",
+    "page" : 1,
+    "text" : "8",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 406.6666666666667,
+      "top" : 275.33333333333337,
+      "right" : 417.3333333333333,
+      "bottom" : 256.66666666666663
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/5",
+    "page" : 1,
+    "text" : "1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 379.0,
+      "top" : 189.66666666666663,
+      "right" : 420.0,
+      "bottom" : 128.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/0",
+    "page" : 1,
+    "text" : ";",
+    "row" : 0,
+    "column" : 4,
+    "box" : {
+      "left" : 574.3333333333334,
+      "top" : 137.0,
+      "right" : 586.3333333333334,
+      "bottom" : 171.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/1",
+    "page" : 1,
+    "text" : "1",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 432.6666666666667,
+      "top" : 170.0,
+      "right" : 443.3333333333333,
+      "bottom" : 208.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/2",
+    "page" : 1,
+    "text" : "1",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 432.6666666666667,
+      "top" : 238.0,
+      "right" : 443.3333333333333,
+      "bottom" : 298.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/3",
+    "page" : 1,
+    "text" : "1",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 432.0,
+      "top" : 350.0,
+      "right" : 444.6666666666667,
+      "bottom" : 393.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/4",
+    "page" : 1,
+    "text" : "7 ;",
+    "row" : 3,
+    "column" : 2,
+    "box" : {
+      "left" : 517.6666666666666,
+      "top" : 426.3333333333333,
+      "right" : 529.6666666666666,
+      "bottom" : 534.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/5",
+    "page" : 1,
+    "text" : "[ ; 1",
+    "row" : 3,
+    "column" : 3,
+    "box" : {
+      "left" : 560.3333333333334,
+      "top" : 408.3333333333333,
+      "right" : 588.6666666666666,
+      "bottom" : 603.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/6",
+    "page" : 1,
+    "text" : "1 71 8",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 473.6666666666667,
+      "top" : 513.0,
+      "right" : 515.0,
+      "bottom" : 581.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/7",
+    "page" : 1,
+    "text" : "1 1",
+    "row" : 3,
+    "column" : 4,
+    "box" : {
+      "left" : 574.3333333333334,
+      "top" : 516.3333333333334,
+      "right" : 586.3333333333334,
+      "bottom" : 581.6666666666666
+    },
+    "confidence" : null
+  } ],
+  "sourceElements" : [ {
+    "id" : "#/texts/0",
+    "page" : 1,
+    "text" : "1 5",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 14.0,
+      "top" : 507.3333333333333,
+      "right" : 32.333333333333336,
+      "bottom" : 287.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/1",
+    "page" : 1,
+    "text" : "1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 231.33333333333334,
+      "top" : 187.33333333333337,
+      "right" : 244.33333333333334,
+      "bottom" : 130.33333333333337
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/2",
+    "page" : 1,
+    "text" : "1 5",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 281.6666666666667,
+      "top" : 454.6666666666667,
+      "right" : 294.3333333333333,
+      "bottom" : 372.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/3",
+    "page" : 1,
+    "text" : "1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 281.0,
+      "top" : 208.0,
+      "right" : 293.6666666666667,
+      "bottom" : 171.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/4",
+    "page" : 1,
+    "text" : "8",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 406.6666666666667,
+      "top" : 275.33333333333337,
+      "right" : 417.3333333333333,
+      "bottom" : 256.66666666666663
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/5",
+    "page" : 1,
+    "text" : "1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 379.0,
+      "top" : 189.66666666666663,
+      "right" : 420.0,
+      "bottom" : 128.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/0",
+    "page" : 1,
+    "text" : ";",
+    "row" : 0,
+    "column" : 4,
+    "box" : {
+      "left" : 574.3333333333334,
+      "top" : 137.0,
+      "right" : 586.3333333333334,
+      "bottom" : 171.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/1",
+    "page" : 1,
+    "text" : "1",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 432.6666666666667,
+      "top" : 170.0,
+      "right" : 443.3333333333333,
+      "bottom" : 208.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/2",
+    "page" : 1,
+    "text" : "1",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 432.6666666666667,
+      "top" : 238.0,
+      "right" : 443.3333333333333,
+      "bottom" : 298.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/3",
+    "page" : 1,
+    "text" : "1",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 432.0,
+      "top" : 350.0,
+      "right" : 444.6666666666667,
+      "bottom" : 393.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/4",
+    "page" : 1,
+    "text" : "7 ;",
+    "row" : 3,
+    "column" : 2,
+    "box" : {
+      "left" : 517.6666666666666,
+      "top" : 426.3333333333333,
+      "right" : 529.6666666666666,
+      "bottom" : 534.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/5",
+    "page" : 1,
+    "text" : "[ ; 1",
+    "row" : 3,
+    "column" : 3,
+    "box" : {
+      "left" : 560.3333333333334,
+      "top" : 408.3333333333333,
+      "right" : 588.6666666666666,
+      "bottom" : 603.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/6",
+    "page" : 1,
+    "text" : "1 71 8",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 473.6666666666667,
+      "top" : 513.0,
+      "right" : 515.0,
+      "bottom" : 581.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/7",
+    "page" : 1,
+    "text" : "1 1",
+    "row" : 3,
+    "column" : 4,
+    "box" : {
+      "left" : 574.3333333333334,
+      "top" : 516.3333333333334,
+      "right" : 586.3333333333334,
+      "bottom" : 581.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/local_ocr/1/0",
+    "page" : 1,
+    "text" : "LP1 Financial Document Samples",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 288.72,
+      "top" : 17.290170688640377,
+      "right" : 503.64,
+      "bottom" : 29.897586815773984
+    },
+    "confidence" : 91.384743
+  }, {
+    "id" : "#/local_ocr/1/1",
+    "page" : 1,
+    "text" : "Sample Bank Statement",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 330.84,
+      "top" : 40.70394349617422,
+      "right" : 461.52,
+      "bottom" : 52.230723955267806
+    },
+    "confidence" : 95.814804
+  }, {
+    "id" : "#/local_ocr/1/2",
+    "page" : 1,
+    "text" : "Hometown Bank",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 132.84,
+      "top" : 182.62742789876398,
+      "right" : 207.72,
+      "bottom" : 190.19187757504415
+    },
+    "confidence" : 96.647659
+  }, {
+    "id" : "#/local_ocr/1/3",
+    "page" : 1,
+    "text" : "123 Main Street",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 132.84,
+      "top" : 207.8422601530312,
+      "right" : 205.2,
+      "bottom" : 215.40670982931135
+    },
+    "confidence" : 96.136963
+  }, {
+    "id" : "#/local_ocr/1/4",
+    "page" : 1,
+    "text" : "Hometown, USA 10000",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 132.84,
+      "top" : 233.41730429664509,
+      "right" : 238.32,
+      "bottom" : 242.42260153031194
+    },
+    "confidence" : 96.105484
+  }, {
+    "id" : "#/local_ocr/1/5",
+    "page" : 1,
+    "text" : "Account Activity",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 132.12,
+      "top" : 283.12654502648616,
+      "right" : 206.28,
+      "bottom" : 292.4920541494997
+    },
+    "confidence" : 96.724976
+  }, {
+    "id" : "#/local_ocr/1/6",
+    "page" : 1,
+    "text" : "Joe and Jane Smith",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 132.12,
+      "top" : 333.1959976456739,
+      "right" : 218.16,
+      "bottom" : 341.1206592113008
+    },
+    "confidence" : 95.657448
+  }, {
+    "id" : "#/local_ocr/1/7",
+    "page" : 1,
+    "text" : "100 Elm Street",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 132.84,
+      "top" : 358.05061801059446,
+      "right" : 198.72,
+      "bottom" : 365.9752795762213
+    },
+    "confidence" : 96.315247
+  }, {
+    "id" : "#/local_ocr/1/8",
+    "page" : 1,
+    "text" : "Hometown, USA 10000",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 132.84,
+      "top" : 383.6256621542084,
+      "right" : 238.32,
+      "bottom" : 392.2707474985285
+    },
+    "confidence" : 96.43029
+  }, {
+    "id" : "#/local_ocr/1/9",
+    "page" : 1,
+    "text" : "Account Number: 123 456 789",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 132.12,
+      "top" : 408.1200706297822,
+      "right" : 273.96,
+      "bottom" : 415.6845203060624
+    },
+    "confidence" : 96.533951
+  }, {
+    "id" : "#/local_ocr/1/10",
+    "page" : 1,
+    "text" : "January 1, 2018 — January 31, 2018",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 335.16,
+      "top" : 283.12654502648616,
+      "right" : 494.28,
+      "bottom" : 292.4920541494997
+    },
+    "confidence" : 86.508888
+  }, {
+    "id" : "#/local_ocr/1/11",
+    "page" : 1,
+    "text" : "Co.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 190.8,
+      "top" : 591.1077104178929,
+      "right" : 204.12,
+      "bottom" : 598.3119482048264
+    },
+    "confidence" : 96.188278
+  }, {
+    "id" : "#/local_ocr/1/12",
+    "page" : 1,
+    "text" : "Date Description Deposits Withdrawals Balance",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 138.96,
+      "top" : 432.6144791053561,
+      "right" : 620.28,
+      "bottom" : 445.2218952324897
+    },
+    "confidence" : 96.163757
+  }, {
+    "id" : "#/local_ocr/1/13",
+    "page" : 1,
+    "text" : "1/1/18 | Opening Balance $1,000.00",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 138.96,
+      "top" : 445.94231901118303,
+      "right" : 653.04,
+      "bottom" : 459.63037080635667
+    },
+    "confidence" : 96.338547
+  }, {
+    "id" : "#/local_ocr/1/14",
+    "page" : 1,
+    "text" : "1/5/18 Check #123 ABC Insurance 112.89 887.11",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 138.96,
+      "top" : 462.1518540317834,
+      "right" : 653.04,
+      "bottom" : 471.8775750441436
+    },
+    "confidence" : 96.46843
+  }, {
+    "id" : "#/local_ocr/1/15",
+    "page" : 1,
+    "text" : "1/7/18 ACH! Withdrawal — Verizon Wireless 85.00 802.11",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 138.96,
+      "top" : 475.839905826957,
+      "right" : 653.04,
+      "bottom" : 485.9258387286639
+    },
+    "confidence" : 95.929901
+  }, {
+    "id" : "#/local_ocr/1/16",
+    "page" : 1,
+    "text" : "1/8/18 ATM Withdrawal — 350 Main St. 200.00 602.11",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 138.96,
+      "top" : 490.96880517951735,
+      "right" : 653.04,
+      "bottom" : 500.69452619187757
+    },
+    "confidence" : 96.590172
+  }, {
+    "id" : "#/local_ocr/1/17",
+    "page" : 1,
+    "text" : "Springfield, GA",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 190.44,
+      "top" : 505.0170688640377,
+      "right" : 258.12,
+      "bottom" : 514.7427898763979
+    },
+    "confidence" : 96.346481
+  }, {
+    "id" : "#/local_ocr/1/18",
+    "page" : 1,
+    "text" : "1/15/18 | ACH Deposit — Acme Company Payroll 1,475.13 2,077.24",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 138.96,
+      "top" : 517.2642731018246,
+      "right" : 653.04,
+      "bottom" : 530.5921130076515
+    },
+    "confidence" : 92.379066
+  }, {
+    "id" : "#/local_ocr/1/19",
+    "page" : 1,
+    "text" : "1/16/18 | Mortgage Loan Payment 1,024.75 1,052.49",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 138.96,
+      "top" : 531.6727486756915,
+      "right" : 653.04,
+      "bottom" : 545.0005885815185
+    },
+    "confidence" : 96.572479
+  }, {
+    "id" : "#/local_ocr/1/20",
+    "page" : 1,
+    "text" : "1/17/18 | Fee — Monthly Checking 5.00 1,047.49",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 138.96,
+      "top" : 545.721012360212,
+      "right" : 653.04,
+      "bottom" : 559.0488522660388
+    },
+    "confidence" : 95.842628
+  }, {
+    "id" : "#/local_ocr/1/21",
+    "page" : 1,
+    "text" : "1/20/18 | Check #124 - Bob’s Bakery 35.00 1,012.49",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 138.96,
+      "top" : 560.4896998234256,
+      "right" : 653.04,
+      "bottom" : 573.8175397292525
+    },
+    "confidence" : 96.422264
+  }, {
+    "id" : "#/local_ocr/1/22",
+    "page" : 1,
+    "text" : "1/29/18 | ACH Withdrawal — Student Loan Servicing 163.50 848.99",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 138.96,
+      "top" : 574.5379635079458,
+      "right" : 653.04,
+      "bottom" : 587.8658034137728
+    },
+    "confidence" : 96.371071
+  }, {
+    "id" : "#/local_ocr/1/23",
+    "page" : 1,
+    "text" : "1/21/18",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 138.96,
+      "top" : 604.0753384343732,
+      "right" : 174.96,
+      "bottom" : 612.0
+    },
+    "confidence" : 63.118011
+  }, {
+    "id" : "#/local_ocr/1/24",
+    "page" : 1,
+    "text" : "Ending RBalance",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 191.16,
+      "top" : 604.7957622130665,
+      "right" : 259.2,
+      "bottom" : 612.0
+    },
+    "confidence" : 21.084156
+  }, {
+    "id" : "#/local_ocr/1/25",
+    "page" : 1,
+    "text" : "RAR 99",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 622.8,
+      "top" : 605.1559741024132,
+      "right" : 653.04,
+      "bottom" : 612.0
+    },
+    "confidence" : 59.074368
+  } ],
+  "imageClassifications" : [ {
+    "outcome" : "SUPPORTED",
+    "type" : "BANK_STATEMENT",
+    "indicators" : [ "IMAGE_BANK_TITLE", "IMAGE_ACCOUNT_STRUCTURE", "IMAGE_BALANCE_STRUCTURE" ]
+  } ],
+  "ocrPages" : [ {
+    "page" : 1,
+    "width" : 792.0,
+    "height" : 612.0,
+    "rawTsv" : "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n1\t1\t0\t0\t0\t0\t0\t0\t2200\t1699\t-1\t\n2\t1\t1\t0\t0\t0\t802\t48\t597\t35\t-1\t\n3\t1\t1\t1\t0\t0\t802\t48\t597\t35\t-1\t\n4\t1\t1\t1\t1\t0\t802\t48\t597\t35\t-1\t\n5\t1\t1\t1\t1\t1\t802\t48\t60\t27\t91.384743\tLP1\n5\t1\t1\t1\t1\t2\t881\t48\t158\t28\t95.720497\tFinancial\n5\t1\t1\t1\t1\t3\t1055\t48\t180\t28\t96.490250\tDocument\n5\t1\t1\t1\t1\t4\t1248\t48\t151\t35\t96.339256\tSamples\n2\t1\t2\t0\t0\t0\t919\t113\t363\t32\t-1\t\n3\t1\t2\t1\t0\t0\t919\t113\t363\t32\t-1\t\n4\t1\t2\t1\t1\t0\t919\t113\t363\t32\t-1\t\n5\t1\t2\t1\t1\t1\t919\t113\t109\t32\t96.683044\tSample\n5\t1\t2\t1\t1\t2\t1042\t113\t72\t26\t95.814804\tBank\n5\t1\t2\t1\t1\t3\t1123\t114\t159\t25\t95.814804\tStatement\n2\t1\t3\t0\t0\t0\t376\t188\t270\t266\t-1\t\n3\t1\t3\t1\t0\t0\t376\t188\t270\t266\t-1\t\n4\t1\t3\t1\t1\t0\t376\t188\t270\t266\t-1\t\n5\t1\t3\t1\t1\t1\t376\t188\t270\t266\t95.000000\t \n2\t1\t4\t0\t0\t0\t369\t507\t208\t21\t-1\t\n3\t1\t4\t1\t0\t0\t369\t507\t208\t21\t-1\t\n4\t1\t4\t1\t1\t0\t369\t507\t208\t21\t-1\t\n5\t1\t4\t1\t1\t1\t369\t508\t138\t20\t96.754517\tHometown\n5\t1\t4\t1\t1\t2\t518\t507\t59\t21\t96.647659\tBank\n2\t1\t5\t0\t0\t0\t369\t577\t201\t21\t-1\t\n3\t1\t5\t1\t0\t0\t369\t577\t201\t21\t-1\t\n4\t1\t5\t1\t1\t0\t369\t577\t201\t21\t-1\t\n5\t1\t5\t1\t1\t1\t369\t577\t43\t21\t96.723282\t123\n5\t1\t5\t1\t1\t2\t423\t577\t61\t21\t96.136963\tMain\n5\t1\t5\t1\t1\t3\t494\t577\t76\t21\t96.727394\tStreet\n2\t1\t6\t0\t0\t0\t369\t648\t293\t25\t-1\t\n3\t1\t6\t1\t0\t0\t369\t648\t293\t25\t-1\t\n4\t1\t6\t1\t1\t0\t369\t648\t293\t25\t-1\t\n5\t1\t6\t1\t1\t1\t369\t648\t145\t25\t96.105484\tHometown,\n5\t1\t6\t1\t1\t2\t526\t648\t50\t20\t96.686058\tUSA\n5\t1\t6\t1\t1\t3\t586\t648\t76\t20\t96.712517\t10000\n2\t1\t7\t0\t0\t0\t367\t786\t206\t26\t-1\t\n3\t1\t7\t1\t0\t0\t367\t786\t206\t26\t-1\t\n4\t1\t7\t1\t1\t0\t367\t786\t206\t26\t-1\t\n5\t1\t7\t1\t1\t1\t367\t786\t102\t21\t96.724976\tAccount\n5\t1\t7\t1\t1\t2\t478\t786\t95\t26\t96.830475\tActivity\n2\t1\t8\t0\t0\t0\t367\t925\t239\t22\t-1\t\n3\t1\t8\t1\t0\t0\t367\t925\t239\t22\t-1\t\n4\t1\t8\t1\t1\t0\t367\t925\t239\t22\t-1\t\n5\t1\t8\t1\t1\t1\t367\t926\t40\t21\t96.814484\tJoe\n5\t1\t8\t1\t1\t2\t417\t925\t44\t22\t95.657448\tand\n5\t1\t8\t1\t1\t3\t470\t926\t55\t21\t95.657448\tJane\n5\t1\t8\t1\t1\t4\t535\t925\t71\t22\t96.207138\tSmith\n2\t1\t9\t0\t0\t0\t369\t994\t183\t22\t-1\t\n3\t1\t9\t1\t0\t0\t369\t994\t183\t22\t-1\t\n4\t1\t9\t1\t1\t0\t369\t994\t183\t22\t-1\t\n5\t1\t9\t1\t1\t1\t369\t995\t44\t21\t96.981987\t100\n5\t1\t9\t1\t1\t2\t424\t994\t43\t22\t96.610786\tElm\n5\t1\t9\t1\t1\t3\t477\t995\t75\t21\t96.315247\tStreet\n2\t1\t10\t0\t0\t0\t369\t1065\t293\t24\t-1\t\n3\t1\t10\t1\t0\t0\t369\t1065\t293\t24\t-1\t\n4\t1\t10\t1\t1\t0\t369\t1065\t293\t24\t-1\t\n5\t1\t10\t1\t1\t1\t369\t1065\t145\t24\t96.569641\tHometown,\n5\t1\t10\t1\t1\t2\t526\t1065\t50\t20\t96.430290\tUSA\n5\t1\t10\t1\t1\t3\t586\t1065\t76\t20\t96.609505\t10000\n2\t1\t11\t0\t0\t0\t367\t1133\t394\t21\t-1\t\n3\t1\t11\t1\t0\t0\t367\t1133\t394\t21\t-1\t\n4\t1\t11\t1\t1\t0\t367\t1133\t394\t21\t-1\t\n5\t1\t11\t1\t1\t1\t367\t1134\t102\t20\t96.533951\tAccount\n5\t1\t11\t1\t1\t2\t480\t1133\t109\t21\t96.551468\tNumber:\n5\t1\t11\t1\t1\t3\t608\t1134\t43\t20\t96.750343\t123\n5\t1\t11\t1\t1\t4\t660\t1134\t46\t20\t96.675476\t456\n5\t1\t11\t1\t1\t5\t716\t1134\t45\t20\t96.802589\t789\n2\t1\t12\t0\t0\t0\t931\t786\t442\t26\t-1\t\n3\t1\t12\t1\t0\t0\t931\t786\t442\t26\t-1\t\n4\t1\t12\t1\t1\t0\t931\t786\t442\t26\t-1\t\n5\t1\t12\t1\t1\t1\t931\t787\t96\t25\t96.679344\tJanuary\n5\t1\t12\t1\t1\t2\t1038\t786\t19\t25\t95.778862\t1,\n5\t1\t12\t1\t1\t3\t1068\t786\t60\t21\t92.959976\t2018\n5\t1\t12\t1\t1\t4\t1139\t796\t12\t3\t86.508888\t—\n5\t1\t12\t1\t1\t5\t1159\t787\t98\t25\t96.356689\tJanuary\n5\t1\t12\t1\t1\t6\t1266\t786\t36\t25\t96.356689\t31,\n5\t1\t12\t1\t1\t7\t1313\t786\t60\t21\t96.655937\t2018\n2\t1\t13\t0\t0\t0\t366\t1194\t1468\t2\t-1\t\n3\t1\t13\t1\t0\t0\t366\t1194\t1468\t2\t-1\t\n4\t1\t13\t1\t1\t0\t366\t1194\t1468\t2\t-1\t\n5\t1\t13\t1\t1\t1\t366\t1194\t1468\t2\t95.000000\t \n2\t1\t14\t0\t0\t0\t366\t1235\t1468\t2\t-1\t\n3\t1\t14\t1\t0\t0\t366\t1235\t1468\t2\t-1\t\n4\t1\t14\t1\t1\t0\t366\t1235\t1468\t2\t-1\t\n5\t1\t14\t1\t1\t1\t366\t1235\t1468\t2\t95.000000\t \n2\t1\t15\t0\t0\t0\t366\t1274\t1468\t2\t-1\t\n3\t1\t15\t1\t0\t0\t366\t1274\t1468\t2\t-1\t\n4\t1\t15\t1\t1\t0\t366\t1274\t1468\t2\t-1\t\n5\t1\t15\t1\t1\t1\t366\t1274\t1468\t2\t95.000000\t \n2\t1\t16\t0\t0\t0\t366\t1315\t1468\t2\t-1\t\n3\t1\t16\t1\t0\t0\t366\t1315\t1468\t2\t-1\t\n4\t1\t16\t1\t1\t0\t366\t1315\t1468\t2\t-1\t\n5\t1\t16\t1\t1\t1\t366\t1315\t1468\t2\t95.000000\t \n2\t1\t17\t0\t0\t0\t366\t1354\t1468\t2\t-1\t\n3\t1\t17\t1\t0\t0\t366\t1354\t1468\t2\t-1\t\n4\t1\t17\t1\t1\t0\t366\t1354\t1468\t2\t-1\t\n5\t1\t17\t1\t1\t1\t366\t1354\t1468\t2\t95.000000\t \n2\t1\t18\t0\t0\t0\t366\t1432\t1468\t2\t-1\t\n3\t1\t18\t1\t0\t0\t366\t1432\t1468\t2\t-1\t\n4\t1\t18\t1\t1\t0\t366\t1432\t1468\t2\t-1\t\n5\t1\t18\t1\t1\t1\t366\t1432\t1468\t2\t95.000000\t \n2\t1\t19\t0\t0\t0\t366\t1471\t1468\t2\t-1\t\n3\t1\t19\t1\t0\t0\t366\t1471\t1468\t2\t-1\t\n4\t1\t19\t1\t1\t0\t366\t1471\t1468\t2\t-1\t\n5\t1\t19\t1\t1\t1\t366\t1471\t1468\t2\t95.000000\t \n2\t1\t20\t0\t0\t0\t366\t1512\t1468\t2\t-1\t\n3\t1\t20\t1\t0\t0\t366\t1512\t1468\t2\t-1\t\n4\t1\t20\t1\t1\t0\t366\t1512\t1468\t2\t-1\t\n5\t1\t20\t1\t1\t1\t366\t1512\t1468\t2\t95.000000\t \n2\t1\t21\t0\t0\t0\t366\t1551\t1468\t2\t-1\t\n3\t1\t21\t1\t0\t0\t366\t1551\t1468\t2\t-1\t\n4\t1\t21\t1\t1\t0\t366\t1551\t1468\t2\t-1\t\n5\t1\t21\t1\t1\t1\t366\t1551\t1468\t2\t95.000000\t \n2\t1\t22\t0\t0\t0\t369\t1592\t1462\t1\t-1\t\n3\t1\t22\t1\t0\t0\t369\t1592\t1462\t1\t-1\t\n4\t1\t22\t1\t1\t0\t369\t1592\t1462\t1\t-1\t\n5\t1\t22\t1\t1\t1\t369\t1592\t1462\t1\t95.000000\t \n2\t1\t23\t0\t0\t0\t530\t1641\t37\t20\t-1\t\n3\t1\t23\t1\t0\t0\t530\t1641\t37\t20\t-1\t\n4\t1\t23\t1\t1\t0\t530\t1641\t37\t20\t-1\t\n5\t1\t23\t1\t1\t1\t530\t1641\t37\t20\t96.188278\tCo.\n2\t1\t24\t0\t0\t0\t386\t1201\t1428\t427\t-1\t\n3\t1\t24\t1\t0\t0\t386\t1201\t1337\t35\t-1\t\n4\t1\t24\t1\t1\t0\t386\t1201\t1337\t35\t-1\t\n5\t1\t24\t1\t1\t1\t386\t1206\t57\t20\t96.569466\tDate\n5\t1\t24\t1\t1\t2\t531\t1201\t141\t35\t96.461807\tDescription\n5\t1\t24\t1\t1\t3\t1115\t1201\t106\t35\t96.409019\tDeposits\n5\t1\t24\t1\t1\t4\t1371\t1201\t163\t35\t96.163757\tWithdrawals\n5\t1\t24\t1\t1\t5\t1627\t1205\t96\t21\t96.245003\tBalance\n3\t1\t24\t2\t0\t0\t386\t1242\t1428\t148\t-1\t\n4\t1\t24\t2\t1\t0\t386\t1242\t1428\t29\t-1\t\n5\t1\t24\t2\t1\t1\t386\t1243\t84\t27\t82.755455\t1/1/18\n5\t1\t24\t2\t1\t2\t495\t1238\t24\t38\t62.905869\t|\n5\t1\t24\t2\t1\t3\t530\t1245\t105\t26\t96.520866\tOpening\n5\t1\t24\t2\t1\t4\t645\t1244\t96\t22\t96.799263\tBalance\n5\t1\t24\t2\t1\t5\t1690\t1242\t124\t28\t96.338547\t$1,000.00\n4\t1\t24\t2\t2\t0\t386\t1283\t1428\t27\t-1\t\n5\t1\t24\t2\t2\t1\t386\t1283\t84\t27\t96.633385\t1/5/18\n5\t1\t24\t2\t2\t2\t530\t1285\t74\t21\t96.529068\tCheck\n5\t1\t24\t2\t2\t3\t612\t1286\t60\t20\t96.549370\t#123\n5\t1\t24\t2\t2\t4\t682\t1286\t50\t20\t96.591827\tABC\n5\t1\t24\t2\t2\t5\t743\t1286\t120\t20\t96.409958\tInsurance\n5\t1\t24\t2\t2\t6\t1506\t1286\t83\t20\t96.468430\t112.89\n5\t1\t24\t2\t2\t7\t1730\t1286\t84\t20\t96.558517\t887.11\n4\t1\t24\t2\t3\t0\t386\t1321\t1428\t28\t-1\t\n5\t1\t24\t2\t3\t1\t386\t1322\t84\t27\t96.830322\t1/7/18\n5\t1\t24\t2\t3\t2\t529\t1321\t63\t24\t91.183838\tACH!\n5\t1\t24\t2\t3\t3\t601\t1324\t146\t21\t92.800507\tWithdrawal\n5\t1\t24\t2\t3\t4\t756\t1335\t16\t3\t78.796295\t—\n5\t1\t24\t2\t3\t5\t779\t1324\t94\t21\t96.855125\tVerizon\n5\t1\t24\t2\t3\t6\t883\t1324\t108\t21\t96.750778\tWireless\n5\t1\t24\t2\t3\t7\t1520\t1325\t69\t20\t95.929901\t85.00\n5\t1\t24\t2\t3\t8\t1730\t1325\t84\t20\t96.745850\t802.11\n4\t1\t24\t2\t4\t0\t386\t1363\t1428\t27\t-1\t\n5\t1\t24\t2\t4\t1\t386\t1363\t84\t27\t95.985336\t1/8/18\n5\t1\t24\t2\t4\t2\t529\t1366\t57\t20\t96.888130\tATM\n5\t1\t24\t2\t4\t3\t596\t1364\t147\t22\t90.574738\tWithdrawal\n5\t1\t24\t2\t4\t4\t752\t1375\t16\t3\t89.259697\t—\n5\t1\t24\t2\t4\t5\t776\t1365\t45\t21\t96.703712\t350\n5\t1\t24\t2\t4\t6\t831\t1365\t62\t21\t96.364754\tMain\n5\t1\t24\t2\t4\t7\t902\t1365\t30\t21\t96.736969\tSt.\n5\t1\t24\t2\t4\t8\t1505\t1365\t84\t21\t96.867104\t200.00\n5\t1\t24\t2\t4\t9\t1730\t1365\t84\t21\t96.590172\t602.11\n3\t1\t24\t3\t0\t0\t529\t1402\t188\t27\t-1\t\n4\t1\t24\t3\t1\t0\t529\t1402\t188\t27\t-1\t\n5\t1\t24\t3\t1\t1\t529\t1402\t142\t27\t96.346481\tSpringfield,\n5\t1\t24\t3\t1\t2\t681\t1403\t36\t20\t96.793900\tGA\n3\t1\t24\t4\t0\t0\t386\t1440\t1428\t188\t-1\t\n4\t1\t24\t4\t1\t0\t386\t1440\t1428\t28\t-1\t\n5\t1\t24\t4\t1\t1\t386\t1440\t100\t27\t92.043137\t1/15/18\n5\t1\t24\t4\t1\t2\t505\t1436\t16\t37\t92.043137\t|\n5\t1\t24\t4\t1\t3\t529\t1442\t51\t21\t96.647293\tACH\n5\t1\t24\t4\t1\t4\t592\t1442\t95\t26\t92.820618\tDeposit\n5\t1\t24\t4\t1\t5\t695\t1452\t16\t3\t46.266113\t—\n5\t1\t24\t4\t1\t6\t718\t1442\t70\t21\t86.023331\tAcme\n5\t1\t24\t4\t1\t7\t798\t1442\t118\t26\t96.050301\tCompany\n5\t1\t24\t4\t1\t8\t926\t1441\t83\t27\t95.930023\tPayroll\n5\t1\t24\t4\t1\t9\t1173\t1442\t107\t25\t92.379066\t1,475.13\n5\t1\t24\t4\t1\t10\t1707\t1442\t107\t25\t95.839729\t2,077.24\n4\t1\t24\t4\t2\t0\t386\t1480\t1428\t29\t-1\t\n5\t1\t24\t4\t2\t1\t386\t1480\t100\t27\t96.536263\t1/16/18\n5\t1\t24\t4\t2\t2\t505\t1476\t13\t37\t96.024933\t|\n5\t1\t24\t4\t2\t3\t531\t1483\t121\t26\t96.024933\tMortgage\n5\t1\t24\t4\t2\t4\t663\t1483\t56\t20\t96.028015\tLoan\n5\t1\t24\t4\t2\t5\t731\t1483\t109\t26\t96.752914\tPayment\n5\t1\t24\t4\t2\t6\t1483\t1483\t105\t24\t96.680634\t1,024.75\n5\t1\t24\t4\t2\t7\t1707\t1483\t107\t24\t96.572479\t1,052.49\n4\t1\t24\t4\t3\t0\t386\t1519\t1428\t29\t-1\t\n5\t1\t24\t4\t3\t1\t386\t1519\t100\t28\t94.189522\t1/17/18\n5\t1\t24\t4\t3\t2\t505\t1515\t13\t37\t94.189522\t|\n5\t1\t24\t4\t3\t3\t531\t1522\t42\t20\t60.670750\tFee\n5\t1\t24\t4\t3\t4\t581\t1532\t16\t3\t51.557121\t—\n5\t1\t24\t4\t3\t5\t606\t1521\t105\t27\t92.421646\tMonthly\n5\t1\t24\t4\t3\t6\t720\t1521\t113\t27\t96.739563\tChecking\n5\t1\t24\t4\t3\t7\t1536\t1522\t53\t20\t95.842628\t5.00\n5\t1\t24\t4\t3\t8\t1707\t1522\t107\t25\t96.320709\t1,047.49\n4\t1\t24\t4\t4\t0\t386\t1560\t1428\t29\t-1\t\n5\t1\t24\t4\t4\t1\t386\t1560\t100\t27\t93.141808\t1/20/18\n5\t1\t24\t4\t4\t2\t502\t1556\t16\t37\t93.141808\t|\n5\t1\t24\t4\t4\t3\t530\t1561\t74\t22\t96.728981\tCheck\n5\t1\t24\t4\t4\t4\t612\t1563\t62\t20\t76.363968\t#124\n5\t1\t24\t4\t4\t5\t681\t1573\t16\t2\t49.428635\t-\n5\t1\t24\t4\t4\t6\t707\t1561\t66\t22\t91.709976\tBob’s\n5\t1\t24\t4\t4\t7\t784\t1561\t84\t28\t96.657120\tBakery\n5\t1\t24\t4\t4\t8\t1521\t1563\t68\t20\t96.805817\t35.00\n5\t1\t24\t4\t4\t9\t1707\t1563\t107\t24\t96.422264\t1,012.49\n4\t1\t24\t4\t5\t0\t386\t1599\t1428\t29\t-1\t\n5\t1\t24\t4\t5\t1\t386\t1599\t100\t27\t94.778160\t1/29/18\n5\t1\t24\t4\t5\t2\t505\t1595\t16\t37\t95.818352\t|\n5\t1\t24\t4\t5\t3\t529\t1602\t51\t20\t96.092178\tACH\n5\t1\t24\t4\t5\t4\t591\t1600\t146\t22\t92.227257\tWithdrawal\n5\t1\t24\t4\t5\t5\t746\t1612\t16\t2\t80.496895\t—\n5\t1\t24\t4\t5\t6\t770\t1601\t98\t21\t96.456398\tStudent\n5\t1\t24\t4\t5\t7\t878\t1602\t57\t20\t95.776672\tLoan\n5\t1\t24\t4\t5\t8\t945\t1601\t112\t27\t95.776672\tServicing\n5\t1\t24\t4\t5\t9\t1506\t1602\t83\t20\t96.371071\t163.50\n5\t1\t24\t4\t5\t10\t1730\t1602\t84\t20\t96.589447\t848.99\n2\t1\t25\t0\t0\t0\t366\t1670\t1468\t2\t-1\t\n3\t1\t25\t1\t0\t0\t366\t1670\t1468\t2\t-1\t\n4\t1\t25\t1\t1\t0\t366\t1670\t1468\t2\t-1\t\n5\t1\t25\t1\t1\t1\t366\t1670\t1468\t2\t95.000000\t \n2\t1\t26\t0\t0\t0\t366\t1194\t2\t505\t-1\t\n3\t1\t26\t1\t0\t0\t366\t1194\t2\t505\t-1\t\n4\t1\t26\t1\t1\t0\t366\t1194\t2\t505\t-1\t\n5\t1\t26\t1\t1\t1\t366\t1194\t2\t505\t95.000000\t \n2\t1\t27\t0\t0\t0\t386\t1677\t100\t22\t-1\t\n3\t1\t27\t1\t0\t0\t386\t1677\t100\t22\t-1\t\n4\t1\t27\t1\t1\t0\t386\t1677\t100\t22\t-1\t\n5\t1\t27\t1\t1\t1\t386\t1677\t100\t22\t63.118011\t1/21/18\n2\t1\t28\t0\t0\t0\t511\t1194\t2\t505\t-1\t\n3\t1\t28\t1\t0\t0\t511\t1194\t2\t505\t-1\t\n4\t1\t28\t1\t1\t0\t511\t1194\t2\t505\t-1\t\n5\t1\t28\t1\t1\t1\t511\t1194\t2\t505\t95.000000\t \n2\t1\t29\t0\t0\t0\t531\t1679\t189\t20\t-1\t\n3\t1\t29\t1\t0\t0\t531\t1679\t189\t20\t-1\t\n4\t1\t29\t1\t1\t0\t531\t1679\t189\t20\t-1\t\n5\t1\t29\t1\t1\t1\t531\t1679\t82\t20\t66.473473\tEnding\n5\t1\t29\t1\t1\t2\t624\t1679\t96\t20\t21.084156\tRBalance\n2\t1\t30\t0\t0\t0\t1095\t1197\t1\t502\t-1\t\n3\t1\t30\t1\t0\t0\t1095\t1197\t1\t502\t-1\t\n4\t1\t30\t1\t1\t0\t1095\t1197\t1\t502\t-1\t\n5\t1\t30\t1\t1\t1\t1095\t1197\t1\t502\t95.000000\t \n2\t1\t31\t0\t0\t0\t1356\t1194\t2\t505\t-1\t\n3\t1\t31\t1\t0\t0\t1356\t1194\t2\t505\t-1\t\n4\t1\t31\t1\t1\t0\t1356\t1194\t2\t505\t-1\t\n5\t1\t31\t1\t1\t1\t1356\t1194\t2\t505\t95.000000\t \n2\t1\t32\t0\t0\t0\t1608\t1197\t1\t502\t-1\t\n3\t1\t32\t1\t0\t0\t1608\t1197\t1\t502\t-1\t\n4\t1\t32\t1\t1\t0\t1608\t1197\t1\t502\t-1\t\n5\t1\t32\t1\t1\t1\t1608\t1197\t1\t502\t95.000000\t \n2\t1\t33\t0\t0\t0\t1730\t1680\t84\t19\t-1\t\n3\t1\t33\t1\t0\t0\t1730\t1680\t84\t19\t-1\t\n4\t1\t33\t1\t1\t0\t1730\t1680\t84\t19\t-1\t\n5\t1\t33\t1\t1\t1\t1730\t1680\t44\t19\t59.074368\tRAR\n5\t1\t33\t1\t1\t2\t1787\t1680\t27\t19\t92.302391\t99\n2\t1\t34\t0\t0\t0\t1832\t1194\t2\t505\t-1\t\n3\t1\t34\t1\t0\t0\t1832\t1194\t2\t505\t-1\t\n4\t1\t34\t1\t1\t0\t1832\t1194\t2\t505\t-1\t\n5\t1\t34\t1\t1\t1\t1832\t1194\t2\t505\t95.000000\t \n",
+    "elements" : [ {
+      "id" : "#/local_ocr/1/0",
+      "page" : 1,
+      "text" : "LP1 Financial Document Samples",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 288.72,
+        "top" : 17.290170688640377,
+        "right" : 503.64,
+        "bottom" : 29.897586815773984
+      },
+      "confidence" : 91.384743
+    }, {
+      "id" : "#/local_ocr/1/1",
+      "page" : 1,
+      "text" : "Sample Bank Statement",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 330.84,
+        "top" : 40.70394349617422,
+        "right" : 461.52,
+        "bottom" : 52.230723955267806
+      },
+      "confidence" : 95.814804
+    }, {
+      "id" : "#/local_ocr/1/2",
+      "page" : 1,
+      "text" : "Hometown Bank",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 132.84,
+        "top" : 182.62742789876398,
+        "right" : 207.72,
+        "bottom" : 190.19187757504415
+      },
+      "confidence" : 96.647659
+    }, {
+      "id" : "#/local_ocr/1/3",
+      "page" : 1,
+      "text" : "123 Main Street",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 132.84,
+        "top" : 207.8422601530312,
+        "right" : 205.2,
+        "bottom" : 215.40670982931135
+      },
+      "confidence" : 96.136963
+    }, {
+      "id" : "#/local_ocr/1/4",
+      "page" : 1,
+      "text" : "Hometown, USA 10000",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 132.84,
+        "top" : 233.41730429664509,
+        "right" : 238.32,
+        "bottom" : 242.42260153031194
+      },
+      "confidence" : 96.105484
+    }, {
+      "id" : "#/local_ocr/1/5",
+      "page" : 1,
+      "text" : "Account Activity",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 132.12,
+        "top" : 283.12654502648616,
+        "right" : 206.28,
+        "bottom" : 292.4920541494997
+      },
+      "confidence" : 96.724976
+    }, {
+      "id" : "#/local_ocr/1/6",
+      "page" : 1,
+      "text" : "Joe and Jane Smith",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 132.12,
+        "top" : 333.1959976456739,
+        "right" : 218.16,
+        "bottom" : 341.1206592113008
+      },
+      "confidence" : 95.657448
+    }, {
+      "id" : "#/local_ocr/1/7",
+      "page" : 1,
+      "text" : "100 Elm Street",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 132.84,
+        "top" : 358.05061801059446,
+        "right" : 198.72,
+        "bottom" : 365.9752795762213
+      },
+      "confidence" : 96.315247
+    }, {
+      "id" : "#/local_ocr/1/8",
+      "page" : 1,
+      "text" : "Hometown, USA 10000",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 132.84,
+        "top" : 383.6256621542084,
+        "right" : 238.32,
+        "bottom" : 392.2707474985285
+      },
+      "confidence" : 96.43029
+    }, {
+      "id" : "#/local_ocr/1/9",
+      "page" : 1,
+      "text" : "Account Number: 123 456 789",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 132.12,
+        "top" : 408.1200706297822,
+        "right" : 273.96,
+        "bottom" : 415.6845203060624
+      },
+      "confidence" : 96.533951
+    }, {
+      "id" : "#/local_ocr/1/10",
+      "page" : 1,
+      "text" : "January 1, 2018 — January 31, 2018",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 335.16,
+        "top" : 283.12654502648616,
+        "right" : 494.28,
+        "bottom" : 292.4920541494997
+      },
+      "confidence" : 86.508888
+    }, {
+      "id" : "#/local_ocr/1/11",
+      "page" : 1,
+      "text" : "Co.",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 190.8,
+        "top" : 591.1077104178929,
+        "right" : 204.12,
+        "bottom" : 598.3119482048264
+      },
+      "confidence" : 96.188278
+    }, {
+      "id" : "#/local_ocr/1/12",
+      "page" : 1,
+      "text" : "Date Description Deposits Withdrawals Balance",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 138.96,
+        "top" : 432.6144791053561,
+        "right" : 620.28,
+        "bottom" : 445.2218952324897
+      },
+      "confidence" : 96.163757
+    }, {
+      "id" : "#/local_ocr/1/13",
+      "page" : 1,
+      "text" : "1/1/18 | Opening Balance $1,000.00",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 138.96,
+        "top" : 445.94231901118303,
+        "right" : 653.04,
+        "bottom" : 459.63037080635667
+      },
+      "confidence" : 96.338547
+    }, {
+      "id" : "#/local_ocr/1/14",
+      "page" : 1,
+      "text" : "1/5/18 Check #123 ABC Insurance 112.89 887.11",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 138.96,
+        "top" : 462.1518540317834,
+        "right" : 653.04,
+        "bottom" : 471.8775750441436
+      },
+      "confidence" : 96.46843
+    }, {
+      "id" : "#/local_ocr/1/15",
+      "page" : 1,
+      "text" : "1/7/18 ACH! Withdrawal — Verizon Wireless 85.00 802.11",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 138.96,
+        "top" : 475.839905826957,
+        "right" : 653.04,
+        "bottom" : 485.9258387286639
+      },
+      "confidence" : 95.929901
+    }, {
+      "id" : "#/local_ocr/1/16",
+      "page" : 1,
+      "text" : "1/8/18 ATM Withdrawal — 350 Main St. 200.00 602.11",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 138.96,
+        "top" : 490.96880517951735,
+        "right" : 653.04,
+        "bottom" : 500.69452619187757
+      },
+      "confidence" : 96.590172
+    }, {
+      "id" : "#/local_ocr/1/17",
+      "page" : 1,
+      "text" : "Springfield, GA",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 190.44,
+        "top" : 505.0170688640377,
+        "right" : 258.12,
+        "bottom" : 514.7427898763979
+      },
+      "confidence" : 96.346481
+    }, {
+      "id" : "#/local_ocr/1/18",
+      "page" : 1,
+      "text" : "1/15/18 | ACH Deposit — Acme Company Payroll 1,475.13 2,077.24",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 138.96,
+        "top" : 517.2642731018246,
+        "right" : 653.04,
+        "bottom" : 530.5921130076515
+      },
+      "confidence" : 92.379066
+    }, {
+      "id" : "#/local_ocr/1/19",
+      "page" : 1,
+      "text" : "1/16/18 | Mortgage Loan Payment 1,024.75 1,052.49",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 138.96,
+        "top" : 531.6727486756915,
+        "right" : 653.04,
+        "bottom" : 545.0005885815185
+      },
+      "confidence" : 96.572479
+    }, {
+      "id" : "#/local_ocr/1/20",
+      "page" : 1,
+      "text" : "1/17/18 | Fee — Monthly Checking 5.00 1,047.49",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 138.96,
+        "top" : 545.721012360212,
+        "right" : 653.04,
+        "bottom" : 559.0488522660388
+      },
+      "confidence" : 95.842628
+    }, {
+      "id" : "#/local_ocr/1/21",
+      "page" : 1,
+      "text" : "1/20/18 | Check #124 - Bob’s Bakery 35.00 1,012.49",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 138.96,
+        "top" : 560.4896998234256,
+        "right" : 653.04,
+        "bottom" : 573.8175397292525
+      },
+      "confidence" : 96.422264
+    }, {
+      "id" : "#/local_ocr/1/22",
+      "page" : 1,
+      "text" : "1/29/18 | ACH Withdrawal — Student Loan Servicing 163.50 848.99",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 138.96,
+        "top" : 574.5379635079458,
+        "right" : 653.04,
+        "bottom" : 587.8658034137728
+      },
+      "confidence" : 96.371071
+    }, {
+      "id" : "#/local_ocr/1/23",
+      "page" : 1,
+      "text" : "1/21/18",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 138.96,
+        "top" : 604.0753384343732,
+        "right" : 174.96,
+        "bottom" : 612.0
+      },
+      "confidence" : 63.118011
+    }, {
+      "id" : "#/local_ocr/1/24",
+      "page" : 1,
+      "text" : "Ending RBalance",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 191.16,
+        "top" : 604.7957622130665,
+        "right" : 259.2,
+        "bottom" : 612.0
+      },
+      "confidence" : 21.084156
+    }, {
+      "id" : "#/local_ocr/1/25",
+      "page" : 1,
+      "text" : "RAR 99",
+      "row" : null,
+      "column" : null,
+      "box" : {
+        "left" : 622.8,
+        "top" : 605.1559741024132,
+        "right" : 653.04,
+        "bottom" : 612.0
+      },
+      "confidence" : 59.074368
+    } ],
+    "outcome" : "READ",
+    "clockwiseRotation" : 90,
+    "originalPageBoxes" : {
+      "#/local_ocr/1/0" : {
+        "left" : 17.290170688640377,
+        "top" : 288.36,
+        "right" : 29.897586815773984,
+        "bottom" : 503.28
+      },
+      "#/local_ocr/1/1" : {
+        "left" : 40.70394349617422,
+        "top" : 330.48,
+        "right" : 52.230723955267806,
+        "bottom" : 461.16
+      },
+      "#/local_ocr/1/2" : {
+        "left" : 182.62742789876398,
+        "top" : 584.28,
+        "right" : 190.19187757504415,
+        "bottom" : 659.16
+      },
+      "#/local_ocr/1/3" : {
+        "left" : 207.8422601530312,
+        "top" : 586.8,
+        "right" : 215.40670982931135,
+        "bottom" : 659.16
+      },
+      "#/local_ocr/1/4" : {
+        "left" : 233.41730429664509,
+        "top" : 553.6800000000001,
+        "right" : 242.42260153031194,
+        "bottom" : 659.16
+      },
+      "#/local_ocr/1/5" : {
+        "left" : 283.12654502648616,
+        "top" : 585.72,
+        "right" : 292.4920541494997,
+        "bottom" : 659.88
+      },
+      "#/local_ocr/1/6" : {
+        "left" : 333.1959976456739,
+        "top" : 573.84,
+        "right" : 341.1206592113008,
+        "bottom" : 659.88
+      },
+      "#/local_ocr/1/7" : {
+        "left" : 358.05061801059446,
+        "top" : 593.28,
+        "right" : 365.9752795762213,
+        "bottom" : 659.16
+      },
+      "#/local_ocr/1/8" : {
+        "left" : 383.6256621542084,
+        "top" : 553.6800000000001,
+        "right" : 392.2707474985285,
+        "bottom" : 659.16
+      },
+      "#/local_ocr/1/9" : {
+        "left" : 408.1200706297822,
+        "top" : 518.04,
+        "right" : 415.6845203060624,
+        "bottom" : 659.88
+      },
+      "#/local_ocr/1/20" : {
+        "left" : 545.721012360212,
+        "top" : 138.96000000000004,
+        "right" : 559.0488522660388,
+        "bottom" : 653.04
+      },
+      "#/local_ocr/1/21" : {
+        "left" : 560.4896998234256,
+        "top" : 138.96000000000004,
+        "right" : 573.8175397292525,
+        "bottom" : 653.04
+      },
+      "#/local_ocr/1/22" : {
+        "left" : 574.5379635079458,
+        "top" : 138.96000000000004,
+        "right" : 587.8658034137728,
+        "bottom" : 653.04
+      },
+      "#/local_ocr/1/23" : {
+        "left" : 604.0753384343732,
+        "top" : 617.04,
+        "right" : 612.0,
+        "bottom" : 653.04
+      },
+      "#/local_ocr/1/24" : {
+        "left" : 604.7957622130665,
+        "top" : 532.8,
+        "right" : 612.0,
+        "bottom" : 600.84
+      },
+      "#/local_ocr/1/25" : {
+        "left" : 605.1559741024132,
+        "top" : 138.96000000000004,
+        "right" : 612.0,
+        "bottom" : 169.20000000000005
+      },
+      "#/local_ocr/1/10" : {
+        "left" : 283.12654502648616,
+        "top" : 297.72,
+        "right" : 292.4920541494997,
+        "bottom" : 456.84
+      },
+      "#/local_ocr/1/11" : {
+        "left" : 591.1077104178929,
+        "top" : 587.88,
+        "right" : 598.3119482048264,
+        "bottom" : 601.2
+      },
+      "#/local_ocr/1/12" : {
+        "left" : 432.6144791053561,
+        "top" : 171.72000000000003,
+        "right" : 445.2218952324897,
+        "bottom" : 653.04
+      },
+      "#/local_ocr/1/13" : {
+        "left" : 445.94231901118303,
+        "top" : 138.96000000000004,
+        "right" : 459.63037080635667,
+        "bottom" : 653.04
+      },
+      "#/local_ocr/1/14" : {
+        "left" : 462.1518540317834,
+        "top" : 138.96000000000004,
+        "right" : 471.8775750441436,
+        "bottom" : 653.04
+      },
+      "#/local_ocr/1/15" : {
+        "left" : 475.839905826957,
+        "top" : 138.96000000000004,
+        "right" : 485.9258387286639,
+        "bottom" : 653.04
+      },
+      "#/local_ocr/1/16" : {
+        "left" : 490.96880517951735,
+        "top" : 138.96000000000004,
+        "right" : 500.69452619187757,
+        "bottom" : 653.04
+      },
+      "#/local_ocr/1/17" : {
+        "left" : 505.0170688640377,
+        "top" : 533.88,
+        "right" : 514.7427898763979,
+        "bottom" : 601.56
+      },
+      "#/local_ocr/1/18" : {
+        "left" : 517.2642731018246,
+        "top" : 138.96000000000004,
+        "right" : 530.5921130076515,
+        "bottom" : 653.04
+      },
+      "#/local_ocr/1/19" : {
+        "left" : 531.6727486756915,
+        "top" : 138.96000000000004,
+        "right" : 545.0005885815185,
+        "bottom" : 653.04
+      }
+    },
+    "words" : [ {
+      "text" : "LP1",
+      "confidence" : 91.384743,
+      "box" : {
+        "left" : 13.352727272727273,
+        "top" : 390.17304296645085,
+        "right" : 20.863636363636363,
+        "bottom" : 418.14243672748677
+      }
+    }, {
+      "text" : "Financial",
+      "confidence" : 95.720497,
+      "box" : {
+        "left" : 13.352727272727273,
+        "top" : 307.6633313713949,
+        "right" : 21.14181818181818,
+        "bottom" : 381.31606827545613
+      }
+    }, {
+      "text" : "Document",
+      "confidence" : 96.49025,
+      "box" : {
+        "left" : 13.352727272727273,
+        "top" : 216.29664508534427,
+        "right" : 21.14181818181818,
+        "bottom" : 300.204826368452
+      }
+    }, {
+      "text" : "Samples",
+      "confidence" : 96.339256,
+      "box" : {
+        "left" : 13.352727272727273,
+        "top" : 139.84696880517947,
+        "right" : 23.08909090909091,
+        "bottom" : 210.23660977045324
+      }
+    }, {
+      "text" : "Sample",
+      "confidence" : 96.683044,
+      "box" : {
+        "left" : 31.434545454545454,
+        "top" : 312.7910535609182,
+        "right" : 40.336363636363636,
+        "bottom" : 363.60211889346675
+      }
+    }, {
+      "text" : "Bank",
+      "confidence" : 95.814804,
+      "box" : {
+        "left" : 31.434545454545454,
+        "top" : 272.7015891701001,
+        "right" : 38.667272727272724,
+        "bottom" : 306.26486168334316
+      }
+    }, {
+      "text" : "Statement",
+      "confidence" : 95.814804,
+      "box" : {
+        "left" : 31.71272727272727,
+        "top" : 194.3872866391995,
+        "right" : 38.667272727272724,
+        "bottom" : 268.5061801059446
+      }
+    }, {
+      "text" : "Hometown",
+      "confidence" : 96.754517,
+      "box" : {
+        "left" : 141.31636363636363,
+        "top" : 555.6586227192466,
+        "right" : 146.88,
+        "bottom" : 619.9882283696292
+      }
+    }, {
+      "text" : "Bank",
+      "confidence" : 96.647659,
+      "box" : {
+        "left" : 141.0381818181818,
+        "top" : 523.0276633313714,
+        "right" : 146.88,
+        "bottom" : 550.5309005297233
+      }
+    }, {
+      "text" : "123",
+      "confidence" : 96.723282,
+      "box" : {
+        "left" : 160.51090909090908,
+        "top" : 599.9434961742202,
+        "right" : 166.35272727272726,
+        "bottom" : 619.9882283696292
+      }
+    }, {
+      "text" : "Main",
+      "confidence" : 96.136963,
+      "box" : {
+        "left" : 160.51090909090908,
+        "top" : 566.380223660977,
+        "right" : 166.35272727272726,
+        "bottom" : 594.8157739846969
+      }
+    }, {
+      "text" : "Street",
+      "confidence" : 96.727394,
+      "box" : {
+        "left" : 160.51090909090908,
+        "top" : 526.2907592701589,
+        "right" : 166.35272727272726,
+        "bottom" : 561.7186580341377
+      }
+    }, {
+      "text" : "Hometown,",
+      "confidence" : 96.105484,
+      "box" : {
+        "left" : 180.26181818181817,
+        "top" : 552.3955267804591,
+        "right" : 187.21636363636364,
+        "bottom" : 619.9882283696292
+      }
+    }, {
+      "text" : "USA",
+      "confidence" : 96.686058,
+      "box" : {
+        "left" : 180.26181818181817,
+        "top" : 523.4938198940554,
+        "right" : 185.82545454545453,
+        "bottom" : 546.801648028252
+      }
+    }, {
+      "text" : "10000",
+      "confidence" : 96.712517,
+      "box" : {
+        "left" : 180.26181818181817,
+        "top" : 483.4043555032372,
+        "right" : 185.82545454545453,
+        "bottom" : 518.8322542672161
+      }
+    }, {
+      "text" : "Account",
+      "confidence" : 96.724976,
+      "box" : {
+        "left" : 218.6509090909091,
+        "top" : 573.3725721012361,
+        "right" : 224.49272727272728,
+        "bottom" : 620.920541494997
+      }
+    }, {
+      "text" : "Activity",
+      "confidence" : 96.830475,
+      "box" : {
+        "left" : 218.6509090909091,
+        "top" : 524.8922895821072,
+        "right" : 225.88363636363636,
+        "bottom" : 569.1771630370806
+      }
+    }, {
+      "text" : "Joe",
+      "confidence" : 96.814484,
+      "box" : {
+        "left" : 257.59636363636366,
+        "top" : 602.2742789876397,
+        "right" : 263.4381818181818,
+        "bottom" : 620.920541494997
+      }
+    }, {
+      "text" : "and",
+      "confidence" : 95.657448,
+      "box" : {
+        "left" : 257.3181818181818,
+        "top" : 577.1018246027074,
+        "right" : 263.4381818181818,
+        "bottom" : 597.6127133608005
+      }
+    }, {
+      "text" : "Jane",
+      "confidence" : 95.657448,
+      "box" : {
+        "left" : 257.59636363636366,
+        "top" : 547.2678045909358,
+        "right" : 263.4381818181818,
+        "bottom" : 572.9064155385521
+      }
+    }, {
+      "text" : "Smith",
+      "confidence" : 96.207138,
+      "box" : {
+        "left" : 257.3181818181818,
+        "top" : 509.50912301353736,
+        "right" : 263.4381818181818,
+        "bottom" : 542.6062389640965
+      }
+    }, {
+      "text" : "100",
+      "confidence" : 96.981987,
+      "box" : {
+        "left" : 276.7909090909091,
+        "top" : 599.4773396115362,
+        "right" : 282.63272727272727,
+        "bottom" : 619.9882283696292
+      }
+    }, {
+      "text" : "Elm",
+      "confidence" : 96.610786,
+      "box" : {
+        "left" : 276.51272727272726,
+        "top" : 574.3048852266039,
+        "right" : 282.63272727272727,
+        "bottom" : 594.3496174220129
+      }
+    }, {
+      "text" : "Street",
+      "confidence" : 96.315247,
+      "box" : {
+        "left" : 276.7909090909091,
+        "top" : 534.6815773984697,
+        "right" : 282.63272727272727,
+        "bottom" : 569.6433195997646
+      }
+    }, {
+      "text" : "Hometown,",
+      "confidence" : 96.569641,
+      "box" : {
+        "left" : 296.26363636363635,
+        "top" : 552.3955267804591,
+        "right" : 302.94,
+        "bottom" : 619.9882283696292
+      }
+    }, {
+      "text" : "USA",
+      "confidence" : 96.43029,
+      "box" : {
+        "left" : 296.26363636363635,
+        "top" : 523.4938198940554,
+        "right" : 301.8272727272727,
+        "bottom" : 546.801648028252
+      }
+    }, {
+      "text" : "10000",
+      "confidence" : 96.609505,
+      "box" : {
+        "left" : 296.26363636363635,
+        "top" : 483.4043555032372,
+        "right" : 301.8272727272727,
+        "bottom" : 518.8322542672161
+      }
+    }, {
+      "text" : "Account",
+      "confidence" : 96.533951,
+      "box" : {
+        "left" : 315.4581818181818,
+        "top" : 573.3725721012361,
+        "right" : 321.02181818181816,
+        "bottom" : 620.920541494997
+      }
+    }, {
+      "text" : "Number:",
+      "confidence" : 96.551468,
+      "box" : {
+        "left" : 315.18,
+        "top" : 517.4337845791642,
+        "right" : 321.02181818181816,
+        "bottom" : 568.2448499117128
+      }
+    }, {
+      "text" : "123",
+      "confidence" : 96.750343,
+      "box" : {
+        "left" : 315.4581818181818,
+        "top" : 488.5320776927604,
+        "right" : 321.02181818181816,
+        "bottom" : 508.5768098881695
+      }
+    }, {
+      "text" : "456",
+      "confidence" : 96.675476,
+      "box" : {
+        "left" : 315.4581818181818,
+        "top" : 462.8934667451442,
+        "right" : 321.02181818181816,
+        "bottom" : 484.3366686286051
+      }
+    }, {
+      "text" : "789",
+      "confidence" : 96.802589,
+      "box" : {
+        "left" : 315.4581818181818,
+        "top" : 437.25485579752797,
+        "right" : 321.02181818181816,
+        "bottom" : 458.2319011183049
+      }
+    }, {
+      "text" : "January",
+      "confidence" : 96.679344,
+      "box" : {
+        "left" : 218.92909090909092,
+        "top" : 313.25721012360214,
+        "right" : 225.88363636363636,
+        "bottom" : 358.0082401412596
+      }
+    }, {
+      "text" : "1,",
+      "confidence" : 95.778862,
+      "box" : {
+        "left" : 218.6509090909091,
+        "top" : 299.2725132430842,
+        "right" : 225.60545454545453,
+        "bottom" : 308.1294879340789
+      }
+    }, {
+      "text" : "2018",
+      "confidence" : 92.959976,
+      "box" : {
+        "left" : 218.6509090909091,
+        "top" : 266.17539729252496,
+        "right" : 224.49272727272728,
+        "bottom" : 294.14479105356094
+      }
+    }, {
+      "text" : "—",
+      "confidence" : 86.508888,
+      "box" : {
+        "left" : 221.43272727272728,
+        "top" : 255.45379635079462,
+        "right" : 222.26727272727274,
+        "bottom" : 261.0476751030018
+      }
+    }, {
+      "text" : "January",
+      "confidence" : 96.356689,
+      "box" : {
+        "left" : 218.92909090909092,
+        "top" : 206.0412007062978,
+        "right" : 225.88363636363636,
+        "bottom" : 251.72454384932314
+      }
+    }, {
+      "text" : "31,",
+      "confidence" : 96.356689,
+      "box" : {
+        "left" : 218.6509090909091,
+        "top" : 185.06415538552085,
+        "right" : 225.60545454545453,
+        "bottom" : 201.84579164214244
+      }
+    }, {
+      "text" : "2018",
+      "confidence" : 96.655937,
+      "box" : {
+        "left" : 218.6509090909091,
+        "top" : 151.96703943496175,
+        "right" : 224.49272727272728,
+        "bottom" : 179.93643319599767
+      }
+    }, {
+      "text" : "Co.",
+      "confidence" : 96.188278,
+      "box" : {
+        "left" : 456.49636363636364,
+        "top" : 527.6892289582107,
+        "right" : 462.06,
+        "bottom" : 544.9370217775162
+      }
+    }, {
+      "text" : "Date",
+      "confidence" : 96.569466,
+      "box" : {
+        "left" : 335.48727272727274,
+        "top" : 585.4926427310182,
+        "right" : 341.0509090909091,
+        "bottom" : 612.0635668040023
+      }
+    }, {
+      "text" : "Description",
+      "confidence" : 96.461807,
+      "box" : {
+        "left" : 334.09636363636366,
+        "top" : 478.74278987639786,
+        "right" : 343.83272727272725,
+        "bottom" : 544.4708652148322
+      }
+    }, {
+      "text" : "Deposits",
+      "confidence" : 96.409019,
+      "box" : {
+        "left" : 334.09636363636366,
+        "top" : 222.82283696291938,
+        "right" : 343.83272727272725,
+        "bottom" : 272.2354326074161
+      }
+    }, {
+      "text" : "Withdrawals",
+      "confidence" : 96.163757,
+      "box" : {
+        "left" : 334.09636363636366,
+        "top" : 76.91583284284877,
+        "right" : 343.83272727272725,
+        "bottom" : 152.8993525603296
+      }
+    }, {
+      "text" : "Balance",
+      "confidence" : 96.245003,
+      "box" : {
+        "left" : 335.2090909090909,
+        "top" : -11.187757504414321,
+        "right" : 341.0509090909091,
+        "bottom" : 33.56327251324308
+      }
+    }, {
+      "text" : "1/1/18",
+      "confidence" : 82.755455,
+      "box" : {
+        "left" : 345.78,
+        "top" : 572.9064155385521,
+        "right" : 353.2909090909091,
+        "bottom" : 612.0635668040023
+      }
+    }, {
+      "text" : "|",
+      "confidence" : 62.905869,
+      "box" : {
+        "left" : 344.3890909090909,
+        "top" : 550.0647439670395,
+        "right" : 354.96,
+        "bottom" : 561.2525014714538
+      }
+    }, {
+      "text" : "Opening",
+      "confidence" : 96.520866,
+      "box" : {
+        "left" : 346.3363636363636,
+        "top" : 495.9905826957034,
+        "right" : 353.5690909090909,
+        "bottom" : 544.9370217775162
+      }
+    }, {
+      "text" : "Balance",
+      "confidence" : 96.799263,
+      "box" : {
+        "left" : 346.0581818181818,
+        "top" : 446.5779870512066,
+        "right" : 352.1781818181818,
+        "bottom" : 491.32901706886406
+      }
+    }, {
+      "text" : "$1,000.00",
+      "confidence" : 96.338547,
+      "box" : {
+        "left" : 345.5018181818182,
+        "top" : -53.608004708652174,
+        "right" : 353.2909090909091,
+        "bottom" : 4.195409064155342
+      }
+    }, {
+      "text" : "1/5/18",
+      "confidence" : 96.633385,
+      "box" : {
+        "left" : 356.90727272727275,
+        "top" : 572.9064155385521,
+        "right" : 364.41818181818184,
+        "bottom" : 612.0635668040023
+      }
+    }, {
+      "text" : "Check",
+      "confidence" : 96.529068,
+      "box" : {
+        "left" : 357.46363636363634,
+        "top" : 510.44143613890526,
+        "right" : 363.30545454545455,
+        "bottom" : 544.9370217775162
+      }
+    }, {
+      "text" : "#123",
+      "confidence" : 96.54937,
+      "box" : {
+        "left" : 357.7418181818182,
+        "top" : 478.74278987639786,
+        "right" : 363.30545454545455,
+        "bottom" : 506.7121836374338
+      }
+    }, {
+      "text" : "ABC",
+      "confidence" : 96.591827,
+      "box" : {
+        "left" : 357.7418181818182,
+        "top" : 450.773396115362,
+        "right" : 363.30545454545455,
+        "bottom" : 474.08122424955855
+      }
+    }, {
+      "text" : "Insurance",
+      "confidence" : 96.409958,
+      "box" : {
+        "left" : 357.7418181818182,
+        "top" : 389.70688640376693,
+        "right" : 363.30545454545455,
+        "bottom" : 445.6456739258387
+      }
+    }, {
+      "text" : "112.89",
+      "confidence" : 96.46843,
+      "box" : {
+        "left" : 357.7418181818182,
+        "top" : 51.277221895232515,
+        "right" : 363.30545454545455,
+        "bottom" : 89.96821659799878
+      }
+    }, {
+      "text" : "887.11",
+      "confidence" : 96.558517,
+      "box" : {
+        "left" : 357.7418181818182,
+        "top" : -53.608004708652174,
+        "right" : 363.30545454545455,
+        "bottom" : -14.450853443201936
+      }
+    }, {
+      "text" : "1/7/18",
+      "confidence" : 96.830322,
+      "box" : {
+        "left" : 367.75636363636363,
+        "top" : 572.9064155385521,
+        "right" : 375.2672727272727,
+        "bottom" : 612.0635668040023
+      }
+    }, {
+      "text" : "ACH!",
+      "confidence" : 91.183838,
+      "box" : {
+        "left" : 367.47818181818184,
+        "top" : 516.0353148911124,
+        "right" : 374.1545454545454,
+        "bottom" : 545.4031783402002
+      }
+    }, {
+      "text" : "Withdrawal",
+      "confidence" : 92.800507,
+      "box" : {
+        "left" : 368.3127272727273,
+        "top" : 443.781047675103,
+        "right" : 374.1545454545454,
+        "bottom" : 511.839905826957
+      }
+    }, {
+      "text" : "—",
+      "confidence" : 78.796295,
+      "box" : {
+        "left" : 371.3727272727273,
+        "top" : 432.1271336080047,
+        "right" : 372.2072727272727,
+        "bottom" : 439.5856386109476
+      }
+    }, {
+      "text" : "Verizon",
+      "confidence" : 96.855125,
+      "box" : {
+        "left" : 368.3127272727273,
+        "top" : 385.0453207769276,
+        "right" : 374.1545454545454,
+        "bottom" : 428.86403766921717
+      }
+    }, {
+      "text" : "Wireless",
+      "confidence" : 96.750778,
+      "box" : {
+        "left" : 368.3127272727273,
+        "top" : 330.0388463802237,
+        "right" : 374.1545454545454,
+        "bottom" : 380.3837551500883
+      }
+    }, {
+      "text" : "85.00",
+      "confidence" : 95.929901,
+      "box" : {
+        "left" : 368.59090909090907,
+        "top" : 51.277221895232515,
+        "right" : 374.1545454545454,
+        "bottom" : 83.44202472042377
+      }
+    }, {
+      "text" : "802.11",
+      "confidence" : 96.74585,
+      "box" : {
+        "left" : 368.59090909090907,
+        "top" : -53.608004708652174,
+        "right" : 374.1545454545454,
+        "bottom" : -14.450853443201936
+      }
+    }, {
+      "text" : "1/8/18",
+      "confidence" : 95.985336,
+      "box" : {
+        "left" : 379.1618181818182,
+        "top" : 572.9064155385521,
+        "right" : 386.6727272727273,
+        "bottom" : 612.0635668040023
+      }
+    }, {
+      "text" : "ATM",
+      "confidence" : 96.88813,
+      "box" : {
+        "left" : 379.99636363636364,
+        "top" : 518.8322542672161,
+        "right" : 385.56,
+        "bottom" : 545.4031783402002
+      }
+    }, {
+      "text" : "Withdrawal",
+      "confidence" : 90.574738,
+      "box" : {
+        "left" : 379.44,
+        "top" : 445.6456739258387,
+        "right" : 385.56,
+        "bottom" : 514.1706886403767
+      }
+    }, {
+      "text" : "—",
+      "confidence" : 89.259697,
+      "box" : {
+        "left" : 382.5,
+        "top" : 433.9917598587404,
+        "right" : 383.33454545454543,
+        "bottom" : 441.45026486168337
+      }
+    }, {
+      "text" : "350",
+      "confidence" : 96.703712,
+      "box" : {
+        "left" : 379.7181818181818,
+        "top" : 409.28546203649205,
+        "right" : 385.56,
+        "bottom" : 430.262507357269
+      }
+    }, {
+      "text" : "Main",
+      "confidence" : 96.364754,
+      "box" : {
+        "left" : 379.7181818181818,
+        "top" : 375.72218952324897,
+        "right" : 385.56,
+        "bottom" : 404.62389640965273
+      }
+    }, {
+      "text" : "St.",
+      "confidence" : 96.736969,
+      "box" : {
+        "left" : 379.7181818181818,
+        "top" : 357.5420835785756,
+        "right" : 385.56,
+        "bottom" : 371.5267804590936
+      }
+    }, {
+      "text" : "200.00",
+      "confidence" : 96.867104,
+      "box" : {
+        "left" : 379.7181818181818,
+        "top" : 51.277221895232515,
+        "right" : 385.56,
+        "bottom" : 90.43437316068275
+      }
+    }, {
+      "text" : "602.11",
+      "confidence" : 96.590172,
+      "box" : {
+        "left" : 379.7181818181818,
+        "top" : -53.608004708652174,
+        "right" : 385.56,
+        "bottom" : -14.450853443201936
+      }
+    }, {
+      "text" : "Springfield,",
+      "confidence" : 96.346481,
+      "box" : {
+        "left" : 390.0109090909091,
+        "top" : 479.2089464390818,
+        "right" : 397.52181818181816,
+        "bottom" : 545.4031783402002
+      }
+    }, {
+      "text" : "GA",
+      "confidence" : 96.7939,
+      "box" : {
+        "left" : 390.28909090909093,
+        "top" : 457.7657445556209,
+        "right" : 395.8527272727273,
+        "bottom" : 474.5473808122425
+      }
+    }, {
+      "text" : "1/15/18",
+      "confidence" : 92.043137,
+      "box" : {
+        "left" : 400.58181818181816,
+        "top" : 565.4479105356091,
+        "right" : 408.09272727272725,
+        "bottom" : 612.0635668040023
+      }
+    }, {
+      "text" : "|",
+      "confidence" : 92.043137,
+      "box" : {
+        "left" : 399.46909090909094,
+        "top" : 549.1324308416715,
+        "right" : 409.76181818181817,
+        "bottom" : 556.5909358446145
+      }
+    }, {
+      "text" : "ACH",
+      "confidence" : 96.647293,
+      "box" : {
+        "left" : 401.1381818181818,
+        "top" : 521.6291936433196,
+        "right" : 406.98,
+        "bottom" : 545.4031783402002
+      }
+    }, {
+      "text" : "Deposit",
+      "confidence" : 92.820618,
+      "box" : {
+        "left" : 401.1381818181818,
+        "top" : 471.7504414361389,
+        "right" : 408.3709090909091,
+        "bottom" : 516.0353148911124
+      }
+    }, {
+      "text" : "—",
+      "confidence" : 46.266113,
+      "box" : {
+        "left" : 403.92,
+        "top" : 460.56268393172456,
+        "right" : 404.75454545454545,
+        "bottom" : 468.02118893466746
+      }
+    }, {
+      "text" : "Acme",
+      "confidence" : 86.023331,
+      "box" : {
+        "left" : 401.1381818181818,
+        "top" : 424.6686286050618,
+        "right" : 406.98,
+        "bottom" : 457.299587992937
+      }
+    }, {
+      "text" : "Company",
+      "confidence" : 96.050301,
+      "box" : {
+        "left" : 401.1381818181818,
+        "top" : 365.0005885815185,
+        "right" : 408.3709090909091,
+        "bottom" : 420.0070629782225
+      }
+    }, {
+      "text" : "Payroll",
+      "confidence" : 95.930023,
+      "box" : {
+        "left" : 400.86,
+        "top" : 321.6480282519129,
+        "right" : 408.3709090909091,
+        "bottom" : 360.33902295467925
+      }
+    }, {
+      "text" : "1,475.13",
+      "confidence" : 92.379066,
+      "box" : {
+        "left" : 401.1381818181818,
+        "top" : 195.31959976456744,
+        "right" : 408.09272727272725,
+        "bottom" : 245.19835197174814
+      }
+    }, {
+      "text" : "2,077.24",
+      "confidence" : 95.839729,
+      "box" : {
+        "left" : 401.1381818181818,
+        "top" : -53.608004708652174,
+        "right" : 408.09272727272725,
+        "bottom" : -3.7292525014714784
+      }
+    }, {
+      "text" : "1/16/18",
+      "confidence" : 96.536263,
+      "box" : {
+        "left" : 411.7090909090909,
+        "top" : 565.4479105356091,
+        "right" : 419.22,
+        "bottom" : 612.0635668040023
+      }
+    }, {
+      "text" : "|",
+      "confidence" : 96.024933,
+      "box" : {
+        "left" : 410.59636363636366,
+        "top" : 550.5309005297233,
+        "right" : 420.8890909090909,
+        "bottom" : 556.5909358446145
+      }
+    }, {
+      "text" : "Mortgage",
+      "confidence" : 96.024933,
+      "box" : {
+        "left" : 412.5436363636364,
+        "top" : 488.0659211300765,
+        "right" : 419.7763636363636,
+        "bottom" : 544.4708652148322
+      }
+    }, {
+      "text" : "Loan",
+      "confidence" : 96.028015,
+      "box" : {
+        "left" : 412.5436363636364,
+        "top" : 456.8334314302531,
+        "right" : 418.10727272727274,
+        "bottom" : 482.93819894055326
+      }
+    }, {
+      "text" : "Payment",
+      "confidence" : 96.752914,
+      "box" : {
+        "left" : 412.5436363636364,
+        "top" : 400.42848734549733,
+        "right" : 419.7763636363636,
+        "bottom" : 451.2395526780459
+      }
+    }, {
+      "text" : "1,024.75",
+      "confidence" : 96.680634,
+      "box" : {
+        "left" : 412.5436363636364,
+        "top" : 51.74337845791638,
+        "right" : 419.22,
+        "bottom" : 100.68981753972923
+      }
+    }, {
+      "text" : "1,052.49",
+      "confidence" : 96.572479,
+      "box" : {
+        "left" : 412.5436363636364,
+        "top" : -53.608004708652174,
+        "right" : 419.22,
+        "bottom" : -3.7292525014714784
+      }
+    }, {
+      "text" : "1/17/18",
+      "confidence" : 94.189522,
+      "box" : {
+        "left" : 422.5581818181818,
+        "top" : 565.4479105356091,
+        "right" : 430.34727272727275,
+        "bottom" : 612.0635668040023
+      }
+    }, {
+      "text" : "|",
+      "confidence" : 94.189522,
+      "box" : {
+        "left" : 421.44545454545454,
+        "top" : 550.5309005297233,
+        "right" : 431.73818181818183,
+        "bottom" : 556.5909358446145
+      }
+    }, {
+      "text" : "Fee",
+      "confidence" : 60.67075,
+      "box" : {
+        "left" : 423.39272727272726,
+        "top" : 524.8922895821072,
+        "right" : 428.9563636363636,
+        "bottom" : 544.4708652148322
+      }
+    }, {
+      "text" : "—",
+      "confidence" : 51.557121,
+      "box" : {
+        "left" : 426.17454545454547,
+        "top" : 513.7045320776928,
+        "right" : 427.0090909090909,
+        "bottom" : 521.1630370806356
+      }
+    }, {
+      "text" : "Monthly",
+      "confidence" : 92.421646,
+      "box" : {
+        "left" : 423.11454545454546,
+        "top" : 460.56268393172456,
+        "right" : 430.62545454545455,
+        "bottom" : 509.50912301353736
+      }
+    }, {
+      "text" : "Checking",
+      "confidence" : 96.739563,
+      "box" : {
+        "left" : 423.11454545454546,
+        "top" : 403.6915832842849,
+        "right" : 430.62545454545455,
+        "bottom" : 456.36727486756917
+      }
+    }, {
+      "text" : "5.00",
+      "confidence" : 95.842628,
+      "box" : {
+        "left" : 423.39272727272726,
+        "top" : 51.277221895232515,
+        "right" : 428.9563636363636,
+        "bottom" : 75.98351971748082
+      }
+    }, {
+      "text" : "1,047.49",
+      "confidence" : 96.320709,
+      "box" : {
+        "left" : 423.39272727272726,
+        "top" : -53.608004708652174,
+        "right" : 430.34727272727275,
+        "bottom" : -3.7292525014714784
+      }
+    }, {
+      "text" : "1/20/18",
+      "confidence" : 93.141808,
+      "box" : {
+        "left" : 433.96363636363634,
+        "top" : 565.4479105356091,
+        "right" : 441.4745454545455,
+        "bottom" : 612.0635668040023
+      }
+    }, {
+      "text" : "|",
+      "confidence" : 93.141808,
+      "box" : {
+        "left" : 432.8509090909091,
+        "top" : 550.5309005297233,
+        "right" : 443.14363636363635,
+        "bottom" : 557.9894055326663
+      }
+    }, {
+      "text" : "Check",
+      "confidence" : 96.728981,
+      "box" : {
+        "left" : 434.2418181818182,
+        "top" : 510.44143613890526,
+        "right" : 440.3618181818182,
+        "bottom" : 544.9370217775162
+      }
+    }, {
+      "text" : "#124",
+      "confidence" : 76.363968,
+      "box" : {
+        "left" : 434.79818181818183,
+        "top" : 477.81047675103,
+        "right" : 440.3618181818182,
+        "bottom" : 506.7121836374338
+      }
+    }, {
+      "text" : "-",
+      "confidence" : 49.428635,
+      "box" : {
+        "left" : 437.58,
+        "top" : 467.08887580929957,
+        "right" : 438.1363636363636,
+        "bottom" : 474.5473808122425
+      }
+    }, {
+      "text" : "Bob’s",
+      "confidence" : 91.709976,
+      "box" : {
+        "left" : 434.2418181818182,
+        "top" : 431.66097704532075,
+        "right" : 440.3618181818182,
+        "bottom" : 462.42731018246025
+      }
+    }, {
+      "text" : "Bakery",
+      "confidence" : 96.65712,
+      "box" : {
+        "left" : 434.2418181818182,
+        "top" : 387.37610359034727,
+        "right" : 442.03090909090906,
+        "bottom" : 426.5332548557975
+      }
+    }, {
+      "text" : "35.00",
+      "confidence" : 96.805817,
+      "box" : {
+        "left" : 434.79818181818183,
+        "top" : 51.277221895232515,
+        "right" : 440.3618181818182,
+        "bottom" : 82.9758681577398
+      }
+    }, {
+      "text" : "1,012.49",
+      "confidence" : 96.422264,
+      "box" : {
+        "left" : 434.79818181818183,
+        "top" : -53.608004708652174,
+        "right" : 441.4745454545455,
+        "bottom" : -3.7292525014714784
+      }
+    }, {
+      "text" : "1/29/18",
+      "confidence" : 94.77816,
+      "box" : {
+        "left" : 444.8127272727273,
+        "top" : 565.4479105356091,
+        "right" : 452.32363636363635,
+        "bottom" : 612.0635668040023
+      }
+    }, {
+      "text" : "|",
+      "confidence" : 95.818352,
+      "box" : {
+        "left" : 443.7,
+        "top" : 549.1324308416715,
+        "right" : 453.9927272727273,
+        "bottom" : 556.5909358446145
+      }
+    }, {
+      "text" : "ACH",
+      "confidence" : 96.092178,
+      "box" : {
+        "left" : 445.6472727272727,
+        "top" : 521.6291936433196,
+        "right" : 451.21090909090907,
+        "bottom" : 545.4031783402002
+      }
+    }, {
+      "text" : "Withdrawal",
+      "confidence" : 92.227257,
+      "box" : {
+        "left" : 445.09090909090907,
+        "top" : 448.44261330194234,
+        "right" : 451.21090909090907,
+        "bottom" : 516.5014714537963
+      }
+    }, {
+      "text" : "—",
+      "confidence" : 80.496895,
+      "box" : {
+        "left" : 448.4290909090909,
+        "top" : 436.78869923484405,
+        "right" : 448.98545454545456,
+        "bottom" : 444.24720423778695
+      }
+    }, {
+      "text" : "Student",
+      "confidence" : 96.456398,
+      "box" : {
+        "left" : 445.3690909090909,
+        "top" : 387.37610359034727,
+        "right" : 451.21090909090907,
+        "bottom" : 433.05944673337257
+      }
+    }, {
+      "text" : "Loan",
+      "confidence" : 95.776672,
+      "box" : {
+        "left" : 445.6472727272727,
+        "top" : 356.14361389052385,
+        "right" : 451.21090909090907,
+        "bottom" : 382.71453796350795
+      }
+    }, {
+      "text" : "Servicing",
+      "confidence" : 95.776672,
+      "box" : {
+        "left" : 445.3690909090909,
+        "top" : 299.2725132430842,
+        "right" : 452.88,
+        "bottom" : 351.48204826368453
+      }
+    }, {
+      "text" : "163.50",
+      "confidence" : 96.371071,
+      "box" : {
+        "left" : 445.6472727272727,
+        "top" : 51.277221895232515,
+        "right" : 451.21090909090907,
+        "bottom" : 89.96821659799878
+      }
+    }, {
+      "text" : "848.99",
+      "confidence" : 96.589447,
+      "box" : {
+        "left" : 445.6472727272727,
+        "top" : -53.608004708652174,
+        "right" : 451.21090909090907,
+        "bottom" : -14.450853443201936
+      }
+    }, {
+      "text" : "1/21/18",
+      "confidence" : 63.118011,
+      "box" : {
+        "left" : 466.5109090909091,
+        "top" : 565.4479105356091,
+        "right" : 472.6309090909091,
+        "bottom" : 612.0635668040023
+      }
+    }, {
+      "text" : "Ending",
+      "confidence" : 66.473473,
+      "box" : {
+        "left" : 467.0672727272727,
+        "top" : 506.24602707474986,
+        "right" : 472.6309090909091,
+        "bottom" : 544.4708652148322
+      }
+    }, {
+      "text" : "RBalance",
+      "confidence" : 21.084156,
+      "box" : {
+        "left" : 467.0672727272727,
+        "top" : 456.36727486756917,
+        "right" : 472.6309090909091,
+        "bottom" : 501.1183048852266
+      }
+    }, {
+      "text" : "RAR",
+      "confidence" : 59.074368,
+      "box" : {
+        "left" : 467.3454545454546,
+        "top" : -34.961742201294896,
+        "right" : 472.6309090909091,
+        "bottom" : -14.450853443201936
+      }
+    }, {
+      "text" : "99",
+      "confidence" : 92.302391,
+      "box" : {
+        "left" : 467.3454545454546,
+        "top" : -53.608004708652174,
+        "right" : 472.6309090909091,
+        "bottom" : -41.021777516186035
+      }
+    } ]
+  } ],
+  "classification" : {
+    "outcome" : "SUPPORTED",
+    "type" : "BANK_STATEMENT",
+    "indicators" : [ "IMAGE_BANK_TITLE", "IMAGE_ACCOUNT_STRUCTURE", "IMAGE_BALANCE_STRUCTURE" ]
+  },
+  "modelReply" : {
+    "documentType" : "BANK_STATEMENT",
+    "proposals" : [ {
+      "path" : "beginningBalance",
+      "value" : "1 5",
+      "sourceId" : "#/texts/0"
+    }, {
+      "path" : "accountHolderName",
+      "value" : "1",
+      "sourceId" : "#/texts/1"
+    }, {
+      "path" : "accountHolderName",
+      "value" : "1",
+      "sourceId" : "#/texts/2"
+    }, {
+      "path" : "accountHolderName",
+      "value" : "1",
+      "sourceId" : "#/texts/3"
+    }, {
+      "path" : "accountType",
+      "value" : "8",
+      "sourceId" : "#/texts/4"
+    }, {
+      "path" : "accountType",
+      "value" : "1",
+      "sourceId" : "#/texts/5"
+    }, {
+      "path" : "accountType",
+      "value" : "1",
+      "sourceId" : "#/texts/4"
+    }, {
+      "path" : "accountType",
+      "value" : "1",
+      "sourceId" : "#/texts/5"
+    }, {
+      "path" : "accountType",
+      "value" : "1 71 8",
+      "sourceId" : "#/texts/5"
+    }, {
+      "path" : "accountType",
+      "value" : "1 1",
+      "sourceId" : "#/texts/5"
+    } ]
+  },
+  "collectionSourceElements" : [ {
+    "id" : "#/texts/0",
+    "page" : 1,
+    "text" : "1 5",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 14.0,
+      "top" : 507.3333333333333,
+      "right" : 32.333333333333336,
+      "bottom" : 287.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/1",
+    "page" : 1,
+    "text" : "1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 231.33333333333334,
+      "top" : 187.33333333333337,
+      "right" : 244.33333333333334,
+      "bottom" : 130.33333333333337
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/2",
+    "page" : 1,
+    "text" : "1 5",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 281.6666666666667,
+      "top" : 454.6666666666667,
+      "right" : 294.3333333333333,
+      "bottom" : 372.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/3",
+    "page" : 1,
+    "text" : "1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 281.0,
+      "top" : 208.0,
+      "right" : 293.6666666666667,
+      "bottom" : 171.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/4",
+    "page" : 1,
+    "text" : "8",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 406.6666666666667,
+      "top" : 275.33333333333337,
+      "right" : 417.3333333333333,
+      "bottom" : 256.66666666666663
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/texts/5",
+    "page" : 1,
+    "text" : "1",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 379.0,
+      "top" : 189.66666666666663,
+      "right" : 420.0,
+      "bottom" : 128.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/0",
+    "page" : 1,
+    "text" : ";",
+    "row" : 0,
+    "column" : 4,
+    "box" : {
+      "left" : 574.3333333333334,
+      "top" : 137.0,
+      "right" : 586.3333333333334,
+      "bottom" : 171.66666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/1",
+    "page" : 1,
+    "text" : "1",
+    "row" : 0,
+    "column" : 0,
+    "box" : {
+      "left" : 432.6666666666667,
+      "top" : 170.0,
+      "right" : 443.3333333333333,
+      "bottom" : 208.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/2",
+    "page" : 1,
+    "text" : "1",
+    "row" : 1,
+    "column" : 0,
+    "box" : {
+      "left" : 432.6666666666667,
+      "top" : 238.0,
+      "right" : 443.3333333333333,
+      "bottom" : 298.6666666666667
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/3",
+    "page" : 1,
+    "text" : "1",
+    "row" : 2,
+    "column" : 0,
+    "box" : {
+      "left" : 432.0,
+      "top" : 350.0,
+      "right" : 444.6666666666667,
+      "bottom" : 393.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/4",
+    "page" : 1,
+    "text" : "7 ;",
+    "row" : 3,
+    "column" : 2,
+    "box" : {
+      "left" : 517.6666666666666,
+      "top" : 426.3333333333333,
+      "right" : 529.6666666666666,
+      "bottom" : 534.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/5",
+    "page" : 1,
+    "text" : "[ ; 1",
+    "row" : 3,
+    "column" : 3,
+    "box" : {
+      "left" : 560.3333333333334,
+      "top" : 408.3333333333333,
+      "right" : 588.6666666666666,
+      "bottom" : 603.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/6",
+    "page" : 1,
+    "text" : "1 71 8",
+    "row" : 3,
+    "column" : 1,
+    "box" : {
+      "left" : 473.6666666666667,
+      "top" : 513.0,
+      "right" : 515.0,
+      "bottom" : 581.0
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/tables/0/data/table_cells/7",
+    "page" : 1,
+    "text" : "1 1",
+    "row" : 3,
+    "column" : 4,
+    "box" : {
+      "left" : 574.3333333333334,
+      "top" : 516.3333333333334,
+      "right" : 586.3333333333334,
+      "bottom" : 581.6666666666666
+    },
+    "confidence" : null
+  }, {
+    "id" : "#/local_ocr/1/0",
+    "page" : 1,
+    "text" : "LP1 Financial Document Samples",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 288.72,
+      "top" : 17.290170688640377,
+      "right" : 503.64,
+      "bottom" : 29.897586815773984
+    },
+    "confidence" : 91.384743
+  }, {
+    "id" : "#/local_ocr/1/1",
+    "page" : 1,
+    "text" : "Sample Bank Statement",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 330.84,
+      "top" : 40.70394349617422,
+      "right" : 461.52,
+      "bottom" : 52.230723955267806
+    },
+    "confidence" : 95.814804
+  }, {
+    "id" : "#/local_ocr/1/2",
+    "page" : 1,
+    "text" : "Hometown Bank",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 132.84,
+      "top" : 182.62742789876398,
+      "right" : 207.72,
+      "bottom" : 190.19187757504415
+    },
+    "confidence" : 96.647659
+  }, {
+    "id" : "#/local_ocr/1/3",
+    "page" : 1,
+    "text" : "123 Main Street",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 132.84,
+      "top" : 207.8422601530312,
+      "right" : 205.2,
+      "bottom" : 215.40670982931135
+    },
+    "confidence" : 96.136963
+  }, {
+    "id" : "#/local_ocr/1/4",
+    "page" : 1,
+    "text" : "Hometown, USA 10000",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 132.84,
+      "top" : 233.41730429664509,
+      "right" : 238.32,
+      "bottom" : 242.42260153031194
+    },
+    "confidence" : 96.105484
+  }, {
+    "id" : "#/local_ocr/1/5",
+    "page" : 1,
+    "text" : "Account Activity",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 132.12,
+      "top" : 283.12654502648616,
+      "right" : 206.28,
+      "bottom" : 292.4920541494997
+    },
+    "confidence" : 96.724976
+  }, {
+    "id" : "#/local_ocr/1/6",
+    "page" : 1,
+    "text" : "Joe and Jane Smith",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 132.12,
+      "top" : 333.1959976456739,
+      "right" : 218.16,
+      "bottom" : 341.1206592113008
+    },
+    "confidence" : 95.657448
+  }, {
+    "id" : "#/local_ocr/1/7",
+    "page" : 1,
+    "text" : "100 Elm Street",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 132.84,
+      "top" : 358.05061801059446,
+      "right" : 198.72,
+      "bottom" : 365.9752795762213
+    },
+    "confidence" : 96.315247
+  }, {
+    "id" : "#/local_ocr/1/8",
+    "page" : 1,
+    "text" : "Hometown, USA 10000",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 132.84,
+      "top" : 383.6256621542084,
+      "right" : 238.32,
+      "bottom" : 392.2707474985285
+    },
+    "confidence" : 96.43029
+  }, {
+    "id" : "#/local_ocr/1/9",
+    "page" : 1,
+    "text" : "Account Number: 123 456 789",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 132.12,
+      "top" : 408.1200706297822,
+      "right" : 273.96,
+      "bottom" : 415.6845203060624
+    },
+    "confidence" : 96.533951
+  }, {
+    "id" : "#/local_ocr/1/10",
+    "page" : 1,
+    "text" : "January 1, 2018 — January 31, 2018",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 335.16,
+      "top" : 283.12654502648616,
+      "right" : 494.28,
+      "bottom" : 292.4920541494997
+    },
+    "confidence" : 86.508888
+  }, {
+    "id" : "#/local_ocr/1/11",
+    "page" : 1,
+    "text" : "Co.",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 190.8,
+      "top" : 591.1077104178929,
+      "right" : 204.12,
+      "bottom" : 598.3119482048264
+    },
+    "confidence" : 96.188278
+  }, {
+    "id" : "#/local_ocr/1/12",
+    "page" : 1,
+    "text" : "Date Description Deposits Withdrawals Balance",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 138.96,
+      "top" : 432.6144791053561,
+      "right" : 620.28,
+      "bottom" : 445.2218952324897
+    },
+    "confidence" : 96.163757
+  }, {
+    "id" : "#/local_ocr/1/13",
+    "page" : 1,
+    "text" : "1/1/18 | Opening Balance $1,000.00",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 138.96,
+      "top" : 445.94231901118303,
+      "right" : 653.04,
+      "bottom" : 459.63037080635667
+    },
+    "confidence" : 96.338547
+  }, {
+    "id" : "#/local_ocr/1/14",
+    "page" : 1,
+    "text" : "1/5/18 Check #123 ABC Insurance 112.89 887.11",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 138.96,
+      "top" : 462.1518540317834,
+      "right" : 653.04,
+      "bottom" : 471.8775750441436
+    },
+    "confidence" : 96.46843
+  }, {
+    "id" : "#/local_ocr/1/15",
+    "page" : 1,
+    "text" : "1/7/18 ACH! Withdrawal — Verizon Wireless 85.00 802.11",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 138.96,
+      "top" : 475.839905826957,
+      "right" : 653.04,
+      "bottom" : 485.9258387286639
+    },
+    "confidence" : 95.929901
+  }, {
+    "id" : "#/local_ocr/1/16",
+    "page" : 1,
+    "text" : "1/8/18 ATM Withdrawal — 350 Main St. 200.00 602.11",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 138.96,
+      "top" : 490.96880517951735,
+      "right" : 653.04,
+      "bottom" : 500.69452619187757
+    },
+    "confidence" : 96.590172
+  }, {
+    "id" : "#/local_ocr/1/17",
+    "page" : 1,
+    "text" : "Springfield, GA",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 190.44,
+      "top" : 505.0170688640377,
+      "right" : 258.12,
+      "bottom" : 514.7427898763979
+    },
+    "confidence" : 96.346481
+  }, {
+    "id" : "#/local_ocr/1/18",
+    "page" : 1,
+    "text" : "1/15/18 | ACH Deposit — Acme Company Payroll 1,475.13 2,077.24",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 138.96,
+      "top" : 517.2642731018246,
+      "right" : 653.04,
+      "bottom" : 530.5921130076515
+    },
+    "confidence" : 92.379066
+  }, {
+    "id" : "#/local_ocr/1/19",
+    "page" : 1,
+    "text" : "1/16/18 | Mortgage Loan Payment 1,024.75 1,052.49",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 138.96,
+      "top" : 531.6727486756915,
+      "right" : 653.04,
+      "bottom" : 545.0005885815185
+    },
+    "confidence" : 96.572479
+  }, {
+    "id" : "#/local_ocr/1/20",
+    "page" : 1,
+    "text" : "1/17/18 | Fee — Monthly Checking 5.00 1,047.49",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 138.96,
+      "top" : 545.721012360212,
+      "right" : 653.04,
+      "bottom" : 559.0488522660388
+    },
+    "confidence" : 95.842628
+  }, {
+    "id" : "#/local_ocr/1/21",
+    "page" : 1,
+    "text" : "1/20/18 | Check #124 - Bob’s Bakery 35.00 1,012.49",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 138.96,
+      "top" : 560.4896998234256,
+      "right" : 653.04,
+      "bottom" : 573.8175397292525
+    },
+    "confidence" : 96.422264
+  }, {
+    "id" : "#/local_ocr/1/22",
+    "page" : 1,
+    "text" : "1/29/18 | ACH Withdrawal — Student Loan Servicing 163.50 848.99",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 138.96,
+      "top" : 574.5379635079458,
+      "right" : 653.04,
+      "bottom" : 587.8658034137728
+    },
+    "confidence" : 96.371071
+  }, {
+    "id" : "#/local_ocr/1/23",
+    "page" : 1,
+    "text" : "1/21/18",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 138.96,
+      "top" : 604.0753384343732,
+      "right" : 174.96,
+      "bottom" : 612.0
+    },
+    "confidence" : 63.118011
+  }, {
+    "id" : "#/local_ocr/1/24",
+    "page" : 1,
+    "text" : "Ending RBalance",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 191.16,
+      "top" : 604.7957622130665,
+      "right" : 259.2,
+      "bottom" : 612.0
+    },
+    "confidence" : 21.084156
+  }, {
+    "id" : "#/local_ocr/1/25",
+    "page" : 1,
+    "text" : "RAR 99",
+    "row" : null,
+    "column" : null,
+    "box" : {
+      "left" : 622.8,
+      "top" : 605.1559741024132,
+      "right" : 653.04,
+      "bottom" : 612.0
+    },
+    "confidence" : 59.074368
+  } ],
+  "collectionAssessment" : {
+    "status" : "UNKNOWN",
+    "recognizedTables" : 1,
+    "extractionStatus" : "ROWS_EXTRACTED",
+    "malformedAmounts" : 0,
+    "unresolvedRows" : 0,
+    "ocrUncertainRows" : 0,
+    "transactionCount" : 8,
+    "otherEarningsCount" : 0,
+    "deductionCount" : 0,
+    "employerContributionCount" : 0,
+    "tables" : [ {
+      "rowsExtracted" : 8,
+      "kind" : "OCR_TEXT_TRANSACTIONS",
+      "status" : "ASSESSED"
+    } ],
+    "completenessVerified" : false,
+    "runningBalanceChecks" : [ ],
+    "supplementalEvidence" : [ {
+      "kind" : "WRAPPED_DESCRIPTION",
+      "page" : 1,
+      "continuationSourceId" : "#/local_ocr/1/17",
+      "continuationText" : "Springfield, GA",
+      "sourceId" : "#/local_ocr/1/16"
+    }, {
+      "kind" : "WRAPPED_DESCRIPTION",
+      "page" : 1,
+      "continuationSourceId" : "#/local_ocr/1/11",
+      "continuationText" : "Co.",
+      "sourceId" : "#/local_ocr/1/22"
+    } ],
+    "runningBalanceConflicts" : 0,
+    "runningBalanceDiscrepancies" : [ ],
+    "coverage" : {
+      "status" : "UNKNOWN"
+    },
+    "possibleUnrepresentedRows" : [ ],
+    "transactionDiscovery" : {
+      "discovered" : true,
+      "headers" : 1,
+      "boundaries" : [ {
+        "kind" : "HEADER",
+        "startSourceId" : "#/local_ocr/1/12",
+        "page" : 1
+      } ],
+      "pagesWithOcr" : [ 1 ],
+      "acceptedAdditionalRows" : 0,
+      "rejectedCandidates" : 9,
+      "alreadyRepresentedRows" : 0,
+      "rowEvidence" : [ {
+        "sourceIds" : [ "#/local_ocr/1/13" ],
+        "reason" : "AMBIGUOUS_ROW",
+        "page" : 1
+      }, {
+        "sourceIds" : [ "#/local_ocr/1/14" ],
+        "reason" : "AMBIGUOUS_ROW",
+        "page" : 1
+      }, {
+        "sourceIds" : [ "#/local_ocr/1/15" ],
+        "reason" : "AMBIGUOUS_ROW",
+        "page" : 1
+      }, {
+        "sourceIds" : [ "#/local_ocr/1/16" ],
+        "reason" : "AMBIGUOUS_ROW",
+        "page" : 1
+      }, {
+        "sourceIds" : [ "#/local_ocr/1/18" ],
+        "reason" : "AMBIGUOUS_ROW",
+        "page" : 1
+      }, {
+        "sourceIds" : [ "#/local_ocr/1/19" ],
+        "reason" : "AMBIGUOUS_ROW",
+        "page" : 1
+      }, {
+        "sourceIds" : [ "#/local_ocr/1/20" ],
+        "reason" : "AMBIGUOUS_ROW",
+        "page" : 1
+      }, {
+        "sourceIds" : [ "#/local_ocr/1/21" ],
+        "reason" : "AMBIGUOUS_ROW",
+        "page" : 1
+      }, {
+        "sourceIds" : [ "#/local_ocr/1/22" ],
+        "reason" : "AMBIGUOUS_ROW",
+        "page" : 1
+      } ]
+    },
+    "discoveryIntegrity" : {
+      "unresolvedCandidates" : 0,
+      "findings" : [ {
+        "sourceIds" : [ "#/local_ocr/1/13" ],
+        "result" : "SUMMARY"
+      }, {
+        "sourceIds" : [ "#/local_ocr/1/14" ],
+        "result" : "REPRESENTED",
+        "transactionIndex" : 0
+      }, {
+        "sourceIds" : [ "#/local_ocr/1/15" ],
+        "result" : "REPRESENTED",
+        "transactionIndex" : 1
+      }, {
+        "sourceIds" : [ "#/local_ocr/1/16" ],
+        "result" : "REPRESENTED",
+        "transactionIndex" : 2
+      }, {
+        "sourceIds" : [ "#/local_ocr/1/18" ],
+        "result" : "REPRESENTED",
+        "transactionIndex" : 3
+      }, {
+        "sourceIds" : [ "#/local_ocr/1/19" ],
+        "result" : "REPRESENTED",
+        "transactionIndex" : 4
+      }, {
+        "sourceIds" : [ "#/local_ocr/1/20" ],
+        "result" : "REPRESENTED",
+        "transactionIndex" : 5
+      }, {
+        "sourceIds" : [ "#/local_ocr/1/21" ],
+        "result" : "REPRESENTED",
+        "transactionIndex" : 6
+      }, {
+        "sourceIds" : [ "#/local_ocr/1/22" ],
+        "result" : "REPRESENTED",
+        "transactionIndex" : 7
+      } ],
+      "summaryCandidates" : 1,
+      "representedCandidates" : 8
+    },
+    "completenessLimit" : "Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts."
+  },
+  "processingMetrics" : {
+    "elapsedMs" : 23385,
+    "httpStatus" : 200
+  },
+  "httpStatus" : 200,
+  "response" : {
+    "processingMetadata" : {
+      "chunkCount" : 1,
+      "executionId" : "87ad3e03-b4ec-4033-bda0-4e0e62cb27bc",
+      "model" : "qwen2.5:1.5b",
+      "buildVersion" : "phase-1.24",
+      "gitCommit" : "0670b8cd5e17142f44ecd447e3674b831edf3dd9-phase124-worktree",
+      "executionStartedAt" : "2026-12-26T06:04:53.415879385Z",
+      "parser" : "Docling",
+      "provider" : "Ollama"
+    },
+    "processingStatus" : "COMPLETED",
+    "documentId" : "87ad3e03-b4ec-4033-bda0-4e0e62cb27bc",
+    "documentType" : "BANK_STATEMENT",
+    "schemaVersion" : "1.0",
+    "trustAssessment" : {
+      "assessmentScope" : "EXTRACTION_RELIABILITY_ONLY",
+      "limitations" : [ "DOCUMENT_AUTHENTICITY_NOT_VERIFIED", "ELIGIBILITY_NOT_ASSESSED" ],
+      "overallScore" : 0.0,
+      "applicableWeightCoverage" : 25,
+      "acceptanceEligible" : false,
+      "scoringPolicyVersion" : "partial-1",
+      "signals" : {
+        "sourceQuality" : {
+          "status" : "UNKNOWN",
+          "effectiveWeight" : 10,
+          "configuredWeight" : 10,
+          "mandatoryForAcceptance" : true,
+          "score" : 0.0
+        },
+        "evidenceGrounding" : {
+          "status" : "ASSESSED",
+          "effectiveWeight" : 25,
+          "configuredWeight" : 25,
+          "mandatoryForAcceptance" : true,
+          "score" : 0.0
+        },
+        "extractionConfidence" : {
+          "status" : "UNKNOWN",
+          "effectiveWeight" : 10,
+          "configuredWeight" : 10,
+          "mandatoryForAcceptance" : true,
+          "score" : 0.0
+        },
+        "documentValidity" : {
+          "status" : "UNKNOWN",
+          "effectiveWeight" : 10,
+          "configuredWeight" : 10,
+          "mandatoryForAcceptance" : true,
+          "score" : 0.0
+        },
+        "ambiguityResolution" : {
+          "status" : "UNKNOWN",
+          "effectiveWeight" : 15,
+          "configuredWeight" : 15,
+          "mandatoryForAcceptance" : true,
+          "score" : 0.0
+        },
+        "crossFieldConsistency" : {
+          "status" : "UNKNOWN",
+          "effectiveWeight" : 30,
+          "configuredWeight" : 30,
+          "mandatoryForAcceptance" : true,
+          "score" : 0.0
+        },
+        "collectionCompleteness" : {
+          "status" : "UNKNOWN",
+          "effectiveWeight" : 0,
+          "configuredWeight" : 0,
+          "mandatoryForAcceptance" : true,
+          "score" : 0
+        }
+      },
+      "fieldAssessments" : [ {
+        "value" : null,
+        "status" : "UNSUPPORTED",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : 0.0,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : null,
+        "status" : "UNSUPPORTED",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : 0.0,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      }, {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      } ],
+      "validations" : [ {
+        "status" : "UNKNOWN",
+        "rule" : "balanceOrNetReconciliation"
+      }, {
+        "rule" : "collectionCompleteness",
+        "details" : {
+          "status" : "UNKNOWN",
+          "recognizedTables" : 1,
+          "extractionStatus" : "ROWS_EXTRACTED",
+          "malformedAmounts" : 0,
+          "unresolvedRows" : 0,
+          "ocrUncertainRows" : 0,
+          "transactionCount" : 8,
+          "otherEarningsCount" : 0,
+          "deductionCount" : 0,
+          "employerContributionCount" : 0,
+          "tables" : [ {
+            "rowsExtracted" : 8,
+            "kind" : "OCR_TEXT_TRANSACTIONS",
+            "status" : "ASSESSED"
+          } ],
+          "completenessVerified" : false,
+          "runningBalanceChecks" : [ ],
+          "supplementalEvidence" : [ {
+            "kind" : "WRAPPED_DESCRIPTION",
+            "page" : 1,
+            "continuationSourceId" : "#/local_ocr/1/17",
+            "continuationText" : "Springfield, GA",
+            "sourceId" : "#/local_ocr/1/16"
+          }, {
+            "kind" : "WRAPPED_DESCRIPTION",
+            "page" : 1,
+            "continuationSourceId" : "#/local_ocr/1/11",
+            "continuationText" : "Co.",
+            "sourceId" : "#/local_ocr/1/22"
+          } ],
+          "runningBalanceConflicts" : 0,
+          "runningBalanceDiscrepancies" : [ ],
+          "coverage" : {
+            "status" : "UNKNOWN"
+          },
+          "possibleUnrepresentedRows" : [ ],
+          "transactionDiscovery" : {
+            "discovered" : true,
+            "headers" : 1,
+            "boundaries" : [ {
+              "kind" : "HEADER",
+              "startSourceId" : "#/local_ocr/1/12",
+              "page" : 1
+            } ],
+            "pagesWithOcr" : [ 1 ],
+            "acceptedAdditionalRows" : 0,
+            "rejectedCandidates" : 9,
+            "alreadyRepresentedRows" : 0,
+            "rowEvidence" : [ {
+              "sourceIds" : [ "#/local_ocr/1/13" ],
+              "reason" : "AMBIGUOUS_ROW",
+              "page" : 1
+            }, {
+              "sourceIds" : [ "#/local_ocr/1/14" ],
+              "reason" : "AMBIGUOUS_ROW",
+              "page" : 1
+            }, {
+              "sourceIds" : [ "#/local_ocr/1/15" ],
+              "reason" : "AMBIGUOUS_ROW",
+              "page" : 1
+            }, {
+              "sourceIds" : [ "#/local_ocr/1/16" ],
+              "reason" : "AMBIGUOUS_ROW",
+              "page" : 1
+            }, {
+              "sourceIds" : [ "#/local_ocr/1/18" ],
+              "reason" : "AMBIGUOUS_ROW",
+              "page" : 1
+            }, {
+              "sourceIds" : [ "#/local_ocr/1/19" ],
+              "reason" : "AMBIGUOUS_ROW",
+              "page" : 1
+            }, {
+              "sourceIds" : [ "#/local_ocr/1/20" ],
+              "reason" : "AMBIGUOUS_ROW",
+              "page" : 1
+            }, {
+              "sourceIds" : [ "#/local_ocr/1/21" ],
+              "reason" : "AMBIGUOUS_ROW",
+              "page" : 1
+            }, {
+              "sourceIds" : [ "#/local_ocr/1/22" ],
+              "reason" : "AMBIGUOUS_ROW",
+              "page" : 1
+            } ]
+          },
+          "discoveryIntegrity" : {
+            "unresolvedCandidates" : 0,
+            "findings" : [ {
+              "sourceIds" : [ "#/local_ocr/1/13" ],
+              "result" : "SUMMARY"
+            }, {
+              "sourceIds" : [ "#/local_ocr/1/14" ],
+              "result" : "REPRESENTED",
+              "transactionIndex" : 0
+            }, {
+              "sourceIds" : [ "#/local_ocr/1/15" ],
+              "result" : "REPRESENTED",
+              "transactionIndex" : 1
+            }, {
+              "sourceIds" : [ "#/local_ocr/1/16" ],
+              "result" : "REPRESENTED",
+              "transactionIndex" : 2
+            }, {
+              "sourceIds" : [ "#/local_ocr/1/18" ],
+              "result" : "REPRESENTED",
+              "transactionIndex" : 3
+            }, {
+              "sourceIds" : [ "#/local_ocr/1/19" ],
+              "result" : "REPRESENTED",
+              "transactionIndex" : 4
+            }, {
+              "sourceIds" : [ "#/local_ocr/1/20" ],
+              "result" : "REPRESENTED",
+              "transactionIndex" : 5
+            }, {
+              "sourceIds" : [ "#/local_ocr/1/21" ],
+              "result" : "REPRESENTED",
+              "transactionIndex" : 6
+            }, {
+              "sourceIds" : [ "#/local_ocr/1/22" ],
+              "result" : "REPRESENTED",
+              "transactionIndex" : 7
+            } ],
+            "summaryCandidates" : 1,
+            "representedCandidates" : 8
+          },
+          "completenessLimit" : "Bank coverage requires independent summary counts and amounts. Payroll coverage remains unknown without independent section totals and row counts."
+        },
+        "status" : "UNKNOWN"
+      }, {
+        "rule" : "transactionMovementReconciliation",
+        "details" : {
+          "reason" : "Transaction collection and required balances are not verified complete",
+          "delta" : "UNKNOWN",
+          "signedTransactionTotal" : -151.01,
+          "beginningBalance" : "UNKNOWN",
+          "collectionCompleteness" : "UNKNOWN",
+          "endingBalance" : "UNKNOWN",
+          "usableTransactionRows" : 8
+        },
+        "status" : "UNKNOWN"
+      } ],
+      "dataIntegrity" : {
+        "collectionVerification" : "UNVERIFIED",
+        "financialFields" : {
+          "beginningBalance" : {
+            "extractionStatus" : "UNSUPPORTED",
+            "verificationStatus" : "UNVERIFIED"
+          },
+          "endingBalance" : {
+            "extractionStatus" : "MISSING",
+            "verificationStatus" : "UNVERIFIED"
+          },
+          "totalCredits" : {
+            "extractionStatus" : "MISSING",
+            "verificationStatus" : "UNVERIFIED"
+          },
+          "totalDebits" : {
+            "extractionStatus" : "MISSING",
+            "verificationStatus" : "UNVERIFIED"
+          }
+        },
+        "scope" : "SOURCE_AND_RECONCILIATION",
+        "collectionStatus" : "UNKNOWN"
+      }
+    },
+    "extractedDocument" : {
+      "accountHolderName" : {
+        "value" : null,
+        "status" : "UNSUPPORTED",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : 0.0,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "institutionName" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "accountType" : {
+        "value" : null,
+        "status" : "UNSUPPORTED",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : 0.0,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "currencyCode" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "startDate" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "endDate" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "beginningBalance" : {
+        "value" : null,
+        "status" : "UNSUPPORTED",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : 0.0,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "endingBalance" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "totalCredits" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "totalDebits" : {
+        "value" : null,
+        "status" : "MISSING",
+        "origin" : null,
+        "evidence" : null,
+        "trustScore" : null,
+        "grounding" : 0.0,
+        "ocrAssessment" : null
+      },
+      "transactions" : [ {
+        "transactionDate" : {
+          "value" : "2018-01-05",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/14",
+            "page" : 1,
+            "quote" : "1/5/18 Check #123 ABC Insurance 112.89 887.11"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "Check #123 ABC Insurance",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/14",
+            "page" : 1,
+            "quote" : "1/5/18 Check #123 ABC Insurance 112.89 887.11"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 112.89,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/14",
+            "page" : 1,
+            "quote" : "1/5/18 Check #123 ABC Insurance 112.89 887.11"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/14",
+            "page" : 1,
+            "quote" : "1/5/18 Check #123 ABC Insurance 112.89 887.11"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2018-01-07",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/15",
+            "page" : 1,
+            "quote" : "1/7/18 ACH! Withdrawal — Verizon Wireless 85.00 802.11"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "ACH! Withdrawal — Verizon Wireless",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/15",
+            "page" : 1,
+            "quote" : "1/7/18 ACH! Withdrawal — Verizon Wireless 85.00 802.11"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 85.00,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/15",
+            "page" : 1,
+            "quote" : "1/7/18 ACH! Withdrawal — Verizon Wireless 85.00 802.11"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/15",
+            "page" : 1,
+            "quote" : "1/7/18 ACH! Withdrawal — Verizon Wireless 85.00 802.11"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2018-01-08",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/16",
+            "page" : 1,
+            "quote" : "1/8/18 ATM Withdrawal — 350 Main St. 200.00 602.11"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "ATM Withdrawal — 350 Main St. Springfield, GA",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/16",
+            "page" : 1,
+            "quote" : "1/8/18 ATM Withdrawal — 350 Main St. 200.00 602.11"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 200.00,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/16",
+            "page" : 1,
+            "quote" : "1/8/18 ATM Withdrawal — 350 Main St. 200.00 602.11"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/16",
+            "page" : 1,
+            "quote" : "1/8/18 ATM Withdrawal — 350 Main St. 200.00 602.11"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2018-01-15",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/18",
+            "page" : 1,
+            "quote" : "1/15/18 | ACH Deposit — Acme Company Payroll 1,475.13 2,077.24"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "ACH Deposit — Acme Company Payroll",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/18",
+            "page" : 1,
+            "quote" : "1/15/18 | ACH Deposit — Acme Company Payroll 1,475.13 2,077.24"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 1475.13,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/18",
+            "page" : 1,
+            "quote" : "1/15/18 | ACH Deposit — Acme Company Payroll 1,475.13 2,077.24"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "CREDIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/18",
+            "page" : 1,
+            "quote" : "1/15/18 | ACH Deposit — Acme Company Payroll 1,475.13 2,077.24"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2018-01-16",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/19",
+            "page" : 1,
+            "quote" : "1/16/18 | Mortgage Loan Payment 1,024.75 1,052.49"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "Mortgage Loan Payment",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/19",
+            "page" : 1,
+            "quote" : "1/16/18 | Mortgage Loan Payment 1,024.75 1,052.49"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 1024.75,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/19",
+            "page" : 1,
+            "quote" : "1/16/18 | Mortgage Loan Payment 1,024.75 1,052.49"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/19",
+            "page" : 1,
+            "quote" : "1/16/18 | Mortgage Loan Payment 1,024.75 1,052.49"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2018-01-17",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/20",
+            "page" : 1,
+            "quote" : "1/17/18 | Fee — Monthly Checking 5.00 1,047.49"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "Fee — Monthly Checking",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/20",
+            "page" : 1,
+            "quote" : "1/17/18 | Fee — Monthly Checking 5.00 1,047.49"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 5.00,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/20",
+            "page" : 1,
+            "quote" : "1/17/18 | Fee — Monthly Checking 5.00 1,047.49"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/20",
+            "page" : 1,
+            "quote" : "1/17/18 | Fee — Monthly Checking 5.00 1,047.49"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2018-01-20",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/21",
+            "page" : 1,
+            "quote" : "1/20/18 | Check #124 - Bob’s Bakery 35.00 1,012.49"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "Check #124 - Bob’s Bakery",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/21",
+            "page" : 1,
+            "quote" : "1/20/18 | Check #124 - Bob’s Bakery 35.00 1,012.49"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 35.00,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/21",
+            "page" : 1,
+            "quote" : "1/20/18 | Check #124 - Bob’s Bakery 35.00 1,012.49"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/21",
+            "page" : 1,
+            "quote" : "1/20/18 | Check #124 - Bob’s Bakery 35.00 1,012.49"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      }, {
+        "transactionDate" : {
+          "value" : "2018-01-29",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/22",
+            "page" : 1,
+            "quote" : "1/29/18 | ACH Withdrawal — Student Loan Servicing 163.50 848.99"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "description" : {
+          "value" : "ACH Withdrawal — Student Loan Servicing Co.",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/22",
+            "page" : 1,
+            "quote" : "1/29/18 | ACH Withdrawal — Student Loan Servicing 163.50 848.99"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "amount" : {
+          "value" : 163.50,
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/22",
+            "page" : 1,
+            "quote" : "1/29/18 | ACH Withdrawal — Student Loan Servicing 163.50 848.99"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        },
+        "direction" : {
+          "value" : "DEBIT",
+          "status" : "EXTRACTED",
+          "origin" : "EXPLICIT",
+          "evidence" : {
+            "sourceId" : "#/local_ocr/1/22",
+            "page" : 1,
+            "quote" : "1/29/18 | ACH Withdrawal — Student Loan Servicing 163.50 848.99"
+          },
+          "trustScore" : null,
+          "grounding" : 100.0,
+          "ocrAssessment" : null
+        }
+      } ]
+    },
+    "decision" : {
+      "explanation" : "Collection completeness and mandatory signals require review.",
+      "action" : "HUMAN_REVIEW",
+      "nextStep" : "Review the source and extracted values.",
+      "affectedFields" : [ ],
+      "reasonCodes" : [ "ASSESSMENT_INCOMPLETE" ]
+    }
+  }
+}
