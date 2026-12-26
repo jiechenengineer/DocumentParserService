@@ -13,9 +13,12 @@ import org.springframework.http.client.SimpleClientHttpRequestFactory;
 import java.util.*;
 import static service.Domain.*;
 
+/** Calls Docling and maps its JSON text/table elements into the canonical source model. */
 @Component
 class DoclingClient {
+    /** Structured logger for dependency response details and conversion failures. */
     private static final Logger LOG = LogManager.getLogger(DoclingClient.class);
+    /** HTTP client configured with the Docling base URL and timeout. */
     private final RestClient client;
     @Autowired
     DoclingClient(Settings s) {
@@ -25,6 +28,7 @@ class DoclingClient {
         client = RestClient.builder().baseUrl(s.doclingUrl()).requestFactory(factory).build();
     }
     DoclingClient(RestClient client) { this.client = client; }
+    /** Converts an uploaded PDF; dependency and response failures become coded processing failures. */
     Source convert(MultipartFile file) {
         long started = System.nanoTime();
         LOG.info("Docling conversion started sizeBytes={}", file.getSize());

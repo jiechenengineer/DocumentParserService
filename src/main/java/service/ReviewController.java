@@ -18,12 +18,19 @@ import org.springframework.web.server.ResponseStatusException;
 @RestController
 @RequestMapping("/api/v1/documents/{id}/review")
 class ReviewController {
+    /** Manual reviewer outcomes for a scalar field or collection. */
     enum Decision { ACCEPT, CORRECT, MISSING, UNSUPPORTED, UNREADABLE, RESOLVE_CONFLICT, CONFIRM_COLLECTION_COMPLETE }
+    /** One append-only field/collection decision request. */
     record Request(Decision decision,String path,JsonNode value,Integer candidateIndex,String reason,String reviewer) {}
+    /** Review workflow state transition requested by a reviewer. */
     enum Lifecycle { START, APPROVE, CORRECT, REJECT, REOPEN }
+    /** Lifecycle transition details; terminal transitions require a reason. */
     record Transition(Lifecycle action,String reason,String reviewer) {}
+    /** Local extraction snapshot store used to show source and machine output. */
     private final DiagnosticStore store;
+    /** Serializes review event payloads for durable persistence. */
     private final ObjectMapper json;
+    /** Transactional repository that protects per-document revision ordering. */
     private final ReviewRepository repository;
     ReviewController(DiagnosticStore store,ObjectMapper json,ReviewRepository repository) {
         this.store=store; this.json=json; this.repository=repository;
@@ -37,6 +44,7 @@ class ReviewController {
         } catch(NoSuchFileException e) { throw new ResponseStatusException(HttpStatus.NOT_FOUND); }
         catch(IOException e) { throw new ResponseStatusException(HttpStatus.INTERNAL_SERVER_ERROR,"Snapshot unavailable",e); }
     }
+    /** Returns the immutable machine result, source evidence, and append-only review history. */
     @GetMapping
     Object review(@PathVariable UUID id) {
         JsonNode n=snapshot(id);
@@ -75,6 +83,7 @@ class ReviewController {
         try { return Integer.parseInt(value.replace(String.valueOf((char)34),"")); }
         catch(RuntimeException e) { throw bad("If-Match must contain the review revision"); }
     }
+    /** HTTP entry point for a revision-checked, idempotent review decision. */
     @PostMapping
     ResponseEntity<?> decideRequest(@PathVariable UUID id,@RequestBody Request request,
             @RequestHeader("Idempotency-Key") UUID submission,@RequestHeader("If-Match") String revision) {
@@ -122,6 +131,7 @@ class ReviewController {
         record.put("machineVerified",false);
         return append(tx,id,submission,revision,"DECISION","IN_PROGRESS",request,record);
     }
+    /** HTTP entry point for a revision-checked lifecycle transition. */
     @PostMapping("/lifecycle")
     ResponseEntity<?> transitionRequest(@PathVariable UUID id,@RequestBody Transition request,
             @RequestHeader("Idempotency-Key") UUID submission,@RequestHeader("If-Match") String revision) {

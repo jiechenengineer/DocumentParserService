@@ -86,6 +86,7 @@ runtime.
    export OLLAMA_MODEL=qwen2.5:1.5b
    export REVIEW_JDBC_PASSWORD="$REVIEW_DB_PASSWORD"
    export PARSER_OCR_EXECUTABLE=tesseract
+   export SERVER_ADDRESS=127.0.0.1
    mvn -B package
    java -jar target/document-parser-1.0.0.jar
    ```
@@ -97,8 +98,8 @@ runtime.
 ## Start the all-container stack
 
 The base Compose file runs the API, PostgreSQL, Docling and Ollama containers.
-It is a convenient Linux or CPU-only setup; first startup downloads images and
-the model. Java and Maven are not needed on the host for this option.
+This keeps the model runtime in the container stack; first startup downloads
+the images and model. Java and Maven are not needed on the host for this option.
 
 ```bash
 printf 'REVIEW_DB_PASSWORD=%s\n' "$(openssl rand -hex 24)" > .env
@@ -107,8 +108,8 @@ docker compose -f compose.yml ps
 docker compose -f compose.yml logs -f api docling ollama
 ```
 
-The API is on `127.0.0.1:8080`. Health checks only Spring Boot; the sample
-parse requests below check the full processing path. Stop with
+The API is on `127.0.0.1:8080`. The health endpoint does not verify the full
+Docling and Ollama processing path; the sample parse requests below do. Stop with
 `docker compose -f compose.yml down`. To also remove local review history and
 the downloaded model, use `docker compose -f compose.yml down -v`. Keep `.env`
 private.
@@ -987,11 +988,12 @@ production remains **NO-GO**.
 | `REVIEW_JDBC_USER` | `document_parser` | Database user. |
 | `REVIEW_JDBC_PASSWORD` | empty | Database password; set through local environment or `.env`. |
 
-For an Ollama connection failure, check `docker compose logs api ollama`,
-`docker compose -f compose.yml logs ollama-model`, and the configured model
-name. For Docling failures, inspect `docker compose logs api docling`. A 503
-means processing did not produce a completed assessment; it is not a document
-decision.
+For an Ollama connection failure in the all-container setup, check
+`docker compose -f compose.yml logs api ollama ollama-model` and confirm the
+configured model name. In the macOS host setup, check the terminal running the
+application and `ollama list`. For Docling failures, check the application
+output and `docker compose logs docling`. A 503 means processing did not
+produce a completed assessment; it is not a document decision.
 
 ## Architecture
 

@@ -11,7 +11,7 @@ import org.apache.pdfbox.rendering.PDFRenderer;
 import org.apache.pdfbox.text.PDFTextStripper;
 import static service.Domain.*;
 
-/** Independent local corroboration of Docling monetary readings. */
+/** Compares proposed numeric text with PDF text and page-image OCR without silently repairing it. */
 final class NumericVerifier {
     @FunctionalInterface interface Check {
         OcrAssessment verify(String path,String raw,Object normalized,Element element);
@@ -25,6 +25,7 @@ final class NumericVerifier {
         return (p,r,n,e)->compare(p,r,n,e,new Page(pages.get(e.page()),"LOCAL_IMAGE_OCR"));
     }
     static Check forPdf(byte[] bytes) { return forPdf(bytes,new PageOcr(bytes)); }
+    /** Builds a numeric verifier backed by PDF text and cached local OCR for the supplied PDF. */
     static Check forPdf(byte[] bytes,PageOcr ocr) {
         Map<Integer,Page> cache=new HashMap<>();
         Map<Integer,Page> images=new HashMap<>();

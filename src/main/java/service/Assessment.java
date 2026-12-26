@@ -6,10 +6,14 @@ import java.util.*;
 import java.math.BigDecimal;
 import static service.Domain.*;
 
+/** Combines grounded scalar fields, extracted collections, reconciliation checks, and the review decision. */
 @Component
 class Assessment {
+    /** Scoring thresholds and reconciliation tolerance supplied by application configuration. */
     private final Settings settings;
+    /** Validates model proposals against source evidence before a value enters the response. */
     private final Grounding grounding;
+    /** Extracts repeated transaction and payroll line-item records from source layout. */
     private final CollectionExtractor collections;
     Assessment(Settings settings, Grounding g) { this(settings,g,new CollectionExtractor()); }
     @Autowired
@@ -18,9 +22,11 @@ class Assessment {
     }
     record Result(Object extractedDocument, Map<String,Object> trustAssessment, Map<String,Object> decision,
                   Map<String,Object> collectionAssessment) {}
+    /** Builds a typed document result and trust assessment from a classified model reply. */
     Result assess(Type type, ModelClient.Reply reply, Source s) {
         return assess(type,reply,s,grounding);
     }
+    /** Performs field grounding, collection extraction, reconciliation, and action selection. */
     Result assess(Type type, ModelClient.Reply reply, Source s, Grounding g) {
         var p=g.complete(type,reply.proposals(),s);
         var collectionResult=collections.extract(type,s);

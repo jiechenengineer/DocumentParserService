@@ -5,6 +5,7 @@ import java.util.regex.Pattern;
 import org.springframework.stereotype.Component;
 import static service.Domain.*;
 
+/** Classifies source text and OCR evidence without allowing a caller hint to override contradictions. */
 @Component
 class DocumentClassifier {
     enum Outcome { SUPPORTED, AMBIGUOUS, OTHER }
@@ -14,6 +15,7 @@ class DocumentClassifier {
         return Pattern.compile(regex, Pattern.CASE_INSENSITIVE).matcher(text).find();
     }
 
+    /** Classifies Docling text using explicit statement and payroll indicators. */
     Classification classify(Source source) {
         String text=source.elements().stream().map(Element::text)
             .filter(Objects::nonNull).reduce("",(a,b)->a+"\n"+b);
@@ -37,6 +39,7 @@ class DocumentClassifier {
     }
 
     /** Image fallback requires a header title and independent structural indicators on that page. */
+    /** Classifies a page-level OCR reading and preserves ambiguous/other outcomes. */
     Classification classifyImage(PageOcr.Page page) {
         if(!page.outcome().equals("READ") || page.height()<=0)
             return new Classification(Outcome.AMBIGUOUS,null,List.of("IMAGE_OCR_UNAVAILABLE"));

@@ -6,7 +6,9 @@ import java.time.Instant;
 import java.util.*;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.server.ResponseStatusException;
+/** Reads and orders legacy file-based review events during repository migration. */
 final class ReviewHistory {
+    /** Loads legacy events and rejects histories with conflicting revision numbers. */
     static List<JsonNode> readLegacy(Path directory,UUID id,ObjectMapper json) {
         Path dir=directory.resolve(id+".review");
         if(!Files.exists(dir)) return List.of();
